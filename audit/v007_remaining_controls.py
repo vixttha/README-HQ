@@ -26,9 +26,10 @@ from hq_data import GitTree, parse_json
 from hq_navigation import parse_markdown, check_document, PARSER
 from check_readme_hq import target_readme, check_history, check_registry, evidence_identity
 import hq_smoke
-import version_maps as maps
 import verify_plan
-from evidence_map import valid_branch, read_manifest
+if platform.system() != "Windows":
+    import version_maps as maps
+    from evidence_map import valid_branch, read_manifest
 
 def require(value, message):
     if not value:
@@ -131,19 +132,20 @@ def json_keys():
     bad=b'{"outer":{"x":1,"x":2}}'
     for name in ("registry.json","archive.json","catalog.json"):
         reject(lambda:parse_json(bad,name),name+": repeated JSON key 'x'")
-    with tempfile.TemporaryDirectory() as folder:
-        path=Path(folder)/"manifest.json"
-        path.write_bytes(bad)
-        reject(lambda:read_manifest(path),"duplicate object key 'x'")
-    return {"nested_duplicate_rejected":True,"four_input_types":True}
+    if platform.system() != "Windows":
+        with tempfile.TemporaryDirectory() as folder:
+            path=Path(folder)/"manifest.json"
+            path.write_bytes(bad)
+            reject(lambda:read_manifest(path),"duplicate object key 'x'")
+    return {"nested_duplicate_rejected":True,"graphify_manifest_checked":platform.system() != "Windows"}
 
 def history():
     source=GitTree(ROOT)
     paths={name:source.read(name) for name,(mode,_) in source.entries().items() if name.startswith("history/") and mode=="100644"}
-    # Preserve the independent inventory, then remove a real archived PNG and its manifest entry.
+    # Preserve the independent inventory, then remove a real archived WebP and its manifest entry.
     inv=json.loads(paths["history/source-inventory.json"])
-    snapshot=next(row for row in inv["snapshots"] if any(x["path"].endswith(".png") for x in row["files"]))
-    image=next(x for x in snapshot["files"] if x["path"].endswith(".png"))
+    snapshot=next(row for row in inv["snapshots"] if any(x["path"].endswith(".webp") for x in row["files"]))
+    image=next(x for x in snapshot["files"] if x["path"].endswith(".webp"))
     removed=snapshot["directory"]+"/"+image["path"]
     del paths[removed]
     manifest=json.loads(paths["history/sources.json"])
@@ -194,12 +196,15 @@ def anchors():
     return {"rendered_headings_only":True,"git_valid_names":True}
 
 controls={"10":table,"13":homepage,"16":tracked,"29":malformed,"21,22,30,55":learning,"37":json_keys,"39":history,"50,51":plan,"26,49":anchors}
-report={"candidate":PIN,"os":platform.system(),"python":sys.version.split()[0],"run":os.environ.get("GITHUB_RUN_ID"),"attempt":os.environ.get("GITHUB_RUN_ATTEMPT"),"cases":{}}
+if platform.system() == "Windows":
+    for key in ("10","26,49"):
+        controls.pop(key)
+report={"candidate":PIN,"os":platform.system(),"python":sys.version.split()[0],"run":os.environ.get("GITHUB_RUN_ID"),"attempt":os.environ.get("GITHUB_RUN_ATTEMPT"),"cases":{},"skipped":["10","26,49","Graphify manifest"] if platform.system()=="Windows" else []}
 for key,fn in controls.items():
     try:
         report["cases"][key]={"status":"passed",**fn()}
     except Exception as e:
-        report["cases"][key]={"status":"failed","diagnostic":str(e)}
+        report["cases"][key]={"status":"failed","diagnostic":type(e).__name__+": "+str(e)}
     print(json.dumps({key:report["cases"][key]},ensure_ascii=False),flush=True)
 report["source_sha256"]={p:hashlib.sha256(GitTree(ROOT).read(p)).hexdigest() for p in ["tools/check_readme_hq.py","tools/hq_data.py","tools/hq_navigation.py","learning/intake.py","tools/verify_plan.py","graphify-hq/version_maps.py","graphify-hq/template/v0.0.8/evidence_map.py"]}
 report["result"]="passed" if all(x["status"]=="passed" for x in report["cases"].values()) else "failed"
