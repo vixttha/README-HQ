@@ -10,7 +10,7 @@ import re
 import shlex
 import subprocess
 import sys
-from tempfile import TemporaryDirectory
+from tempfile import TemporaryDirectory, TemporaryFile
 from urllib.error import HTTPError, URLError
 from urllib.parse import urlsplit
 from urllib.request import HTTPRedirectHandler, Request, build_opener
@@ -277,19 +277,28 @@ def run_first_action(tree, spec, *, allow_network=False, subproject=".", include
             return checksum.hexdigest()
 
         before = file_digest(result_file()) if mode != "exists" else None
-        try:
-            result = subprocess.run(argv, cwd=cwd, env=environment, capture_output=True, timeout=timeout, check=False)
-        except (OSError, subprocess.TimeoutExpired) as error:
-            code = "command-timeout" if isinstance(error, subprocess.TimeoutExpired) else "command-start-failed"
-            outcome = {"result": "failed", "failure_codes": [code], "argv": argv,
-                       "cwd": directory, "expected": expected}
-            if include_output:
-                outcome["private_output"] = {
-                    key: bounded_output(getattr(error, key, None) or b"") for key in ("stdout", "stderr")}
-            return outcome
-        streams = {"stdout": result.stdout, "stderr": result.stderr}
         marker_bytes = marker.encode() if marker is not None else None
-        matched_streams = [key for key, data in streams.items() if marker_bytes is not None and marker_bytes in data]
+        combined = sha256()
+        # Redirect to disposable files rather than accumulating arbitrary command output in RAM.
+        # The scan preserves stdout-then-stderr aggregate identity and independent markers.
+        with TemporaryFile() as stdout, TemporaryFile() as stderr:
+            streams = {"stdout": stdout, "stderr": stderr}
+            try:
+                result = subprocess.run(argv, cwd=cwd, env=environment, stdout=stdout, stderr=stderr,
+                                        timeout=timeout, check=False)
+            except (OSError, subprocess.TimeoutExpired) as error:
+                code = "command-timeout" if isinstance(error, subprocess.TimeoutExpired) else "command-start-failed"
+                outcome = {"result": "failed", "failure_codes": [code], "argv": argv,
+                           "cwd": directory, "expected": expected}
+                if include_output:
+                    outcome["private_output"] = {}
+                    for key, handle in streams.items():
+                        handle.seek(0)
+                        outcome["private_output"][key] = bounded_output(handle.read(513))
+                return outcome
+            stream_results = {key: scan_output(handle, marker_bytes, combined)
+                              for key, handle in streams.items()}
+        matched_streams = [key for key, data in stream_results.items() if data["matched"]]
         matched = marker is None or (bool(matched_streams) if stream == "either" else stream in matched_streams)
         failures = []
         if result.returncode != expected["exit"]:
@@ -319,12 +328,31 @@ def run_first_action(tree, spec, *, allow_network=False, subproject=".", include
         outcome = {"result": "failed" if failures else "passed", "failure_codes": failures,
                    "argv": argv, "cwd": directory, "expected": expected,
                    "observed": {"exit": result.returncode, "outcome_match": bool(matched),
-                                "output_sha256": sha256(result.stdout + result.stderr).hexdigest(),
-                                "stream_sha256": {key: sha256(data).hexdigest() for key, data in streams.items()},
+                                "output_sha256": combined.hexdigest(),
+                                "stream_sha256": {key: data["sha256"] for key, data in stream_results.items()},
                                 "matched_streams": matched_streams, **observation}}
         if failures and include_output:
-            outcome["private_output"] = {key: bounded_output(data) for key, data in streams.items()}
+            outcome["private_output"] = {key: data["diagnostic"] for key, data in stream_results.items()}
         return outcome
+
+
+def scan_output(handle, marker, combined):
+    handle.seek(0)
+    digest = sha256()
+    prefix = b""
+    tail = b""
+    matched = False
+    for chunk in iter(lambda: handle.read(65536), b""):
+        digest.update(chunk)
+        combined.update(chunk)
+        if len(prefix) < 513:
+            prefix += chunk[:513 - len(prefix)]
+        if marker is not None and not matched:
+            window = tail + chunk
+            matched = marker in window
+            overlap = len(marker) - 1
+            tail = window[-overlap:] if overlap else b""
+    return {"sha256": digest.hexdigest(), "matched": matched, "diagnostic": bounded_output(prefix)}
 
 
 def bounded_output(data):

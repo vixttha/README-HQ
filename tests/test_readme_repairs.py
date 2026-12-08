@@ -42,6 +42,22 @@ def repository(files):
 
 
 class ReaderTests(unittest.TestCase):
+    def test_review_bounded_output_scan_preserves_boundary_and_digest(self):
+        from hq_smoke import scan_output
+        first = b"a" * 65535 + b"marker" + b"b" * 100000
+        second = b"separate"
+        combined = sha256()
+        stdout = scan_output(BytesIO(first), b"marker", combined)
+        stderr = scan_output(BytesIO(second), b"marker", combined)
+        self.assertTrue(stdout["matched"])
+        self.assertFalse(stderr["matched"])
+        self.assertEqual(stdout["sha256"], sha256(first).hexdigest())
+        self.assertEqual(stderr["sha256"], sha256(second).hexdigest())
+        self.assertEqual(combined.hexdigest(), sha256(first + second).hexdigest())
+        self.assertEqual(stdout["diagnostic"], {"text": "a" * 512, "truncated": True})
+        self.assertFalse(stderr["diagnostic"]["truncated"])
+
+
     def test_review_html_action_and_cross_block_destination(self):
         from check_readme_hq import documented_actions
         from hq_navigation import parse_markdown
@@ -69,11 +85,6 @@ class ReaderTests(unittest.TestCase):
     def test_review_rendered_version_links_not_code(self):
         tree = GitTree(ROOT)
         original = tree.read
-        def altered(path, commit=None):
-            data = original(path, commit)
-            if path == "versions/README.md" and commit is None:
-                return data.replace(b"[README](v0.0.6/README.md)", b"`[README](v0.0.6/README.md)`", 1)
-            return data
         # Locate the actual guide link rather than assuming its visible label.
         import re
         data = original("versions/README.md")

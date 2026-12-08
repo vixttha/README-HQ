@@ -81,6 +81,13 @@ def verify(ref="HEAD"):
                   "source identity changed: " + path)
         else:
             check(item.get("generated") is True, "unspecified provenance: " + path)
+        if "derived_from" in item:
+            provenance = item["derived_from"]
+            revision = provenance["source_revision"]
+            if revision not in sources:
+                sources[revision] = entries(revision)
+            check(sources[revision].get(provenance["source_path"]) == (item["mode"], provenance["source_blob"]),
+                  "derived source identity changed: " + path)
         if "mirror_path" in item:
             check(after[item["mirror_path"]] == package[path], "mirror diverged: " + path)
     check(not any(p.lower().split(".")[0] in {"license", "licence", "notice", "copying"}
