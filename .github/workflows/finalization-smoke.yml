@@ -1,0 +1,81 @@
+name: README HQ finalization smoke checks
+on:
+  push:
+    branches: [audit/finalization-installations-2026-12-08]
+permissions:
+  contents: read
+jobs:
+  smoke:
+    if: github.event.repository.private == false
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 10
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: 3e66b90725e3b1e8c99da9c890719454bdb1009e
+          path: lydite
+          persist-credentials: false
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ba61e2c8d485974742ed2c9dcca8c77de9a3308e
+          path: veraphify
+          persist-credentials: false
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: 43e29074099742a2c73741176286a44ccdf861a1
+          path: hq
+          persist-credentials: false
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: 1cde04297d995ea07a3f43b1ec392c819a84f133
+          path: dogfood
+          persist-credentials: false
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: a7a989ffb6b664df86aae0ea01053ea2fc0a4405
+          path: target
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@48b55a011bda9f5d6aeb4c2d9c7362e8dae4041e
+        with:
+          node-version: '24.22.3'
+          package-manager-cache: false
+      - name: Verify exact installation pins and manifest blob identities
+        run: |
+          python - <<'PY'
+          import json, subprocess
+          from pathlib import Path
+          for folder, pin in [('lydite','3e66b90725e3b1e8c99da9c890719454bdb1009e'),('veraphify','ba61e2c8d485974742ed2c9dcca8c77de9a3308e')]:
+              def git(*args):
+                  return subprocess.check_output(['git','-C',folder,*args], text=True).strip()
+              assert git('rev-parse','HEAD') == pin
+              manifest = json.loads((Path(folder)/'INSTALLATION.json').read_text(encoding='utf-8'))
+              for item in manifest['files']:
+                  mode, kind, blob = git('ls-tree','HEAD','--',item['path']).split('\t')[0].split()
+                  assert (mode,kind,blob) == (item['mode'],'blob',item['blob']), item['path']
+              print(folder, len(manifest['files']), 'source blobs and modes verified')
+          PY
+      - name: Lydite starter catalog smoke
+        working-directory: lydite
+        run: python test-vault/validate_catalog.py
+      - name: Veraphify CLI smoke
+        working-directory: veraphify
+        run: |
+          node --check veraphifiy.mjs
+          node veraphifiy.mjs --help
+      - name: Install pinned README HQ reader requirements
+        run: python -m pip install --require-hashes -r hq/tools/requirements.txt
+      - name: Run README HQ reader on proposed homepage in disposable target
+        run: |
+          cp dogfood/workspace/homepage-finalization/DRAFT.md target/README.md
+          python hq/tools/check_readme_hq.py --repo target --draft --profile reference --receipt "$RUNNER_TEMP/homepage-receipt.json"
