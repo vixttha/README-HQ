@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "status": "REVIEW_ONLY_NOT_A_GRANT",
+  "source_repository": "vixttha/README-HQ",
+  "source_commit": "43e29074099742a2c73741176286a44ccdf861a1",
+  "development_checkpoint": "v0.0.6.140",
+  "scope": "consumer reader, receipts, first-action example and public learning intake only; archive maintenance and Graphify rebuild remain upstream",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "blob": "3e1cf5a71820aa5ddf9e7af77c717209d54abc09",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/check_readme_hq.py",
+      "blob": "019d73cb648a6032bdc34ab432f2ea92f3ca8471",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/hq_data.py",
+      "blob": "61b9eff0a2e98bf4a896843d73f12937e9aa09b0",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/hq_navigation.py",
+      "blob": "dd509bd17c9fe1fc2c6370c8c9ca15242105ec4f",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/hq_smoke.py",
+      "blob": "6ecdce4f7f5c849a5006fd14765f51875f450b34",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/requirements.txt",
+      "blob": "a67455d966c7f266da50076fae066a7833d8c061",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/markdown-requirements.txt",
+      "blob": "652f68d1771c58fc35ac5ae02549d41ad0dff1f6",
+      "mode": "100644"
+    },
+    {
+      "path": "examples/first_action_demo.py",
+      "blob": "f37e2af45fc643cc866388c91a1bc3d6411ae542",
+      "mode": "100644"
+    },
+    {
+      "path": "learning/intake.py",
+      "blob": "c1b17cf3fea5c0a76760812efbcd92b3ad249ba7",
+      "mode": "100644"
+    },
+    {
+      "path": "learning/README.md",
+      "blob": "025eb1f2a2de44aa8e832ba0e418454f3ea1d3e4",
+      "mode": "100644"
+    }
+  ],
+  "excluded": [
+    "history/",
+    "versions/",
+    "graphify-hq/",
+    "audit/",
+    "audits/",
+    "plans/",
+    "techniques/",
+    "historical learning pilot",
+    "upstream publication workflows"
+  ],
+  "new_files": [
+    "README.md",
+    "AGENTS.md",
+    "REUSE.md",
+    "DISTRIBUTION.json",
+    "licensing/PolyForm-Strict-1.0.0.md",
+    "licensing/PolyForm-text-permission.md",
+    ".github/workflows/standalone-candidate.yml"
+  ],
+  "limitations": [
+    "No full feature parity claim",
+    "Rights clearance and exact license scope not finalized",
+    "New candidate qualification pending"
+  ]
+}

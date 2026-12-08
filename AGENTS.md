@@ -1,0 +1,3 @@
+# README HQ standalone candidate — agent entry
+
+Read [README.md](README.md), [REUSE.md](REUSE.md) and [DISTRIBUTION.json](DISTRIBUTION.json). This review-only package is separate from product and archive branches. Use one agent in Head → Worker → Validate → Internal Auditor → Head order. Resolve source and target commits separately. Do not infer write, distribution or release authority. Use only authorized public GitHub-hosted runners for public checks. Keep private records private. Always use an explicit consumer repository with the reader; archive checks belong to the pinned upstream source. Report actual checks and gaps. Do not overwrite adopter-owned records.
