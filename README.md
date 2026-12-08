@@ -4,7 +4,7 @@
 
 README HQ is a repository-native documentation authoring and verification toolkit. It helps you explain what a project does, guide readers to a first useful result, preserve README versions, and tie technical claims to evidence.
 
-**Historical archive baseline** · [README HQ v0.0.6](versions/v0.0.6/README.md)
+**Current version** · [README HQ v0.0.6](versions/v0.0.6/README.md) (historical documentation archive only; not the official product release)
 
 **Product version prepared here:** v0.0.7 · [version record](VERSION.json) · [official releases](https://github.com/vixttha/README-HQ/releases)
 

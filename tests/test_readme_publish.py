@@ -58,6 +58,22 @@ class PublisherTests(unittest.TestCase):
             with self.assertRaises(RuntimeError):
                 p.verify_archive(archive, source)
 
+    def test_existing_tag_never_calls_mutation(self):
+        with tempfile.TemporaryDirectory() as folder, patch.object(p, "preflight", return_value={}), \
+                patch.object(p, "package", return_value="a" * 64), \
+                patch.object(p, "remote_tag", return_value={"refs/tags/v0.0.7": "b" * 40}), \
+                patch.object(p, "gh") as gh:
+            with self.assertRaisesRegex(RuntimeError, "tag exists"):
+                p.publish("v0.0.7", "c" * 40, "a" * 64, Path(folder))
+            gh.assert_not_called()
+
+    def test_changed_package_never_calls_mutation(self):
+        with tempfile.TemporaryDirectory() as folder, patch.object(p, "preflight", return_value={}), \
+                patch.object(p, "package", return_value="b" * 64), patch.object(p, "gh") as gh:
+            with self.assertRaisesRegex(RuntimeError, "publisher bytes differ"):
+                p.publish("v0.0.7", "c" * 40, "a" * 64, Path(folder))
+            gh.assert_not_called()
+
     def test_wrong_version_or_sha_refused(self):
         source = p.git("rev-parse", "HEAD").decode().strip()
         with self.assertRaises(RuntimeError):

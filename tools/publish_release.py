@@ -164,7 +164,7 @@ def package(version, source, output):
             z.writestr(item, body, compress_type=zipfile.ZIP_DEFLATED, compresslevel=9)
     verify_archive(archive, source)
     checksum = digest(archive.read_bytes())
-    (output / (archive.name + ".sha256")).write_text(checksum + "  " + archive.name + "\n", encoding="ascii")
+    (output / (archive.name + ".sha256")).write_bytes((checksum + "  " + archive.name + "\n").encode("ascii"))
     return checksum
 
 
@@ -204,6 +204,12 @@ def publish(version, source, expected, output):
                "Optional Graphify and learning tools retain documented limits; no ownership certification is implied.")
     gh("release", "create", version, "--repo", REPO, "--verify-tag", "--draft", "--title",
        "README HQ " + version, "--notes", notes, *[str(p) for p in sorted(output.iterdir())])
+    draft = json.loads(gh("release", "view", version, "--repo", REPO,
+                          "--json", "tagName,isDraft,isPrerelease,assets"))
+    require(draft["tagName"] == version and draft["isDraft"] and not draft["isPrerelease"]
+            and len(draft["assets"]) == 2
+            and {a["name"] for a in draft["assets"]} == {p.name for p in output.iterdir()},
+            "draft identity or assets differ")
     with tempfile.TemporaryDirectory() as tmp:
         gh("release", "download", version, "--repo", REPO, "--dir", tmp)
         verify_assets(Path(tmp), version, source, expected)
