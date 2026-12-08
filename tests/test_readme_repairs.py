@@ -42,6 +42,66 @@ def repository(files):
 
 
 class ReaderTests(unittest.TestCase):
+    def test_second_review_rendered_table_columns_and_references(self):
+        from hq_navigation import rendered_table_cell_links
+        body = "| Version | Guide | Map |\n| --- | --- | --- |\n| v1 | [Guide][g] | [Map][m] | [Discarded](extra.md) |\n\n[g]: guide.md\n[m]: map.md\n"
+        row = next(iter(rendered_table_cell_links(body).values()))
+        self.assertEqual([[link.path for link in cell] for cell in row], [[], ["guide.md"], ["map.md"]])
+        tree = GitTree(ROOT)
+        original = tree.read
+        def misplaced(path, commit=None):
+            data = original(path, commit)
+            if path == "versions/README.md" and commit is None:
+                data = data.replace(b" | [Map](../graphify-hq/maps/v0.0.6/README.md) |", b" [Map](../graphify-hq/maps/v0.0.6/README.md) | -- |", 1)
+            return data
+        with patch.object(tree, "read", side_effect=misplaced):
+            errors = []
+            check_versions(errors, tree)
+            self.assertTrue(any("own map" in error for error in errors), errors)
+
+    def test_second_review_markdown_image_names_html_anchor(self):
+        from hq_navigation import parse_markdown
+        from check_readme_hq import documented_actions
+        _, links, blocks = parse_markdown('## Quickstart\n\n<a href="guide.md">![Open guide](diagram.svg)</a>\n')
+        self.assertTrue(any(link.path == "guide.md" and not link.unnamed for link in links))
+        self.assertTrue(any(link.path == "diagram.svg" and link.image for link in links))
+        self.assertTrue(any(action["value"] == "guide.md" for action in documented_actions(blocks)))
+
+    @unittest.skipUnless(os.name == "posix", "POSIX newline names and FIFOs")
+    def test_second_review_git_root_with_newline_and_fifo_rejection(self):
+        with repository({"README.md": "# Original"}) as old:
+            renamed = old.root / "checkout\n"
+            subprocess.run(["git", "clone", "-q", str(old.root), str(renamed)], check=True)
+            selected = GitTree(renamed, draft=True)
+            self.assertEqual(selected.read("README.md"), b"# Original")
+            target = renamed / "README.md"
+            target.unlink()
+            os.mkfifo(target)
+            with self.assertRaisesRegex(ValueError, "regular working-tree file"):
+                selected.read("README.md")
+
+    def test_second_review_inherited_output_waits_for_eof(self):
+        from hq_smoke import run_first_action
+        helper = "import time; time.sleep(0.4); print('late-ready', flush=True)"
+        parent = "import subprocess,sys; subprocess.Popen([sys.executable,'-c'," + repr(helper) + "])"
+        with repository({"README.md": "# Guide"}) as tree:
+            result = run_first_action(tree, {"commit": tree.commit, "argv": [sys.executable, "-c", parent],
+                "timeout": 10, "expected": {"exit": 0, "contains": "late-ready"}})
+            self.assertEqual(result["result"], "passed", result)
+
+    def test_second_review_remote_read_failures_are_retryable(self):
+        from http.client import IncompleteRead
+        from urllib.error import URLError
+        loader = importlib.util.spec_from_file_location("intake", ROOT / "learning/intake.py")
+        intake = importlib.util.module_from_spec(loader)
+        loader.loader.exec_module(intake)
+        for error in (ConnectionResetError("reset"), IncompleteRead(b"partial")):
+            with patch.object(intake, "urlopen", return_value=BytesIO()), patch.object(intake.json, "load", side_effect=error):
+                with self.assertRaises(URLError) as failure:
+                    intake.fetch_github("example/project")
+                self.assertTrue(intake.intake_error(failure.exception)[0]["retryable"])
+        self.assertFalse(intake.intake_error(ConnectionResetError("local"))[0]["retryable"])
+
     def test_plan_index_rejects_code_disguised_as_a_live_link(self):
         from verify_plan import GRAPH, verify_index, read_json
         manifests = [GRAPH / "manifest.json", *sorted(GRAPH.glob("*/manifest.json"))]
