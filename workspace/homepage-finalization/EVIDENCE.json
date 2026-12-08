@@ -2,7 +2,7 @@
   "status": "DRAFT_NOT_ACCEPTED_OR_PUBLISHED",
   "target": "main",
   "target_baseline": "a7a989ffb6b664df86aae0ea01053ea2fc0a4405",
-  "candidate": "43e29074099742a2c73741176286a44ccdf861a1",
+  "candidate": "1b5723c7f85bee564b99b1a3bbb40e890729b575",
   "catalog": "88feb6971d2f49c530535f09d0defb1e9e1808bf",
   "technique_records": [
     "techniques/project-purpose-statement.md",
@@ -13,7 +13,53 @@
     "techniques/copyable-quickstart.md",
     "techniques/distinguish-source-from-the-shipped-product.md"
   ],
-  "rationale": "First-use navigation, accurate maturity, source/distribution distinction, role-based branch routing; no invented branding. No claim of executable quickstart until runtime verified.",
+  "rationale": "Purpose, archived versus development version, first action, prerequisites, package/source separation, original companion branch names, conditional rights and adoption.",
   "source_review": "Guide, agent entry point, publication PR, issue #156, licensing review, source branch inventory",
-  "validation": "Manual source-linked authoring only; mechanical README audit, rendering, runtime and owner acceptance pending."
+  "validation": "Manual source review and seven pinned technique selections; exact current public runner verification not yet observed. Catalog practices are not automatically verified by selection.",
+  "selected_technique_blobs": [
+    {
+      "path": "techniques/project-purpose-statement.md",
+      "blob": "f92b6ccaff805b2d1f7862370fadaa847666e401",
+      "status": "active",
+      "catalog_evidence": "observed"
+    },
+    {
+      "path": "techniques/project-status-and-maturity.md",
+      "blob": "ae36adf33f8a5e7fbc59098ad9dc7b1a84a0499f",
+      "status": "active",
+      "catalog_evidence": "unverified"
+    },
+    {
+      "path": "techniques/one-prominent-first-action.md",
+      "blob": "aa7b22910b8692b1a5d86d2fbefa0846c87ad29f",
+      "status": "active",
+      "catalog_evidence": "unverified"
+    },
+    {
+      "path": "techniques/scope-boundaries.md",
+      "blob": "51c7c5bf7281d31aad0b66ac8070585e1b5294a6",
+      "status": "active",
+      "catalog_evidence": "unverified"
+    },
+    {
+      "path": "techniques/prerequisites-next-to-the-task.md",
+      "blob": "061890561a5c7fd47c39f09b60c6ff754c8465b9",
+      "status": "active",
+      "catalog_evidence": "unverified"
+    },
+    {
+      "path": "techniques/copyable-quickstart.md",
+      "blob": "16cb543b282edaf02e4ec0a6bad01ff8cf474736",
+      "status": "active",
+      "catalog_evidence": "observed"
+    },
+    {
+      "path": "techniques/distinguish-source-from-the-shipped-product.md",
+      "blob": "8e3deecaa41ef8556d5d655f4831f9a5e8c11a83",
+      "status": "active",
+      "catalog_evidence": "unverified"
+    }
+  ],
+  "homepage_blob": "78de53ed9d5f9ad9f7ce0fd42a6e924451b3edbd",
+  "guide_blob": "5f06548ec9691b5c1e3a40a18a19f8ac4d34321d"
 }
