@@ -16,9 +16,19 @@ jobs:
           persist-credentials: false
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
-          ref: e632eea7fe72e731c6b6e2651e2068f82e4effef
+          ref: 1b5723c7f85bee564b99b1a3bbb40e890729b575
           path: candidate
           fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ac410a7224631ec380a129087afb03e283a75782
+          path: personal
+          persist-credentials: false
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: 88feb6971d2f49c530535f09d0defb1e9e1808bf
+          path: catalog
           persist-credentials: false
       - uses: actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405
         with:
@@ -43,6 +53,9 @@ jobs:
         run: |
           mkdir -p "$RUNNER_TEMP/acceptance"
           PYTHONHASHSEED=0 python controls/audit/foundation_real_controls.py candidate "$RUNNER_TEMP/acceptance/real"
+      - name: Replay additional original criteria and isolated self-use
+        if: always()
+        run: PYTHONHASHSEED=0 python controls/audit/v007_additional_controls.py candidate personal catalog "$RUNNER_TEMP/acceptance/additional"
       - name: Reconcile current unchecked observations
         if: always()
         run: |

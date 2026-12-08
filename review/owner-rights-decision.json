@@ -1,0 +1,203 @@
+{
+  "candidate": "1b5723c7f85bee564b99b1a3bbb40e890729b575",
+  "status": "PROPOSED_NOT_APPROVED_NOT_A_GRANT",
+  "license": "PolyForm Strict 1.0.0",
+  "scope": "Owner to confirm ownership and authority of each exact file's independently owned protectable expression; no inferred ownership from repository metadata.",
+  "proposed_covered_files": [
+    {
+      "path": "distribution/.gitattributes",
+      "blob": "3e1cf5a71820aa5ddf9e7af77c717209d54abc09",
+      "mode": "100644",
+      "rights": "proposed original covered material; rights-holder confirmation required"
+    },
+    {
+      "path": "distribution/AGENTS.md",
+      "blob": "e355afe94e951284ed490422b43d65a306ecc600",
+      "mode": "100644",
+      "rights": "proposed original covered material; rights-holder confirmation required"
+    },
+    {
+      "path": "distribution/README-GUIDE.md",
+      "blob": "8e6a0030ab5d163e93ff47339e215b05dd691a1f",
+      "mode": "100644",
+      "rights": "proposed original covered material; rights-holder confirmation required"
+    },
+    {
+      "path": "distribution/README.md",
+      "blob": "24cf22633a31671fdf36868b0fe9fb080fd2cdd0",
+      "mode": "100644",
+      "rights": "proposed original covered material; rights-holder confirmation required"
+    },
+    {
+      "path": "distribution/examples/first_action_demo.py",
+      "blob": "f37e2af45fc643cc866388c91a1bc3d6411ae542",
+      "mode": "100644",
+      "rights": "proposed original covered material; rights-holder confirmation required"
+    },
+    {
+      "path": "distribution/learning/README.md",
+      "blob": "025eb1f2a2de44aa8e832ba0e418454f3ea1d3e4",
+      "mode": "100644",
+      "rights": "proposed original covered material; rights-holder confirmation required"
+    },
+    {
+      "path": "distribution/learning/intake.py",
+      "blob": "c1b17cf3fea5c0a76760812efbcd92b3ad249ba7",
+      "mode": "100644",
+      "rights": "proposed original covered material; rights-holder confirmation required"
+    },
+    {
+      "path": "distribution/templates/README.md",
+      "blob": "523c5baa6c7abb205c4553686c49a219276c925b",
+      "mode": "100644",
+      "rights": "proposed original covered material; rights-holder confirmation required"
+    },
+    {
+      "path": "distribution/templates/archive-index.json",
+      "blob": "1745d7867ca226bb1e714707b7ffc32ce84a37af",
+      "mode": "100644",
+      "rights": "proposed original covered material; rights-holder confirmation required"
+    },
+    {
+      "path": "distribution/tests/test_archive.py",
+      "blob": "af5cc8684f432e571420db6420f7b37b945dd6e6",
+      "mode": "100644",
+      "rights": "proposed original covered material; rights-holder confirmation required"
+    },
+    {
+      "path": "distribution/tools/check_archive.py",
+      "blob": "cd7548dd577d8556e58eee88f3ec69276c093522",
+      "mode": "100644",
+      "rights": "proposed original covered material; rights-holder confirmation required"
+    },
+    {
+      "path": "distribution/tools/check_readme_hq.py",
+      "blob": "019d73cb648a6032bdc34ab432f2ea92f3ca8471",
+      "mode": "100644",
+      "rights": "proposed original covered material; rights-holder confirmation required"
+    },
+    {
+      "path": "distribution/tools/hq_data.py",
+      "blob": "61b9eff0a2e98bf4a896843d73f12937e9aa09b0",
+      "mode": "100644",
+      "rights": "proposed original covered material; rights-holder confirmation required"
+    },
+    {
+      "path": "distribution/tools/hq_navigation.py",
+      "blob": "dd509bd17c9fe1fc2c6370c8c9ca15242105ec4f",
+      "mode": "100644",
+      "rights": "proposed original covered material; rights-holder confirmation required"
+    },
+    {
+      "path": "distribution/tools/hq_smoke.py",
+      "blob": "6ecdce4f7f5c849a5006fd14765f51875f450b34",
+      "mode": "100644",
+      "rights": "proposed original covered material; rights-holder confirmation required"
+    }
+  ],
+  "excluded_from_automatic_coverage": [
+    {
+      "path": "distribution/DISTRIBUTION.json",
+      "blob": "f30ec38a65a781037efc6176d211d8bad5ddb0b6",
+      "mode": "100644",
+      "rights": "package metadata; not a rights attestation"
+    },
+    {
+      "path": "distribution/ENGINEERING-LAWS.md",
+      "blob": "8f1956821ee179334c20e3f4a3d49dae2f5cbaf2",
+      "mode": "100644",
+      "rights": "shared owner-approved policy; no new restriction without rights review"
+    },
+    {
+      "path": "distribution/REUSE.md",
+      "blob": "e3c97aa31dbeb9fcd7cc5d13eb64421195c131c7",
+      "mode": "100644",
+      "rights": "review text; non-operative"
+    },
+    {
+      "path": "distribution/graphify-hq/template/v0.0.8/CHANGELOG.md",
+      "blob": "7ac6ba826ec9fd89306251e23c973f0e1d88dd88",
+      "mode": "100644",
+      "rights": "Graphify kit source; review original authorship and grants separately"
+    },
+    {
+      "path": "distribution/graphify-hq/template/v0.0.8/README.md",
+      "blob": "7494c3e030fc0c9dccdde47584720d7f64c38df2",
+      "mode": "100644",
+      "rights": "Graphify kit source; review original authorship and grants separately"
+    },
+    {
+      "path": "distribution/graphify-hq/template/v0.0.8/evidence_map.py",
+      "blob": "e64ac709651d59b7f429a2229954339d0196c3b4",
+      "mode": "100644",
+      "rights": "Graphify kit source; review original authorship and grants separately"
+    },
+    {
+      "path": "distribution/graphify-hq/template/v0.0.8/github_provenance.py",
+      "blob": "f5b533f679c9b9c50bc0e4fc866e3f913510b01f",
+      "mode": "100644",
+      "rights": "Graphify kit source; review original authorship and grants separately"
+    },
+    {
+      "path": "distribution/graphify-hq/template/v0.0.8/requirements.txt",
+      "blob": "7fb87d30171f43c660d6c901e6bf5639bf6b75fa",
+      "mode": "100644",
+      "rights": "dependency manifest; separate dependency licenses"
+    },
+    {
+      "path": "distribution/graphify-hq/template/v0.0.8/self-map.json",
+      "blob": "c8e7bc3f5c83cd61a2d4d1185135cd692a8f53ed",
+      "mode": "100644",
+      "rights": "Graphify kit source; review original authorship and grants separately"
+    },
+    {
+      "path": "distribution/graphify-hq/template/v0.0.8/self_map.py",
+      "blob": "86bf3032835decabe2725bea004bbd5dc771971e",
+      "mode": "100644",
+      "rights": "Graphify kit source; review original authorship and grants separately"
+    },
+    {
+      "path": "distribution/graphify-hq/template/v0.0.8/test_evidence_map.py",
+      "blob": "92284adedac9fbab856438e8be51936bab038e19",
+      "mode": "100644",
+      "rights": "Graphify kit source; review original authorship and grants separately"
+    },
+    {
+      "path": "distribution/licensing/PROPOSED-SCOPE.md",
+      "blob": "245541a697b789025bf8a2a1da6f7c3ed2c620f0",
+      "mode": "100644",
+      "rights": "review text; non-operative"
+    },
+    {
+      "path": "distribution/licensing/PolyForm-Strict-1.0.0.md",
+      "blob": "90abd0e6c64a135f42451762337a397bf27f4862",
+      "mode": "100644",
+      "rights": "standard license reference; retain reproduction permission"
+    },
+    {
+      "path": "distribution/licensing/PolyForm-text-permission.md",
+      "blob": "c801ad3329f26ed923accd6b3724ce5aa94ebb50",
+      "mode": "100644",
+      "rights": "standard license reference; retain reproduction permission"
+    },
+    {
+      "path": "distribution/tools/markdown-requirements.txt",
+      "blob": "652f68d1771c58fc35ac5ae02549d41ad0dff1f6",
+      "mode": "100644",
+      "rights": "dependency manifest; separate dependency licenses"
+    },
+    {
+      "path": "distribution/tools/requirements.txt",
+      "blob": "a67455d966c7f266da50076fae066a7833d8c061",
+      "mode": "100644",
+      "rights": "dependency manifest; separate dependency licenses"
+    }
+  ],
+  "required_confirmations": [
+    "Owner has rights to grant license and supplemental permissions for designated covered material, including any human contributions and AI-assisted expression.",
+    "Review optional Graphify kit and shared engineering laws separately; preserve valid prior grants and dependency license notices.",
+    "Approve exact supplemental unchanged dedicated-branch installation and designated copy-in/output terms in distribution/licensing/PROPOSED-SCOPE.md.",
+    "No release until operative standard license and scoped notice are published on reviewed exact payload."
+  ],
+  "limitations": "No approval recorded. Exclusions mean not automatically covered; they are not an assertion of unrestricted use."
+}

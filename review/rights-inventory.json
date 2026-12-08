@@ -1,5 +1,5 @@
 {
-  "candidate": "e632eea7fe72e731c6b6e2651e2068f82e4effef",
+  "candidate": "1b5723c7f85bee564b99b1a3bbb40e890729b575",
   "status": "RIGHTS_REVIEW_REQUIRED",
   "selected_license": "PolyForm Strict 1.0.0",
   "files": [
@@ -17,7 +17,7 @@
     },
     {
       "path": "distribution/DISTRIBUTION.json",
-      "blob": "b65716aa9c9e8919131c315b3ef222922ced3734",
+      "blob": "f30ec38a65a781037efc6176d211d8bad5ddb0b6",
       "mode": "100644",
       "rights": "package metadata; not a rights attestation"
     },
@@ -29,13 +29,13 @@
     },
     {
       "path": "distribution/README-GUIDE.md",
-      "blob": "b5de23d1a4dd07d0c861ac6389a482872023b1e0",
+      "blob": "8e6a0030ab5d163e93ff47339e215b05dd691a1f",
       "mode": "100644",
       "rights": "proposed original covered material; rights-holder confirmation required"
     },
     {
       "path": "distribution/README.md",
-      "blob": "9c9d857b3a9b296d17aed55ea78fe734b5cc6904",
+      "blob": "24cf22633a31671fdf36868b0fe9fb080fd2cdd0",
       "mode": "100644",
       "rights": "proposed original covered material; rights-holder confirmation required"
     },

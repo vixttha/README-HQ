@@ -12,7 +12,7 @@ from tempfile import TemporaryDirectory
 
 ROOT = Path(sys.argv[1]).resolve()
 OUT = Path(sys.argv[2])
-CANDIDATE = "e632eea7fe72e731c6b6e2651e2068f82e4effef"
+CANDIDATE = "1b5723c7f85bee564b99b1a3bbb40e890729b575"
 def require(condition, detail):
     if not condition:
         raise ValueError(detail)

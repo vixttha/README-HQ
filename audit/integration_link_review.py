@@ -11,7 +11,7 @@ import time
 
 root, receipt_path, out = map(pathlib.Path, sys.argv[1:])
 receipt = json.loads(receipt_path.read_text(encoding="utf-8"))
-expected = "e632eea7fe72e731c6b6e2651e2068f82e4effef"
+expected = "1b5723c7f85bee564b99b1a3bbb40e890729b575"
 if receipt.get("commit") != expected or receipt.get("result") != "passed":
     raise SystemExit("expected a passing exact-candidate reader receipt")
 snapshots = json.loads((root / "history/sources.json").read_text(encoding="utf-8"))["snapshots"]
