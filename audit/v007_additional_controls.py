@@ -100,7 +100,8 @@ def map_controls():
         prefix = "graphify-hq/maps/" + version + "/"
         manifest = json.loads(tree.read(prefix + "manifest.json"))
         receipt = json.loads(tree.read(prefix + "receipt.json"))
-        graph = json.loads(tree.read(prefix + "graph.json"))
+        graph = root / prefix / "graph.json"
+        require(graph.read_bytes() == tree.read(prefix + "graph.json"), "checkout graph differs from pinned blob")
         require(hashlib.sha256(tree.read(prefix + "graph.json")).hexdigest() == receipt["graph_sha256"], "graph digest")
         source = GitTree(root, manifest["source_commit"])
         lines = source.read("tools/check_readme_hq.py").decode().splitlines()

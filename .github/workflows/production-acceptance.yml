@@ -4,6 +4,8 @@ on:
     branches: [audit/v0.0.7-production-review]
 permissions:
   contents: read
+env:
+  PYTHONDONTWRITEBYTECODE: '1'
 jobs:
   replay:
     if: github.event.repository.visibility == 'public' && toJSON(github.event.repository.private) == 'false'
