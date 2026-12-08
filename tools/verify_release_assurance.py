@@ -259,39 +259,50 @@ def browser(output):
         try:
             response = page.goto(url, wait_until="domcontentloaded", timeout=60000)
             require(response and response.status == 200, "GitHub page unavailable")
-            # Modern GitHub may use a hidden fragment anchor and a separate visible
-            # React code row. Wait for the actual source text, not anchor visibility.
-            target = page.get_by_text("# README HQ v0.0.6", exact=True).filter(visible=True).first
-            adjacent = page.get_by_text("This standalone version continues the README HQ line", exact=False).filter(visible=True).first
-            target.wait_for(state="visible", timeout=30000)
-            adjacent.wait_for(state="visible", timeout=15000)
-            require(page.url.endswith("#L1") and "plain=1" in page.url, "line-mode URL lost")
-            describe = """e => {
-              let q=e; const r=[];
-              for(let i=0;q&&i<8;i++,q=q.parentElement) {
-                const c=getComputedStyle(q), a=getComputedStyle(q,'::before'), b=getComputedStyle(q,'::after');
-                const rect=q.getBoundingClientRect();
-                r.push({tag:q.tagName,cls:String(q.className),bg:c.backgroundColor,
-                    before:a.backgroundColor,after:b.backgroundColor,width:rect.width,height:rect.height,
-                    text:q.innerText?.slice(0,220)||''});
-              }
-              return r;
+            # GitHub replaces its initial server-rendered code rows during hydration.
+            # Observe both actual visible code rows in one browser evaluation, never a
+            # hidden anchor or the textarea containing the entire document.
+            observe = """() => {
+              const visible = e => {
+                const r = e.getBoundingClientRect(), c = getComputedStyle(e);
+                return e.isConnected && r.width > 0 && r.height > 0
+                  && c.visibility === 'visible' && c.display !== 'none';
+              };
+              const rows = [...document.querySelectorAll('.react-code-text, .react-file-line, tr')]
+                .filter(visible);
+              const target = rows.find(e => e.textContent.trim() === '# README HQ v0.0.6');
+              const adjacent = rows.find(e => e.textContent.trim().startsWith(
+                'This standalone version continues the README HQ line'));
+              const describe = e => {
+                const result=[];
+                for(let i=0;e&&i<5;i++,e=e.parentElement) {
+                  const r=e.getBoundingClientRect(), c=getComputedStyle(e);
+                  if(r.height>80) break;
+                  result.push({tag:e.tagName,cls:String(e.className),
+                    bg:c.backgroundColor,before:getComputedStyle(e,'::before').backgroundColor,
+                    after:getComputedStyle(e,'::after').backgroundColor,
+                    width:r.width,height:r.height,text:e.textContent.slice(0,220)});
+                }
+                return result;
+              };
+              const selected=target?describe(target):[], near=adjacent?describe(adjacent):[];
+              const colors=new Set(near.flatMap(e=>[e.bg,e.before,e.after]));
+              const names=new Set(near.flatMap(e=>e.cls.split(/\s+/)));
+              const distinct=selected.some(e=>e.width>=250 && e.height>0 &&
+                (e.cls.split(/\s+/).some(n=>/(?:^|[-_])(?:symbol-highlight|selected-line|line-highlight|highlighted-line)(?:$|[-_])/i.test(n) && !names.has(n))
+                  || [e.bg,e.before,e.after].some(c=>c && c!=='transparent' && c!=='rgba(0, 0, 0, 0)' && !colors.has(c))));
+              return {target:selected, adjacent:near, distinct:!!(target&&adjacent&&distinct),
+                url:location.href};
             }"""
-            evidence = {"target":target.evaluate(describe), "adjacent":adjacent.evaluate(describe),
-                        "url":page.url, "browser":instance.version}
-            (output / "line-observation.json").write_text(json.dumps(evidence, indent=2), encoding="utf-8")
-            page.screenshot(path=str(output / "source-line.png"))
-            rows, near = evidence["target"], evidence["adjacent"]
-            require(any("# README HQ v0.0.6" in x["text"] for x in rows), "rendered source text not witnessed")
-            transparent = {"rgba(0, 0, 0, 0)", "transparent"}
-            colors_near = {x[k] for x in near for k in ("bg","before","after")}
-            classes_near = {x["cls"] for x in near}
-            distinct = any(
-                (any("highlight" in name.lower() or "selected-line" in name.lower()
-                     for name in x["cls"].split()) and x["cls"] not in classes_near)
-                or any(x[k] not in transparent | colors_near for k in ("bg","before","after"))
-                for x in rows if x["width"] >= 250 and 0 < x["height"] <= 80)
-            require(distinct, "line target exists but visual highlighting not distinguished")
+            try:
+                page.wait_for_function("() => (" + observe + ")().distinct", timeout=45000)
+            finally:
+                evidence = page.evaluate(observe)
+                evidence["browser"] = instance.version
+                (output / "line-observation.json").write_text(json.dumps(evidence, indent=2), encoding="utf-8")
+                page.screenshot(path=str(output / "source-line.png"))
+            require(page.url.endswith("#L1") and "plain=1" in page.url, "line-mode URL lost")
+            require(evidence["distinct"], "line target exists but visual highlighting not distinguished")
             print("Rendered plain-mode source line and distinct highlighting witnessed.")
         finally:
             if not (output / "source-line.png").exists():
