@@ -1,0 +1,85 @@
+name: v0.0.7 consolidation
+on:
+  push:
+    branches: [repair/v0.0.7-release-candidate]
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  portable:
+    if: github.event.repository.visibility == 'public' && toJSON(github.event.repository.private) == 'false'
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 15
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405
+        with:
+          python-version: '3.12'
+      - name: Verify preserved branch heads and reconciled ancestry
+        run: |
+          python - <<'PY'
+          import json, subprocess
+          from pathlib import Path
+          def git(*a): return subprocess.check_output(['git',*a],text=True).strip()
+          d=json.loads(Path('docs/consolidation/branches.json').read_text(encoding='utf-8'))
+          p=json.loads(Path('docs/consolidation/pull-requests.json').read_text(encoding='utf-8'))
+          v=json.loads(Path('VERSION.json').read_text(encoding='utf-8'))
+          assert len(d['branches'])==len({x['branch'] for x in d['branches']})==80
+          for x in d['branches']:
+              assert git('rev-parse','refs/remotes/origin/'+x['branch'])==x['sha'],x['branch']
+          assert len(p['records'])==12
+          for x in p['records']:
+              if x['disposition']!='EXCLUDED_INDEPENDENT_ADOPTION':
+                  subprocess.run(['git','merge-base','--is-ancestor',x['sha'],'HEAD'],check=True)
+          assert v['development_version']=='v0.0.7' and v['release_status']=='REVIEW_CANDIDATE_NOT_APPROVED'
+          assert not Path('provenistem').exists()
+          print('80 original refs preserved, 11 review heads retained as ancestors, separate adoption excluded')
+          PY
+      - name: Verify and extract standalone package
+        run: |
+          python - <<'PY'
+          import json, subprocess
+          from pathlib import Path
+          d=json.loads(Path('distribution/DISTRIBUTION.json').read_text(encoding='utf-8'))
+          paths={x['path'] for x in d['files']}
+          tracked=set(subprocess.check_output(['git','ls-tree','-r','--name-only','HEAD:distribution'],text=True).splitlines())
+          assert tracked==paths|{'DISTRIBUTION.json'}
+          for x in d['files']:
+              if 'source_blob' in x:
+                  observed=subprocess.check_output(['git','rev-parse','HEAD:distribution/'+x['path']],text=True).strip()
+                  assert observed==x['source_blob'],x['path']
+          assert not any(p.startswith(('history/','versions/','.github/','provenistem/','ledger/')) for p in tracked)
+          PY
+          mkdir "$RUNNER_TEMP/portable"
+          git archive HEAD:distribution | tar -x -C "$RUNNER_TEMP/portable"
+          cd "$RUNNER_TEMP/portable"
+          git init -q
+          git add .
+          git -c user.name=Fixture -c user.email=fixture@example.invalid -c commit.gpgsign=false commit -qm fixture
+          git remote add origin https://github.com/vixttha/README-HQ.git
+          python -m pip install --require-hashes -r tools/requirements.txt
+          python examples/first_action_demo.py "$RUNNER_TEMP/portable-receipts"
+          python tools/check_readme_hq.py --repo . --profile reference --receipt "$RUNNER_TEMP/portable-navigation.json"
+          python learning/intake.py --help
+      - name: Verify optional portable Graphify kit
+        if: runner.os == 'Linux'
+        run: |
+          cd "$RUNNER_TEMP/portable"
+          kit=graphify-hq/template/v0.0.8
+          python -m pip install --require-hashes --only-binary=:all: --no-deps -r "$kit/requirements.txt"
+          python -m pip check
+          python -m unittest discover -s "$kit" -p 'test_*.py' -v
+          python "$kit/self_map.py" "$RUNNER_TEMP/portable-map.json"
+          PYTHONHASHSEED=0 python "$kit/evidence_map.py" "$RUNNER_TEMP/portable-map.json" "$RUNNER_TEMP/portable-map"
+          PYTHONHASHSEED=0 python "$kit/evidence_map.py" "$RUNNER_TEMP/portable-map.json" "$RUNNER_TEMP/portable-map" --check

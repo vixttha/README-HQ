@@ -1,0 +1,15 @@
+# README HQ v0.0.7 consolidation
+
+[Product version record](../../VERSION.json) is authoritative for product status. The original [archive index](../../versions/README.md) is unchanged and describes approved historical archives, not new product releases. No VIB sequencing or ledger is required. The new product work lane is `repair/v0.0.7-release-candidate`; all earlier branches retain their exact refs.
+
+## Branch landscape
+
+The [catalog](branches.json) classifies all 80 pre-consolidation branch heads: 6 Active, 15 Retired, 2 Legacy, 57 Historical. The new candidate is Active and recorded separately. Labels retire superseded work lanes, not Git objects or unresolved criteria. No renames or deletes. The [draft PR disposition record](pull-requests.json) preserves all 12 review heads. Ten are ancestors of the full source; #163 is incorporated as review material; #152 is excluded as a separate-tool adoption proposal. No separate tool is merged into the product.
+
+## Distribution
+
+The [standalone review package](../../distribution/README.md) is the only candidate installation payload. Root source is the developer and archive workspace; do not copy it into adopters. Extract the package tree at an owner-authorized commit using `git archive APPROVED_SHA:distribution` into an empty directory; verify its inventory, then commit the files on a dedicated clean branch under the target's own instructions. Do not distribute review-only material. The package includes the unchanged reader, local guide, manual archive starter, learning intake and optional portable Graphify kit. Mechanical historical archive validation remains source-only; resolve functional parity before claiming a complete portable archive system.
+
+## Rights and release
+
+[Original licensing review](../licensing/README.md) is preserved at its historical scope. [Current proposed terms](../../distribution/licensing/PROPOSED-SCOPE.md) remain non-operative; exact ownership/rights and supplemental installation/output wording require review. Do not publish before the version record's gates are satisfied. Direct acceptance replaces VIB mechanics, not substantive issue criteria. Preserve the original evidence branch and all public runner receipts; expiring artifacts are not automatically backed up.

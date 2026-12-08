@@ -6,7 +6,9 @@ README HQ is a repository-native documentation authoring and verification toolki
 
 **Current version** · [README HQ v0.0.6](versions/v0.0.6/README.md)
 
-> **Development status:** The v0.0.6 repair program through checkpoint v0.0.6.140 is awaiting publication review. No standalone installable release or operative reuse grant is asserted. See [publication review #162](https://github.com/vixttha/README-HQ/pull/162).
+**Development candidate:** v0.0.7 · [authoritative product version record](VERSION.json)
+
+> **Development status:** The v0.0.7 consolidation preserves the v0.0.6 repair program through checkpoint v0.0.6.140 as historical development evidence. No standalone installable release or operative reuse grant is asserted. See [publication review #162](https://github.com/vixttha/README-HQ/pull/162).
 
 ## Start here
 
@@ -48,7 +50,7 @@ python -m pip install --require-hashes -r tools/requirements.txt
 python examples/first_action_demo.py first-action-evidence
 ```
 
-The [first-action example](README-GUIDE.md#run-the-first-action-example) creates a disposable Git repository and three receipts: passing, failing, and unchecked. Choose a new output directory. See the [exact-candidate validation](https://github.com/vixttha/README-HQ/actions/runs/45676121514) and [dogfood smoke run](https://github.com/vixttha/README-HQ/actions/runs/48125178373) for bounded historical verification. The [standalone installation review](https://github.com/vixttha/README-HQ/tree/repair/standalone-distribution-candidate) is a candidate, not an approved distribution. For the source workspace's installation review procedure, see [the dedicated branch guide](README-GUIDE.md#install-on-a-dedicated-target-branch).
+The [first-action example](README-GUIDE.md#run-the-first-action-example) creates a disposable Git repository and three receipts: passing, failing, and unchecked. Choose a new output directory. See the [exact-candidate validation](https://github.com/vixttha/README-HQ/actions/runs/45676121514) and [dogfood smoke run](https://github.com/vixttha/README-HQ/actions/runs/48125178373) for bounded historical verification. The [standalone package review](distribution/README.md) is a candidate, not an approved distribution. For the source workspace's installation review procedure, see [the dedicated branch guide](README-GUIDE.md#install-on-a-dedicated-target-branch).
 
 ## BNAI branch tools
 
@@ -67,7 +69,7 @@ These are separate development workspaces, not mandatory README HQ runtime depen
 
 Development uses direct GitHub issues and pull requests under the BNAI single-agent workflow. Version Issues Hub is retired; its [historical records](https://github.com/vixttha/README-HQ/tree/1844f33a69e038d87e5bdb3f9fdef2b8a416e6c1) are retained for reference only and are not a development dependency.
 
-Follow the [integration acceptance issue](https://github.com/vixttha/README-HQ/issues/156) and [publication candidate](https://github.com/vixttha/README-HQ/pull/162) for outstanding checks. A passing mechanical check is not release approval. Report reproducible defects with the exact revision, command, environment, and redacted output in [GitHub Issues](https://github.com/vixttha/README-HQ/issues).
+See the [consolidation record](docs/consolidation/README.md) for branch dispositions and draft PR reconciliation. Follow the [integration acceptance issue](https://github.com/vixttha/README-HQ/issues/156) and [publication candidate](https://github.com/vixttha/README-HQ/pull/162) for outstanding checks. A passing mechanical check is not release approval. Report reproducible defects with the exact revision, command, environment, and redacted output in [GitHub Issues](https://github.com/vixttha/README-HQ/issues).
 
 ## Licensing and distribution
 

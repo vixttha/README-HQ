@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "product": "README HQ",
+  "canonical_archive_version": "v0.0.6",
+  "development_version": "v0.0.7",
+  "release_status": "REVIEW_CANDIDATE_NOT_APPROVED",
+  "production_branch": "main",
+  "production_sha": "a7a989ffb6b664df86aae0ea01053ea2fc0a4405",
+  "release_candidate_branch": "repair/v0.0.7-release-candidate",
+  "source_full_candidate": "99301fbb685c8a933f9b52b7c28c6bb40d26c587",
+  "prior_checkpoints": {
+    "range": "v0.0.6.1–v0.0.6.140",
+    "meaning": "historical repair identifiers, not releases",
+    "evidence_ref": "c8a70ad2e1a06cad5f058fcc691c21860eb51915"
+  },
+  "historical_versions": "versions/README.md",
+  "distribution": "distribution/",
+  "licensing_status": "PolyForm Strict 1.0.0 selected; exact scope and supplemental terms pending clearance",
+  "release_gates": [
+    "direct substantive issue acceptance including #156",
+    "exact rights clearance and operative license/notice",
+    "portable archive and evidence-map parity review",
+    "exact public runner checks and review",
+    "owner approval of exact candidate and production merge"
+  ],
+  "version_policy": "No VIB. A product version is a meaningful release; issue numbers and commit SHAs track work. Archive and companion versions independent. Update this record only by reviewed product decision."
+}
