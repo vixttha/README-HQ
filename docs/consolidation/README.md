@@ -13,3 +13,5 @@ The [standalone review package](../../distribution/README.md) is the only candid
 ## Rights and release
 
 [Original licensing review](../licensing/README.md) is preserved at its historical scope. [Current proposed terms](../../distribution/licensing/PROPOSED-SCOPE.md) remain non-operative; exact ownership/rights and supplemental installation/output wording require review. Do not publish before the version record's gates are satisfied. Direct acceptance replaces VIB mechanics, not substantive issue criteria. Preserve the original evidence branch and all public runner receipts; expiring artifacts are not automatically backed up.
+
+Historical branch pins describe the consolidation observation, not a lock on future branch heads. Public verification checks that the pinned Git commit objects and reconciled ancestry remain available. Active product and companion branches may advance independently after review. The original 80-ref equality check is retained as point-in-time consolidation evidence, not a permanent release gate.

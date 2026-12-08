@@ -1,9 +1,11 @@
-name: v0.0.7 consolidation
+name: README HQ portable distribution
 on:
   push:
-    branches: [repair/v0.0.7-release-candidate]
+    branches: ['repair/**', main]
   pull_request:
     branches: [main]
+  merge_group:
+    types: [checks_requested]
 permissions:
   contents: read
 jobs:
@@ -26,7 +28,7 @@ jobs:
       - uses: actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405
         with:
           python-version: '3.12'
-      - name: Verify preserved branch heads and reconciled ancestry
+      - name: Verify historical commit pins and reconciled ancestry
         run: |
           python - <<'PY'
           import json, subprocess
@@ -37,14 +39,15 @@ jobs:
           v=json.loads(Path('VERSION.json').read_text(encoding='utf-8'))
           assert len(d['branches'])==len({x['branch'] for x in d['branches']})==80
           for x in d['branches']:
-              assert git('rev-parse','refs/remotes/origin/'+x['branch'])==x['sha'],x['branch']
+              subprocess.run(['git','cat-file','-e',x['sha']+'^{commit}'],check=True)
           assert len(p['records'])==12
           for x in p['records']:
               if x['disposition']!='EXCLUDED_INDEPENDENT_ADOPTION':
                   subprocess.run(['git','merge-base','--is-ancestor',x['sha'],'HEAD'],check=True)
-          assert v['development_version']=='v0.0.7' and v['release_status']=='REVIEW_CANDIDATE_NOT_APPROVED'
+          m=json.loads(Path('distribution/DISTRIBUTION.json').read_text(encoding='utf-8'))
+          assert v['schema_version']==1 and v['development_version']==m['product_version']
           assert not Path('provenistem').exists()
-          print('80 original refs preserved, 11 review heads retained as ancestors, separate adoption excluded')
+          print('80 original historical commits present, 11 review heads retained as ancestors, separate adoption excluded')
           PY
       - name: Verify and extract standalone package
         run: |
@@ -53,18 +56,23 @@ jobs:
           from pathlib import Path
           d=json.loads(Path('distribution/DISTRIBUTION.json').read_text(encoding='utf-8'))
           paths={x['path'] for x in d['files']}
-          tracked=set(subprocess.check_output(['git','ls-tree','-r','--name-only','HEAD:distribution'],text=True).splitlines())
-          assert tracked==paths|{'DISTRIBUTION.json'}
+          tracked={}
+          for line in subprocess.check_output(['git','ls-tree','-r','HEAD:distribution'],text=True).splitlines():
+              meta,path=line.split('\t')
+              mode,kind,sha=meta.split()
+              assert kind=='blob' and mode in ('100644','100755'),path
+              tracked[path]=(mode,sha)
+          assert len(paths)==len(d['files']) and set(tracked)==paths|{'DISTRIBUTION.json'}
           for x in d['files']:
               if 'source_blob' in x:
-                  observed=subprocess.check_output(['git','rev-parse','HEAD:distribution/'+x['path']],text=True).strip()
-                  assert observed==x['source_blob'],x['path']
+                  assert tracked[x['path']]==(x['mode'],x['source_blob']),x['path']
           assert not any(p.startswith(('history/','versions/','.github/','provenistem/','ledger/')) for p in tracked)
           PY
           git archive --format=zip --output="$RUNNER_TEMP/portable.zip" HEAD:distribution
           python -m zipfile -e "$RUNNER_TEMP/portable.zip" "$RUNNER_TEMP/portable"
           cd "$RUNNER_TEMP/portable"
           git init -q
+          git config core.autocrlf false
           git add .
           git -c user.name=Fixture -c user.email=fixture@example.invalid -c commit.gpgsign=false commit -qm fixture
           git remote add origin https://github.com/vixttha/README-HQ.git
