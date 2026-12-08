@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "commit": "32aee139dfd2d22a72472190d4e20bf9bb53753c",
+  "draft": false,
+  "tools": {
+    "python": "3.12.16",
+    "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43"
+  },
+  "run_url": "https://github.com/vixttha/README-HQ/actions/runs/48160618842",
+  "github_actions": {
+    "status": "provided-by-runner",
+    "run_id": "48160618842",
+    "attempt": "1",
+    "attempt_url": "https://github.com/vixttha/README-HQ/actions/runs/48160618842/attempts/1",
+    "job": "replay",
+    "runner_os": "Linux"
+  },
+  "sources": {
+    "README.md": "25e53b8c85eea1dfb113125030b0cb6cf922265af8cce17ef6e01500cb3cb9df"
+  },
+  "cases": {
+    "entrypoint": "README.md",
+    "local_links": 1
+  },
+  "errors": [],
+  "unchecked": [
+    "README.md: editorial quality and material claims require human or agent review",
+    "first action execution not checked: no explicit smoke spec"
+  ],
+  "result": "passed",
+  "git_objects": {
+    "fetch_policy": "offline",
+    "fetched_blobs": []
+  },
+  "scope": {
+    "repository": null,
+    "repository_identity": "unavailable",
+    "profile": "reference",
+    "subproject": ".",
+    "commit": "32aee139dfd2d22a72472190d4e20bf9bb53753c"
+  },
+  "validator": {
+    "filename": "check_readme_hq.py",
+    "sha256": "31a13f90b9ba4cfea11db078b2ac618029f0b7458fd3a0644860f79aea53656a"
+  }
+}

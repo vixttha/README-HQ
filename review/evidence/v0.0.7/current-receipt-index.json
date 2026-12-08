@@ -1,0 +1,17 @@
+{
+  "candidate": "87e29a8327c41486713d1f8a40a74543d4a4c399",
+  "native_run": 48160618842,
+  "native_job": 147811810569,
+  "remaining_run": 48160919457,
+  "source": "Exact structured JSON from completed public job logs, serialized for retention; no private output or legal assertion.",
+  "files": [
+    "review/evidence/v0.0.7/native/reader.json",
+    "review/evidence/v0.0.7/native/additional/adopter.json",
+    "review/evidence/v0.0.7/native/additional/package.json",
+    "review/evidence/v0.0.7/native/additional/first-action/failing.json",
+    "review/evidence/v0.0.7/native/additional/first-action/passing.json",
+    "review/evidence/v0.0.7/native/additional/first-action/url-unchecked.json",
+    "review/evidence/v0.0.7/current-remaining-linux.json",
+    "review/evidence/v0.0.7/current-remaining-windows.json"
+  ]
+}

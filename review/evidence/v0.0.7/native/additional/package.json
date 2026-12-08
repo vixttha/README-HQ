@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "commit": "50827006cbd39cf3977604f5dd442d8447163582",
+  "draft": false,
+  "tools": {
+    "python": "3.12.16",
+    "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43"
+  },
+  "run_url": "https://github.com/vixttha/README-HQ/actions/runs/48160618842",
+  "github_actions": {
+    "status": "provided-by-runner",
+    "run_id": "48160618842",
+    "attempt": "1",
+    "attempt_url": "https://github.com/vixttha/README-HQ/actions/runs/48160618842/attempts/1",
+    "job": "replay",
+    "runner_os": "Linux"
+  },
+  "sources": {
+    "README.md": "882aa3d9a4df4037de68849c5754e8b4e7be629f5361028fde57954254696b0e",
+    "tools/check_readme_hq.py": "31a13f90b9ba4cfea11db078b2ac618029f0b7458fd3a0644860f79aea53656a"
+  },
+  "cases": {
+    "entrypoint": "README.md",
+    "local_links": 11
+  },
+  "errors": [],
+  "unchecked": [
+    "README.md: editorial quality and material claims require human or agent review",
+    "README.md:24: external link not checked: https://github.com/vixttha/README-HQ/blob/43e29074099742a2c73741176286a44ccdf861a1/README-GUIDE.md",
+    "README.md:32: external link not checked: https://github.com/vixttha/README-HQ/tree/README-Technique-Library",
+    "README.md:32: external link not checked: https://github.com/vixttha/README-HQ/blob/43e29074099742a2c73741176286a44ccdf861a1/versions/README.md",
+    "README.md:32: external link not checked: https://github.com/vixttha/README-HQ/blob/43e29074099742a2c73741176286a44ccdf861a1/graphify-hq/README.md",
+    "first action execution not checked: no explicit smoke spec"
+  ],
+  "result": "passed",
+  "git_objects": {
+    "fetch_policy": "offline",
+    "fetched_blobs": []
+  },
+  "scope": {
+    "repository": null,
+    "repository_identity": "unavailable",
+    "profile": "reference",
+    "subproject": ".",
+    "commit": "50827006cbd39cf3977604f5dd442d8447163582"
+  },
+  "validator": {
+    "filename": "check_readme_hq.py",
+    "sha256": "31a13f90b9ba4cfea11db078b2ac618029f0b7458fd3a0644860f79aea53656a"
+  }
+}

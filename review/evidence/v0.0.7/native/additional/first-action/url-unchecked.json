@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "commit": "c4c95f12f3bf718346ce8078a9e13d637aa11a27",
+  "draft": false,
+  "tools": {
+    "python": "3.12.16",
+    "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43"
+  },
+  "run_url": "https://github.com/vixttha/README-HQ/actions/runs/48160618842",
+  "github_actions": {
+    "status": "provided-by-runner",
+    "run_id": "48160618842",
+    "attempt": "1",
+    "attempt_url": "https://github.com/vixttha/README-HQ/actions/runs/48160618842/attempts/1",
+    "job": "replay",
+    "runner_os": "Linux"
+  },
+  "sources": {
+    "packages/demo/README.md": "82ee31379442dfb994e7d22cbdcda881ae101997d3df344691ac0cad50ba2faa"
+  },
+  "cases": {
+    "entrypoint": "packages/demo/README.md",
+    "local_links": 0,
+    "first_action_route": {
+      "guides": [],
+      "guide_commits": [],
+      "result": "passed"
+    },
+    "first_action": {
+      "result": "unchecked",
+      "detail": "network probe not authorized",
+      "subject": {
+        "origin": "https://example.invalid",
+        "sha256": "d8c0a7de34ba33bbd330fd412f87b2550e3947349c8717827335df10c0557fbd"
+      },
+      "spec_sha256": "dab5ecb885a452e473b57ce307815cb52e1b3bd97366f5a2c3d94c874ab579da",
+      "documentation": {
+        "status": "supplemental"
+      }
+    }
+  },
+  "errors": [],
+  "unchecked": [
+    "packages/demo/README.md: editorial quality and material claims require human or agent review",
+    "first action unchecked: network probe not authorized"
+  ],
+  "result": "passed",
+  "git_objects": {
+    "fetch_policy": "offline",
+    "fetched_blobs": []
+  },
+  "scope": {
+    "repository": null,
+    "repository_identity": "unavailable",
+    "profile": "application",
+    "subproject": "packages/demo",
+    "commit": "c4c95f12f3bf718346ce8078a9e13d637aa11a27"
+  },
+  "validator": {
+    "filename": "check_readme_hq.py",
+    "sha256": "31a13f90b9ba4cfea11db078b2ac618029f0b7458fd3a0644860f79aea53656a"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "commit": "c4c95f12f3bf718346ce8078a9e13d637aa11a27",
+  "draft": false,
+  "tools": {
+    "python": "3.12.16",
+    "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43"
+  },
+  "run_url": "https://github.com/vixttha/README-HQ/actions/runs/48160618842",
+  "github_actions": {
+    "status": "provided-by-runner",
+    "run_id": "48160618842",
+    "attempt": "1",
+    "attempt_url": "https://github.com/vixttha/README-HQ/actions/runs/48160618842/attempts/1",
+    "job": "replay",
+    "runner_os": "Linux"
+  },
+  "sources": {
+    "packages/demo/README.md": "82ee31379442dfb994e7d22cbdcda881ae101997d3df344691ac0cad50ba2faa"
+  },
+  "cases": {
+    "entrypoint": "packages/demo/README.md",
+    "local_links": 0,
+    "first_action_route": {
+      "guides": [],
+      "guide_commits": [],
+      "result": "passed"
+    },
+    "first_action": {
+      "result": "failed",
+      "failure_codes": [
+        "output-marker-mismatch"
+      ],
+      "argv": [
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
+        "run.py"
+      ],
+      "cwd": "packages/demo",
+      "expected": {
+        "exit": 0,
+        "contains": "different marker"
+      },
+      "observed": {
+        "exit": 0,
+        "outcome_match": false,
+        "output_sha256": "09320765bd49a071fe23951b9cc39c60adc3a8de1b0eacbe42294a0144f0b292",
+        "stream_sha256": {
+          "stdout": "09320765bd49a071fe23951b9cc39c60adc3a8de1b0eacbe42294a0144f0b292",
+          "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "matched_streams": []
+      },
+      "documentation": {
+        "status": "matched",
+        "path": "packages/demo/README.md",
+        "line": 8,
+        "source_sha256": "82ee31379442dfb994e7d22cbdcda881ae101997d3df344691ac0cad50ba2faa"
+      }
+    }
+  },
+  "errors": [
+    "first action failed its expected result: output-marker-mismatch"
+  ],
+  "unchecked": [
+    "packages/demo/README.md: editorial quality and material claims require human or agent review"
+  ],
+  "result": "failed",
+  "git_objects": {
+    "fetch_policy": "offline",
+    "fetched_blobs": []
+  },
+  "scope": {
+    "repository": null,
+    "repository_identity": "unavailable",
+    "profile": "application",
+    "subproject": "packages/demo",
+    "commit": "c4c95f12f3bf718346ce8078a9e13d637aa11a27"
+  },
+  "validator": {
+    "filename": "check_readme_hq.py",
+    "sha256": "31a13f90b9ba4cfea11db078b2ac618029f0b7458fd3a0644860f79aea53656a"
+  }
+}

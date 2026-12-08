@@ -1,0 +1,75 @@
+{
+  "candidate": "87e29a8327c41486713d1f8a40a74543d4a4c399",
+  "os": "Linux",
+  "python": "3.12.16",
+  "run": "48160919457",
+  "attempt": "1",
+  "cases": {
+    "10": {
+      "status": "passed",
+      "rendered_cells": 3,
+      "title_and_summary": [
+        "Title | detail",
+        "Summary | meaning"
+      ]
+    },
+    "13": {
+      "status": "passed",
+      "competing_homepages": true,
+      "docs_only_relative_links": true,
+      "missing_reported": true
+    },
+    "16": {
+      "status": "passed",
+      "untracked_and_wrong_case_rejected": true,
+      "explicit_ref_controls": true
+    },
+    "29": {
+      "status": "passed",
+      "independent_diagnostics": [
+        "README.md:3: Invalid IPv6 URL: https://[broken",
+        "README.md:5: missing tracked local target: missing.md"
+      ]
+    },
+    "37": {
+      "status": "passed",
+      "nested_duplicate_rejected": true,
+      "graphify_manifest_checked": true
+    },
+    "39": {
+      "status": "passed",
+      "removed_path": "history/aldervale/readme-hq/versions/v0.0.2/assets/breeze-campus.webp",
+      "coordinated_deletion_rejected": true
+    },
+    "21,22,30,55": {
+      "status": "passed",
+      "idempotent": true,
+      "candidate_history": true,
+      "target_negative": true,
+      "copied_material_rejected": true,
+      "moving_head_preserves_original": true,
+      "old_sha256": "7149f56a6c25910f1a02ceb020a541240891f3a040c781b7faf09788d7835394",
+      "new_sha256": "74ae8fa38feb3a47c893d3d6f8fb551da81549831b27b274cd90e08b22eec93a"
+    },
+    "50,51": {
+      "status": "passed",
+      "canonical_fields_and_index_negative_controls": true
+    },
+    "26,49": {
+      "status": "passed",
+      "rendered_headings_only": true,
+      "git_valid_names": true
+    }
+  },
+  "skipped": [],
+  "source_sha256": {
+    "tools/check_readme_hq.py": "31a13f90b9ba4cfea11db078b2ac618029f0b7458fd3a0644860f79aea53656a",
+    "tools/hq_data.py": "4ecbb68faeb68bdbef6d06fbb7c1873a5561dbe506197fe558185b062501fa5a",
+    "tools/hq_navigation.py": "33fc0bebcd2fafd6c39de25e70c029e69aec5ae32056c75e5928c03aa090210f",
+    "learning/intake.py": "cdd09cdecbd2dfac28a7f04b4a448408982d013fdfc1db77d1700f1904a5d48a",
+    "tools/verify_plan.py": "ad486ba49f44b469951fea0051f0ad649d1494839342b821bb12715ee6df1505",
+    "graphify-hq/version_maps.py": "24981caee33ff924924e0bb13ad51253f5043d7f5165fd7f4b54113f977cb762",
+    "graphify-hq/template/v0.0.8/evidence_map.py": "522b9882494081a928fe64566026ac9d175b311a827d422498468ef919216d7c"
+  },
+  "result": "passed"
+}

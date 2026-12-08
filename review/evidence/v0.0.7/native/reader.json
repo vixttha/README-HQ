@@ -1,0 +1,208 @@
+{
+  "schema": 1,
+  "commit": "87e29a8327c41486713d1f8a40a74543d4a4c399",
+  "draft": false,
+  "tools": {
+    "python": "3.12.16",
+    "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43"
+  },
+  "run_url": "https://github.com/vixttha/README-HQ/actions/runs/48160618842",
+  "github_actions": {
+    "status": "provided-by-runner",
+    "run_id": "48160618842",
+    "attempt": "1",
+    "attempt_url": "https://github.com/vixttha/README-HQ/actions/runs/48160618842/attempts/1",
+    "job": "replay",
+    "runner_os": "Linux"
+  },
+  "sources": {
+    "README.md": "8c05bf367401a53f53f360872191fd65bac6fb7e8ad3f0fe9512707b1d22cacf",
+    "tools/check_readme_hq.py": "31a13f90b9ba4cfea11db078b2ac618029f0b7458fd3a0644860f79aea53656a"
+  },
+  "cases": {
+    "standalone_versions": 2,
+    "techniques": 17,
+    "local_links": 215,
+    "imported_files": 159,
+    "checked_media": [
+      {
+        "path": "history/aldervale/published-v0.0.2/assets/breeze-campus.webp",
+        "base_commit": "87e29a8327c41486713d1f8a40a74543d4a4c399",
+        "draft": false,
+        "sha256": "cd3c90faee4f226299f8563a82589b43d6564be60cc7790eb2a20c563b01a982"
+      },
+      {
+        "path": "history/aldervale/published-v0.0.2/assets/breeze-first-spark-duel.webp",
+        "base_commit": "87e29a8327c41486713d1f8a40a74543d4a4c399",
+        "draft": false,
+        "sha256": "589bc3fd12faeab96c8d5b80b47b9d520909d47f053632c3e25d227dee15e2ac"
+      },
+      {
+        "path": "history/aldervale/published-v0.0.3/assets/aldervale-workmark-v1.webp",
+        "base_commit": "87e29a8327c41486713d1f8a40a74543d4a4c399",
+        "draft": false,
+        "sha256": "d9ccf189ad6ae662845b9a45fba2bca0b6624c161600d3795384cf1c1f5640aa"
+      },
+      {
+        "path": "history/aldervale/published-v0.0.3/assets/breeze-campus.webp",
+        "base_commit": "87e29a8327c41486713d1f8a40a74543d4a4c399",
+        "draft": false,
+        "sha256": "cd3c90faee4f226299f8563a82589b43d6564be60cc7790eb2a20c563b01a982"
+      },
+      {
+        "path": "history/aldervale/published-v0.0.3/assets/breeze-first-spark-duel.webp",
+        "base_commit": "87e29a8327c41486713d1f8a40a74543d4a4c399",
+        "draft": false,
+        "sha256": "589bc3fd12faeab96c8d5b80b47b9d520909d47f053632c3e25d227dee15e2ac"
+      },
+      {
+        "path": "history/aldervale/published-v0.0.4/assets/aldervale-workmark-v1.webp",
+        "base_commit": "87e29a8327c41486713d1f8a40a74543d4a4c399",
+        "draft": false,
+        "sha256": "d9ccf189ad6ae662845b9a45fba2bca0b6624c161600d3795384cf1c1f5640aa"
+      },
+      {
+        "path": "history/aldervale/published-v0.0.4/assets/breeze-campus.webp",
+        "base_commit": "87e29a8327c41486713d1f8a40a74543d4a4c399",
+        "draft": false,
+        "sha256": "cd3c90faee4f226299f8563a82589b43d6564be60cc7790eb2a20c563b01a982"
+      },
+      {
+        "path": "history/aldervale/published-v0.0.4/assets/breeze-first-spark-duel.webp",
+        "base_commit": "87e29a8327c41486713d1f8a40a74543d4a4c399",
+        "draft": false,
+        "sha256": "589bc3fd12faeab96c8d5b80b47b9d520909d47f053632c3e25d227dee15e2ac"
+      },
+      {
+        "path": "history/bart/main-rebrand-v0.0.4/assets/triangle-inspection.webp",
+        "base_commit": "87e29a8327c41486713d1f8a40a74543d4a4c399",
+        "draft": false,
+        "sha256": "89d1340389b374c139b4e6deb54c8ff406bcd5b5466a82bb13f1fcc86d7f3f68"
+      },
+      {
+        "path": "history/bart/main-rebrand-v0.0.4/assets/wireframe-cube.webp",
+        "base_commit": "87e29a8327c41486713d1f8a40a74543d4a4c399",
+        "draft": false,
+        "sha256": "2910b82f4cf3c845564161b861f9c284d33c4f673d9137e860a6366e7c3c0bcf"
+      },
+      {
+        "path": "history/bart/published-v0.0.3/assets/triangle-inspection.webp",
+        "base_commit": "87e29a8327c41486713d1f8a40a74543d4a4c399",
+        "draft": false,
+        "sha256": "89d1340389b374c139b4e6deb54c8ff406bcd5b5466a82bb13f1fcc86d7f3f68"
+      },
+      {
+        "path": "history/bart/published-v0.0.3/assets/wireframe-cube.webp",
+        "base_commit": "87e29a8327c41486713d1f8a40a74543d4a4c399",
+        "draft": false,
+        "sha256": "2910b82f4cf3c845564161b861f9c284d33c4f673d9137e860a6366e7c3c0bcf"
+      }
+    ]
+  },
+  "errors": [],
+  "unchecked": [
+    "README-GUIDE.md:85: external link not checked: https://pillow.readthedocs.io/en/stable/releasenotes/13.0.0.html",
+    "README-GUIDE.md:85: external link not checked: https://pypi.org/pypi/Pillow/13.0.0/json",
+    "README.md:53: external link not checked: https://github.com/vixttha/README-HQ/actions/runs/48150477138",
+    "README.md:53: external link not checked: https://github.com/vixttha/README-HQ/actions/runs/48125178373",
+    "README.md:72: external link not checked: https://github.com/vixttha/README-HQ/issues/156",
+    "README.md:72: external link not checked: https://github.com/vixttha/README-HQ/issues",
+    "README.md:76: external link not checked: https://github.com/vixttha/README-HQ/issues/24",
+    "audits/2026-11-19-foundation.md:9: external link not checked: https://github.com/vixttha/AlderVale-Pact-of-Ten/tree/a6c2060b8175f505cc6327ccb5658cc00a458b24",
+    "audits/2026-11-19-foundation.md:10: external link not checked: https://github.com/vixttha/Blender-Agent-Refinement-Toolkit/tree/3e7f9e02e61739825b56bcafecebbd0221cc9657",
+    "audits/2026-11-19-foundation.md:11: external link not checked: https://github.com/vixttha/Brand-Identity-Template/tree/87d0f9aedbe69ca4b16815d6b3329efcf5889da9",
+    "audits/2026-11-19-foundation.md:12: external link not checked: https://github.com/vixttha/Lydite-Test-Vault-Template/tree/fe7b00aa17862d7a01dfd15481594be837bc6d9f",
+    "graphify-hq/README.md:29: external link not checked: https://github.com/vixttha/Blender-Agent-Refinement-Toolkit/tree/6af3c2025be3f51e02dca4e4502088c526aae6d1/versions/v0.0.8",
+    "graphify-hq/maps/v0.0.1/README.md:5: external link not checked: https://github.com/vixttha/README-HQ/commit/7b75fae3f37b697acdbf30db86392d583f98bd2b",
+    "graphify-hq/maps/v0.0.2/README.md:5: external link not checked: https://github.com/vixttha/README-HQ/commit/7b75fae3f37b697acdbf30db86392d583f98bd2b",
+    "graphify-hq/maps/v0.0.3/README.md:5: external link not checked: https://github.com/vixttha/README-HQ/commit/7b75fae3f37b697acdbf30db86392d583f98bd2b",
+    "graphify-hq/maps/v0.0.4/README.md:5: external link not checked: https://github.com/vixttha/README-HQ/commit/7b75fae3f37b697acdbf30db86392d583f98bd2b",
+    "graphify-hq/maps/v0.0.5/README.md:5: external link not checked: https://github.com/vixttha/README-HQ/commit/7b75fae3f37b697acdbf30db86392d583f98bd2b",
+    "graphify-hq/maps/v0.0.6/README.md:5: external link not checked: https://github.com/vixttha/README-HQ/commit/7b75fae3f37b697acdbf30db86392d583f98bd2b",
+    "history/README.md:5: external link not checked: https://github.com/vixttha/AlderVale-Pact-of-Ten/tree/007617884c75b9f422fc0feda031042da62962eb",
+    "history/README.md:5: external link not checked: https://github.com/vixttha/AlderVale-Pact-of-Ten/pull/142",
+    "history/README.md:6: external link not checked: https://github.com/vixttha/Blender-Agent-Refinement-Toolkit/tree/a1a5010b02ee39bdea3fa3ad3aff2e0ed5c270d8",
+    "history/README.md:6: external link not checked: https://github.com/vixttha/Blender-Agent-Refinement-Toolkit/pull/44",
+    "history/README.md:6: external link not checked: https://github.com/vixttha/Blender-Agent-Refinement-Toolkit/pull/67",
+    "history/README.md:22: external link not checked: https://github.com/vixttha/AlderVale-Pact-of-Ten/pull/110",
+    "history/README.md:23: external link not checked: https://github.com/vixttha/AlderVale-Pact-of-Ten/pull/124",
+    "history/README.md:24: external link not checked: https://github.com/vixttha/Blender-Agent-Refinement-Toolkit/pull/2",
+    "versions/bart-homepages.md:7: external link not checked: https://github.com/vixttha/Blender-Agent-Refinement-Toolkit/tree/386e7670c3efb7e89f9e35321efabbfb39826579",
+    "versions/bart-homepages.md:8: external link not checked: https://github.com/vixttha/Blender-Agent-Refinement-Toolkit/tree/3e7f9e02e61739825b56bcafecebbd0221cc9657",
+    "history/aldervale/published-v0.0.2/README.md:24: external link not checked: http://localhost:3000",
+    "history/aldervale/published-v0.0.2/README.md:51: external link not checked: https://github.com/vixttha/AlderVale-Pact-of-Ten/pull/61",
+    "history/aldervale/published-v0.0.2/README.md:51: external link not checked: https://github.com/vixttha/AlderVale-Pact-of-Ten/actions/runs/43890556938",
+    "history/aldervale/published-v0.0.2/README.md:63: external link not checked: https://github.com/vixttha/AlderVale-Pact-of-Ten/blob/main/docs/VALIDATION.md",
+    "history/aldervale/published-v0.0.2/README.md:64: external link not checked: https://github.com/vixttha/AlderVale-Pact-of-Ten/blob/main/docs/test-vault/README.md",
+    "history/aldervale/published-v0.0.2/README.md:65: external link not checked: https://github.com/vixttha/AlderVale-Pact-of-Ten/actions",
+    "history/aldervale/published-v0.0.2/README.md:69: external link not checked: https://github.com/vixttha/AlderVale-Pact-of-Ten/issues",
+    "history/aldervale/published-v0.0.3/README.md:13: external link not checked: http://127.0.0.1:4178",
+    "history/aldervale/published-v0.0.3/README.md:13: external link not checked: https://github.com/vixttha/AlderVale-Pact-of-Ten/blob/main/AlderVale%20Play/README.md",
+    "history/aldervale/published-v0.0.3/README.md:26: external link not checked: http://localhost:3000",
+    "history/aldervale/published-v0.0.3/README.md:63: external link not checked: https://github.com/vixttha/AlderVale-Pact-of-Ten/blob/main/docs/VALIDATION.md",
+    "history/aldervale/published-v0.0.3/README.md:63: external link not checked: https://github.com/vixttha/AlderVale-Pact-of-Ten/actions",
+    "history/aldervale/published-v0.0.3/README.md:64: external link not checked: https://github.com/vixttha/AlderVale-Pact-of-Ten/blob/main/docs/test-vault/aldervale/README.md",
+    "history/aldervale/published-v0.0.3/README.md:64: external link not checked: https://github.com/vixttha/AlderVale-Pact-of-Ten/blob/main/docs/test-vault/README.md",
+    "history/aldervale/published-v0.0.3/README.md:68: external link not checked: https://github.com/vixttha/AlderVale-Pact-of-Ten/pull/61",
+    "history/aldervale/published-v0.0.3/README.md:68: external link not checked: https://github.com/vixttha/AlderVale-Pact-of-Ten/actions/runs/43917481646",
+    "history/aldervale/published-v0.0.3/README.md:72: external link not checked: https://github.com/vixttha/AlderVale-Pact-of-Ten/issues",
+    "history/aldervale/published-v0.0.4/README.md:13: external link not checked: http://127.0.0.1:4178",
+    "history/aldervale/published-v0.0.4/README.md:13: external link not checked: https://github.com/vixttha/AlderVale-Pact-of-Ten/blob/main/AlderVale%20Play/README.md",
+    "history/aldervale/published-v0.0.4/README.md:26: external link not checked: http://localhost:3000",
+    "history/aldervale/published-v0.0.4/README.md:70: external link not checked: https://github.com/vixttha/AlderVale-Pact-of-Ten/blob/main/docs/VALIDATION.md",
+    "history/aldervale/published-v0.0.4/README.md:70: external link not checked: https://github.com/vixttha/AlderVale-Pact-of-Ten/actions",
+    "history/aldervale/published-v0.0.4/README.md:71: external link not checked: https://github.com/vixttha/AlderVale-Pact-of-Ten/blob/main/docs/test-vault/aldervale/README.md",
+    "history/aldervale/published-v0.0.4/README.md:71: external link not checked: https://github.com/vixttha/AlderVale-Pact-of-Ten/blob/main/docs/test-vault/README.md",
+    "history/aldervale/published-v0.0.4/README.md:75: external link not checked: https://github.com/vixttha/AlderVale-Pact-of-Ten/pull/61",
+    "history/aldervale/published-v0.0.4/README.md:75: external link not checked: https://github.com/vixttha/AlderVale-Pact-of-Ten/actions/runs/43917481646",
+    "history/aldervale/published-v0.0.4/README.md:79: external link not checked: https://github.com/vixttha/AlderVale-Pact-of-Ten/issues",
+    "history/bart/main-rebrand-v0.0.4/README.md:7: external link not checked: https://github.com/vixttha/Blender-Agent-Refinement-Toolkit/releases/tag/v0.0.3",
+    "history/bart/main-rebrand-v0.0.4/README.md:7: original repository route outside import: CHANGELOG.md",
+    "history/bart/main-rebrand-v0.0.4/README.md:7: external link not checked: https://github.com/vixttha/Blender-Agent-Refinement-Toolkit/releases",
+    "history/bart/main-rebrand-v0.0.4/README.md:72: external link not checked: https://github.com/vixttha/Blender-Agent-Refinement-Toolkit/actions/workflows/ci.yml",
+    "history/bart/main-rebrand-v0.0.4/README.md:104: original repository route outside import: docs/ARCHITECTURE.md",
+    "history/bart/main-rebrand-v0.0.4/README.md:104: original repository route outside import: docs/ROADMAP.md",
+    "history/bart/main-rebrand-v0.0.4/README.md:145: original repository route outside import: docs/HARNESS.md",
+    "history/bart/main-rebrand-v0.0.4/README.md:155: external link not checked: https://github.com/vixttha/Blender-Agent-Refinement-Toolkit/actions/runs/44469831772",
+    "history/bart/main-rebrand-v0.0.4/README.md:155: original repository route outside import: docs/HARNESS.md",
+    "history/bart/main-rebrand-v0.0.4/README.md:171: original repository route outside import: SECURITY.md",
+    "history/bart/main-rebrand-v0.0.4/README.md:175: original repository route outside import: CHANGELOG.md",
+    "history/bart/main-rebrand-v0.0.4/README.md:175: original repository route outside import: CONTRIBUTING.md",
+    "history/bart/main-rebrand-v0.0.4/README.md:175: external link not checked: https://github.com/vixttha/Blender-Agent-Refinement-Toolkit/issues",
+    "history/bart/main-rebrand-v0.0.4/README.md:175: original repository route outside import: skills",
+    "history/bart/main-rebrand-v0.0.4/README.md:175: external link not checked: https://github.com/vixttha/Blender-Agent-Refinement-Toolkit/blob/5526238af9b510092db336d01b26a42c1ef82548/versions/v0.0.2/README.md",
+    "history/bart/published-v0.0.2/README.md:5: external link not checked: https://github.com/vixttha/Blender-Agent/pull/1",
+    "history/bart/published-v0.0.2/README.md:53: external link not checked: https://github.com/vixttha/Blender-Agent/blob/2f621fbd5ad0e3e6a96bc9037a9d7cd28edda65b/docs/ARCHITECTURE.md",
+    "history/bart/published-v0.0.2/README.md:53: external link not checked: https://github.com/vixttha/Blender-Agent/blob/2f621fbd5ad0e3e6a96bc9037a9d7cd28edda65b/docs/ROADMAP.md",
+    "history/bart/published-v0.0.2/README.md:65: external link not checked: https://github.com/vixttha/Blender-Agent/blob/2f621fbd5ad0e3e6a96bc9037a9d7cd28edda65b/docs/HARNESS.md",
+    "history/bart/published-v0.0.2/README.md:75: external link not checked: https://github.com/vixttha/Blender-Agent/actions/runs/44436263213",
+    "history/bart/published-v0.0.2/README.md:77: external link not checked: https://github.com/vixttha/Blender-Agent/issues",
+    "history/bart/published-v0.0.2/README.md:77: external link not checked: https://github.com/vixttha/Blender-Agent/blob/2f621fbd5ad0e3e6a96bc9037a9d7cd28edda65b/CONTRIBUTING.md",
+    "history/bart/published-v0.0.2/README.md:77: external link not checked: https://github.com/vixttha/Blender-Agent/blob/2f621fbd5ad0e3e6a96bc9037a9d7cd28edda65b/SECURITY.md",
+    "history/bart/published-v0.0.2/README.md:77: external link not checked: https://github.com/vixttha/Blender-Agent/blob/2f621fbd5ad0e3e6a96bc9037a9d7cd28edda65b/CHANGELOG.md",
+    "history/bart/published-v0.0.2/README.md:81: external link not checked: https://github.com/vixttha/Blender-Agent/blob/2f621fbd5ad0e3e6a96bc9037a9d7cd28edda65b/LICENSE",
+    "history/bart/published-v0.0.3/README.md:5: original repository route outside import: CHANGELOG.md",
+    "history/bart/published-v0.0.3/README.md:5: external link not checked: https://github.com/vixttha/Blender-Agent/releases",
+    "history/bart/published-v0.0.3/README.md:70: external link not checked: https://github.com/vixttha/Blender-Agent/actions/workflows/ci.yml",
+    "history/bart/published-v0.0.3/README.md:102: original repository route outside import: docs/ARCHITECTURE.md",
+    "history/bart/published-v0.0.3/README.md:102: original repository route outside import: docs/ROADMAP.md",
+    "history/bart/published-v0.0.3/README.md:143: original repository route outside import: docs/HARNESS.md",
+    "history/bart/published-v0.0.3/README.md:153: external link not checked: https://github.com/vixttha/Blender-Agent/actions/runs/44455781203",
+    "history/bart/published-v0.0.3/README.md:153: original repository route outside import: docs/HARNESS.md",
+    "history/bart/published-v0.0.3/README.md:169: original repository route outside import: SECURITY.md",
+    "history/bart/published-v0.0.3/README.md:173: original repository route outside import: CHANGELOG.md",
+    "history/bart/published-v0.0.3/README.md:173: original repository route outside import: CONTRIBUTING.md",
+    "history/bart/published-v0.0.3/README.md:173: external link not checked: https://github.com/vixttha/Blender-Agent/issues",
+    "history/bart/published-v0.0.3/README.md:173: original repository route outside import: skills",
+    "history/bart/published-v0.0.3/README.md:173: external link not checked: https://github.com/vixttha/Blender-Agent/blob/5526238af9b510092db336d01b26a42c1ef82548/versions/v0.0.2/README.md"
+  ],
+  "result": "passed",
+  "git_objects": {
+    "fetch_policy": "offline",
+    "fetched_blobs": []
+  },
+  "validator": {
+    "filename": "check_readme_hq.py",
+    "sha256": "31a13f90b9ba4cfea11db078b2ac618029f0b7458fd3a0644860f79aea53656a"
+  }
+}
