@@ -233,12 +233,35 @@ def rendered_table_rows(text):
             if token.type == "tr_open" and token.map is not None]
 
 
-def parse_markdown(text):
+def rendered_table_cell_links(text):
+    """Return actual rendered table cells, including document-level link references."""
+    lines = text.replace("\r\n", "\n").replace("\r", "\n").split("\n")
+    rows = {}
+    cells = None
+    cell = None
+    for token in PARSER.parse(text):
+        if token.type == "tr_open":
+            cells = []
+            if token.map is not None:
+                rows[lines[token.map[0]]] = cells
+        elif token.type in {"td_open", "th_open"} and cells is not None:
+            cell = []
+            cells.append(cell)
+        elif token.type == "inline" and cell is not None:
+            cell.extend(parse_markdown("", blocks=[token])[1])
+        elif token.type in {"td_close", "th_close"}:
+            cell = None
+        elif token.type == "tr_close":
+            cells = None
+    return rows
+
+
+def parse_markdown(text, *, blocks=None):
     anchors = set()
     generated = set()
     counts = Counter()
     links = []
-    blocks = PARSER.parse(text)
+    blocks = PARSER.parse(text) if blocks is None else blocks
     line = 1
     html = HtmlLinks(line)
     for index, token in enumerate(blocks):
@@ -264,7 +287,7 @@ def parse_markdown(text):
                 if item.type == "html_inline":
                     html.line = line + item.meta.get("source_line_offset", 0) - html.getpos()[0] + 1
                     html.feed(item.content)
-                elif item.type in {"text", "code_inline"}:
+                elif item.type in {"text", "code_inline", "image"}:
                     html.handle_data(item.content)
         else:
             html.line = line - html.getpos()[0] + 1

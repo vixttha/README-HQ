@@ -63,7 +63,7 @@
     {
       "path": "tools/check_readme_hq.py",
       "mode": "100644",
-      "blob": "1247d81fc9c980ad3beda592c0a0c13c0831c2d6"
+      "blob": "aea996f387843e3354971d9f17580d2522acc24b"
     },
     {
       "path": "tools/hq_data.py",
@@ -73,7 +73,7 @@
     {
       "path": "tools/hq_navigation.py",
       "mode": "100644",
-      "blob": "e1250f25233e46378741db146410a9c7106b3d10"
+      "blob": "8ad8b4d8ad23947f5f316f317dfa78f16d7cc1e8"
     },
     {
       "path": "tools/hq_smoke.py",
