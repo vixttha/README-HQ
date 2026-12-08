@@ -13,23 +13,34 @@ import publish_release as p
 
 
 class PublisherTests(unittest.TestCase):
-    def rules(self):
-        return [{"type": "deletion"}, {"type": "non_fast_forward"},
-                {"type": "pull_request", "parameters": {"required_review_thread_resolution": True,
-                                                        "allowed_merge_methods": ["merge"]}},
-                {"type": "required_status_checks", "parameters": {
-                    "strict_required_status_checks_policy": True,
-                    "required_status_checks": [{"context": n, "integration_id": p.APP_ID} for n in p.REQUIRED]}}]
-
-    def test_rules_fail_closed(self):
-        p.validate_rules(self.rules())
-        for bad in ([], self.rules()[:-1], self.rules()[1:]):
-            with self.assertRaises(RuntimeError):
-                p.validate_rules(bad)
-        rules = self.rules()
-        rules[-1]["parameters"]["strict_required_status_checks_policy"] = False
-        with self.assertRaises(RuntimeError):
-            p.validate_rules(rules)
+    def test_unprotected_main_accepted_and_drift_rejected(self):
+        source = p.git("rev-parse", "HEAD").decode().strip()
+        version = json.loads(p.git("show", source + ":VERSION.json"))["development_version"]
+        env = {"GITHUB_REPOSITORY": p.REPO, "GITHUB_EVENT_NAME": "workflow_dispatch",
+               "GITHUB_REF": "refs/heads/main", "GITHUB_SHA": source,
+               "GITHUB_ACTOR": p.REPO.split("/")[0], "GITHUB_REPOSITORY_OWNER": p.REPO.split("/")[0],
+               "RELEASE_TRIGGERING_ACTOR": p.REPO.split("/")[0],
+               "RELEASE_ACCEPTANCE": "I authorize this exact qualified release"}
+        def response(path):
+            if path == "repos/" + p.REPO:
+                return {"visibility": "public", "private": False, "default_branch": "main"}
+            if path.endswith("/branches/main"):
+                return {"protected": False, "commit": {"sha": source}}
+            if "/actions/workflows/" in path:
+                return {"workflow_runs": [{"head_sha": source, "head_branch": "main",
+                         "event": "push", "status": "completed", "conclusion": "success", "id": 1}]}
+            if "/actions/runs/" in path:
+                return {"total_count": 0, "jobs": []}
+            self.fail("unexpected API call: " + path)
+        with patch.dict("os.environ", env), patch.object(p, "api", side_effect=response), \
+                patch.object(p, "validate_jobs") as validate:
+            self.assertEqual(set(p.preflight(version, source)), set(p.CHECKS))
+            self.assertEqual(validate.call_count, 3)
+        with patch.dict("os.environ", env), patch.object(p, "api", side_effect=[
+                {"visibility": "public", "private": False, "default_branch": "main"},
+                {"protected": False, "commit": {"sha": "0" * 40}}]):
+            with self.assertRaisesRegex(RuntimeError, "main changed"):
+                p.preflight(version, source)
 
     def test_skipped_missing_wrong_runner_rejected(self):
         name = "README HQ on ubuntu-latest"

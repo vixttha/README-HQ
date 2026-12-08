@@ -41,7 +41,7 @@ jobs:
       - uses: actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405
         with:
           python-version: '3.12'
-      - name: Verify exact owner dispatch and protected main qualification
+      - name: Verify exact owner dispatch and main qualification
         env:
           GH_TOKEN: ${{ github.token }}
         run: python tools/publish_release.py preflight --version "$RELEASE_VERSION" --source "$RELEASE_SOURCE"

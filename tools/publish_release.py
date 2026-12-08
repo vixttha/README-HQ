@@ -18,8 +18,6 @@ CHECKS = {
     "consolidation-v007.yml": {"portable (ubuntu-latest)", "portable (windows-latest)"},
     "engineering-laws.yml": {"contract"},
 }
-APP_ID = 15368
-REQUIRED = set().union(*CHECKS.values())
 
 
 def require(ok, message):
@@ -41,21 +39,6 @@ def api(path):
 
 def digest(data):
     return hashlib.sha256(data).hexdigest()
-
-
-def validate_rules(rules):
-    types = {r["type"] for r in rules}
-    require({"deletion", "non_fast_forward", "pull_request", "required_status_checks"} <= types,
-            "mandatory active main rules absent")
-    pr = [r.get("parameters", {}) for r in rules if r["type"] == "pull_request"]
-    require(any(p.get("required_review_thread_resolution") and
-                "merge" in p.get("allowed_merge_methods", []) for p in pr),
-            "required PR protection missing")
-    checks = [r.get("parameters", {}) for r in rules if r["type"] == "required_status_checks"]
-    require(any(p.get("strict_required_status_checks_policy") and
-                REQUIRED <= {c["context"] for c in p.get("required_status_checks", [])
-                             if c.get("integration_id") == APP_ID} for p in checks),
-            "strict required native checks missing")
 
 
 def validate_jobs(jobs, names):
@@ -105,8 +88,7 @@ def preflight(version, source):
     require(info["visibility"] == "public" and info.get("private") is False and info["default_branch"] == "main",
             "unexpected repository visibility/default branch")
     branch = api("repos/" + REPO + "/branches/main")
-    require(branch["protected"] and branch["commit"]["sha"] == source, "main unprotected or changed")
-    validate_rules(api("repos/" + REPO + "/rules/branches/main"))
+    require(branch["commit"]["sha"] == source, "main changed")
     run_ids = {}
     for workflow, names in CHECKS.items():
         runs = api(f"repos/{REPO}/actions/workflows/{workflow}/runs?event=push&head_sha={source}&per_page=100")
@@ -193,7 +175,7 @@ def publish(version, source, expected, output):
     require(not any(r["tag_name"] == version for page in releases for r in page),
             "release exists; stop for explicit recovery")
     # The owner dispatch attests substantive acceptance and rights; the workflow
-    # verifies live rules and native evidence, not legal ownership or human judgment.
+    # verifies exact main and native evidence, not legal ownership or human judgment.
     preflight(version, source)
     gh("api", "--method", "POST", f"repos/{REPO}/git/refs", "-f", "ref=refs/tags/" + version, "-f", "sha=" + source)
     require(remote_tag(version) == {"refs/tags/" + version: source}, "created tag differs")

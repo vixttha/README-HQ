@@ -21,7 +21,7 @@
     "mechanical verification of exact core and full-package supplemental rights scope; preserve third-party rights and prior grants",
     "exact-revision native public-runner qualification and Internal Auditor acceptance; CodeRabbit advisory, actual findings evaluated",
     "retain applicable v0.0.7 extended qualification: real-checkpoint Veraphify replay, isolated install/upgrade/recovery, rendered link witness; eligible adopter queue witness when available",
-    "live main publication protection and authorized publisher capability; preflight early",
+    "authorized integration and publisher capability; optional protection is not a gate",
     "owner-authorized integration, publication, checksum and actual published-package readback"
   ],
   "version_policy": "No VIB. A product version is a meaningful release; issue numbers and commit SHAs track work. Archive and companion versions independent. Intended version here; qualification by exact-revision evidence; official publication by verified GitHub release, tag and checksum. Update this record only by reviewed product decision.",
@@ -32,6 +32,7 @@
     "approved_on": "2026-12-08",
     "external_review": "advisory; verified release-blocking defects remain mandatory",
     "publication_status_authority": "verified GitHub release, tag/source and package checksum; this record does not assert publication",
-    "implementation_status": "law recorded; verify native publisher qualification and actual protection separately"
+    "implementation_status": "law and publisher implemented; verify native qualification and actual publication separately",
+    "protection": "optional; owner directs main remain unprotected (2026-12-08)"
   }
 }
