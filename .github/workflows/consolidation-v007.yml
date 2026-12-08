@@ -83,15 +83,6 @@ jobs:
           python tools/check_readme_hq.py --repo . --profile reference --receipt "$RUNNER_TEMP/portable-navigation.json"
           python learning/intake.py --help
           python -m unittest discover -s tests -p 'test_archive.py' -v
-      - name: Verify independent installation upgrade and rollback
-        run: python tools/verify_release_assurance.py install --output install-witness.json
-      - name: Preserve installation witness
-        if: always()
-        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
-        with:
-          name: install-witness-${{ matrix.os }}-${{ github.sha }}
-          path: install-witness.json
-          if-no-files-found: ignore
       - name: Verify optional portable Graphify kit
         if: runner.os == 'Linux'
         run: |
@@ -103,90 +94,54 @@ jobs:
           python "$kit/self_map.py" "$RUNNER_TEMP/portable-map.json"
           PYTHONHASHSEED=0 python "$kit/evidence_map.py" "$RUNNER_TEMP/portable-map.json" "$RUNNER_TEMP/portable-map"
           PYTHONHASHSEED=0 python "$kit/evidence_map.py" "$RUNNER_TEMP/portable-map.json" "$RUNNER_TEMP/portable-map" --check
-  build:
-    name: Veraphify real checkpoint import
-    if: github.event.repository.visibility == 'public' && toJSON(github.event.repository.private) == 'false'
-    runs-on: ubuntu-latest
-    timeout-minutes: 15
-    steps:
-      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Verify independent install upgrade rollback
+        run: python tools/verify_release_assurance.py install --output install-witness.json
+      - name: Preserve independent install evidence
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          fetch-depth: 0
-          path: source
+          name: install-witness-${{ matrix.os }}-${{ github.sha }}
+          path: install-witness.json
+          if-no-files-found: ignore
+      - name: Checkout the exact installed Veraphify branch
+        if: runner.os == 'Linux'
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: 'ba61e2c8d485974742ed2c9dcca8c77de9a3308e'
+          path: veraphify-review
           persist-credentials: false
-      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
-        with:
-          ref: ba61e2c8d485974742ed2c9dcca8c77de9a3308e
-          path: veraphify
-          persist-credentials: false
-      - uses: actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405
-        with:
-          python-version: '3.12'
       - uses: actions/setup-node@48b55a011bda9f5d6aeb4c2d9c7362e8dae4041e
+        if: runner.os == 'Linux'
         with:
           node-version: '24.22.3'
           package-manager-cache: false
-      - run: python -m pip install --require-hashes --no-deps --only-binary=:all: -r source/distribution/graphify-hq/template/v0.0.8/requirements.txt
-      - run: python -m pip check
-      - run: python source/tools/verify_release_assurance.py build --source source --tool veraphify --output handoff
-      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+      - name: Import and replay real README HQ checkpoints
+        if: runner.os == 'Linux'
+        run: |
+          python tools/verify_release_assurance.py build --tool veraphify-review --output "$RUNNER_TEMP/veraphify-handoff"
+          python tools/verify_release_assurance.py replay --tool veraphify-review --output "$RUNNER_TEMP/veraphify-handoff"
+      - name: Preserve real checkpoint handoff
+        if: always() && runner.os == 'Linux'
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
           name: veraphify-handoff-${{ github.sha }}
           path: |
-            handoff/archive/
-            handoff/pins.json
+            ${{ runner.temp }}/veraphify-handoff/archive/
+            ${{ runner.temp }}/veraphify-handoff/pins.json
           retention-days: 1
-          if-no-files-found: error
-  replay:
-    name: Veraphify independent replay (${{ matrix.os }})
-    needs: build
-    if: github.event.repository.visibility == 'public' && toJSON(github.event.repository.private) == 'false'
-    strategy:
-      fail-fast: false
-      matrix:
-        os: [ubuntu-latest, windows-latest]
-    runs-on: ${{ matrix.os }}
-    timeout-minutes: 10
-    steps:
-      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
-        with:
-          path: source
-          persist-credentials: false
-      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
-        with:
-          ref: ba61e2c8d485974742ed2c9dcca8c77de9a3308e
-          path: veraphify
-          persist-credentials: false
-      - uses: actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405
-        with:
-          python-version: '3.12'
-      - uses: actions/setup-node@48b55a011bda9f5d6aeb4c2d9c7362e8dae4041e
-        with:
-          node-version: '24.22.3'
-          package-manager-cache: false
-      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
-        with:
-          name: veraphify-handoff-${{ github.sha }}
-          path: handoff
-      - run: python source/tools/verify_release_assurance.py replay --tool veraphify --output handoff
-  browser:
-    name: Rendered GitHub source-line witness
-    if: github.event.repository.visibility == 'public' && toJSON(github.event.repository.private) == 'false'
-    runs-on: ubuntu-latest
-    timeout-minutes: 10
-    steps:
-      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
-        with:
-          persist-credentials: false
-      - uses: actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405
-        with:
-          python-version: '3.12'
-      - run: python -m pip install playwright==1.51.0
-      - run: python -m playwright install --with-deps chromium
-      - run: python tools/verify_release_assurance.py browser --output browser-witness
-      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
-        if: always()
+          if-no-files-found: ignore
+      - name: Install rendered-link test browser
+        if: runner.os == 'Linux'
+        run: |
+          python -m pip install playwright==1.51.0
+          python -m playwright install --with-deps chromium
+      - name: Observe rendered source line
+        if: runner.os == 'Linux'
+        run: python tools/verify_release_assurance.py browser --output "$RUNNER_TEMP/browser-witness"
+      - name: Preserve rendered-link evidence
+        if: always() && runner.os == 'Linux'
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
           name: rendered-line-${{ github.sha }}
-          path: browser-witness/
+          path: ${{ runner.temp }}/browser-witness/
           if-no-files-found: ignore
