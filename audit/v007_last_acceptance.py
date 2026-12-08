@@ -102,7 +102,7 @@ def inventory():
 def provenance():
     tree=GitTree(ROOT)
     source=tree.read("README.md").decode().splitlines()[0]
-    spec={"repository":"vixttha/README-HQ","source_commit":PIN,"title":"Acceptance fixture","features":[{"id":"demo","label":"Demo","documented_in":[{"path":"README.md","anchor":source}]}]}
+    spec={"repository":"vixttha/README-HQ","source_commit":PIN,"title":"Acceptance fixture","features":[{"id":"demo","label":"Demo","documented_in":[{"path":"README.md","anchor":source}],"changed_in":[{"path":"README.md","anchor":source}],"tested_by":[{"path":"README.md","anchor":source}]}]}
     kit=ROOT/"graphify-hq/template/v0.0.8/evidence_map.py"
     with tempfile.TemporaryDirectory() as tmp:
         folder=Path(tmp);manifest=folder/"manifest.json";manifest.write_text(json.dumps(spec))

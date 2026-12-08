@@ -1,0 +1,84 @@
+{
+  "candidate": "87e29a8327c41486713d1f8a40a74543d4a4c399",
+  "run": "48167957509",
+  "attempt": "1",
+  "cases": {
+    "14": {
+      "status": "passed",
+      "cases": {
+        "empty": [
+          "README.md: README needs a meaningful project description",
+          "README.md: no discoverable first action for application"
+        ],
+        "title-only": [
+          "README.md: README needs a meaningful project description",
+          "README.md: no discoverable first action for application"
+        ],
+        "placeholder": [
+          "README.md: unresolved reader-facing placeholder",
+          "README.md: no discoverable first action for application"
+        ],
+        "no-action": [
+          "README.md: no discoverable first action for application"
+        ],
+        "over-limit": [
+          "README.md: exceeds GitHub's 500 KiB rendered README limit"
+        ],
+        "valid-reference": [],
+        "valid-application": []
+      },
+      "prerequisites_and_claims": "human/agent review explicitly required, not automated truth verification"
+    },
+    "20": {
+      "status": "passed",
+      "baseline_valid": true,
+      "duplicate_active_and_retired": {
+        "active": [
+          "synthetic-alternate-mechanism: mechanism duplicates role-based-entry-points"
+        ],
+        "retired": [
+          "synthetic-alternate-mechanism: mechanism duplicates role-based-entry-points"
+        ]
+      },
+      "semantic_review": "manual; existing canonical ID and aliases retained"
+    },
+    "25": {
+      "status": "passed",
+      "url": "https://github.com/vixttha/README-HQ/blob/7b75fae3f37b697acdbf30db86392d583f98bd2b/versions/v0.0.6/README.md?plain=1#L1",
+      "http_status": 200,
+      "source_blob": "412fde6ae57a4b32e303fe801473cbd21bbdbc0f",
+      "physical_line_1": "# README HQ v0.0.6",
+      "html_line_id_present": true,
+      "limit": "browser-side highlighting not directly observed"
+    },
+    "35": {
+      "status": "failed",
+      "detail": "ValueError: Traceback (most recent call last):\n  File \"/home/runner/work/README-HQ/README-HQ/candidate/graphify-hq/template/v0.0.8/evidence_map.py\", line 465, in <module>\n    main()\n  File \"/home/runner/work/README-HQ/README-HQ/candidate/graphify-hq/template/v0.0.8/evidence_map.py\", line 429, in main\n    manifest = validate_manifest(read_manifest(args.manifest))\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/README-HQ/README-HQ/candidate/graphify-hq/template/v0.0.8/evidence_map.py\", line 103, in validate_manifest\n    raise ValueError(\"Expected an ID, label and reference lists\")\nValueError: Expected an ID, label and reference lists\n"
+    },
+    "70": {
+      "status": "passed",
+      "public_row": [
+        "vixttha/readme-hq",
+        "87e29a8327c41486713d1f8a40a74543d4a4c399",
+        "README.md",
+        "c171c5c3cde1a4ff7815b6762e81345e566b761c",
+        "8c05bf367401a53f53f360872191fd65bac6fb7e8ad3f0fe9512707b1d22cacf",
+        81
+      ],
+      "unapproved_addition_rejected": true,
+      "independently_checked_fixture_accepted_after_test_only_digest_review": true,
+      "archive_unchanged": true
+    },
+    "122": {
+      "status": "passed",
+      "commands": {
+        "tools/check_readme_hq.py": "Validated 2 standalone version(s), 17 techniques, 215 local links, and 159 imported files.\n94 observations remain unchecked. Use --receipt for details.\n",
+        "audit/check_plan_capacity.py": "Q33: Graphify HQ v0.0.8 accepted 32 checkpoint nodes and rejected 33 in a single manifest.\n",
+        "tools/verify_plan.py": "Graphify MCP verified 98 nodes and 192 edges at 3d0dd01dfab1e02328dc012b254142d801f6215e\nGraphify MCP verified 132 nodes and 255 edges at 3d0dd01dfab1e02328dc012b254142d801f6215e\nGraphify MCP verified 55 nodes and 102 edges at 3d0dd01dfab1e02328dc012b254142d801f6215e\nVerified 67 repair checkpoints and 3 Graphify map partitions.\n"
+      },
+      "published_plan_pin": true,
+      "scope": "retained workflow commands replayed on clean public runner, not reactivated historical planning lane"
+    }
+  },
+  "result": "failed"
+}
