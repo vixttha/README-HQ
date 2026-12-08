@@ -46,14 +46,14 @@ Use the reviewed full source SHA, not a moving branch tip. Before copying or pub
 
 The root checkout is the development and historical archive workspace, not the adopter package. The [standalone review package](distribution/README.md) is the isolated payload. It remains review-only until the exact version and reuse terms are approved.
 
-For an authorized fresh installation, confirm that the target's dedicated branch is absent and that the target worktree is clean. Record the target product HEAD. Fetch the approved full source commit to a separate source checkout and verify its SHA. Extract only its `distribution/` tree into a new empty directory:
+For an authorized fresh installation, confirm that the target's dedicated `readme-hq` branch is absent and that the target worktree is clean. Record the target product HEAD. Fetch the approved full source commit to a separate source checkout and verify its SHA. Extract only its `distribution/` tree into a new empty directory:
 
 ```sh
-git archive --format=zip --output=readme-hq-review.zip APPROVED_SHA:distribution
+git -c core.autocrlf=false -c core.eol=lf archive --format=zip --output=readme-hq-review.zip APPROVED_SHA:distribution
 python -m zipfile -e readme-hq-review.zip EMPTY_DESTINATION
 ```
 
-Replace APPROVED_SHA with the approved full SHA and EMPTY_DESTINATION with a new empty directory. Run these commands in the separate source checkout. The ZIP extraction route works with Git and Python on Windows and Linux; before creating the dedicated branch, compare every extracted byte and required file mode with the source tree. Do not install if the source is review-only. Check the extracted inventory against the exact Git tree and applicable notices. Initialize a separate clean branch/worktree using the target's authorized Git procedure, commit only the extracted package, and verify the resulting tree. Do not copy the root developer tree, historical foreign snapshots, or another project's workspace. Do not overwrite a pre-existing installation or adopter-owned records. Record the source and target commits, authorization, inventory, and verification results. Keep the product branch unchanged. Push only with explicit owner permission and applicable distribution rights.
+Replace APPROVED_SHA with the approved full SHA and EMPTY_DESTINATION with a new empty directory. Run these commands in the separate source checkout. The ZIP extraction route works with Git and Python on Windows and Linux; before creating the dedicated branch, compare every extracted byte and required file mode with the source tree. Do not install if the source is review-only. Check the extracted inventory against the exact Git tree and applicable notices. Create an orphan `readme-hq` branch in a separate disposable clean clone under the target's authorized Git procedure (for example, `git switch --orphan readme-hq`). Confirm its index and working directory contain no inherited product files before copying the extracted package. Commit only the extracted package and verify the resulting tree; never run cleanup on the product checkout. Do not copy the root developer tree, historical foreign snapshots, or another project's workspace. Do not overwrite a pre-existing installation or adopter-owned records. Record the source and target commits, authorization, inventory, and verification results. Keep the product branch unchanged. Push only with explicit owner permission and applicable distribution rights.
 
 ## Draft, archive, and publish
 
