@@ -1,5 +1,5 @@
 {
-  "candidate": "1b5723c7f85bee564b99b1a3bbb40e890729b575",
+  "candidate": "ee4f9aaa328c8ac4fb84f952945b7089d7cd5c23",
   "status": "PROPOSED_NOT_APPROVED_NOT_A_GRANT",
   "license": "PolyForm Strict 1.0.0",
   "scope": "Owner to confirm ownership and authority of each exact file's independently owned protectable expression; no inferred ownership from repository metadata.",
@@ -30,7 +30,7 @@
     },
     {
       "path": "distribution/examples/first_action_demo.py",
-      "blob": "f37e2af45fc643cc866388c91a1bc3d6411ae542",
+      "blob": "e10b0acdef96eaba0a3392ceddb23ad67d7c8fbf",
       "mode": "100644",
       "rights": "proposed original covered material; rights-holder confirmation required"
     },
@@ -48,7 +48,7 @@
     },
     {
       "path": "distribution/templates/README.md",
-      "blob": "523c5baa6c7abb205c4553686c49a219276c925b",
+      "blob": "8050b18734f6b414191dfa5ffdf16d1a282835d1",
       "mode": "100644",
       "rights": "proposed original covered material; rights-holder confirmation required"
     },
@@ -72,25 +72,25 @@
     },
     {
       "path": "distribution/tools/check_readme_hq.py",
-      "blob": "019d73cb648a6032bdc34ab432f2ea92f3ca8471",
+      "blob": "787858a22cdcb53aaa623188819540835763bfcc",
       "mode": "100644",
       "rights": "proposed original covered material; rights-holder confirmation required"
     },
     {
       "path": "distribution/tools/hq_data.py",
-      "blob": "61b9eff0a2e98bf4a896843d73f12937e9aa09b0",
+      "blob": "f9cc319a36a985cb4eafead11668e8d6791610db",
       "mode": "100644",
       "rights": "proposed original covered material; rights-holder confirmation required"
     },
     {
       "path": "distribution/tools/hq_navigation.py",
-      "blob": "dd509bd17c9fe1fc2c6370c8c9ca15242105ec4f",
+      "blob": "e1250f25233e46378741db146410a9c7106b3d10",
       "mode": "100644",
       "rights": "proposed original covered material; rights-holder confirmation required"
     },
     {
       "path": "distribution/tools/hq_smoke.py",
-      "blob": "6ecdce4f7f5c849a5006fd14765f51875f450b34",
+      "blob": "e33c7562023bdb2f6c737563bbfd63eb6b0a542f",
       "mode": "100644",
       "rights": "proposed original covered material; rights-holder confirmation required"
     }
@@ -98,7 +98,7 @@
   "excluded_from_automatic_coverage": [
     {
       "path": "distribution/DISTRIBUTION.json",
-      "blob": "f30ec38a65a781037efc6176d211d8bad5ddb0b6",
+      "blob": "d1349ecdd0252e3fe87ef5d2479b235565194f94",
       "mode": "100644",
       "rights": "package metadata; not a rights attestation"
     },
@@ -128,7 +128,7 @@
     },
     {
       "path": "distribution/graphify-hq/template/v0.0.8/evidence_map.py",
-      "blob": "e64ac709651d59b7f429a2229954339d0196c3b4",
+      "blob": "f259e8a1881ae0e73c12f237fcb87c845a53831f",
       "mode": "100644",
       "rights": "Graphify kit source; review original authorship and grants separately"
     },

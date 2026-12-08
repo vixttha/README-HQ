@@ -29,8 +29,8 @@ from hq_data import GitTree, clean_git_environment
 from hq_navigation import check_document, check_fragment
 from check_readme_hq import check_versions
 import evidence_map
-PIN = "1b5723c7f85bee564b99b1a3bbb40e890729b575"
-PERSONAL = "ac410a7224631ec380a129087afb03e283a75782"
+PIN = "ee4f9aaa328c8ac4fb84f952945b7089d7cd5c23"
+PERSONAL = "0068f5384a1fba86022ca592f6f8b9786b9584fb"
 CATALOG = "88feb6971d2f49c530535f09d0defb1e9e1808bf"
 
 def git(repo, *argv, input=None):

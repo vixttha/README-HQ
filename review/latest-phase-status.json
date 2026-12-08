@@ -1,0 +1,69 @@
+{
+  "candidate": "ee4f9aaa328c8ac4fb84f952945b7089d7cd5c23",
+  "previous_verified_candidate": "1b5723c7f85bee564b99b1a3bbb40e890729b575",
+  "status": "REVIEW_ONLY_NOT_PUBLISHED",
+  "phase1": {
+    "status": "blocked",
+    "provenistem": {
+      "latest_source": "a053962a62779a4aefe7252228043078596a0097",
+      "version": "v0.0.2.24 review candidate",
+      "accepted_baseline": "1b19e2b6f64cd93134a82fb0d599c450e9e62abf",
+      "target": "526f07a0775fe515960d413d2ec0681eef30e6fa",
+      "blocker": "exact distribution authorization and reviewed migration of 25 host records"
+    },
+    "code_stack": {
+      "source": "4a94d861e99355f4bc6f809a4190a933b532c65b",
+      "blocker": "published authorized portable package and effective supplemental permission"
+    },
+    "arch": {
+      "source": "c963f7633caa55d5dad068ba03fa05c1bb36e867",
+      "blocker": "no installable product on main"
+    }
+  },
+  "phase2": {
+    "status": "partial",
+    "prior_technical_closures": 80,
+    "remaining_open_issues_at_snapshot": 68,
+    "review": "PR 168 prior head review, twenty comments"
+  },
+  "phase3": {
+    "status": "candidate",
+    "changes": [
+      "Git root identity",
+      "demo signing",
+      "Graphify matching-head",
+      "HTML anchors and actions",
+      "rendered version links",
+      "single guide resolution",
+      "Zsh literal handling",
+      "incomplete HTTP",
+      "Git object format",
+      "bounded smoke output memory",
+      "pinned rights verifier",
+      "documentation and provenance"
+    ]
+  },
+  "phase4": {
+    "status": "blocked",
+    "license": "PolyForm Strict 1.0.0",
+    "rights_schedule": "review/owner-rights-decision.json"
+  },
+  "phase5": {
+    "status": "candidate",
+    "self_use": "0068f5384a1fba86022ca592f6f8b9786b9584fb",
+    "previous_replay": 48154492885
+  },
+  "phase6": {
+    "status": "blocked",
+    "production_pr": 167,
+    "review_pr": 168,
+    "main": "a7a989ffb6b664df86aae0ea01053ea2fc0a4405",
+    "blockers": [
+      "final exact candidate verification",
+      "review findings acceptance",
+      "unresolved foundation acceptance",
+      "operative license",
+      "main rule setup and owner publication approval"
+    ]
+  }
+}

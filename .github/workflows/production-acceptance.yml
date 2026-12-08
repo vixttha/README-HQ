@@ -18,13 +18,13 @@ jobs:
           persist-credentials: false
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
-          ref: 1b5723c7f85bee564b99b1a3bbb40e890729b575
+          ref: ee4f9aaa328c8ac4fb84f952945b7089d7cd5c23
           path: candidate
           fetch-depth: 0
           persist-credentials: false
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
-          ref: ac410a7224631ec380a129087afb03e283a75782
+          ref: 0068f5384a1fba86022ca592f6f8b9786b9584fb
           path: personal
           persist-credentials: false
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
