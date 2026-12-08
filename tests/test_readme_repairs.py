@@ -42,6 +42,18 @@ def repository(files):
 
 
 class ReaderTests(unittest.TestCase):
+    def test_plan_index_rejects_code_disguised_as_a_live_link(self):
+        from verify_plan import GRAPH, verify_index, read_json
+        manifests = [GRAPH / "manifest.json", *sorted(GRAPH.glob("*/manifest.json"))]
+        partitions = [(path.parent, read_json(path)["features"]) for path in manifests]
+        index = (GRAPH / "README.md").read_text(encoding="utf-8")
+        verify_index(index, partitions)
+        changed = index.replace("[Graph JSON](graph.json)", "`[Graph JSON](graph.json)`", 1)
+        self.assertNotEqual(changed, index)
+        with self.assertRaisesRegex(ValueError, "index does not link"):
+            verify_index(changed, partitions)
+
+
     def test_review_bounded_output_scan_preserves_boundary_and_digest(self):
         from hq_smoke import scan_output
         first = b"a" * 65535 + b"marker" + b"b" * 100000

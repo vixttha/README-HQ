@@ -9,7 +9,7 @@ import sys
 from tempfile import TemporaryDirectory
 
 from hq_data import GitTree, parse_json, read_json
-from hq_navigation import PARSER, rendered_table_rows
+from hq_navigation import PARSER, parse_markdown, rendered_table_rows
 
 ROOT = Path(__file__).resolve().parents[1]
 GRAPH = ROOT / "graphify-hq/plans/v0.0.6-repairs"
@@ -107,7 +107,8 @@ def verify_index(index, partitions):
     actual = []
     for line in rendered_table_rows(index):
         if match := re.match(r"^\| (\d+–\d+) \|", line):
-            actual.append((match[1], re.findall(r"\]\(([^)]+)\)", line)))
+            actual.append((match[1], [link.path for link in parse_markdown(line)[1]
+                                      if not link.image and not link.unnamed and not link.coverage_gap and not link.diagnostic]))
     if actual != expected:
         raise ValueError("Graphify plan index does not link to each exact partition and its artifacts")
 
