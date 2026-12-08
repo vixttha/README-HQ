@@ -1,0 +1,65 @@
+name: Code Stack and Provenistem read-only adoption preflight
+on:
+  push:
+    branches: [audit/finalization-adoption-preflight]
+permissions:
+  contents: read
+jobs:
+  preflight:
+    if: github.event.repository.visibility == 'public' && toJSON(github.event.repository.private) == 'false'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          repository: vixttha/Code-Stack
+          ref: 4a94d861e99355f4bc6f809a4190a933b532c65b
+          path: code-stack-source
+          persist-credentials: false
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          repository: vixttha/Provenistem
+          ref: 1b19e2b6f64cd93134a82fb0d599c450e9e62abf
+          path: provenistem-source
+          persist-credentials: false
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: 43e29074099742a2c73741176286a44ccdf861a1
+          path: target
+          persist-credentials: false
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: 526f07a0775fe515960d413d2ec0681eef30e6fa
+          path: legacy-provenistem
+          persist-credentials: false
+      - uses: actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405
+        with:
+          python-version: '3.12'
+      - name: Verify exact source and target revisions
+        run: |
+          test "$(git -C code-stack-source rev-parse HEAD)" = 4a94d861e99355f4bc6f809a4190a933b532c65b
+          test "$(git -C provenistem-source rev-parse HEAD)" = 1b19e2b6f64cd93134a82fb0d599c450e9e62abf
+          test "$(git -C target rev-parse HEAD)" = 43e29074099742a2c73741176286a44ccdf861a1
+          test "$(git -C legacy-provenistem rev-parse HEAD)" = 526f07a0775fe515960d413d2ec0681eef30e6fa
+      - name: Run unchanged Code Stack engine on exact publication candidate
+        run: |
+          python -B code-stack-source/tools/stack.py --repo target --ref HEAD --out "$RUNNER_TEMP/stack-review" --template-commit 4a94d861e99355f4bc6f809a4190a933b532c65b
+          cat "$RUNNER_TEMP/stack-review/REPORT.md"
+      - name: Plan Provenistem migration without writing
+        run: |
+          set +e
+          python -B provenistem-source/packages/provenistem/tools/adopter.py legacy-provenistem --source provenistem-source/packages/provenistem --profile full > "$RUNNER_TEMP/provenistem-plan.json"
+          rc=$?
+          set -e
+          cat "$RUNNER_TEMP/provenistem-plan.json"
+          echo "Planner exit: $rc"
+          python - "$RUNNER_TEMP/provenistem-plan.json" <<'PY'
+          import sys,json
+          d=json.load(open(sys.argv[1]))
+          assert d.get('writes') is False
+          assert d.get('status') == 'EXISTING_DESTINATION', d
+          PY
+          test -z "$(git -C legacy-provenistem status --porcelain)"
+          test -z "$(git -C target status --porcelain)"
+          test -z "$(git -C provenistem-source status --porcelain)"
+          test -z "$(git -C code-stack-source status --porcelain)"
