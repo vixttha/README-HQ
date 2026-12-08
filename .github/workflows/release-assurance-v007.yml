@@ -4,6 +4,8 @@ on:
     branches: ['repair/v0.0.7-release-candidate']
   pull_request:
     branches: [main]
+  merge_group:
+    types: [checks_requested]
 permissions:
   contents: read
 env:
@@ -12,7 +14,7 @@ env:
 jobs:
   install:
     name: Isolated install upgrade rollback (${{ matrix.os }})
-    if: github.event.repository.visibility == 'public' && github.event.repository.private == false
+    if: github.event.repository.visibility == 'public' && toJSON(github.event.repository.private) == 'false'
     strategy:
       fail-fast: false
       matrix:
@@ -29,7 +31,7 @@ jobs:
           python-version: '3.12'
       - run: python -m pip install --require-hashes -r distribution/tools/requirements.txt
       - run: python tools/verify_release_assurance.py install --output install-witness.json
-      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         if: always()
         with:
           name: install-witness-${{ matrix.os }}-${{ github.sha }}
@@ -37,7 +39,7 @@ jobs:
           if-no-files-found: ignore
   build:
     name: Veraphify real checkpoint import
-    if: github.event.repository.visibility == 'public' && github.event.repository.private == false
+    if: github.event.repository.visibility == 'public' && toJSON(github.event.repository.private) == 'false'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -61,7 +63,7 @@ jobs:
       - run: python -m pip install --require-hashes --no-deps --only-binary=:all: -r source/distribution/graphify-hq/template/v0.0.8/requirements.txt
       - run: python -m pip check
       - run: python source/tools/verify_release_assurance.py build --source source --tool veraphify --output handoff
-      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         with:
           name: veraphify-handoff-${{ github.sha }}
           path: |
@@ -72,6 +74,7 @@ jobs:
   replay:
     name: Veraphify independent replay (${{ matrix.os }})
     needs: build
+    if: github.event.repository.visibility == 'public' && toJSON(github.event.repository.private) == 'false'
     strategy:
       fail-fast: false
       matrix:
@@ -102,7 +105,7 @@ jobs:
       - run: python source/tools/verify_release_assurance.py replay --tool veraphify --output handoff
   browser:
     name: Rendered GitHub source-line witness
-    if: github.event.repository.visibility == 'public' && github.event.repository.private == false
+    if: github.event.repository.visibility == 'public' && toJSON(github.event.repository.private) == 'false'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -115,7 +118,7 @@ jobs:
       - run: python -m pip install playwright==1.51.0
       - run: python -m playwright install --with-deps chromium
       - run: python tools/verify_release_assurance.py browser --output browser-witness
-      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         if: always()
         with:
           name: rendered-line-${{ github.sha }}
