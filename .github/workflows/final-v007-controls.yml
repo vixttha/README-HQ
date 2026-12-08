@@ -1,0 +1,78 @@
+name: Final focused v0.0.7 controls
+on:
+  push:
+    branches: [audit/v0.0.7-production-review]
+permissions:
+  contents: read
+env:
+  PYTHONHASHSEED: '0'
+  PYTHONDONTWRITEBYTECODE: '1'
+jobs:
+  focused:
+    if: github.event.repository.visibility == 'public' && toJSON(github.event.repository.private) == 'false'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          path: controls
+          persist-credentials: false
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: 87e29a8327c41486713d1f8a40a74543d4a4c399
+          path: candidate
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          repository: alphapapa/org-super-agenda
+          ref: fb20ad9c8a9705aa05d40751682beae2d094e0fe
+          path: org
+          persist-credentials: false
+      - uses: actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405
+        with:
+          python-version: '3.12'
+      - run: |
+          python -m pip install --require-hashes -r candidate/tools/requirements.txt
+          python -m pip install --require-hashes --only-binary=:all: --no-deps -r candidate/graphify-hq/template/v0.0.8/requirements.txt
+          python -m pip check
+      - run: python controls/audit/v007_final_controls.py candidate org "$RUNNER_TEMP/final-controls.json"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: final-focused-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/final-controls.json
+          if-no-files-found: error
+  windows-negative:
+    if: github.event.repository.visibility == 'public' && toJSON(github.event.repository.private) == 'false'
+    runs-on: windows-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: 87e29a8327c41486713d1f8a40a74543d4a4c399
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405
+        with:
+          python-version: '3.12'
+      - run: python -m pip install --require-hashes -r tools/requirements.txt
+      - name: Create a disposable invalid source selection
+        shell: pwsh
+        run: |
+          python -c "from pathlib import Path; Path('README.md').write_text('# Invalid fixture\n\n[Missing](missing-file.md)\n',encoding='utf-8')"
+      - name: Validate failing fixture with normal native failure handling
+        id: validator
+        continue-on-error: true
+        run: python tools/check_readme_hq.py --draft --receipt negative.json
+      - name: Verify actual failed step and diagnostic
+        if: always()
+        env:
+          STEP_OUTCOME: ${{ steps.validator.outcome }}
+        run: python -c "import os,json; from pathlib import Path; d=json.loads(Path('negative.json').read_text(encoding='utf-8')); assert os.environ['STEP_OUTCOME']=='failure' and d['result']=='failed' and d['errors']; print('V007_WINDOWS_NEGATIVE '+json.dumps({'outcome':os.environ['STEP_OUTCOME'],'receipt':d},ensure_ascii=True))"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: windows-expected-failure-${{ github.run_attempt }}
+          path: negative.json
+          if-no-files-found: error
