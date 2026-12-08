@@ -1,6 +1,6 @@
 # README HQ v0.0.7 consolidation
 
-[Product version record](../../VERSION.json) is authoritative for product status. The original [archive index](../../versions/README.md) is unchanged and describes approved historical archives, not new product releases. No VIB sequencing or ledger is required. The new product work lane is `repair/v0.0.7-release-candidate`; all earlier branches retain their exact refs.
+[Product version record](../../VERSION.json) identifies the intended product version and mandatory release gates; verified GitHub release, source tag and checksum establish actual publication. The original [archive index](../../versions/README.md) is unchanged and describes approved historical archives, not new product releases. No VIB sequencing or ledger is required. The new product work lane is `repair/v0.0.7-release-candidate`; all earlier branches retain their exact refs.
 
 ## Branch landscape
 
@@ -12,6 +12,6 @@ The [standalone review package](../../distribution/README.md) is the only candid
 
 ## Rights and release
 
-[Original licensing review](../licensing/README.md) is preserved at its historical scope. The [owner-approved scope and supplemental terms](../../distribution/NOTICE.md) are staged for authorized publication. The [original proposal](../../distribution/licensing/PROPOSED-SCOPE.md) remains historical; the full-package supplement identifies exact additional installation files and retains third-party rights and prior grants. No blanket license applies to excluded material. Do not publish before the version record's gates are satisfied. Direct acceptance replaces VIB mechanics, not substantive issue criteria. Preserve the original evidence branch and all public runner receipts; expiring artifacts are not automatically backed up.
+[Original licensing review](../licensing/README.md) is preserved at its historical scope. The [owner-approved scope and supplemental terms](../../distribution/NOTICE.md) are staged for authorized publication. The [original proposal](../../distribution/licensing/PROPOSED-SCOPE.md) remains historical; the full-package supplement identifies exact additional installation files and retains third-party rights and prior grants. No blanket license applies to excluded material. Do not publish before the version record's gates are satisfied. The owner-approved [release independence law](RELEASE-LAW.md) supersedes mandatory external-review completion, not genuine defect acceptance or production protection. Direct acceptance replaces VIB mechanics, not substantive issue criteria. Preserve the original evidence branch and all public runner receipts; expiring artifacts are not automatically backed up.
 
 Historical branch pins describe the consolidation observation, not a lock on future branch heads. Public verification checks that the pinned Git commit objects and reconciled ancestry remain available. Active product and companion branches may advance independently after review. The original 80-ref equality check is retained as point-in-time consolidation evidence, not a permanent release gate.

@@ -17,12 +17,21 @@
   "distribution": "distribution/",
   "licensing_status": "Owner-approved core PolyForm Strict 1.0.0 and full-package supplemental installation permissions staged; owner-held rights only; effective on authorized publication",
   "release_gates": [
-    "substantive acceptance and residual scope reconciliation including #156",
+    "substantive acceptance and residual scope reconciliation including #156 and #158; verified release-blocking defects addressed",
     "mechanical verification of exact core and full-package supplemental rights scope; preserve third-party rights and prior grants",
-    "exact public runner checks and final CodeRabbit review",
-    "extended qualification: real-checkpoint Veraphify replay, isolated install/upgrade/recovery, rendered link witness, eligible adopter queue witness when available",
-    "live main publication protection",
-    "authorized merge and publication readback"
+    "exact-revision native public-runner qualification and Internal Auditor acceptance; CodeRabbit advisory, actual findings evaluated",
+    "retain applicable v0.0.7 extended qualification: real-checkpoint Veraphify replay, isolated install/upgrade/recovery, rendered link witness; eligible adopter queue witness when available",
+    "live main publication protection and authorized publisher capability; preflight early",
+    "owner-authorized integration, publication, checksum and actual published-package readback"
   ],
-  "version_policy": "No VIB. A product version is a meaningful release; issue numbers and commit SHAs track work. Archive and companion versions independent. Update this record only by reviewed product decision."
+  "version_policy": "No VIB. A product version is a meaningful release; issue numbers and commit SHAs track work. Archive and companion versions independent. Intended version here; qualification by exact-revision evidence; official publication by verified GitHub release, tag and checksum. Update this record only by reviewed product decision.",
+  "production_sha_observation": "Historical main observation before v0.0.7 integration; verify live main and published release separately.",
+  "release_law": {
+    "id": "README-HQ-LAW-RELEASE-001",
+    "path": "docs/consolidation/RELEASE-LAW.md",
+    "approved_on": "2026-12-08",
+    "external_review": "advisory; verified release-blocking defects remain mandatory",
+    "publication_status_authority": "verified GitHub release, tag/source and package checksum; this record does not assert publication",
+    "implementation_status": "law recorded; native publication automation and release-neutral package metadata pending"
+  }
 }

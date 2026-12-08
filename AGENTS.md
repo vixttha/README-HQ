@@ -1,6 +1,6 @@
 # README HQ agent entry point
 
-For current product development, resolve `repair/v0.0.7-release-candidate` in `vixttha/README-HQ`. Read [VERSION.json](VERSION.json) first; it distinguishes the historical archive from the unpublished v0.0.7 candidate. Use direct GitHub issues, one BNAI agent (Head → Worker → Validate → Internal Auditor → Head), and exact-revision public-runner evidence. VIB is retired and not required. Resolve the branch to a full commit and confirm it against reviewed evidence before using the adopter CLI and learning intake. Use `readme-hq` to look up historical archived versions; use VERSION.json for the actual product release status. Resolve the target repository's ref independently. Read the target's applicable instructions, version metadata, and repository rules at the selected ref.
+For current product development, resolve `repair/v0.0.7-release-candidate` in `vixttha/README-HQ`. Read [VERSION.json](VERSION.json) first; it distinguishes the historical archive from the unpublished v0.0.7 candidate. Use direct GitHub issues, one BNAI agent (Head → Worker → Validate → Internal Auditor → Head), and exact-revision public-runner evidence. VIB is retired and not required. Resolve the branch to a full commit and confirm it against reviewed evidence before using the adopter CLI and learning intake. Use `readme-hq` to look up historical archived versions; use VERSION.json for intended product version and verified GitHub release metadata, tag and checksum for actual publication status. Resolve the target repository's ref independently. Read the target's applicable instructions, version metadata, and repository rules at the selected ref.
 
 | Request | Work |
 | --- | --- |
@@ -27,6 +27,10 @@ Decision ENGINEERING-ECOSYSTEM-LAWS-001 (2026-11-24). Mission: Build a toolkit t
 <!-- engineering-laws:end -->
 
 Remain standalone. Other tools are optional; their absence must not block normal operation. Preserve project-local authority and evidence; never automatically install, merge, synchronize or write to another tool's branch. No mandatory seventh coordinator, paid service or AI provider. Existing product scope remains authoritative. Change these laws only by explicit owner approval.
+
+## Owner-approved release law
+
+Read [README-HQ-LAW-RELEASE-001](docs/consolidation/RELEASE-LAW.md) before planning or releasing a README HQ version. Native exact-revision qualification, genuine defect resolution, internal audit, protection and owner authorization are mandatory. CodeRabbit and other optional external review providers are advisory; their unavailability alone is not a blocker. Preflight permissions early; use native publication automation when implemented. The law applies to README HQ itself, not adopter repositories. Preserve the six engineering laws and single-agent execution.
 
 ## Agent capability discovery — v1
 
