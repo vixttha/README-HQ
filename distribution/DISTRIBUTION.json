@@ -73,10 +73,14 @@
     },
     {
       "path": "tools/check_readme_hq.py",
-      "source_blob": "019d73cb648a6032bdc34ab432f2ea92f3ca8471",
       "mode": "100644",
-      "source_revision": "99301fbb685c8a933f9b52b7c28c6bb40d26c587",
-      "source_path": "tools/check_readme_hq.py"
+      "derived_from": {
+        "source_revision": "99301fbb685c8a933f9b52b7c28c6bb40d26c587",
+        "source_path": "tools/check_readme_hq.py",
+        "source_blob": "019d73cb648a6032bdc34ab432f2ea92f3ca8471"
+      },
+      "generated": true,
+      "mirror_path": "tools/check_readme_hq.py"
     },
     {
       "path": "tools/hq_data.py",
@@ -91,10 +95,14 @@
     },
     {
       "path": "tools/hq_navigation.py",
-      "source_blob": "dd509bd17c9fe1fc2c6370c8c9ca15242105ec4f",
       "mode": "100644",
-      "source_revision": "99301fbb685c8a933f9b52b7c28c6bb40d26c587",
-      "source_path": "tools/hq_navigation.py"
+      "derived_from": {
+        "source_revision": "99301fbb685c8a933f9b52b7c28c6bb40d26c587",
+        "source_path": "tools/hq_navigation.py",
+        "source_blob": "dd509bd17c9fe1fc2c6370c8c9ca15242105ec4f"
+      },
+      "generated": true,
+      "mirror_path": "tools/hq_navigation.py"
     },
     {
       "path": "tools/hq_smoke.py",

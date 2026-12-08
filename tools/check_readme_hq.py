@@ -196,6 +196,9 @@ def check_versions(errors, tree=None):
     for path in sorted(name for name in original if re.fullmatch(r"versions/v[^/]+/(README|CHANGELOG)\.md", name)):
         if entries.get(path) != original[path] or (tree.draft and tree.read(path) != tree.read(path, BASELINE)):
             errors.append(f"{path}: frozen standalone snapshot differs from v0.0.6 baseline")
+    def row_targets(row):
+        return [link.path for link in parse_markdown(row)[1] if not link.image and not link.coverage_gap and not link.unnamed and not link.diagnostic]
+
     index_rows = rendered_table_rows(index)
     rows = re.findall(r"^\| (v[0-9.]+) \| [^\n]+$", "\n".join(index_rows), re.M)
     approved_index = tree.read("versions/README.md", BASELINE).decode("utf-8")
@@ -205,11 +208,12 @@ def check_versions(errors, tree=None):
         errors.append("version index is missing an approved rendered release row")
     for version, count in Counter(rows).items():
         matching = [line for line in index_rows if line.startswith(f"| {version} |")]
-        if count != 1 or not matching[0].endswith(f"| [Map](../graphify-hq/maps/{version}/README.md) |"):
+        targets = row_targets(matching[0])
+        if count != 1 or not targets or targets[-1] != f"../graphify-hq/maps/{version}/README.md":
             errors.append(f"{version}: expected one release row linking to its own map")
-        guide_targets = re.findall(r"\]\(([^)]+)\)", matching[0])[:-1]
+        guide_targets = targets[:-1]
         if version in approved_rows:
-            approved_guides = re.findall(r"\]\(([^)]+)\)", approved_rows[version])[:-1]
+            approved_guides = row_targets("| " + version + " | " + approved_rows[version])[:-1]
             if guide_targets != approved_guides:
                 errors.append(f"{version}: release row guide destinations differ from the approved archive")
 
@@ -219,7 +223,7 @@ def check_versions(errors, tree=None):
     for version in set(rows) | set(graph_rows):
         matching = [line for line in graph_index_rows if line.startswith(f"| {version} |")]
         if (version not in rows or len(matching) != 1
-                or re.findall(r"\]\(([^)]+)\)", matching[0]) != [f"maps/{version}/README.md"]):
+                or row_targets(matching[0]) != [f"maps/{version}/README.md"]):
             errors.append(f"{version}: Graphify landing row must link to its own map")
     def current_links(text, prefix):
         _, _, tokens = parse_markdown(text)
@@ -251,7 +255,7 @@ def check_versions(errors, tree=None):
     for version in dirs:
         if not VERSION.fullmatch(version) or not all(f"versions/{version}/{x}.md" in entries for x in ("README", "CHANGELOG")):
             errors.append(f"{version}: incomplete standalone version directory")
-        if not any(f"]({version}/README.md)" in row for row in index_rows):
+        if not any(f"{version}/README.md" in row_targets(row) for row in index_rows):
             errors.append(f"{version}: standalone README is missing from the index")
     return len(dirs)
 
@@ -311,16 +315,21 @@ def documented_actions(blocks):
                 if href and not href.startswith("#") and label.match(name.strip()):
                     offset = item.meta.get("source_line_offset", 0)
                     yield {"kind": "url", "value": href, "line": start_line + offset + 1}
+        if action_level is not None:
+            for link in token.meta.get("html_action_links", []):
+                if not link.path.startswith("#") and label.match(link.name):
+                    yield {"kind": "url", "value": link.path, "line": link.line}
 
 
 def has_first_action(blocks):
     return next(documented_actions(blocks), None) is not None
 
 
-def check_first_action_route(tree, source, actions, errors, gaps, route, *, checked_media=None):
+def check_first_action_route(tree, source, actions, errors, gaps, route, *, checked_media=None, resolved_targets=None):
     """Check local guide links selected by Quickstart, one guide hop deep."""
     guides = set()
     route["guides"] = []
+    route["guide_commits"] = []
     route["result"] = "passed"
 
     def mark_unchecked(message):
@@ -333,7 +342,13 @@ def check_first_action_route(tree, source, actions, errors, gaps, route, *, chec
             continue
         url = urlsplit(action["value"])
         try:
-            target = target_for(tree, source, url)
+            if resolved_targets is not None:
+                if action["value"] not in resolved_targets:
+                    mark_unchecked(f"{source}:{action['line']}: Quickstart destination not resolved by navigation")
+                    continue
+                target = resolved_targets[action["value"]]
+            else:
+                target = target_for(tree, source, url)
         except ValueError:
             continue  # The homepage link check reports the invalid path.
         except LookupError:
@@ -352,6 +367,8 @@ def check_first_action_route(tree, source, actions, errors, gaps, route, *, chec
             break
         guides.add(key)
         route["guides"].append(guide)
+        route["guide_commits"].append({"path": guide, "commit": commit or tree.commit,
+                                       "draft": tree.draft and commit is None})
         if suffix(guide) not in MARKDOWN:
             mark_unchecked(f"{guide}: Quickstart route content is outside Markdown coverage")
             continue
@@ -392,10 +409,11 @@ def target_readme(tree, subproject, errors, gaps, profile, *, route=None, checke
     if profile != "reference" and not has_first_action(blocks):
         errors.append(f"{source}: no discoverable first action for {profile}")
     gaps.append(f"{source}: editorial quality and material claims require human or agent review")
-    count = check_document(tree, source, errors, gaps, checked_media=checked_media)
+    resolved_targets = {}
+    count = check_document(tree, source, errors, gaps, checked_media=checked_media, resolved_targets=resolved_targets)
     if route is not None and profile != "reference":
         check_first_action_route(tree, source, documented_actions(blocks), errors, gaps, route,
-                                 checked_media=checked_media)
+                                 checked_media=checked_media, resolved_targets=resolved_targets)
     return source, count
 
 

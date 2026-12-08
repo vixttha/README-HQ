@@ -1,5 +1,6 @@
 """Check rendered Markdown destinations against the selected Git tree."""
 
+from bisect import bisect_left
 from collections import Counter
 from dataclasses import dataclass
 from hashlib import sha256
@@ -43,7 +44,11 @@ def locate_inline(rule, kind):
         matched = rule(state, silent)
         if matched and not silent:
             token = next(item for item in state.tokens[previous:] if item.type == kind)
-            token.meta["source_line_offset"] = state.src.count("\n", 0, start)
+            cached = getattr(state, "_hq_line_offsets", None)
+            if cached is None or cached[0] is not state.src:
+                cached = (state.src, [m.start() for m in re.finditer("\n", state.src)])
+                state._hq_line_offsets = cached
+            token.meta["source_line_offset"] = bisect_left(cached[1], start)
         return matched
     return located
 
@@ -81,6 +86,7 @@ class Link:
     unnamed: bool = False
     coverage_gap: str | None = None
     diagnostic: str | None = None
+    name: str = ""
 
 
 def image_sources(value):
@@ -125,7 +131,7 @@ class HtmlLinks(HTMLParser):
             if attrs.get("name"):
                 self.anchors.add(attrs["name"])
             if attrs.get("href"):
-                self.controls.append([attrs["href"], line, hidden or bool(aria_label)])
+                self.controls.append([attrs["href"], line, hidden or bool(aria_label), [] if hidden else [aria_label]])
         if tag == "img" and "alt" not in attrs and not aria_label:
             source = attrs.get("src") or attrs.get("srcset") or "<img>"
             self.links.append(Link(source, line,
@@ -143,10 +149,12 @@ class HtmlLinks(HTMLParser):
                 self.links.append(Link(attrs["src"], line, True))
             if self.controls and not hidden and (aria_label or (attrs.get("alt") or "").strip()):
                 self.controls[-1][2] = True
+                self.controls[-1][3].append(aria_label or (attrs.get("alt") or "").strip())
 
     def handle_data(self, data):
         if self.controls and not self.hidden_elements and data.strip():
             self.controls[-1][2] = True
+            self.controls[-1][3].append(data)
 
     def handle_endtag(self, tag):
         for index in range(len(self.hidden_elements) - 1, -1, -1):
@@ -154,15 +162,20 @@ class HtmlLinks(HTMLParser):
                 del self.hidden_elements[index:]
                 break
         if tag == "a" and self.controls:
-            path, line, named = self.controls.pop()
-            self.links.append(Link(path, line, unnamed=not named))
+            path, line, named, parts = self.controls.pop()
+            self.links.append(Link(path, line, unnamed=not named, name=" ".join(parts).strip()))
+
+    def finish_open_links(self):
+        while self.controls:
+            path, line, named, parts = self.controls.pop()
+            self.links.append(Link(path, line, unnamed=not named, name=" ".join(parts).strip()))
 
 
 def inline_link_has_name(children, line):
     if not any(item.type == "html_inline" for item in children):
         return any(item.content.strip() for item in children if item.type in {"text", "code_inline", "image"})
     html = HtmlLinks(line)
-    outer = ["", line, False]
+    outer = ["", line, False, []]
     html.controls.append(outer)
     for item in children:
         if item.type == "html_inline":
@@ -227,6 +240,7 @@ def parse_markdown(text):
     links = []
     blocks = PARSER.parse(text)
     line = 1
+    html = HtmlLinks(line)
     for index, token in enumerate(blocks):
         if token.map:
             line = token.map[0] + 1
@@ -243,9 +257,9 @@ def parse_markdown(text):
             generated.add(candidate)
         if token.type not in {"html_block", "inline"}:
             continue
+        previous = len(html.links)
         if token.type == "inline":
             links.extend(inline_links(token.children, line))
-            html = HtmlLinks(line)
             for item in token.children:
                 if item.type == "html_inline":
                     html.line = line + item.meta.get("source_line_offset", 0) - html.getpos()[0] + 1
@@ -253,11 +267,15 @@ def parse_markdown(text):
                 elif item.type in {"text", "code_inline"}:
                     html.handle_data(item.content)
         else:
-            html = HtmlLinks(line)
+            html.line = line - html.getpos()[0] + 1
             html.feed(token.content)
-        html.close()
-        links.extend(html.links)
-        anchors.update(html.anchors)
+        token.meta["html_action_links"] = [link for link in html.links[previous:] if link.name and not link.unnamed]
+        links.extend(html.links[previous:])
+    previous = len(html.links)
+    html.close()
+    html.finish_open_links()
+    links.extend(html.links[previous:])
+    anchors.update(html.anchors)
     return anchors | generated, links, blocks
 
 
@@ -431,7 +449,7 @@ def verify_media(path, data):
         raise LookupError("media format was not inspected")
 
 
-def check_document(tree, source, errors, gaps, *, archive_scope=None, checked_media=None, source_commit=None):
+def check_document(tree, source, errors, gaps, *, archive_scope=None, checked_media=None, source_commit=None, resolved_targets=None):
     if suffix(source) not in MARKDOWN:
         gaps.append(f"{source}: link checking for this README format is unavailable")
         return 0
@@ -449,7 +467,12 @@ def check_document(tree, source, errors, gaps, *, archive_scope=None, checked_me
             if link.unnamed:
                 raise ValueError("link has no accessible name")
             url = urlsplit(link.path)
-            target = target_for(tree, source, url)
+            if resolved_targets is not None and link.path in resolved_targets:
+                target = resolved_targets[link.path]
+            else:
+                target = target_for(tree, source, url)
+                if resolved_targets is not None:
+                    resolved_targets[link.path] = target
             if target is None:
                 gaps.append(f"{source}:{link.line}: external link not checked: {link.path}")
                 continue

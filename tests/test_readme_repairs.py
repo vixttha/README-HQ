@@ -42,6 +42,52 @@ def repository(files):
 
 
 class ReaderTests(unittest.TestCase):
+    def test_review_html_action_and_cross_block_destination(self):
+        from check_readme_hq import documented_actions
+        from hq_navigation import parse_markdown
+        readme = "# Guide\n\nA meaningful description of the application.\n\n## Quickstart\n\n<a href=\"missing.md\">\n\nOpen the app\n\n</a>\n"
+        _, links, blocks = parse_markdown(readme)
+        self.assertTrue(any(link.path == "missing.md" and not link.unnamed for link in links))
+        self.assertTrue(any(a["value"] == "missing.md" for a in documented_actions(blocks)))
+        with repository({"README.md": readme}) as tree:
+            errors, gaps = [], []
+            check_document(tree, "README.md", errors, gaps)
+            self.assertTrue(any("missing tracked local target" in e for e in errors))
+
+    def test_review_zsh_literal_and_incomplete_http(self):
+        from hq_smoke import literal_shell_argv, run_first_action
+        from http.client import IncompleteRead
+        self.assertIsNone(literal_shell_argv("python run.py {red,blue}", "zsh"))
+        self.assertEqual(literal_shell_argv("python run.py '{red,blue}'", "zsh"), ["python", "run.py", "{red,blue}"])
+        with repository({"README.md": "# Guide"}) as tree:
+            response = HTTPError("https://example.invalid", 200, "fixture", {}, BytesIO())
+            with patch("hq_smoke.urlopen", return_value=response), patch.object(response, "read", side_effect=IncompleteRead(b"")):
+                result = run_first_action(tree, {"commit": tree.commit, "url": "https://example.invalid",
+                    "expected": {"http_status": 200, "contains": "ready"}}, allow_network=True)
+            self.assertEqual(result["result"], "unresolved")
+
+    def test_review_rendered_version_links_not_code(self):
+        tree = GitTree(ROOT)
+        original = tree.read
+        def altered(path, commit=None):
+            data = original(path, commit)
+            if path == "versions/README.md" and commit is None:
+                return data.replace(b"[README](v0.0.6/README.md)", b"`[README](v0.0.6/README.md)`", 1)
+            return data
+        # Locate the actual guide link rather than assuming its visible label.
+        import re
+        data = original("versions/README.md")
+        match = re.search(rb"\[[^\]]+\]\(v0\.0\.6/README\.md\)", data)
+        self.assertIsNotNone(match)
+        def hidden(path, commit=None):
+            value = original(path, commit)
+            return value.replace(match[0], b"`" + match[0] + b"`", 1) if path == "versions/README.md" and commit is None else value
+        with patch.object(tree, "read", side_effect=hidden):
+            errors = []
+            check_versions(errors, tree)
+            self.assertTrue(errors)
+
+
     def test_git_tree_rejects_nested_root_identity(self):
         with repository({"README.md": "root", "docs/README.md": "nested"}) as tree:
             self.assertEqual(tree.read("README.md"), b"root")

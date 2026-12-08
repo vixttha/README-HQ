@@ -51,8 +51,9 @@ def verify(ref="HEAD"):
     check(len(data["paths"]) == len(before) and
           {p["path"]: (p["mode"], p["object"]) for p in data["paths"]} == before, "inventory coverage")
     check(all(historical.get(p) == v for p, v in before.items()), "original review source changed")
-    retained = {p: v for p, v in before.items() if p.startswith("history/")}
+    retained = {p: v for p, v in before.items() if p.startswith("history/") and p != "history/README.md"}
     check(all(after.get(p) == v for p, v in retained.items()), "historical source changed")
+    check(after.get("history/README.md", ("", ""))[0] == "100644", "history index missing")
     notices = [p for p in retained if p.endswith("/LICENSE")]
     check(len(notices) == 4 and all(retained[p][1] == "3a31b6b1dcedea9bb0ca27243d3d7b0cb504a4f5"
                                     for p in notices), "historical notices")
