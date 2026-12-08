@@ -1,69 +1,202 @@
 {
-  "candidate": "ee4f9aaa328c8ac4fb84f952945b7089d7cd5c23",
-  "previous_verified_candidate": "1b5723c7f85bee564b99b1a3bbb40e890729b575",
-  "status": "REVIEW_ONLY_NOT_PUBLISHED",
-  "phase1": {
-    "status": "blocked",
-    "provenistem": {
-      "latest_source": "a053962a62779a4aefe7252228043078596a0097",
-      "version": "v0.0.2.24 review candidate",
-      "accepted_baseline": "1b19e2b6f64cd93134a82fb0d599c450e9e62abf",
-      "target": "526f07a0775fe515960d413d2ec0681eef30e6fa",
-      "blocker": "exact distribution authorization and reviewed migration of 25 host records"
+  "candidate": "87e29a8327c41486713d1f8a40a74543d4a4c399",
+  "base": "a7a989ffb6b664df86aae0ea01053ea2fc0a4405",
+  "preview": "32780c49892d3cb9d9830340edfb7074d6107f45",
+  "tree": "e46aa01c407bad5cebba9fd0d8457abdbba27301",
+  "status": "HOLD_NOT_PUBLISHED",
+  "tree_parity": true,
+  "initial_issues": 148,
+  "closed_issues": 136,
+  "remaining_issues": [
+    {
+      "issue": 1,
+      "title": "[v0.0.6.1] Default GitHub homepage has no route to README HQ v0.0.6",
+      "category": "PUBLICATION_READBACK",
+      "disposition": "Homepage on candidate verified; close only after authorized publication."
     },
-    "code_stack": {
-      "source": "4a94d861e99355f4bc6f809a4190a933b532c65b",
-      "blocker": "published authorized portable package and effective supplemental permission"
+    {
+      "issue": 24,
+      "title": "[v0.0.6.24] Standalone reuse and imported material have no explicit rights boundary",
+      "category": "RIGHTS_HOLDER_APPROVAL",
+      "disposition": "Exact rights scope and supplemental grant proposed, not operative."
     },
-    "arch": {
-      "source": "c963f7633caa55d5dad068ba03fa05c1bb36e867",
-      "blocker": "no installable product on main"
+    {
+      "issue": 25,
+      "title": "[v0.0.6.25] Generated Graphify Markdown source links miss GitHub line mode",
+      "category": "PARTIAL_VISUAL_CHECK",
+      "disposition": "Immutable source URL, exact blob and physical line, HTTP 200 and HTML line ID observed; browser-side highlighting not directly observed."
+    },
+    {
+      "issue": 58,
+      "title": "[v0.0.6.58] README HQ has no trigger for required GitHub merge-queue checks",
+      "category": "OPTIONAL_LIVE_QUEUE_SCOPE",
+      "disposition": "merge_group source triggers present; live scheduling not exercised. No merge queue required for solo publication."
+    },
+    {
+      "issue": 132,
+      "title": "[v0.0.6.67 White audit] The owner-only publication gate has no active protection on GitHub main",
+      "category": "LIVE_ADMINISTRATION",
+      "disposition": "Main unprotected and zero rulesets; proposed six contexts match successful PR checks."
+    },
+    {
+      "issue": 133,
+      "title": "[v0.0.6.67 White audit] Automated planning updates are outside the active repair-ledger verification scope",
+      "category": "HISTORICAL_PROCESS",
+      "disposition": "Old checkpoints retired as active version workflow. Structural checker and regression retained; no reinstatement."
+    },
+    {
+      "issue": 153,
+      "title": "Owner decision: ENGINEERING-ECOSYSTEM-LAWS-001 — six architectural laws",
+      "category": "STANDING_OWNER_DECISION",
+      "disposition": "Six engineering laws retained, contract checks pass; not a defect."
+    },
+    {
+      "issue": 156,
+      "title": "Release gate: reconcile foundation acceptance and unchecked navigation before integrating v0.0.6.140",
+      "category": "RELEASE_INTEGRATION_GATE",
+      "disposition": "Final review, licensing, publication approval and unresolved original criteria remain."
+    },
+    {
+      "issue": 158,
+      "title": "[Merge blocker] Reconcile external Technique Library PR #150 with the v0.0.6.140 integration stack",
+      "category": "TECHNICAL_CONFLICT_RESOLVED_REVIEW_PENDING",
+      "disposition": "Merged repair and catalog ancestry retained, current external intake checks passed; final review and owner integration remain."
+    },
+    {
+      "issue": 164,
+      "title": "Reconcile Veraphify adoption workflow location and historical evidence coverage",
+      "category": "INDEPENDENT_TOOL_REVIEW",
+      "disposition": "Veraphify historical adoption review separate from README HQ runtime; no cross-tool mutation."
+    },
+    {
+      "issue": 165,
+      "title": "Idea: evolve README HQ into a modular six-layer Project Documentation & Instruction Architecture HQ",
+      "category": "UNAPPROVED_FUTURE_IDEA",
+      "disposition": "Feature freeze; no implementation authorized."
+    },
+    {
+      "issue": 166,
+      "title": "README authoring: prevent invented branding and add role-based BNAI branch navigation",
+      "category": "AUTHORING_GUIDANCE_IMPLEMENTED",
+      "disposition": "Current guides and homepage include approved branding and branch directory; separate Code Stack rendered walkthrough not claimed."
     }
+  ],
+  "rights_inventory_matches_exact_31_file_payload": true,
+  "source_runs": [
+    {
+      "id": 48160355885,
+      "name": "Engineering law contract",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 48160355046,
+      "name": "README HQ portable distribution",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 48160355803,
+      "name": "README HQ",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 48160352177,
+      "name": "Engineering law contract",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 48160352838,
+      "name": "README HQ",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 48160334488,
+      "name": "README HQ portable distribution",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 48160334385,
+      "name": "Engineering law contract",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 48160334701,
+      "name": "README HQ",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "last_acceptance": {
+    "run": 48168214735,
+    "job": 147838769018,
+    "result": "passed",
+    "prior_failed_fixture": 48167957509
   },
-  "phase2": {
-    "status": "partial",
-    "prior_technical_closures": 80,
-    "remaining_open_issues_at_snapshot": 68,
-    "review": "PR 168 prior head review, twenty comments"
+  "native_replay": {
+    "run": 48160618842,
+    "job": 147811810569,
+    "result": "success"
   },
-  "phase3": {
-    "status": "candidate",
-    "changes": [
-      "Git root identity",
-      "demo signing",
-      "Graphify matching-head",
-      "HTML anchors and actions",
-      "rendered version links",
-      "single guide resolution",
-      "Zsh literal handling",
-      "incomplete HTTP",
-      "Git object format",
-      "bounded smoke output memory",
-      "pinned rights verifier",
-      "documentation and provenance"
-    ]
+  "cross_platform_controls": {
+    "run": 48160919457,
+    "result": "success"
   },
-  "phase4": {
-    "status": "blocked",
-    "license": "PolyForm Strict 1.0.0",
-    "rights_schedule": "review/owner-rights-decision.json"
+  "review": {
+    "pr": 168,
+    "scope": "54 changed files versus preserved homepage baseline; not entire production PR",
+    "latest_exact_head_reviews": [],
+    "requested_comment": 7532137587,
+    "acknowledged_comment": 7532139725
   },
-  "phase5": {
-    "status": "candidate",
-    "self_use": "0068f5384a1fba86022ca592f6f8b9786b9584fb",
-    "previous_replay": 48154492885
+  "protection": {
+    "main_protected": false,
+    "live_rules": 0,
+    "proposed_six_contexts_match_successful_pr_jobs": true
   },
-  "phase6": {
-    "status": "blocked",
-    "production_pr": 167,
-    "review_pr": 168,
-    "main": "a7a989ffb6b664df86aae0ea01053ea2fc0a4405",
-    "blockers": [
-      "final exact candidate verification",
-      "review findings acceptance",
-      "unresolved foundation acceptance",
-      "operative license",
-      "main rule setup and owner publication approval"
-    ]
-  }
+  "phases": [
+    {
+      "phase": 1,
+      "name": "Scope and licensing",
+      "status": "HOLD_RIGHTS_APPROVAL"
+    },
+    {
+      "phase": 2,
+      "name": "Substantive acceptance",
+      "status": "PARTIAL_136_OF_148_CLOSED"
+    },
+    {
+      "phase": 3,
+      "name": "Standalone and self-use",
+      "status": "TECHNICALLY_VERIFIED_REVIEW_ONLY"
+    },
+    {
+      "phase": 4,
+      "name": "Engineering review and validation",
+      "status": "PARTIAL_FINAL_REVIEW_PENDING"
+    },
+    {
+      "phase": 5,
+      "name": "Publication protection",
+      "status": "HOLD_ADMIN_ACTION"
+    },
+    {
+      "phase": 6,
+      "name": "Publication",
+      "status": "HOLD_OWNER_APPROVAL"
+    }
+  ]
 }
