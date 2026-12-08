@@ -63,12 +63,16 @@ def extract(source, ref, target, prior_paths=()):
         (target / name).unlink()
     with tempfile.TemporaryDirectory() as temp:
         archive = Path(temp) / "package.zip"
-        archive.write_bytes(git(source, "archive", "--format=zip", ref + ":distribution"))
+        archive.write_bytes(git(source, "-c", "core.autocrlf=false", "-c", "core.eol=lf",
+                                "archive", "--format=zip", ref + ":distribution"))
         with zipfile.ZipFile(archive) as z:
             for info in z.infolist():
                 if not info.is_dir():
                     require(info.filename in new, "unexpected archive entry")
             z.extractall(target)
+    for name, (_, blob) in new.items():
+        actual = git(target, "hash-object", "--no-filters", "--", name).decode().strip()
+        require(actual == blob, "archive extraction byte mismatch: " + name + " expected " + blob + " actual " + actual)
     return new
 
 
@@ -81,6 +85,8 @@ def install(source, output):
         git(fixture, "config", "user.name", "Test fixture")
         git(fixture, "config", "user.email", "fixture@example.invalid")
         git(fixture, "config", "core.autocrlf", "false")
+        git(fixture, "config", "core.eol", "lf")
+        git(fixture, "config", "core.filemode", "false")
         (fixture / "README.md").write_bytes(b"# Independent project\n")
         (fixture / "LICENSE").write_bytes(b"Independent fixture license; not README HQ.\n")
         product = commit(fixture, "Independent product")
@@ -100,7 +106,9 @@ def install(source, output):
         git(fixture, "rm", "-rf", ".")
         original = extract(source, PRIOR_PACKAGE, fixture)
         installed = commit(fixture, "Install previous review checkpoint")
-        require(inventory(fixture, installed) == original, "initial package differs")
+        actual = inventory(fixture, installed)
+        require(actual == original, "initial package differs: " + repr({p: (original.get(p), actual.get(p))
+                for p in sorted(set(original) | set(actual)) if original.get(p) != actual.get(p)}))
         (fixture / "local").mkdir()
         local = fixture / "local/adopter-receipt.json"
         local.write_bytes(b'{"fixture":"preserve me"}\n')
@@ -246,6 +254,7 @@ def browser(output):
     output.mkdir(parents=True, exist_ok=True)
     with sync_playwright() as p:
         instance = p.chromium.launch(headless=True)
+        print("Browser version:", instance.version)
         page = instance.new_page(viewport={"width": 1280, "height": 900})
         try:
             response = page.goto(url, wait_until="domcontentloaded", timeout=60000)

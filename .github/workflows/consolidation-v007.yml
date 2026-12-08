@@ -133,7 +133,7 @@ jobs:
       - name: Install rendered-link test browser
         if: runner.os == 'Linux'
         run: |
-          python -m pip install playwright==1.51.0
+          python -m pip install playwright==1.65.3
           python -m playwright install --with-deps chromium
       - name: Observe rendered source line
         if: runner.os == 'Linux'
