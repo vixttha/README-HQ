@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "status": "RETIRED",
+  "date": "2026-12-08",
+  "repository": "vixttha/README-HQ",
+  "former_installation_branch": "Version-Issues-Hub",
+  "archive_ref": "archive/vib/1844f33a69e038d87e5bdb3f9fdef2b8a416e6c1",
+  "archived_commit": "1844f33a69e038d87e5bdb3f9fdef2b8a416e6c1",
+  "archived_tree": "023f919fc6a46ef8dbbad3c639cc6e4ccf6d9d7a",
+  "owner_direction": "Retire VIB and work without it",
+  "frozen_handoff": {
+    "issue": 11,
+    "version": "v0.0.6.11",
+    "phase": "Validate",
+    "candidate": "43e29074099742a2c73741176286a44ccdf861a1"
+  },
+  "historical_staged_issues": [
+    8,
+    9,
+    10
+  ],
+  "replacement_workflow": "BNAI single agent, direct GitHub issues and PRs, exact-revision public runner evidence; no VIB assignment or handoff requirement",
+  "limitations": "Owner-directed manual retirement; native retirement preflight would block due to active and staged work. No ledger transition, issue closure, integration, release, or archive of expiring Actions artifacts asserted."
+}
