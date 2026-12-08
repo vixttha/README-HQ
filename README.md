@@ -60,11 +60,12 @@ These are separate development workspaces, not mandatory README HQ runtime depen
 | [README Technique Library](https://github.com/vixttha/README-HQ/tree/README-Technique-Library) | Reusable documentation knowledge |
 | [Personal copy](https://github.com/vixttha/README-HQ/tree/Personal-Copy-README-HQ) | README HQ's own documentation trial |
 | [Provenistem](https://github.com/vixttha/README-HQ/tree/Provenistem) | Existing project ideas and features; legacy installation |
-| [Version Issues Hub](https://github.com/vixttha/README-HQ/tree/Version-Issues-Hub) | Development checkpoints |
 | [Veraphify](https://github.com/vixttha/README-HQ/tree/Veraphify) | Version evidence; pinned preview installation |
 | [Lydite Test Vault](https://github.com/vixttha/README-HQ/tree/Lydite-Test-Vault) | Test catalog; pinned portable starter |
 
 ## Verification and development
+
+Development uses direct GitHub issues and pull requests under the BNAI single-agent workflow. Version Issues Hub is retired; its [historical records](https://github.com/vixttha/README-HQ/tree/1844f33a69e038d87e5bdb3f9fdef2b8a416e6c1) are retained for reference only and are not a development dependency.
 
 Follow the [integration acceptance issue](https://github.com/vixttha/README-HQ/issues/156) and [publication candidate](https://github.com/vixttha/README-HQ/pull/162) for outstanding checks. A passing mechanical check is not release approval. Report reproducible defects with the exact revision, command, environment, and redacted output in [GitHub Issues](https://github.com/vixttha/README-HQ/issues).
 
