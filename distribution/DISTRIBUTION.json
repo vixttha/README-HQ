@@ -52,8 +52,8 @@
     },
     {
       "path": "templates/README.md",
-      "source_blob": "c0f7b6e33cb9de2f232633fe999e06e5186214e6",
-      "mode": "100644"
+      "mode": "100644",
+      "generated": true
     },
     {
       "path": "tools/check_readme_hq.py",
@@ -130,6 +130,18 @@
     {
       "path": "REUSE.md",
       "generated": true
+    },
+    {
+      "path": "tools/check_archive.py",
+      "generated": true
+    },
+    {
+      "path": "tests/test_archive.py",
+      "generated": true
+    },
+    {
+      "path": "templates/archive-index.json",
+      "generated": true
     }
   ],
   "excluded": [
@@ -142,7 +154,7 @@
     "CI workflows"
   ],
   "limitations": [
-    "manual archive starter; historical archive validator requires source workspace",
+    "portable archive byte/inventory verifier; historical provenance validation remains upstream",
     "optional Graphify kit Linux only",
     "exact rights clearance pending"
   ]

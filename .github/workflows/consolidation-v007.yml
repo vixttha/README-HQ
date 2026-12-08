@@ -61,8 +61,8 @@ jobs:
                   assert observed==x['source_blob'],x['path']
           assert not any(p.startswith(('history/','versions/','.github/','provenistem/','ledger/')) for p in tracked)
           PY
-          mkdir "$RUNNER_TEMP/portable"
-          git archive HEAD:distribution | tar -x -C "$RUNNER_TEMP/portable"
+          git archive --format=zip --output="$RUNNER_TEMP/portable.zip" HEAD:distribution
+          python -m zipfile -e "$RUNNER_TEMP/portable.zip" "$RUNNER_TEMP/portable"
           cd "$RUNNER_TEMP/portable"
           git init -q
           git add .
@@ -72,6 +72,7 @@ jobs:
           python examples/first_action_demo.py "$RUNNER_TEMP/portable-receipts"
           python tools/check_readme_hq.py --repo . --profile reference --receipt "$RUNNER_TEMP/portable-navigation.json"
           python learning/intake.py --help
+          python -m unittest discover -s tests -p 'test_archive.py' -v
       - name: Verify optional portable Graphify kit
         if: runner.os == 'Linux'
         run: |

@@ -19,7 +19,7 @@
   "release_gates": [
     "direct substantive issue acceptance including #156",
     "exact rights clearance and operative license/notice",
-    "portable archive and evidence-map parity review",
+    "portable archive and evidence-map verification and residual parity review",
     "exact public runner checks and review",
     "owner approval of exact candidate and production merge"
   ],

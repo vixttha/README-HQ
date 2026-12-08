@@ -8,7 +8,7 @@ The [catalog](branches.json) classifies all 80 pre-consolidation branch heads: 6
 
 ## Distribution
 
-The [standalone review package](../../distribution/README.md) is the only candidate installation payload. Root source is the developer and archive workspace; do not copy it into adopters. Extract the package tree at an owner-authorized commit using `git archive APPROVED_SHA:distribution` into an empty directory; verify its inventory, then commit the files on a dedicated clean branch under the target's own instructions. Do not distribute review-only material. The package includes the unchanged reader, local guide, manual archive starter, learning intake and optional portable Graphify kit. Mechanical historical archive validation remains source-only; resolve functional parity before claiming a complete portable archive system.
+The [standalone review package](../../distribution/README.md) is the only candidate installation payload. Root source is the developer and archive workspace; do not copy it into adopters. Extract the package tree at an owner-authorized commit using `git archive APPROVED_SHA:distribution` into an empty directory; verify its inventory, then commit the files on a dedicated clean branch under the target's own instructions. Do not distribute review-only material. The package includes the unchanged reader, local guide, adopter-owned archive starter and exact-Git byte/inventory verifier, learning intake and optional portable Graphify kit. Inherited historical source-provenance verification remains source-only. The portable check verifies adopter-owned archive bytes and inventory, not owner or remote publication claims; review residual parity and adoption before publication.
 
 ## Rights and release
 

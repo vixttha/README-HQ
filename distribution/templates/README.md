@@ -18,3 +18,13 @@ versions/
 ```
 
 Keep a local index of accepted versions and publication status. Preserve old records during upgrades. Project records are adopter-owned and are not part of the neutral distribution. The original archive validator and historical Graphify evidence stay upstream pending separate portable implementation and rights review.
+
+## Verify frozen archives
+
+Copy the [blank archive index](archive-index.json) into `versions/index.json` in your project-owned documentation workspace. For each accepted version, add a record with `version`, `status` (accepted or published), `target_commit` (full Git SHA), and `files` (relative paths within the version folder to SHA-256 of frozen bytes, including README.md and CHANGELOG.md). A published record also requires `publication_commit`. Include every archived asset. Commit the records and files, then run from the toolkit root:
+
+```sh
+python tools/check_archive.py --repo /path/to/docs-workspace --ref HEAD
+```
+
+This checks the exact committed inventory and byte digests without external archives. It does not authenticate the stated target/publication commits, owner decision, or external evidence, nor prove continuity from a previous archive. Preserve prior reviewed Git commits and confirm those facts separately.
