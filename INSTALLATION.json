@@ -1,0 +1,256 @@
+{
+  "source_repository": "vixttha/Veraphify",
+  "source_commit": "add4a029312c958a5e126990fc49e802c0112c27",
+  "version": "v0.0.9 preview",
+  "target_repository": "vixttha/README-HQ",
+  "target_branch": "Veraphify",
+  "excluded": "Brand-identity kit except original LICENSE; not required by CLI; no trademark/asset grant inferred.",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "blob": "59f5d2959020374d3b4645f1124666e7a8abdb5a",
+      "mode": "100644"
+    },
+    {
+      "path": ".github/workflows/engineering-laws.yml",
+      "blob": "72b78a0091608d17a8bb513e7471b317f0a1996c",
+      "mode": "100644"
+    },
+    {
+      "path": ".github/workflows/test-vault.yml",
+      "blob": "52d61640a493f8dbbd9e2072c659902df34a6ce6",
+      "mode": "100644"
+    },
+    {
+      "path": "ENGINEERING-LAWS.md",
+      "blob": "8f1956821ee179334c20e3f4a3d49dae2f5cbaf2",
+      "mode": "100644"
+    },
+    {
+      "path": "LICENSE",
+      "blob": "1466aeaa07d9f7fd502ca697353b5feace5f4e5a",
+      "mode": "100644"
+    },
+    {
+      "path": "README.md",
+      "blob": "adeeccc5523b7b44afa5a5060942998a9d952a1a",
+      "mode": "100644"
+    },
+    {
+      "path": "brand-identity/LICENSE",
+      "blob": "3a31b6b1dcedea9bb0ca27243d3d7b0cb504a4f5",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/adopter-walkthrough.md",
+      "blob": "7d58ddfdb7aae5d2989b151cd75cb725c16f2f20",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/reuse.md",
+      "blob": "0b2887ea185e4691fe5a074bf206c4dbd60eab5b",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/verification.md",
+      "blob": "0fcd7b13c5050b73ac272d3cc041a503d0683443",
+      "mode": "100644"
+    },
+    {
+      "path": "test-vault/ASSERTION-AUDIT.md",
+      "blob": "e4129032f2e9020e8f49aa15530411fe616919b7",
+      "mode": "100644"
+    },
+    {
+      "path": "test-vault/AUDIT.md",
+      "blob": "78bc9460a5410f84b7d3b1c85316d29dee04ddc2",
+      "mode": "100644"
+    },
+    {
+      "path": "test-vault/LANGUAGE-AUDIT.md",
+      "blob": "61739f8538e88425ed3bfe38ac3dcefb2767c5c8",
+      "mode": "100644"
+    },
+    {
+      "path": "test-vault/LANGUAGE-PLAN.md",
+      "blob": "ea08c3a5f64bb2783a4f458351e1fff723fbca2e",
+      "mode": "100644"
+    },
+    {
+      "path": "test-vault/LICENSE",
+      "blob": "30e65839065c0ea88ca00a2de47d65de4313e154",
+      "mode": "100644"
+    },
+    {
+      "path": "test-vault/PLAN.md",
+      "blob": "5394088e69e5a828cb273f67d9bdc1b1ace01d7d",
+      "mode": "100644"
+    },
+    {
+      "path": "test-vault/README.md",
+      "blob": "5f3a64b422312956e4c262c7bd7953e2a981e71d",
+      "mode": "100644"
+    },
+    {
+      "path": "test-vault/bash/workflow.tests.sh",
+      "blob": "72c0f2c4a35cf9ff52da2025d7f2b17757d8e3ee",
+      "mode": "100644"
+    },
+    {
+      "path": "test-vault/case-and-receipt.md",
+      "blob": "36b450234cb3f59d3fdcccaeaac13cf26e9572b1",
+      "mode": "100644"
+    },
+    {
+      "path": "test-vault/cases.md",
+      "blob": "77dfdf58dc095129c029a2436714c387a4b42b67",
+      "mode": "100644"
+    },
+    {
+      "path": "test-vault/evidence_bundle.py",
+      "blob": "2369b6e89c91bed668a121a2259aaf19008c92d6",
+      "mode": "100644"
+    },
+    {
+      "path": "test-vault/go/go.mod",
+      "blob": "8f8dd95f5aa043b30438a700f841955e3d40c1e9",
+      "mode": "100644"
+    },
+    {
+      "path": "test-vault/go/go.sum",
+      "blob": "597fc8c0e7cc924806f684443219a38a60ad3514",
+      "mode": "100644"
+    },
+    {
+      "path": "test-vault/go/mcp_test.go",
+      "blob": "454478e7e73fbb3961d48ad199070e5771a5e722",
+      "mode": "100644"
+    },
+    {
+      "path": "test-vault/go/server_test.go",
+      "blob": "1d29822de949abffae0bda82b37e16ac00a550c4",
+      "mode": "100644"
+    },
+    {
+      "path": "test-vault/go/transport_test.go",
+      "blob": "bd1b301928c7983174d475072a5efeeb2128a291",
+      "mode": "100644"
+    },
+    {
+      "path": "test-vault/handoff-profile.json",
+      "blob": "d5bf5921531cf4e4558adeb9dead1626ce8f77dc",
+      "mode": "100644"
+    },
+    {
+      "path": "test-vault/javascript/case.json",
+      "blob": "aad2e0c4fb48778f4f1e64a38798bf761822e2ee",
+      "mode": "100644"
+    },
+    {
+      "path": "test-vault/javascript/evidence.test.mjs",
+      "blob": "4f6d2930c9238f52c8c4c16853ab4a662338ec25",
+      "mode": "100644"
+    },
+    {
+      "path": "test-vault/javascript/inspect-evidence.mjs",
+      "blob": "951935535ea8566ac266afb9e954945e494211e9",
+      "mode": "100644"
+    },
+    {
+      "path": "test-vault/javascript/verify-archive-replay.mjs",
+      "blob": "9ca747c22d9c64f3bd1c32c850f3eb356cdb74c3",
+      "mode": "100644"
+    },
+    {
+      "path": "test-vault/powershell/verify-receipts.tests.ps1",
+      "blob": "4158e69e2d3b1f628583109568f57dae569ab8d9",
+      "mode": "100644"
+    },
+    {
+      "path": "test-vault/python/test_builder.py",
+      "blob": "0dd34cfb4c9c41cb83d8c679e33f13b571de2ca3",
+      "mode": "100644"
+    },
+    {
+      "path": "test-vault/python/test_candidates.py",
+      "blob": "0b3b41af7d21fcbe80ccdada36f59f418fdfd124",
+      "mode": "100644"
+    },
+    {
+      "path": "test-vault/python/test_case_run.py",
+      "blob": "f5ac78931ee313384b2c8365ef48d02f8cba7db6",
+      "mode": "100644"
+    },
+    {
+      "path": "test-vault/record_handoff.py",
+      "blob": "b2665022c5de32b6fa72fba53736e04f8d623d54",
+      "mode": "100644"
+    },
+    {
+      "path": "test-vault/source_commit.py",
+      "blob": "c42301b65e19fbcbeb14deb19595878aa1cbc99b",
+      "mode": "100644"
+    },
+    {
+      "path": "test-vault/typescript/.gitignore",
+      "blob": "2ccbe4656c6078ded72491cf2ee9c5ec20219624",
+      "mode": "100644"
+    },
+    {
+      "path": "test-vault/typescript/check-type-cases.mjs",
+      "blob": "740a3ba622f3a3ee65db4f7ac90681352f7ee0c8",
+      "mode": "100644"
+    },
+    {
+      "path": "test-vault/typescript/citations.test.ts",
+      "blob": "bfa932a09961a972e96a15a58d7799c374f680f6",
+      "mode": "100644"
+    },
+    {
+      "path": "test-vault/typescript/citations.ts",
+      "blob": "376068dbbab8d428d97aae9f861bdcdb3c8ce626",
+      "mode": "100644"
+    },
+    {
+      "path": "test-vault/typescript/citations.types.ts",
+      "blob": "8b5dc0da84784a67bcfdfc9a08f6d5e9926391ab",
+      "mode": "100644"
+    },
+    {
+      "path": "test-vault/typescript/package-lock.json",
+      "blob": "78c08302d17217b8971eefeb947bd507b8246e60",
+      "mode": "100644"
+    },
+    {
+      "path": "test-vault/typescript/package.json",
+      "blob": "bf5528bdae7db9f9a2c009bb7f3eb2c3f19e7496",
+      "mode": "100644"
+    },
+    {
+      "path": "test-vault/typescript/tsconfig.json",
+      "blob": "67da1152ff6fe69e398cb9076275571e69ac2a98",
+      "mode": "100644"
+    },
+    {
+      "path": "test-vault/validate_catalog.py",
+      "blob": "d9b48e9133705d0b0737e4833ee299053f70f627",
+      "mode": "100644"
+    },
+    {
+      "path": "test-vault/verify_case_run.py",
+      "blob": "761393ab9223f057ebff33319ecbc252055f6339",
+      "mode": "100644"
+    },
+    {
+      "path": "test-vault/verify_receipts.py",
+      "blob": "57d41eed19b647317893539e83f0e821a9bde787",
+      "mode": "100644"
+    },
+    {
+      "path": "veraphifiy.mjs",
+      "blob": "49199c8992a2aaa49d58bff789729269da734421",
+      "mode": "100644"
+    }
+  ],
+  "status": "Source identity and file integrity checked; runtime qualification pending."
+}
