@@ -41,6 +41,8 @@
     "base_commit": "87f61d20778dd6acd7e5d3b135225d25872f8441",
     "status": "draft",
     "technique_catalog_commit": "88feb6971d2f49c530535f09d0defb1e9e1808bf",
-    "combination_design_commit": "3564f0cb148ff09d94116078576a9e6a735f7930"
+    "combination_design_commit": "93a779711c64926d7842920cb4f85f0fa0881fbc",
+    "combination": "combinations/readme-hq-unified-master.md",
+    "selected_techniques": 57
   }
 }
