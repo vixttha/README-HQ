@@ -33,7 +33,7 @@ README HQ is a repository-native documentation authoring and verification toolki
 
 The development candidate implements these workflows with documented boundaries; it is not a promise of complete validation for every markup format, remote resource, or project type.
 
-## Try the authoring workflow
+## Use README HQ
 
 1. Select the target repository and record its exact commit.
 2. Read its applicable instructions and actual implementation.
