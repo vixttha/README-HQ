@@ -1,0 +1,108 @@
+{
+  "source_repository": "vixttha/Lydite-Test-Vault-Template",
+  "source_commit": "87d25d80d3154d295052412b64b29a0f0f152c27",
+  "source_release": "v0.0.4",
+  "source_scope": "starter/",
+  "target_repository": "vixttha/README-HQ",
+  "target_branch": "Lydite-Test-Vault",
+  "original_product_head": "a7a989ffb6b664df86aae0ea01053ea2fc0a4405",
+  "files": [
+    {
+      "path": ".github/workflows/test-vault.yml",
+      "source_path": "starter/.github/workflows/test-vault.yml",
+      "blob": "14d021d4ad7ada04d9caf37a05cc53dab466aa8e",
+      "mode": "100644"
+    },
+    {
+      "path": "test-vault/CHANGELOG.md",
+      "source_path": "starter/test-vault/CHANGELOG.md",
+      "blob": "0130479bd9e286a7c96cd0ac2f1c5dcfef246f23",
+      "mode": "100644"
+    },
+    {
+      "path": "test-vault/LICENSE",
+      "source_path": "starter/test-vault/LICENSE",
+      "blob": "30e65839065c0ea88ca00a2de47d65de4313e154",
+      "mode": "100644"
+    },
+    {
+      "path": "test-vault/README.md",
+      "source_path": "starter/test-vault/README.md",
+      "blob": "bb724b7dc82105edbfc9c21994ded675a7c885de",
+      "mode": "100644"
+    },
+    {
+      "path": "test-vault/UPGRADE.md",
+      "source_path": "starter/test-vault/UPGRADE.md",
+      "blob": "478431b0da3372a13e6d08c1a266cb08278c25ca",
+      "mode": "100644"
+    },
+    {
+      "path": "test-vault/case-and-receipt.md",
+      "source_path": "starter/test-vault/case-and-receipt.md",
+      "blob": "36b450234cb3f59d3fdcccaeaac13cf26e9572b1",
+      "mode": "100644"
+    },
+    {
+      "path": "test-vault/cases.md",
+      "source_path": "starter/test-vault/cases.md",
+      "blob": "2a2bf6dd95c2c3cc5cfe8d25e4e013d1d90204e4",
+      "mode": "100644"
+    },
+    {
+      "path": "test-vault/evidence.md",
+      "source_path": "starter/test-vault/evidence.md",
+      "blob": "a1370a5792f5fa507eb16888fd32ad2f6362f94c",
+      "mode": "100644"
+    },
+    {
+      "path": "test-vault/examples/shared-evidence/README.md",
+      "source_path": "starter/test-vault/examples/shared-evidence/README.md",
+      "blob": "a98dd7368688bc8acfd5e74c8eb45aa06287fba3",
+      "mode": "100644"
+    },
+    {
+      "path": "test-vault/examples/shared-evidence/app.mjs",
+      "source_path": "starter/test-vault/examples/shared-evidence/app.mjs",
+      "blob": "03bb4caebfe6ae728c0778bfa616306a2436ff7e",
+      "mode": "100644"
+    },
+    {
+      "path": "test-vault/examples/shared-evidence/app.test.mjs",
+      "source_path": "starter/test-vault/examples/shared-evidence/app.test.mjs",
+      "blob": "0dad2e8adf21614012cc16703ceeae1c4e27429d",
+      "mode": "100644"
+    },
+    {
+      "path": "test-vault/examples/shared-evidence/case.json",
+      "source_path": "starter/test-vault/examples/shared-evidence/case.json",
+      "blob": "1260096538987ef0cc7c854afde25768b5f08ada",
+      "mode": "100644"
+    },
+    {
+      "path": "test-vault/examples/shared-evidence/check.py",
+      "source_path": "starter/test-vault/examples/shared-evidence/check.py",
+      "blob": "29c723aedfa6d4e97608479ea77aed00474b81f7",
+      "mode": "100644"
+    },
+    {
+      "path": "test-vault/source_commit.py",
+      "source_path": "starter/test-vault/source_commit.py",
+      "blob": "c42301b65e19fbcbeb14deb19595878aa1cbc99b",
+      "mode": "100644"
+    },
+    {
+      "path": "test-vault/validate_catalog.py",
+      "source_path": "starter/test-vault/validate_catalog.py",
+      "blob": "38d0fbc405705df142ed85987e0819963baa1728",
+      "mode": "100644"
+    },
+    {
+      "path": "test-vault/verify_receipts.py",
+      "source_path": "starter/test-vault/verify_receipts.py",
+      "blob": "4252aeee9989248c9fb36493643e8d8e961e844e",
+      "mode": "100644"
+    }
+  ],
+  "validation": "Exact Git blob and mode comparison required before branch creation. Runtime validation not yet executed."
+}
