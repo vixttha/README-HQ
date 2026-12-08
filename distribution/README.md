@@ -33,6 +33,6 @@ Use [learning intake](learning/README.md) with an independently pinned [Techniqu
 
 ## Status and rights
 
-See [distribution inventory](DISTRIBUTION.json), [reuse terms](REUSE.md) and [agent instructions](AGENTS.md). The owner approved [PolyForm Strict 1.0.0](LICENSE) for the exact covered material and the separate [supplemental notice](NOTICE.md), effective only upon authorized publication. The optional Graphify kit and other excluded materials are not cleared by this grant; do not infer distribution rights for them. Technical qualification and publication gates remain.
+See [distribution inventory](DISTRIBUTION.json), [reuse terms](REUSE.md) and [agent instructions](AGENTS.md). The owner approved [PolyForm Strict 1.0.0](LICENSE) for the exact covered material and the separate [supplemental notice](NOTICE.md), effective only upon authorized publication. The owner selected the full package, including the optional Graphify kit. [Separate exact-path installation permissions](licensing/APPROVED-SCOPE.json) cover owner-held rights in that kit, shared policy and lockfiles, without relicensing third-party dependencies or narrowing prior grants. No distribution of uncleared third-party expression is authorized. Technical qualification and publication gates remain.
 
 The [engineering laws](ENGINEERING-LAWS.md) also apply to this independent package.

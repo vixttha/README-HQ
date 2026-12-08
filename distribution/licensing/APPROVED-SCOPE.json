@@ -23,7 +23,7 @@
     {
       "path": "README.md",
       "mode": "100644",
-      "blob": "13016ccef29c399c35bea005377ff1b9f475a1d5"
+      "blob": "0bf592a8148f08f55bd8f81dfe8cde1896268f7c"
     },
     {
       "path": "examples/first_action_demo.py",
@@ -106,5 +106,95 @@
     "tools/markdown-requirements.txt",
     "tools/requirements.txt"
   ],
-  "limits": "Only rights held by the licensor in designated protectable expression; exclusions are not unrestricted or separately cleared. Historical records, prior grants, dependencies, optional Graphify kit and shared policy remain separate. No new license applies before authorized publication."
+  "limits": "Only rights held by the licensor in designated protectable expression. Additional installation permissions are distinct from the core PolyForm grant. Historical archives, third-party dependencies, trademarks and prior grants remain separate. No new license applies before authorized publication.",
+  "additional_installation_permissions": {
+    "decision": "Owner selected full package (B), 2026-12-08; separate supplemental permission, not blanket relicensing",
+    "reviewed_candidate": "df1e4db8c6a45ce65526b91ceacd51c2083fee91",
+    "files": [
+      {
+        "path": "ENGINEERING-LAWS.md",
+        "mode": "100644",
+        "blob": "8f1956821ee179334c20e3f4a3d49dae2f5cbaf2",
+        "permission": "unchanged dedicated-branch installation; owner-held rights only; preserve prior and third-party terms"
+      },
+      {
+        "path": "graphify-hq/template/v0.0.8/CHANGELOG.md",
+        "mode": "100644",
+        "blob": "7ac6ba826ec9fd89306251e23c973f0e1d88dd88",
+        "permission": "unchanged dedicated-branch installation; owner-held rights only; preserve prior and third-party terms"
+      },
+      {
+        "path": "graphify-hq/template/v0.0.8/README.md",
+        "mode": "100644",
+        "blob": "7494c3e030fc0c9dccdde47584720d7f64c38df2",
+        "permission": "unchanged dedicated-branch installation; owner-held rights only; preserve prior and third-party terms"
+      },
+      {
+        "path": "graphify-hq/template/v0.0.8/evidence_map.py",
+        "mode": "100644",
+        "blob": "f259e8a1881ae0e73c12f237fcb87c845a53831f",
+        "permission": "unchanged dedicated-branch installation; owner-held rights only; preserve prior and third-party terms"
+      },
+      {
+        "path": "graphify-hq/template/v0.0.8/github_provenance.py",
+        "mode": "100644",
+        "blob": "f5b533f679c9b9c50bc0e4fc866e3f913510b01f",
+        "permission": "unchanged dedicated-branch installation; owner-held rights only; preserve prior and third-party terms"
+      },
+      {
+        "path": "graphify-hq/template/v0.0.8/requirements.txt",
+        "mode": "100644",
+        "blob": "7fb87d30171f43c660d6c901e6bf5639bf6b75fa",
+        "permission": "unchanged dedicated-branch installation; owner-held rights only; preserve prior and third-party terms"
+      },
+      {
+        "path": "graphify-hq/template/v0.0.8/self-map.json",
+        "mode": "100644",
+        "blob": "c8e7bc3f5c83cd61a2d4d1185135cd692a8f53ed",
+        "permission": "unchanged dedicated-branch installation; owner-held rights only; preserve prior and third-party terms"
+      },
+      {
+        "path": "graphify-hq/template/v0.0.8/self_map.py",
+        "mode": "100644",
+        "blob": "86bf3032835decabe2725bea004bbd5dc771971e",
+        "permission": "unchanged dedicated-branch installation; owner-held rights only; preserve prior and third-party terms"
+      },
+      {
+        "path": "graphify-hq/template/v0.0.8/test_evidence_map.py",
+        "mode": "100644",
+        "blob": "92284adedac9fbab856438e8be51936bab038e19",
+        "permission": "unchanged dedicated-branch installation; owner-held rights only; preserve prior and third-party terms"
+      },
+      {
+        "path": "tools/markdown-requirements.txt",
+        "mode": "100644",
+        "blob": "652f68d1771c58fc35ac5ae02549d41ad0dff1f6",
+        "permission": "unchanged dedicated-branch installation; owner-held rights only; preserve prior and third-party terms"
+      },
+      {
+        "path": "tools/requirements.txt",
+        "mode": "100644",
+        "blob": "a67455d966c7f266da50076fae066a7833d8c061",
+        "permission": "unchanged dedicated-branch installation; owner-held rights only; preserve prior and third-party terms"
+      }
+    ],
+    "accompanying_metadata_paths": [
+      "DISTRIBUTION.json",
+      "LICENSE",
+      "NOTICE.md",
+      "REUSE.md",
+      "licensing/APPROVED-SCOPE.json",
+      "licensing/PROPOSED-SCOPE.md",
+      "licensing/PolyForm-Strict-1.0.0.md",
+      "licensing/PolyForm-text-permission.md"
+    ],
+    "upstream_kit": {
+      "repository": "vixttha/Blender-Agent-Refinement-Toolkit",
+      "revision": "6af3c2025be3f51e02dca4e4502088c526aae6d1",
+      "path": "versions/v0.0.8",
+      "creation_commit": "062fb633838daa42204289d889850c03e89d45eb",
+      "license_observation": "No explicit license or notice located in pinned upstream tree. Owner authorization is limited to rights actually held; no independent title attestation."
+    },
+    "dependency_boundary": "Lockfiles are manifests, not vendored third-party distributions. Installed packages retain their own terms. No new grant over third-party engine, dependencies, or independently licensed material."
+  }
 }

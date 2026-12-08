@@ -114,6 +114,25 @@ def verify(ref="HEAD"):
           {"LICENSE", "NOTICE.md", "licensing/APPROVED-SCOPE.json"}, "excluded paths changed")
     check(not covered_paths.intersection(excluded_paths) and
           covered_paths | set(excluded_paths) == set(package), "scope coverage")
+    supplement = scope["additional_installation_permissions"]
+    check(supplement["reviewed_candidate"] == "df1e4db8c6a45ce65526b91ceacd51c2083fee91", "supplement baseline")
+    supplement_before = entries(supplement["reviewed_candidate"])
+    extra = supplement["files"]
+    expected_extra = {p for p in excluded_paths if p.startswith("graphify-hq/") or
+                      p in {"ENGINEERING-LAWS.md", "tools/requirements.txt", "tools/markdown-requirements.txt"}}
+    check(len(extra) == len(expected_extra) == 11 and {x["path"] for x in extra} == expected_extra,
+          "supplement exact paths")
+    for item in extra:
+        expected = (item["mode"], item["blob"])
+        check(package[item["path"]] == expected == supplement_before["distribution/" + item["path"]],
+              "supplement bytes changed: " + item["path"])
+    metadata = supplement["accompanying_metadata_paths"]
+    check(len(metadata) == len(set(metadata)) and set(metadata) == set(excluded_paths) - expected_extra,
+          "accompanying metadata scope")
+    check(supplement["upstream_kit"]["revision"] == "6af3c2025be3f51e02dca4e4502088c526aae6d1",
+          "upstream kit pin changed")
+    check(b"Full-package supplemental installation permission" in read(tested, "distribution/NOTICE.md"),
+          "full-package permission absent")
     check(set(scope["copy_in_paths"]) == {"templates/README.md", "templates/archive-index.json"} and
           set(scope["copy_in_paths"]).issubset(covered_paths), "copy-in scope")
     check(after["LICENSE"] == package["LICENSE"] == ("100644", REFERENCES["PolyForm-Strict-1.0.0.md"]),
@@ -128,7 +147,8 @@ def verify(ref="HEAD"):
             "base": BASE, "original_review": REVIEW, "tested": tested,
             "historical_leaf_objects_preserved": len(retained),
             "historical_license_notices_preserved": len(notices), "package_files": len(package),
-            "exact_reference_blobs": len(REFERENCES), "approved_covered_paths": len(covered_paths)}
+            "exact_reference_blobs": len(REFERENCES), "approved_covered_paths": len(covered_paths),
+            "supplement_installation_paths": len(extra), "accompanying_metadata_paths": len(metadata)}
 
 
 if __name__ == "__main__":

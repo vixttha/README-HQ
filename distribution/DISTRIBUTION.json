@@ -247,6 +247,6 @@
   "limitations": [
     "portable archive byte/inventory verifier; historical provenance validation remains upstream",
     "optional Graphify kit Linux only",
-    "approved exact scope; terms effective on authorized publication; excluded materials require separate rights"
+    "core and full-package supplemental installation permissions staged; owner-held rights only; no vendored third-party dependencies"
   ]
 }

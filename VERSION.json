@@ -15,11 +15,12 @@
   },
   "historical_versions": "versions/README.md",
   "distribution": "distribution/",
-  "licensing_status": "Owner-approved PolyForm Strict 1.0.0 and scoped supplement staged; effective only upon authorized publication; excluded material not cleared",
+  "licensing_status": "Owner-approved core PolyForm Strict 1.0.0 and full-package supplemental installation permissions staged; owner-held rights only; effective on authorized publication",
   "release_gates": [
     "substantive acceptance and residual scope reconciliation including #156",
-    "mechanical verification of approved exact rights scope and notices; separate clearance for any excluded material to be distributed",
+    "mechanical verification of exact core and full-package supplemental rights scope; preserve third-party rights and prior grants",
     "exact public runner checks and final CodeRabbit review",
+    "extended qualification: real-checkpoint Veraphify replay, isolated install/upgrade/recovery, rendered link witness, eligible adopter queue witness when available",
     "live main publication protection",
     "authorized merge and publication readback"
   ],
