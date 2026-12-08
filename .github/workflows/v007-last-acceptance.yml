@@ -1,0 +1,45 @@
+name: Remaining v0.0.7 acceptance and source provenance
+on:
+  push:
+    branches: [audit/v0.0.7-production-review]
+    paths:
+      - 'audit/v007_last_acceptance.py'
+      - '.github/workflows/v007-last-acceptance.yml'
+permissions:
+  contents: read
+env:
+  PYTHONDONTWRITEBYTECODE: '1'
+  PYTHONHASHSEED: '0'
+jobs:
+  remaining:
+    if: github.event.repository.visibility == 'public' && toJSON(github.event.repository.private) == 'false'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          path: controls
+          persist-credentials: false
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: 87e29a8327c41486713d1f8a40a74543d4a4c399
+          path: candidate
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405
+        with:
+          python-version: '3.12'
+      - name: Install exact reader and Graphify locks
+        working-directory: candidate
+        run: |
+          python -m pip install --require-hashes -r tools/requirements.txt
+          python -m pip install --require-hashes --only-binary=:all: --no-deps -r graphify-hq/template/v0.0.8/requirements.txt
+          python -m pip check
+      - name: Verify remaining acceptance criteria
+        run: python controls/audit/v007_last_acceptance.py candidate "$RUNNER_TEMP/last-acceptance.json"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: v007-last-acceptance-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/last-acceptance.json
+          if-no-files-found: error
