@@ -58,17 +58,17 @@
     {
       "path": "tools/check_archive.py",
       "mode": "100644",
-      "blob": "cd7548dd577d8556e58eee88f3ec69276c093522"
+      "blob": "5cdfd6970b8ff54aa2b117059a4bafffc09b9a2e"
     },
     {
       "path": "tools/check_readme_hq.py",
       "mode": "100644",
-      "blob": "787858a22cdcb53aaa623188819540835763bfcc"
+      "blob": "1247d81fc9c980ad3beda592c0a0c13c0831c2d6"
     },
     {
       "path": "tools/hq_data.py",
       "mode": "100644",
-      "blob": "f9cc319a36a985cb4eafead11668e8d6791610db"
+      "blob": "0e3a14c9c03796e94d5625fe00e13e1c0ed7753b"
     },
     {
       "path": "tools/hq_navigation.py",

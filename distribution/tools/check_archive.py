@@ -68,9 +68,6 @@ def main():
     args = parser.parse_args()
     try:
         tree = GitTree(args.repo, args.ref)
-        root = Path(tree.git("rev-parse", "--show-toplevel").decode().strip()).resolve()
-        if root != args.repo.resolve():
-            raise ValueError("--repo must name the Git root")
         count, files = verify(tree)
     except (ValueError, KeyError, OSError, TypeError) as error:
         print(str(error), file=sys.stderr)

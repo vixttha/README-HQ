@@ -78,8 +78,8 @@ class UnavailableGitBlob(ValueError):
 class GitTree:
     def __init__(self, root, ref="HEAD", *, draft=False, allow_git_fetch=False, track_draft_reads=False):
         self.root = Path(root).resolve()
-        top = Path(self.git("rev-parse", "--show-toplevel").decode("utf-8").rstrip("\r\n")).resolve()
-        if top != self.root:
+        if (self.git("rev-parse", "--is-inside-work-tree").strip() != b"true"
+                or self.git("rev-parse", "--show-prefix") not in {b"\n", b"\r\n", b""}):
             raise ValueError("--repo must name the Git root; select a nested README with --subproject")
         self.allow_git_fetch = allow_git_fetch
         self.fetched_blobs = set()
@@ -147,7 +147,13 @@ class GitTree:
                     getattr(info, "st_file_attributes", 0) & stat.FILE_ATTRIBUTE_REPARSE_POINT
                 ):
                     raise ValueError(f"{path}: tracked draft path has a symlink or reparse point")
-            body = local.read_bytes()
+            if not stat.S_ISREG(info.st_mode):
+                raise ValueError(f"{path}: expected a regular working-tree file")
+            flags = os.O_RDONLY | getattr(os, "O_BINARY", 0) | getattr(os, "O_NOFOLLOW", 0) | getattr(os, "O_NONBLOCK", 0)
+            with os.fdopen(os.open(local, flags), "rb") as handle:
+                if not stat.S_ISREG(os.fstat(handle.fileno()).st_mode):
+                    raise ValueError(f"{path}: expected a regular working-tree file")
+                body = handle.read()
             if self.track_draft_reads:
                 observed = sha256(body).hexdigest()
                 if self.draft_source_digests.setdefault(path, observed) != observed:

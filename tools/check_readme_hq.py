@@ -11,7 +11,7 @@ import sys
 import unicodedata
 from urllib.parse import unquote, urlsplit
 
-from hq_data import GitTree, REPOSITORY, SHA, parse_json
+from hq_data import GitTree, REGULAR_MODES, REPOSITORY, SHA, parse_json
 from hq_navigation import MARKDOWN, check_document, parse_markdown, readme_path, suffix, rendered_table_rows, target_for
 
 
@@ -369,6 +369,9 @@ def check_first_action_route(tree, source, actions, errors, gaps, route, *, chec
         route["guides"].append(guide)
         route["guide_commits"].append({"path": guide, "commit": commit or tree.commit,
                                        "draft": tree.draft and commit is None})
+        if entries[guide][0] not in REGULAR_MODES:
+            mark_unchecked(f"{guide}: Quickstart guide is not a regular tracked file")
+            continue
         if suffix(guide) not in MARKDOWN:
             mark_unchecked(f"{guide}: Quickstart route content is outside Markdown coverage")
             continue
@@ -455,10 +458,6 @@ def main():
         tree = GitTree(args.repo or ROOT, args.ref, draft=args.draft, allow_git_fetch=args.allow_git_fetch,
                        track_draft_reads=args.draft)
         if args.repo:
-            top_level = Path(tree.git("rev-parse", "--show-toplevel").decode("utf-8").rstrip("\r\n")).resolve()
-            if tree.root != top_level:
-                tree = None
-                raise ValueError("--repo must name the Git root; select a nested README with --subproject")
             scope = {"repository": tree.repository,
                      "repository_identity": "inferred-from-origin" if tree.repository else "unavailable",
                      "profile": args.profile, "subproject": PurePosixPath(args.subproject).as_posix(),
