@@ -1,0 +1,3 @@
+# Evidence-only branch
+
+This branch is an isolated Windows replay of the two real README HQ checkpoints imported by Ubuntu run 48172119108, job 147852515449, using handoff artifact 16223625580. Source checkpoint `b029636f117b8b9f18496a5bff6d4ed6ca943725` is a review candidate, not an official release. The separately recorded expected source and archive digests are pinned in the workflow. The branch is not a product development lane and must not be merged into main. Once the witness completes it is a Historical evidence ref. No companion installation is modified. The handoff is intentionally short-lived; the durable result belongs in issue #164 and the production PR.

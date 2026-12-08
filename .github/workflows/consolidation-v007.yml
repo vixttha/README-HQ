@@ -1,147 +1,56 @@
-name: README HQ portable distribution
+name: Veraphify independent Windows checkpoint replay
 on:
   push:
-    branches: ['repair/**', main]
-  pull_request:
-    branches: [main]
-  merge_group:
-    types: [checks_requested]
+    branches: ['assurance/v0.0.7-veraphify-windows']
 permissions:
   contents: read
+  actions: read
 jobs:
-  portable:
+  replay:
+    name: Verify independently pinned real checkpoints
     if: github.event.repository.visibility == 'public' && toJSON(github.event.repository.private) == 'false'
-    strategy:
-      fail-fast: false
-      matrix:
-        os: [ubuntu-latest, windows-latest]
-    runs-on: ${{ matrix.os }}
-    timeout-minutes: 15
+    runs-on: windows-latest
+    timeout-minutes: 12
     defaults:
       run:
         shell: bash
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
-          fetch-depth: 0
+          ref: 'b029636f117b8b9f18496a5bff6d4ed6ca943725'
+          path: source
+          persist-credentials: false
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: 'ba61e2c8d485974742ed2c9dcca8c77de9a3308e'
+          path: veraphify
           persist-credentials: false
       - uses: actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405
         with:
           python-version: '3.12'
-      - name: Verify historical commit pins and reconciled ancestry
-        run: |
-          python - <<'PY'
-          import json, subprocess
-          from pathlib import Path
-          def git(*a): return subprocess.check_output(['git',*a],text=True).strip()
-          d=json.loads(Path('docs/consolidation/branches.json').read_text(encoding='utf-8'))
-          p=json.loads(Path('docs/consolidation/pull-requests.json').read_text(encoding='utf-8'))
-          v=json.loads(Path('VERSION.json').read_text(encoding='utf-8'))
-          assert len(d['branches'])==len({x['branch'] for x in d['branches']})==80
-          for x in d['branches']:
-              subprocess.run(['git','cat-file','-e',x['sha']+'^{commit}'],check=True)
-          assert len(p['records'])==12
-          for x in p['records']:
-              if x['disposition']!='EXCLUDED_INDEPENDENT_ADOPTION':
-                  subprocess.run(['git','merge-base','--is-ancestor',x['sha'],'HEAD'],check=True)
-          m=json.loads(Path('distribution/DISTRIBUTION.json').read_text(encoding='utf-8'))
-          assert v['schema_version']==1 and v['development_version']==m['product_version']
-          assert not Path('provenistem').exists()
-          print('80 original historical commits present, 11 review heads retained as ancestors, separate adoption excluded')
-          PY
-      - name: Verify pinned approved scope and supplemental permissions
-        run: python docs/licensing/verify_review.py
-      - name: Verify and extract standalone package
-        run: |
-          python - <<'PY'
-          import json, subprocess
-          from pathlib import Path
-          d=json.loads(Path('distribution/DISTRIBUTION.json').read_text(encoding='utf-8'))
-          paths={x['path'] for x in d['files']}
-          tracked={}
-          for line in subprocess.check_output(['git','ls-tree','-r','HEAD:distribution'],text=True).splitlines():
-              meta,path=line.split('\t')
-              mode,kind,sha=meta.split()
-              assert kind=='blob' and mode in ('100644','100755'),path
-              tracked[path]=(mode,sha)
-          assert len(paths)==len(d['files']) and set(tracked)==paths|{'DISTRIBUTION.json'}
-          for x in d['files']:
-              if 'source_blob' in x:
-                  assert tracked[x['path']]==(x['mode'],x['source_blob']),x['path']
-          assert not any(p.startswith(('history/','versions/','.github/','provenistem/','ledger/')) for p in tracked)
-          PY
-          git archive --format=zip --output="$RUNNER_TEMP/portable.zip" HEAD:distribution
-          python -m zipfile -e "$RUNNER_TEMP/portable.zip" "$RUNNER_TEMP/portable"
-          cd "$RUNNER_TEMP/portable"
-          git init -q
-          git config core.autocrlf false
-          git add .
-          git -c user.name=Fixture -c user.email=fixture@example.invalid -c commit.gpgsign=false commit -qm fixture
-          git remote add origin https://github.com/vixttha/README-HQ.git
-          python -m pip install --require-hashes -r tools/requirements.txt
-          python examples/first_action_demo.py "$RUNNER_TEMP/portable-receipts"
-          python tools/check_readme_hq.py --repo . --profile reference --receipt "$RUNNER_TEMP/portable-navigation.json"
-          python learning/intake.py --help
-          python -m unittest discover -s tests -p 'test_archive.py' -v
-      - name: Verify optional portable Graphify kit
-        if: runner.os == 'Linux'
-        run: |
-          cd "$RUNNER_TEMP/portable"
-          kit=graphify-hq/template/v0.0.8
-          python -m pip install --require-hashes --only-binary=:all: --no-deps -r "$kit/requirements.txt"
-          python -m pip check
-          python -m unittest discover -s "$kit" -p 'test_*.py' -v
-          python "$kit/self_map.py" "$RUNNER_TEMP/portable-map.json"
-          PYTHONHASHSEED=0 python "$kit/evidence_map.py" "$RUNNER_TEMP/portable-map.json" "$RUNNER_TEMP/portable-map"
-          PYTHONHASHSEED=0 python "$kit/evidence_map.py" "$RUNNER_TEMP/portable-map.json" "$RUNNER_TEMP/portable-map" --check
-      - name: Verify independent install upgrade rollback
-        run: python tools/verify_release_assurance.py install --output install-witness.json
-      - name: Preserve independent install evidence
-        if: always()
-        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
-        with:
-          name: install-witness-${{ matrix.os }}-${{ github.sha }}
-          path: install-witness.json
-          if-no-files-found: ignore
-      - name: Checkout the exact installed Veraphify branch
-        if: runner.os == 'Linux'
-        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
-        with:
-          ref: 'ba61e2c8d485974742ed2c9dcca8c77de9a3308e'
-          path: veraphify-review
-          persist-credentials: false
       - uses: actions/setup-node@48b55a011bda9f5d6aeb4c2d9c7362e8dae4041e
-        if: runner.os == 'Linux'
         with:
           node-version: '24.22.3'
           package-manager-cache: false
-      - name: Import and replay real README HQ checkpoints
-        if: runner.os == 'Linux'
-        run: |
-          python tools/verify_release_assurance.py build --tool veraphify-review --output "$RUNNER_TEMP/veraphify-handoff"
-          python tools/verify_release_assurance.py replay --tool veraphify-review --output "$RUNNER_TEMP/veraphify-handoff"
-      - name: Preserve real checkpoint handoff
-        if: always() && runner.os == 'Linux'
-        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
         with:
-          name: veraphify-handoff-${{ github.sha }}
-          path: |
-            ${{ runner.temp }}/veraphify-handoff/archive/
-            ${{ runner.temp }}/veraphify-handoff/pins.json
-          retention-days: 1
-          if-no-files-found: ignore
-      - name: Install rendered-link test browser
-        if: runner.os == 'Linux'
+          name: veraphify-handoff-b029636f117b8b9f18496a5bff6d4ed6ca943725
+          repository: vixttha/README-HQ
+          run-id: 48172119108
+          github-token: ${{ github.token }}
+          path: handoff
+      - name: Compare separately recorded Linux pins
         run: |
-          python -m pip install playwright==1.51.0
-          python -m playwright install --with-deps chromium
-      - name: Observe rendered source line
-        if: runner.os == 'Linux'
-        run: python tools/verify_release_assurance.py browser --output "$RUNNER_TEMP/browser-witness"
-      - name: Preserve rendered-link evidence
-        if: always() && runner.os == 'Linux'
-        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
-        with:
-          name: rendered-line-${{ github.sha }}
-          path: ${{ runner.temp }}/browser-witness/
-          if-no-files-found: ignore
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          data=json.loads(Path('handoff/pins.json').read_text(encoding='utf-8'))
+          actual={x['version']:(x['source'],x['archive_sha256'],x['path'],x['line']) for x in data['records']}
+          expected={
+            'v0.0.6':('7b75fae3f37b697acdbf30db86392d583f98bd2b','8fdb8e173efabe47d8b800aaf77e351b9fb83a7da3a117e57eaf43022cc1f10e','tools/check_readme_hq.py',246),
+            'v0.0.7':('b029636f117b8b9f18496a5bff6d4ed6ca943725','c4cb1a3a98d5eaf5f010ba799811c4b0b197dcd0ca379095ca7bdd2db3e9f947','tools/check_readme_hq.py',420)}
+          assert len(data['records'])==2 and actual==expected, actual
+          print('Independent Linux receipt pins match exactly')
+          PY
+      - name: Verify both archive entries and negative digest controls
+        run: python source/tools/verify_release_assurance.py replay --tool veraphify --output handoff
