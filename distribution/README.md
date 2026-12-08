@@ -34,3 +34,5 @@ Use [learning intake](learning/README.md) with an independently pinned [Techniqu
 ## Status and rights
 
 See [distribution inventory](DISTRIBUTION.json), [reuse terms](REUSE.md) and [agent instructions](AGENTS.md). PolyForm Strict 1.0.0 is the owner-selected direction. This candidate does not grant reuse rights. Exact source rights, final supplemental permission, full functional parity and release approval remain outstanding.
+
+The [engineering laws](ENGINEERING-LAWS.md) also apply to this independent package.

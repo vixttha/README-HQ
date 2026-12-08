@@ -12,8 +12,8 @@
     },
     {
       "path": "AGENTS.md",
-      "source_blob": "0f4917d2a347a3e2ad64eca5dba712d17d6985a3",
-      "mode": "100644"
+      "mode": "100644",
+      "generated": true
     },
     {
       "path": "README-GUIDE.md",
@@ -142,6 +142,11 @@
     {
       "path": "templates/archive-index.json",
       "generated": true
+    },
+    {
+      "path": "ENGINEERING-LAWS.md",
+      "source_blob": "8f1956821ee179334c20e3f4a3d49dae2f5cbaf2",
+      "mode": "100644"
     }
   ],
   "excluded": [
