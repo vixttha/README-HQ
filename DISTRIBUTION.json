@@ -4,7 +4,7 @@
   "source_repository": "vixttha/README-HQ",
   "source_commit": "43e29074099742a2c73741176286a44ccdf861a1",
   "development_checkpoint": "v0.0.6.140",
-  "scope": "consumer reader, receipts, first-action example and public learning intake only; archive maintenance and Graphify rebuild remain upstream",
+  "scope": "consumer reader, receipts, first-action example, public learning intake, local authoring guide and manual adopter-owned archive starter; historical mechanical archive validation and Graphify rebuild remain upstream",
   "files": [
     {
       "path": ".gitattributes",
@@ -75,7 +75,10 @@
     "DISTRIBUTION.json",
     "licensing/PolyForm-Strict-1.0.0.md",
     "licensing/PolyForm-text-permission.md",
-    ".github/workflows/standalone-candidate.yml"
+    ".github/workflows/standalone-candidate.yml",
+    "README-GUIDE.md",
+    "templates/README.md",
+    "licensing/PROPOSED-SCOPE.md"
   ],
   "limitations": [
     "No full feature parity claim",

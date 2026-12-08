@@ -39,3 +39,5 @@ jobs:
       - run: python -m pip install --require-hashes -r tools/requirements.txt
       - run: python examples/first_action_demo.py "$RUNNER_TEMP/standalone-first-action"
       - run: python learning/intake.py --help
+      - name: Validate standalone homepage and local navigation
+        run: python tools/check_readme_hq.py --repo . --profile reference --receipt "$RUNNER_TEMP/standalone-navigation.json"

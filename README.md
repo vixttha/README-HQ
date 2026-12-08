@@ -21,7 +21,11 @@ The example creates a disposable Git repository and three receipts (passing, fai
 python tools/check_readme_hq.py --repo /path/to/project --ref HEAD --receipt audit.json
 ```
 
-Replace the path with an authorized checkout's Git root. Select an exact commit for durable evidence. Always supply `--repo` in this package: the no-argument HQ archive checks intentionally require the original source workspace and are not standalone capabilities. Use `--profile reference` for reference-only projects. See the [upstream authoring guide](https://github.com/vixttha/README-HQ/blob/43e29074099742a2c73741176286a44ccdf861a1/README-GUIDE.md) for smoke specifications and limits; upstream archive and publication commands do not apply to this package.
+Replace the path with an authorized checkout's Git root. Select an exact commit for durable evidence. Always supply `--repo` in this package: the no-argument HQ archive checks intentionally require the original source workspace and are not standalone capabilities. Use `--profile reference` for reference-only projects. See the [local authoring guide](README-GUIDE.md) and [upstream authoring guide](https://github.com/vixttha/README-HQ/blob/43e29074099742a2c73741176286a44ccdf861a1/README-GUIDE.md) for smoke specifications and limits; upstream archive and publication commands do not apply to this package.
+
+## Author and archive your README
+
+Use the [local authoring guide](README-GUIDE.md) and [manual archive starter](templates/README.md) to create project-owned drafts, accepted versions and publication records without importing another project's history.
 
 ## Learn and preserve evidence
 
