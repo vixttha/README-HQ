@@ -1,0 +1,47 @@
+name: Remaining v0.0.7 acceptance controls
+on:
+  push:
+    branches: [audit/v0.0.7-production-review]
+permissions:
+  contents: read
+env:
+  PYTHONDONTWRITEBYTECODE: '1'
+  PYTHONHASHSEED: '0'
+jobs:
+  controls:
+    if: github.event.repository.visibility == 'public' && toJSON(github.event.repository.private) == 'false'
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 15
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          path: controls
+          persist-credentials: false
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ee4f9aaa328c8ac4fb84f952945b7089d7cd5c23
+          path: candidate
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405
+        with:
+          python-version: '3.12'
+      - run: |
+          python -m pip install --require-hashes -r candidate/tools/requirements.txt
+          python -m pip install --require-hashes --only-binary=:all: --no-deps -r candidate/graphify-hq/template/v0.0.8/requirements.txt
+          python -m pip check
+      - name: Run exact remaining controls
+        run: python controls/audit/v007_remaining_controls.py candidate "$RUNNER_TEMP/remaining.json"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: remaining-${{ matrix.os }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/remaining.json
+          if-no-files-found: error
