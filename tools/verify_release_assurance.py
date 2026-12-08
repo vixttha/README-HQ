@@ -259,28 +259,38 @@ def browser(output):
         try:
             response = page.goto(url, wait_until="domcontentloaded", timeout=60000)
             require(response and response.status == 200, "GitHub page unavailable")
-            target = page.locator("#L1")
+            # Modern GitHub may use a hidden fragment anchor and a separate visible
+            # React code row. Wait for the actual source text, not anchor visibility.
+            target = page.get_by_text("# README HQ v0.0.6", exact=True).filter(visible=True).first
+            adjacent = page.get_by_text("This standalone version continues the README HQ line", exact=False).filter(visible=True).first
             target.wait_for(state="visible", timeout=30000)
+            adjacent.wait_for(state="visible", timeout=15000)
             require(page.url.endswith("#L1") and "plain=1" in page.url, "line-mode URL lost")
-            # GitHub may put the ID on the gutter or source row. Observe computed
-            # nontransparent highlight or explicit highlight class on its row/ancestors.
-            evidence = page.evaluate("""() => {
-              const a=document.getElementById('L1'), b=document.getElementById('L2');
-              if(!a || !b) return {error:'missing line nodes'};
-              const row=e=>{let q=e; const r=[]; for(let i=0;q&&i<4;i++,q=q.parentElement){
-                const c=getComputedStyle(q); r.push({tag:q.tagName, cls:String(q.className),
-                  bg:c.backgroundColor, text:q.innerText?.slice(0,220)||''});}return r;};
-              return {target:row(a), adjacent:row(b), hash:location.hash};
-            }""")
+            describe = """e => {
+              let q=e; const r=[];
+              for(let i=0;q&&i<8;i++,q=q.parentElement) {
+                const c=getComputedStyle(q), a=getComputedStyle(q,'::before'), b=getComputedStyle(q,'::after');
+                const rect=q.getBoundingClientRect();
+                r.push({tag:q.tagName,cls:String(q.className),bg:c.backgroundColor,
+                    before:a.backgroundColor,after:b.backgroundColor,width:rect.width,height:rect.height,
+                    text:q.innerText?.slice(0,220)||''});
+              }
+              return r;
+            }"""
+            evidence = {"target":target.evaluate(describe), "adjacent":adjacent.evaluate(describe),
+                        "url":page.url, "browser":instance.version}
             (output / "line-observation.json").write_text(json.dumps(evidence, indent=2), encoding="utf-8")
             page.screenshot(path=str(output / "source-line.png"))
-            require("error" not in evidence, repr(evidence))
-            rows = evidence["target"]
-            adjacent = evidence["adjacent"]
+            rows, near = evidence["target"], evidence["adjacent"]
             require(any("# README HQ v0.0.6" in x["text"] for x in rows), "rendered source text not witnessed")
-            distinct = any(("highlight" in a["cls"].lower() and "highlight" not in b["cls"].lower()) or
-                           (a["bg"] != b["bg"] and a["bg"] not in ("rgba(0, 0, 0, 0)", "transparent"))
-                           for a, b in zip(rows, adjacent))
+            transparent = {"rgba(0, 0, 0, 0)", "transparent"}
+            colors_near = {x[k] for x in near for k in ("bg","before","after")}
+            classes_near = {x["cls"] for x in near}
+            distinct = any(
+                (any("highlight" in name.lower() or "selected-line" in name.lower()
+                     for name in x["cls"].split()) and x["cls"] not in classes_near)
+                or any(x[k] not in transparent | colors_near for k in ("bg","before","after"))
+                for x in rows if x["width"] >= 250 and 0 < x["height"] <= 80)
             require(distinct, "line target exists but visual highlighting not distinguished")
             print("Rendered plain-mode source line and distinct highlighting witnessed.")
         finally:
