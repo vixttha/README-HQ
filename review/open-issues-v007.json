@@ -1,0 +1,1355 @@
+{
+  "schema_version": 1,
+  "observed_date": "2026-12-08",
+  "candidate": "e632eea7fe72e731c6b6e2651e2068f82e4effef",
+  "production_pr": 167,
+  "scope": "All open non-PR GitHub issues at planning time; this is an inventory, not a new issue ledger or acceptance authority. GitHub issue records remain authoritative.",
+  "count": 148,
+  "counts": {
+    "PUBLICATION_READBACK": 1,
+    "FOUNDATION_ACCEPTANCE": 64,
+    "LICENSING": 1,
+    "QUEUE_SCOPE": 1,
+    "EXISTING_BUG_OR_INTEGRATION_REVIEW": 75,
+    "PUBLICATION_PROTECTION": 1,
+    "HISTORICAL_PROCESS_SCOPE_REVIEW": 1,
+    "PRESERVED_OWNER_DECISION": 1,
+    "RELEASE_ACCEPTANCE": 1,
+    "INDEPENDENT_TOOL_REVIEW": 1,
+    "FUTURE_IDEA": 1
+  },
+  "issues": [
+    {
+      "issue": 1,
+      "title": "[v0.0.6.1] Default GitHub homepage has no route to README HQ v0.0.6",
+      "url": "https://github.com/vixttha/README-HQ/issues/1",
+      "observed_state": "open",
+      "workstream": "PUBLICATION_READBACK",
+      "initial_evidence_status": "EXTERNAL_OR_OWNER_GATE",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 2,
+      "title": "[v0.0.6.2] Archived BART homepages expose broken local documentation links",
+      "url": "https://github.com/vixttha/README-HQ/issues/2",
+      "observed_state": "open",
+      "workstream": "FOUNDATION_ACCEPTANCE",
+      "initial_evidence_status": "TECHNICAL_CRITERION_SUPPORTED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 3,
+      "title": "[v0.0.6.3] Archive validation accepts nonexistent source commits and tracked-mode drift",
+      "url": "https://github.com/vixttha/README-HQ/issues/3",
+      "observed_state": "open",
+      "workstream": "FOUNDATION_ACCEPTANCE",
+      "initial_evidence_status": "TECHNICAL_CRITERION_SUPPORTED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 4,
+      "title": "[v0.0.6.4] Frozen standalone versions can change while archive and Graphify checks pass",
+      "url": "https://github.com/vixttha/README-HQ/issues/4",
+      "observed_state": "open",
+      "workstream": "FOUNDATION_ACCEPTANCE",
+      "initial_evidence_status": "FOCUSED_PARTIAL",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 5,
+      "title": "[v0.0.6.5] Version navigation can point to the wrong map and current version without failing CI",
+      "url": "https://github.com/vixttha/README-HQ/issues/5",
+      "observed_state": "open",
+      "workstream": "FOUNDATION_ACCEPTANCE",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 6,
+      "title": "[v0.0.6.6] Navigation checker misses valid GFM link forms and misreads headings and inline code",
+      "url": "https://github.com/vixttha/README-HQ/issues/6",
+      "observed_state": "open",
+      "workstream": "FOUNDATION_ACCEPTANCE",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 7,
+      "title": "[v0.0.6.7] Graphify attributes standalone version testing to the imported-history verifier",
+      "url": "https://github.com/vixttha/README-HQ/issues/7",
+      "observed_state": "open",
+      "workstream": "FOUNDATION_ACCEPTANCE",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 8,
+      "title": "[v0.0.6.8] Technique registry accepts malformed schema and alias types",
+      "url": "https://github.com/vixttha/README-HQ/issues/8",
+      "observed_state": "open",
+      "workstream": "FOUNDATION_ACCEPTANCE",
+      "initial_evidence_status": "TECHNICAL_CRITERION_SUPPORTED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 9,
+      "title": "[v0.0.6.9] A failed version-map batch leaves partial output and blocks retry",
+      "url": "https://github.com/vixttha/README-HQ/issues/9",
+      "observed_state": "open",
+      "workstream": "FOUNDATION_ACCEPTANCE",
+      "initial_evidence_status": "TECHNICAL_CRITERION_SUPPORTED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 10,
+      "title": "[v0.0.6.10] Graphify outline breaks table columns when a catalog title contains a pipe",
+      "url": "https://github.com/vixttha/README-HQ/issues/10",
+      "observed_state": "open",
+      "workstream": "FOUNDATION_ACCEPTANCE",
+      "initial_evidence_status": "FOCUSED_PARTIAL",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 11,
+      "title": "[v0.0.6.11] Hosted validation can schedule paid-capable private jobs and has no automatic mode selection",
+      "url": "https://github.com/vixttha/README-HQ/issues/11",
+      "observed_state": "open",
+      "workstream": "FOUNDATION_ACCEPTANCE",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 12,
+      "title": "[v0.0.6.12] Validator cannot target a normal adopter repository",
+      "url": "https://github.com/vixttha/README-HQ/issues/12",
+      "observed_state": "open",
+      "workstream": "FOUNDATION_ACCEPTANCE",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 13,
+      "title": "[v0.0.6.13] Validation ignores the effective GitHub README when .github or docs supplies it",
+      "url": "https://github.com/vixttha/README-HQ/issues/13",
+      "observed_state": "open",
+      "workstream": "FOUNDATION_ACCEPTANCE",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 14,
+      "title": "[v0.0.6.14] The README validator reports success for missing meaningful content and truncation",
+      "url": "https://github.com/vixttha/README-HQ/issues/14",
+      "observed_state": "open",
+      "workstream": "FOUNDATION_ACCEPTANCE",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 15,
+      "title": "[v0.0.6.15] Valid GitHub repository-root links fail as filesystem escapes",
+      "url": "https://github.com/vixttha/README-HQ/issues/15",
+      "observed_state": "open",
+      "workstream": "FOUNDATION_ACCEPTANCE",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 16,
+      "title": "[v0.0.6.16] Link audits can pass paths absent from the published Git tree",
+      "url": "https://github.com/vixttha/README-HQ/issues/16",
+      "observed_state": "open",
+      "workstream": "FOUNDATION_ACCEPTANCE",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 17,
+      "title": "[v0.0.6.17] Public validation misses the default-branch push publication path",
+      "url": "https://github.com/vixttha/README-HQ/issues/17",
+      "observed_state": "open",
+      "workstream": "FOUNDATION_ACCEPTANCE",
+      "initial_evidence_status": "FOCUSED_PARTIAL",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 18,
+      "title": "[v0.0.6.18] Registry treats unsupported verification claims as verified evidence",
+      "url": "https://github.com/vixttha/README-HQ/issues/18",
+      "observed_state": "open",
+      "workstream": "FOUNDATION_ACCEPTANCE",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 19,
+      "title": "[v0.0.6.19] Evidence URL aliases can count one source as multiple entries",
+      "url": "https://github.com/vixttha/README-HQ/issues/19",
+      "observed_state": "open",
+      "workstream": "FOUNDATION_ACCEPTANCE",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 20,
+      "title": "[v0.0.6.20] A duplicate technique survives under alternate names and outcome wording",
+      "url": "https://github.com/vixttha/README-HQ/issues/20",
+      "observed_state": "open",
+      "workstream": "FOUNDATION_ACCEPTANCE",
+      "initial_evidence_status": "FOCUSED_PARTIAL",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 21,
+      "title": "[v0.0.6.21] Source audits lack a durable intake and candidate history",
+      "url": "https://github.com/vixttha/README-HQ/issues/21",
+      "observed_state": "open",
+      "workstream": "FOUNDATION_ACCEPTANCE",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 22,
+      "title": "[v0.0.6.22] Technique output lacks a project-specific recommendation record",
+      "url": "https://github.com/vixttha/README-HQ/issues/22",
+      "observed_state": "open",
+      "workstream": "FOUNDATION_ACCEPTANCE",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 23,
+      "title": "[v0.0.6.23] Public catalog validation accepts evidence explicitly marked private",
+      "url": "https://github.com/vixttha/README-HQ/issues/23",
+      "observed_state": "open",
+      "workstream": "FOUNDATION_ACCEPTANCE",
+      "initial_evidence_status": "FOCUSED_PARTIAL",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 24,
+      "title": "[v0.0.6.24] Standalone reuse and imported material have no explicit rights boundary",
+      "url": "https://github.com/vixttha/README-HQ/issues/24",
+      "observed_state": "open",
+      "workstream": "LICENSING",
+      "initial_evidence_status": "EXTERNAL_OR_OWNER_GATE",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 25,
+      "title": "[v0.0.6.25] Generated Graphify Markdown source links miss GitHub line mode",
+      "url": "https://github.com/vixttha/README-HQ/issues/25",
+      "observed_state": "open",
+      "workstream": "FOUNDATION_ACCEPTANCE",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 26,
+      "title": "[v0.0.6.26] Graphify selects code examples as documentation and change evidence",
+      "url": "https://github.com/vixttha/README-HQ/issues/26",
+      "observed_state": "open",
+      "workstream": "FOUNDATION_ACCEPTANCE",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 27,
+      "title": "[v0.0.6.27] A README passes validation when the documented first action fails",
+      "url": "https://github.com/vixttha/README-HQ/issues/27",
+      "observed_state": "open",
+      "workstream": "FOUNDATION_ACCEPTANCE",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 28,
+      "title": "[v0.0.6.28] Media validation misses corrupt images and unnamed image-only links",
+      "url": "https://github.com/vixttha/README-HQ/issues/28",
+      "observed_state": "open",
+      "workstream": "FOUNDATION_ACCEPTANCE",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 29,
+      "title": "[v0.0.6.29] One malformed URL hides other validation findings",
+      "url": "https://github.com/vixttha/README-HQ/issues/29",
+      "observed_state": "open",
+      "workstream": "FOUNDATION_ACCEPTANCE",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 30,
+      "title": "[v0.0.6.30] Learning pilot recommends techniques with nonexistent target evidence",
+      "url": "https://github.com/vixttha/README-HQ/issues/30",
+      "observed_state": "open",
+      "workstream": "FOUNDATION_ACCEPTANCE",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 31,
+      "title": "[v0.0.6.31] Optimized Python silently removes the learning pilot's provenance gates",
+      "url": "https://github.com/vixttha/README-HQ/issues/31",
+      "observed_state": "open",
+      "workstream": "FOUNDATION_ACCEPTANCE",
+      "initial_evidence_status": "FOCUSED_PARTIAL",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 32,
+      "title": "[v0.0.6.32] Acceptance outcomes rely on expiring logs without a stand-alone run receipt",
+      "url": "https://github.com/vixttha/README-HQ/issues/32",
+      "observed_state": "open",
+      "workstream": "FOUNDATION_ACCEPTANCE",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 33,
+      "title": "[v0.0.6.33] A single Graphify plan stops at 32 checkpoints",
+      "url": "https://github.com/vixttha/README-HQ/issues/33",
+      "observed_state": "open",
+      "workstream": "FOUNDATION_ACCEPTANCE",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 34,
+      "title": "[v0.0.6.34] Graphify MCP verifier accepts the wrong evidence target",
+      "url": "https://github.com/vixttha/README-HQ/issues/34",
+      "observed_state": "open",
+      "workstream": "FOUNDATION_ACCEPTANCE",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 35,
+      "title": "[v0.0.6.35] Graphify receipts accept an unrelated repository label",
+      "url": "https://github.com/vixttha/README-HQ/issues/35",
+      "observed_state": "open",
+      "workstream": "FOUNDATION_ACCEPTANCE",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 36,
+      "title": "[v0.0.6.36] Graphify uses Git symlink pointers as source evidence",
+      "url": "https://github.com/vixttha/README-HQ/issues/36",
+      "observed_state": "open",
+      "workstream": "FOUNDATION_ACCEPTANCE",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 37,
+      "title": "[v0.0.6.37] Duplicate JSON keys silently override validation inputs",
+      "url": "https://github.com/vixttha/README-HQ/issues/37",
+      "observed_state": "open",
+      "workstream": "FOUNDATION_ACCEPTANCE",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 38,
+      "title": "[v0.0.6.38] README validation accepts nonexistent source line links",
+      "url": "https://github.com/vixttha/README-HQ/issues/38",
+      "observed_state": "open",
+      "workstream": "FOUNDATION_ACCEPTANCE",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 39,
+      "title": "[v0.0.6.39] Deleting an archived screenshot and its record passes validation",
+      "url": "https://github.com/vixttha/README-HQ/issues/39",
+      "observed_state": "open",
+      "workstream": "FOUNDATION_ACCEPTANCE",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 40,
+      "title": "[v0.0.6.40] Graphify marks a current release with zero records as verified",
+      "url": "https://github.com/vixttha/README-HQ/issues/40",
+      "observed_state": "open",
+      "workstream": "FOUNDATION_ACCEPTANCE",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 41,
+      "title": "[v0.0.6.41] Graphify records the wrong source line after a Unicode separator",
+      "url": "https://github.com/vixttha/README-HQ/issues/41",
+      "observed_state": "open",
+      "workstream": "FOUNDATION_ACCEPTANCE",
+      "initial_evidence_status": "FOCUSED_PARTIAL",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 42,
+      "title": "[v0.0.6.42] Graphify file inventory rejects tracked README media",
+      "url": "https://github.com/vixttha/README-HQ/issues/42",
+      "observed_state": "open",
+      "workstream": "FOUNDATION_ACCEPTANCE",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 43,
+      "title": "[v0.0.6.43] Standalone Graphify can overwrite a graph before its receipt write fails",
+      "url": "https://github.com/vixttha/README-HQ/issues/43",
+      "observed_state": "open",
+      "workstream": "FOUNDATION_ACCEPTANCE",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 44,
+      "title": "[v0.0.6.44] Graphify rejects historical PR commits outside GitHub’s listed window",
+      "url": "https://github.com/vixttha/README-HQ/issues/44",
+      "observed_state": "open",
+      "workstream": "FOUNDATION_ACCEPTANCE",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 45,
+      "title": "[v0.0.6.45] Broken external first-action links pass without a coverage diagnostic",
+      "url": "https://github.com/vixttha/README-HQ/issues/45",
+      "observed_state": "open",
+      "workstream": "FOUNDATION_ACCEPTANCE",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 46,
+      "title": "[v0.0.6.46] Learning evidence accepts line zero and an empty anchor",
+      "url": "https://github.com/vixttha/README-HQ/issues/46",
+      "observed_state": "open",
+      "workstream": "FOUNDATION_ACCEPTANCE",
+      "initial_evidence_status": "TECHNICAL_CRITERION_SUPPORTED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 47,
+      "title": "[v0.0.6.47] Learning recommendations ignore retired technique status",
+      "url": "https://github.com/vixttha/README-HQ/issues/47",
+      "observed_state": "open",
+      "workstream": "FOUNDATION_ACCEPTANCE",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 48,
+      "title": "[v0.0.6.48] Graphify’s MCP verifier truncates a supported 48-reference feature",
+      "url": "https://github.com/vixttha/README-HQ/issues/48",
+      "observed_state": "open",
+      "workstream": "FOUNDATION_ACCEPTANCE",
+      "initial_evidence_status": "FOCUSED_PARTIAL",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 49,
+      "title": "[v0.0.6.49] Graphify’s PR manifest rejects a Git-valid branch name",
+      "url": "https://github.com/vixttha/README-HQ/issues/49",
+      "observed_state": "open",
+      "workstream": "FOUNDATION_ACCEPTANCE",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 50,
+      "title": "[v0.0.6.50] Repair-plan CI accepts an unrelated test, change, and title for a checkpoint",
+      "url": "https://github.com/vixttha/README-HQ/issues/50",
+      "observed_state": "open",
+      "workstream": "FOUNDATION_ACCEPTANCE",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 51,
+      "title": "[v0.0.6.51] Repair-plan CI passes when the Graphify evidence index has a dead link",
+      "url": "https://github.com/vixttha/README-HQ/issues/51",
+      "observed_state": "open",
+      "workstream": "FOUNDATION_ACCEPTANCE",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 52,
+      "title": "[v0.0.6.52] Graphify verification rejects a clean checkout with core.autocrlf enabled",
+      "url": "https://github.com/vixttha/README-HQ/issues/52",
+      "observed_state": "open",
+      "workstream": "FOUNDATION_ACCEPTANCE",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 53,
+      "title": "[v0.0.6.53] Graphify receipts can describe replacement Git objects under a pinned SHA",
+      "url": "https://github.com/vixttha/README-HQ/issues/53",
+      "observed_state": "open",
+      "workstream": "FOUNDATION_ACCEPTANCE",
+      "initial_evidence_status": "TECHNICAL_CRITERION_SUPPORTED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 54,
+      "title": "[v0.0.6.54] Graphify miscounts a valid filename as an MCP relation",
+      "url": "https://github.com/vixttha/README-HQ/issues/54",
+      "observed_state": "open",
+      "workstream": "FOUNDATION_ACCEPTANCE",
+      "initial_evidence_status": "FOCUSED_PARTIAL",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 55,
+      "title": "[v0.0.6.55] Learning records can claim exact evidence with a moving HEAD",
+      "url": "https://github.com/vixttha/README-HQ/issues/55",
+      "observed_state": "open",
+      "workstream": "FOUNDATION_ACCEPTANCE",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 56,
+      "title": "[v0.0.6.56] The shipped Graphify self-map cannot build in a README HQ checkout",
+      "url": "https://github.com/vixttha/README-HQ/issues/56",
+      "observed_state": "open",
+      "workstream": "FOUNDATION_ACCEPTANCE",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 57,
+      "title": "[v0.0.6.57] A duplicate version-index row passes both README and Graphify checks",
+      "url": "https://github.com/vixttha/README-HQ/issues/57",
+      "observed_state": "open",
+      "workstream": "FOUNDATION_ACCEPTANCE",
+      "initial_evidence_status": "TECHNICAL_CRITERION_SUPPORTED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 58,
+      "title": "[v0.0.6.58] README HQ has no trigger for required GitHub merge-queue checks",
+      "url": "https://github.com/vixttha/README-HQ/issues/58",
+      "observed_state": "open",
+      "workstream": "QUEUE_SCOPE",
+      "initial_evidence_status": "EXTERNAL_OR_OWNER_GATE",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 59,
+      "title": "[v0.0.6.59] A moving PR head can produce an inconsistent Graphify provenance observation",
+      "url": "https://github.com/vixttha/README-HQ/issues/59",
+      "observed_state": "open",
+      "workstream": "FOUNDATION_ACCEPTANCE",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 60,
+      "title": "[v0.0.6.60] The documented technique list crashes on an ASCII output stream",
+      "url": "https://github.com/vixttha/README-HQ/issues/60",
+      "observed_state": "open",
+      "workstream": "FOUNDATION_ACCEPTANCE",
+      "initial_evidence_status": "FOCUSED_PARTIAL",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 61,
+      "title": "[v0.0.6.61] A technique outcome key can collide with another technique's stable ID",
+      "url": "https://github.com/vixttha/README-HQ/issues/61",
+      "observed_state": "open",
+      "workstream": "FOUNDATION_ACCEPTANCE",
+      "initial_evidence_status": "TECHNICAL_CRITERION_SUPPORTED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 62,
+      "title": "[v0.0.6.62] Graphify rejects a complete PR review list at exactly ten full pages",
+      "url": "https://github.com/vixttha/README-HQ/issues/62",
+      "observed_state": "open",
+      "workstream": "FOUNDATION_ACCEPTANCE",
+      "initial_evidence_status": "TECHNICAL_CRITERION_SUPPORTED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 63,
+      "title": "[v0.0.6.63] Automatic Graphify anchoring fails on published non-Markdown READMEs",
+      "url": "https://github.com/vixttha/README-HQ/issues/63",
+      "observed_state": "open",
+      "workstream": "FOUNDATION_ACCEPTANCE",
+      "initial_evidence_status": "FOCUSED_PARTIAL",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 64,
+      "title": "[v0.0.6.64] Graphify rejects an exact Markdown anchor containing a standard joined emoji",
+      "url": "https://github.com/vixttha/README-HQ/issues/64",
+      "observed_state": "open",
+      "workstream": "FOUNDATION_ACCEPTANCE",
+      "initial_evidence_status": "TECHNICAL_CRITERION_SUPPORTED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 65,
+      "title": "[v0.0.6.65] Graphify labels a changelog placeholder as evidence for a specific release",
+      "url": "https://github.com/vixttha/README-HQ/issues/65",
+      "observed_state": "open",
+      "workstream": "FOUNDATION_ACCEPTANCE",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 66,
+      "title": "[v0.0.6.66] Missing README fragments pass on directory links and alternate Markdown extensions",
+      "url": "https://github.com/vixttha/README-HQ/issues/66",
+      "observed_state": "open",
+      "workstream": "FOUNDATION_ACCEPTANCE",
+      "initial_evidence_status": "FOCUSED_PARTIAL",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 67,
+      "title": "[v0.0.6.67] GitHub-rendered HTML named anchors fail README HQ link validation",
+      "url": "https://github.com/vixttha/README-HQ/issues/67",
+      "observed_state": "open",
+      "workstream": "FOUNDATION_ACCEPTANCE",
+      "initial_evidence_status": "TECHNICAL_CRITERION_SUPPORTED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 69,
+      "title": "[v0.0.6.67 audit] The documented agent entry point loads the prerepair branch",
+      "url": "https://github.com/vixttha/README-HQ/issues/69",
+      "observed_state": "open",
+      "workstream": "EXISTING_BUG_OR_INTEGRATION_REVIEW",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 70,
+      "title": "[v0.0.6.67 audit] The technique source inventory can attest to its own unverified entries",
+      "url": "https://github.com/vixttha/README-HQ/issues/70",
+      "observed_state": "open",
+      "workstream": "EXISTING_BUG_OR_INTEGRATION_REVIEW",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 71,
+      "title": "[v0.0.6.67 audit] First-use smoke passes when its expected file predates the command",
+      "url": "https://github.com/vixttha/README-HQ/issues/71",
+      "observed_state": "open",
+      "workstream": "EXISTING_BUG_OR_INTEGRATION_REVIEW",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 72,
+      "title": "[v0.0.6.67 audit] Plan partitioning emits manifests above Graphify's source-file limit",
+      "url": "https://github.com/vixttha/README-HQ/issues/72",
+      "observed_state": "open",
+      "workstream": "EXISTING_BUG_OR_INTEGRATION_REVIEW",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 73,
+      "title": "[v0.0.6.67 audit] GitHub branch links go unchecked when only the fetched remote ref exists",
+      "url": "https://github.com/vixttha/README-HQ/issues/73",
+      "observed_state": "open",
+      "workstream": "EXISTING_BUG_OR_INTEGRATION_REVIEW",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 74,
+      "title": "[v0.0.6.67 audit] GitHub dark-mode README images can be missing with a clean audit",
+      "url": "https://github.com/vixttha/README-HQ/issues/74",
+      "observed_state": "open",
+      "workstream": "EXISTING_BUG_OR_INTEGRATION_REVIEW",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 75,
+      "title": "[v0.0.6.67 audit] Missing draft README crashes failure reporting and drops the receipt",
+      "url": "https://github.com/vixttha/README-HQ/issues/75",
+      "observed_state": "open",
+      "workstream": "EXISTING_BUG_OR_INTEGRATION_REVIEW",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 76,
+      "title": "[v0.0.6.67 audit] Renaming a request-local source ID creates duplicate learning history",
+      "url": "https://github.com/vixttha/README-HQ/issues/76",
+      "observed_state": "open",
+      "workstream": "EXISTING_BUG_OR_INTEGRATION_REVIEW",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 77,
+      "title": "[v0.0.6.67 audit] Graphify temporarily removes the published graph and receipt during a successful update",
+      "url": "https://github.com/vixttha/README-HQ/issues/77",
+      "observed_state": "open",
+      "workstream": "EXISTING_BUG_OR_INTEGRATION_REVIEW",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 78,
+      "title": "[v0.0.6.67 follow-up audit] Adopter receipts can attribute a target file’s digest to the running validator",
+      "url": "https://github.com/vixttha/README-HQ/issues/78",
+      "observed_state": "open",
+      "workstream": "EXISTING_BUG_OR_INTEGRATION_REVIEW",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 79,
+      "title": "[v0.0.6.67 follow-up audit] Learning receipts can cite registry bytes that did not govern the decision",
+      "url": "https://github.com/vixttha/README-HQ/issues/79",
+      "observed_state": "open",
+      "workstream": "EXISTING_BUG_OR_INTEGRATION_REVIEW",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 80,
+      "title": "[v0.0.6.67 follow-up audit] Root fragments use a different README than the homepage selector",
+      "url": "https://github.com/vixttha/README-HQ/issues/80",
+      "observed_state": "open",
+      "workstream": "EXISTING_BUG_OR_INTEGRATION_REVIEW",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 81,
+      "title": "[v0.0.6.67 follow-up audit] Wrong-shaped registry JSON bypasses CLI diagnostics and failure receipts",
+      "url": "https://github.com/vixttha/README-HQ/issues/81",
+      "observed_state": "open",
+      "workstream": "EXISTING_BUG_OR_INTEGRATION_REVIEW",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 82,
+      "title": "[v0.0.6.67 follow-up audit] Broken-link diagnostics point to the paragraph start instead of the link line",
+      "url": "https://github.com/vixttha/README-HQ/issues/82",
+      "observed_state": "open",
+      "workstream": "EXISTING_BUG_OR_INTEGRATION_REVIEW",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 83,
+      "title": "[v0.0.6.67 follow-up audit] Graphify accepts two references that collapse to one evidence edge",
+      "url": "https://github.com/vixttha/README-HQ/issues/83",
+      "observed_state": "open",
+      "workstream": "EXISTING_BUG_OR_INTEGRATION_REVIEW",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 84,
+      "title": "[v0.0.6.67 audit] Monorepo smoke checks execute in the repository root",
+      "url": "https://github.com/vixttha/README-HQ/issues/84",
+      "observed_state": "open",
+      "workstream": "EXISTING_BUG_OR_INTEGRATION_REVIEW",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 85,
+      "title": "[v0.0.6.67 audit] A smoke check can pass an output marker that neither stream emitted",
+      "url": "https://github.com/vixttha/README-HQ/issues/85",
+      "observed_state": "open",
+      "workstream": "EXISTING_BUG_OR_INTEGRATION_REVIEW",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 86,
+      "title": "[v0.0.6.67 audit] Repair-plan validation passes after an entire source inventory is removed",
+      "url": "https://github.com/vixttha/README-HQ/issues/86",
+      "observed_state": "open",
+      "workstream": "EXISTING_BUG_OR_INTEGRATION_REVIEW",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 87,
+      "title": "[v0.0.6.67 audit] Learning intake records opposite decisions for the same evidence",
+      "url": "https://github.com/vixttha/README-HQ/issues/87",
+      "observed_state": "open",
+      "workstream": "EXISTING_BUG_OR_INTEGRATION_REVIEW",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 88,
+      "title": "[v0.0.6.67 audit] Git LFS pointers are reported as corrupt README images",
+      "url": "https://github.com/vixttha/README-HQ/issues/88",
+      "observed_state": "open",
+      "workstream": "EXISTING_BUG_OR_INTEGRATION_REVIEW",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 89,
+      "title": "[v0.0.6.67 audit] Bare GFM autolinks disappear from validation coverage",
+      "url": "https://github.com/vixttha/README-HQ/issues/89",
+      "observed_state": "open",
+      "workstream": "EXISTING_BUG_OR_INTEGRATION_REVIEW",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 90,
+      "title": "[v0.0.6.67 audit] Passing a Git subdirectory silently changes the audited publication root",
+      "url": "https://github.com/vixttha/README-HQ/issues/90",
+      "observed_state": "open",
+      "workstream": "EXISTING_BUG_OR_INTEGRATION_REVIEW",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 91,
+      "title": "[v0.0.6.67 audit] The technique guide omits how to turn CLI evidence into a reviewed receipt",
+      "url": "https://github.com/vixttha/README-HQ/issues/91",
+      "observed_state": "open",
+      "workstream": "EXISTING_BUG_OR_INTEGRATION_REVIEW",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 92,
+      "title": "[v0.0.6.67 audit] Remote smoke checks skip the body of explicitly expected HTTP errors",
+      "url": "https://github.com/vixttha/README-HQ/issues/92",
+      "observed_state": "open",
+      "workstream": "EXISTING_BUG_OR_INTEGRATION_REVIEW",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 93,
+      "title": "[v0.0.6.67 audit] GitHub blob links are validated using local-only ref meanings",
+      "url": "https://github.com/vixttha/README-HQ/issues/93",
+      "observed_state": "open",
+      "workstream": "EXISTING_BUG_OR_INTEGRATION_REVIEW",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 94,
+      "title": "[v0.0.6.67 audit] Plan verification passes after a checkpoint’s acceptance criteria are deleted",
+      "url": "https://github.com/vixttha/README-HQ/issues/94",
+      "observed_state": "open",
+      "workstream": "EXISTING_BUG_OR_INTEGRATION_REVIEW",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 95,
+      "title": "[v0.0.6.67 audit] The README image check passes an animation with a truncated second frame",
+      "url": "https://github.com/vixttha/README-HQ/issues/95",
+      "observed_state": "open",
+      "workstream": "EXISTING_BUG_OR_INTEGRATION_REVIEW",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 96,
+      "title": "[v0.0.6.67 audit] Remote smoke receipts omit the final URL after a redirect",
+      "url": "https://github.com/vixttha/README-HQ/issues/96",
+      "observed_state": "open",
+      "workstream": "EXISTING_BUG_OR_INTEGRATION_REVIEW",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 97,
+      "title": "[v0.0.6.67 audit] Learning intake silently drops misspelled technique IDs",
+      "url": "https://github.com/vixttha/README-HQ/issues/97",
+      "observed_state": "open",
+      "workstream": "EXISTING_BUG_OR_INTEGRATION_REVIEW",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 98,
+      "title": "[v0.0.6.67 audit] Graphify treats a retargeted pull request as one coherent observation",
+      "url": "https://github.com/vixttha/README-HQ/issues/98",
+      "observed_state": "open",
+      "workstream": "EXISTING_BUG_OR_INTEGRATION_REVIEW",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 99,
+      "title": "[v0.0.6.67 audit] Smoke configuration with both argv and URL silently skips the command",
+      "url": "https://github.com/vixttha/README-HQ/issues/99",
+      "observed_state": "open",
+      "workstream": "EXISTING_BUG_OR_INTEGRATION_REVIEW",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 100,
+      "title": "[v0.0.6.67 audit] Graphify rejects ordinary binary inventory above its undocumented blob cap",
+      "url": "https://github.com/vixttha/README-HQ/issues/100",
+      "observed_state": "open",
+      "workstream": "EXISTING_BUG_OR_INTEGRATION_REVIEW",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 101,
+      "title": "[v0.0.6.67 audit] First-action smoke can change the audited repository’s shared Git configuration",
+      "url": "https://github.com/vixttha/README-HQ/issues/101",
+      "observed_state": "open",
+      "workstream": "EXISTING_BUG_OR_INTEGRATION_REVIEW",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 102,
+      "title": "[v0.0.6.67 audit] Adopter receipts omit the selected repository and validation profile",
+      "url": "https://github.com/vixttha/README-HQ/issues/102",
+      "observed_state": "open",
+      "workstream": "EXISTING_BUG_OR_INTEGRATION_REVIEW",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 103,
+      "title": "[v0.0.6.67 audit] GitHub audit receipts cannot distinguish workflow attempts or jobs",
+      "url": "https://github.com/vixttha/README-HQ/issues/103",
+      "observed_state": "open",
+      "workstream": "EXISTING_BUG_OR_INTEGRATION_REVIEW",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 104,
+      "title": "[v0.0.6.67 audit] Pinned README reads can fetch missing objects from a Git promisor remote",
+      "url": "https://github.com/vixttha/README-HQ/issues/104",
+      "observed_state": "open",
+      "workstream": "EXISTING_BUG_OR_INTEGRATION_REVIEW",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 105,
+      "title": "[v0.0.6.67 audit] Standalone Graphify emits an MCP-verified receipt for a graph with no evidence",
+      "url": "https://github.com/vixttha/README-HQ/issues/105",
+      "observed_state": "open",
+      "workstream": "EXISTING_BUG_OR_INTEGRATION_REVIEW",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 106,
+      "title": "[v0.0.6.67 audit] README media validation accepts a non-SVG XML namespace as an SVG image",
+      "url": "https://github.com/vixttha/README-HQ/issues/106",
+      "observed_state": "open",
+      "workstream": "EXISTING_BUG_OR_INTEGRATION_REVIEW",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 107,
+      "title": "[v0.0.6.67 audit] A second query parameter makes valid GitHub plain line links fail validation",
+      "url": "https://github.com/vixttha/README-HQ/issues/107",
+      "observed_state": "open",
+      "workstream": "EXISTING_BUG_OR_INTEGRATION_REVIEW",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 108,
+      "title": "[v0.0.6.67 audit] Plan and version checks pass when navigation tables are hidden in fenced code",
+      "url": "https://github.com/vixttha/README-HQ/issues/108",
+      "observed_state": "open",
+      "workstream": "EXISTING_BUG_OR_INTEGRATION_REVIEW",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 109,
+      "title": "[v0.0.6.67 audit] Learning intake repeats public GitHub verification for each anchor in the same commit",
+      "url": "https://github.com/vixttha/README-HQ/issues/109",
+      "observed_state": "open",
+      "workstream": "EXISTING_BUG_OR_INTEGRATION_REVIEW",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 110,
+      "title": "[v0.0.6.67 audit] README navigation accepts heading fragments on raw GitHub file URLs",
+      "url": "https://github.com/vixttha/README-HQ/issues/110",
+      "observed_state": "open",
+      "workstream": "EXISTING_BUG_OR_INTEGRATION_REVIEW",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 111,
+      "title": "[v0.0.6.67 audit] Draft navigation reads a substituted file through a symlinked parent directory",
+      "url": "https://github.com/vixttha/README-HQ/issues/111",
+      "observed_state": "open",
+      "workstream": "EXISTING_BUG_OR_INTEGRATION_REVIEW",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 112,
+      "title": "[v0.0.6.67 audit] An invalid receipt destination hides the actual README validation error",
+      "url": "https://github.com/vixttha/README-HQ/issues/112",
+      "observed_state": "open",
+      "workstream": "EXISTING_BUG_OR_INTEGRATION_REVIEW",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 113,
+      "title": "[v0.0.6.67 audit] README media can pass without an HTML text alternative",
+      "url": "https://github.com/vixttha/README-HQ/issues/113",
+      "observed_state": "open",
+      "workstream": "EXISTING_BUG_OR_INTEGRATION_REVIEW",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 114,
+      "title": "[v0.0.6.67 audit] Adopter flags can silently validate README HQ instead of the requested scope",
+      "url": "https://github.com/vixttha/README-HQ/issues/114",
+      "observed_state": "open",
+      "workstream": "EXISTING_BUG_OR_INTEGRATION_REVIEW",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 115,
+      "title": "[v0.0.6.67 audit] Learning intake raises a traceback for a wrong-shaped request",
+      "url": "https://github.com/vixttha/README-HQ/issues/115",
+      "observed_state": "open",
+      "workstream": "EXISTING_BUG_OR_INTEGRATION_REVIEW",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 116,
+      "title": "[v0.0.6.67 audit] Graphify MCP readback verifies feature relations but omits source inventory relations",
+      "url": "https://github.com/vixttha/README-HQ/issues/116",
+      "observed_state": "open",
+      "workstream": "EXISTING_BUG_OR_INTEGRATION_REVIEW",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 117,
+      "title": "[v0.0.6.67 audit] Windows CI can report success after the README validator fails",
+      "url": "https://github.com/vixttha/README-HQ/issues/117",
+      "observed_state": "open",
+      "workstream": "EXISTING_BUG_OR_INTEGRATION_REVIEW",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 118,
+      "title": "[v0.0.6.67 audit] The adopter validator rejects README HQ’s own documented Quickstart",
+      "url": "https://github.com/vixttha/README-HQ/issues/118",
+      "observed_state": "open",
+      "workstream": "EXISTING_BUG_OR_INTEGRATION_REVIEW",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 119,
+      "title": "[v0.0.6.67 audit] GitHub-rendered reStructuredText and AsciiDoc READMEs skip navigation validation",
+      "url": "https://github.com/vixttha/README-HQ/issues/119",
+      "observed_state": "open",
+      "workstream": "EXISTING_BUG_OR_INTEGRATION_REVIEW",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 120,
+      "title": "[v0.0.6.67 audit] Adopter guides omit the format for proving the first successful action",
+      "url": "https://github.com/vixttha/README-HQ/issues/120",
+      "observed_state": "open",
+      "workstream": "EXISTING_BUG_OR_INTEGRATION_REVIEW",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 121,
+      "title": "[v0.0.6.67 audit] Heading links repeatedly read and parse the same pinned Git blob",
+      "url": "https://github.com/vixttha/README-HQ/issues/121",
+      "observed_state": "open",
+      "workstream": "EXISTING_BUG_OR_INTEGRATION_REVIEW",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 122,
+      "title": "[v0.0.6.67 audit] The retained plan workflow validates before installing its required reader dependencies",
+      "url": "https://github.com/vixttha/README-HQ/issues/122",
+      "observed_state": "open",
+      "workstream": "EXISTING_BUG_OR_INTEGRATION_REVIEW",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 123,
+      "title": "[v0.0.6.67 audit] Graphify omits source view from reStructuredText and AsciiDoc line links",
+      "url": "https://github.com/vixttha/README-HQ/issues/123",
+      "observed_state": "open",
+      "workstream": "EXISTING_BUG_OR_INTEGRATION_REVIEW",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 124,
+      "title": "[v0.0.6.67 Blue audit] Graphify CI skips receipt retention when verification fails",
+      "url": "https://github.com/vixttha/README-HQ/issues/124",
+      "observed_state": "open",
+      "workstream": "EXISTING_BUG_OR_INTEGRATION_REVIEW",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 125,
+      "title": "[v0.0.6.67 Blue audit] A failed plan partition leaves partial output that blocks an in-place retry",
+      "url": "https://github.com/vixttha/README-HQ/issues/125",
+      "observed_state": "open",
+      "workstream": "EXISTING_BUG_OR_INTEGRATION_REVIEW",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 126,
+      "title": "[v0.0.6.67 Blue audit] An explicitly requested smoke check can exit green without running",
+      "url": "https://github.com/vixttha/README-HQ/issues/126",
+      "observed_state": "open",
+      "workstream": "EXISTING_BUG_OR_INTEGRATION_REVIEW",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 127,
+      "title": "[v0.0.6.67 Blue audit] First-action failures omit the diagnostic needed to distinguish causes",
+      "url": "https://github.com/vixttha/README-HQ/issues/127",
+      "observed_state": "open",
+      "workstream": "EXISTING_BUG_OR_INTEGRATION_REVIEW",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 128,
+      "title": "[v0.0.6.67 Blue audit] Learning intake reports the same error for transient API limits and invalid source evidence",
+      "url": "https://github.com/vixttha/README-HQ/issues/128",
+      "observed_state": "open",
+      "workstream": "EXISTING_BUG_OR_INTEGRATION_REVIEW",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 129,
+      "title": "[v0.0.6.67 Purple audit] A passing smoke command can certify a different, failing README Quickstart",
+      "url": "https://github.com/vixttha/README-HQ/issues/129",
+      "observed_state": "open",
+      "workstream": "EXISTING_BUG_OR_INTEGRATION_REVIEW",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 130,
+      "title": "[v0.0.6.67 Purple audit] Unchecked smoke receipts drop the requested URL and cannot distinguish two probes",
+      "url": "https://github.com/vixttha/README-HQ/issues/130",
+      "observed_state": "open",
+      "workstream": "EXISTING_BUG_OR_INTEGRATION_REVIEW",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 131,
+      "title": "[v0.0.6.67 Purple audit] README HQ cannot identify a GitHub-rendered Org README as the homepage",
+      "url": "https://github.com/vixttha/README-HQ/issues/131",
+      "observed_state": "open",
+      "workstream": "EXISTING_BUG_OR_INTEGRATION_REVIEW",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 132,
+      "title": "[v0.0.6.67 White audit] The owner-only publication gate has no active protection on GitHub main",
+      "url": "https://github.com/vixttha/README-HQ/issues/132",
+      "observed_state": "open",
+      "workstream": "PUBLICATION_PROTECTION",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 133,
+      "title": "[v0.0.6.67 White audit] Automated planning updates are outside the active repair-ledger verification scope",
+      "url": "https://github.com/vixttha/README-HQ/issues/133",
+      "observed_state": "open",
+      "workstream": "HISTORICAL_PROCESS_SCOPE_REVIEW",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 134,
+      "title": "[v0.0.6.67 White audit] Graphify exact-commit approval counts leave reviewer authority unspecified",
+      "url": "https://github.com/vixttha/README-HQ/issues/134",
+      "observed_state": "open",
+      "workstream": "EXISTING_BUG_OR_INTEGRATION_REVIEW",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 135,
+      "title": "[v0.0.6.67 Black audit] Published advisories affect the README validator’s pinned Pillow version",
+      "url": "https://github.com/vixttha/README-HQ/issues/135",
+      "observed_state": "open",
+      "workstream": "EXISTING_BUG_OR_INTEGRATION_REVIEW",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 136,
+      "title": "[v0.0.6.67 Black audit] Learning receipts can lose GitHub’s canonical repository identity after a rename",
+      "url": "https://github.com/vixttha/README-HQ/issues/136",
+      "observed_state": "open",
+      "workstream": "EXISTING_BUG_OR_INTEGRATION_REVIEW",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 137,
+      "title": "[v0.0.6.67 Black audit] Learning receipts omit the exact anchor text used to verify a source",
+      "url": "https://github.com/vixttha/README-HQ/issues/137",
+      "observed_state": "open",
+      "workstream": "EXISTING_BUG_OR_INTEGRATION_REVIEW",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 138,
+      "title": "[v0.0.6.67 full-stack audit] A passing homepage audit can miss a broken link in its Quickstart guide",
+      "url": "https://github.com/vixttha/README-HQ/issues/138",
+      "observed_state": "open",
+      "workstream": "EXISTING_BUG_OR_INTEGRATION_REVIEW",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 139,
+      "title": "[v0.0.6.67 full-stack audit] Draft receipts stay identical after verified image content changes",
+      "url": "https://github.com/vixttha/README-HQ/issues/139",
+      "observed_state": "open",
+      "workstream": "EXISTING_BUG_OR_INTEGRATION_REVIEW",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 140,
+      "title": "[v0.0.6.67 full-stack audit] Markdown links containing a named HTML image fail the accessible-name check",
+      "url": "https://github.com/vixttha/README-HQ/issues/140",
+      "observed_state": "open",
+      "workstream": "EXISTING_BUG_OR_INTEGRATION_REVIEW",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 147,
+      "title": "Draft learning intake ignores techniques from the external catalog",
+      "url": "https://github.com/vixttha/README-HQ/issues/147",
+      "observed_state": "open",
+      "workstream": "EXISTING_BUG_OR_INTEGRATION_REVIEW",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 153,
+      "title": "Owner decision: ENGINEERING-ECOSYSTEM-LAWS-001 — six architectural laws",
+      "url": "https://github.com/vixttha/README-HQ/issues/153",
+      "observed_state": "open",
+      "workstream": "PRESERVED_OWNER_DECISION",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 156,
+      "title": "Release gate: reconcile foundation acceptance and unchecked navigation before integrating v0.0.6.140",
+      "url": "https://github.com/vixttha/README-HQ/issues/156",
+      "observed_state": "open",
+      "workstream": "RELEASE_ACCEPTANCE",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 158,
+      "title": "[Merge blocker] Reconcile external Technique Library PR #150 with the v0.0.6.140 integration stack",
+      "url": "https://github.com/vixttha/README-HQ/issues/158",
+      "observed_state": "open",
+      "workstream": "EXISTING_BUG_OR_INTEGRATION_REVIEW",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 159,
+      "title": "[Merge gate] Reconcile accepted engineering laws and capability discovery with publication candidate",
+      "url": "https://github.com/vixttha/README-HQ/issues/159",
+      "observed_state": "open",
+      "workstream": "EXISTING_BUG_OR_INTEGRATION_REVIEW",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 161,
+      "title": "Historical learning audit must resolve blob identity without Git replacement refs",
+      "url": "https://github.com/vixttha/README-HQ/issues/161",
+      "observed_state": "open",
+      "workstream": "EXISTING_BUG_OR_INTEGRATION_REVIEW",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 164,
+      "title": "Reconcile Veraphify adoption workflow location and historical evidence coverage",
+      "url": "https://github.com/vixttha/README-HQ/issues/164",
+      "observed_state": "open",
+      "workstream": "INDEPENDENT_TOOL_REVIEW",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 165,
+      "title": "Idea: evolve README HQ into a modular six-layer Project Documentation & Instruction Architecture HQ",
+      "url": "https://github.com/vixttha/README-HQ/issues/165",
+      "observed_state": "open",
+      "workstream": "FUTURE_IDEA",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    },
+    {
+      "issue": 166,
+      "title": "README authoring: prevent invented branding and add role-based BNAI branch navigation",
+      "url": "https://github.com/vixttha/README-HQ/issues/166",
+      "observed_state": "open",
+      "workstream": "EXISTING_BUG_OR_INTEGRATION_REVIEW",
+      "initial_evidence_status": "REVIEW_REQUIRED",
+      "disposition": "UNRESOLVED; assess original acceptance and current release scope; no closure inferred"
+    }
+  ]
+}
