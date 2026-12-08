@@ -30,7 +30,7 @@ Remain standalone. Other tools are optional; their absence must not block normal
 
 ## Owner-approved release law
 
-Read [README-HQ-LAW-RELEASE-001](docs/consolidation/RELEASE-LAW.md) before planning or releasing a README HQ version. Native exact-revision qualification, genuine defect resolution, internal audit, protection and owner authorization are mandatory. CodeRabbit and other optional external review providers are advisory; their unavailability alone is not a blocker. Preflight permissions early; use native publication automation when implemented. The law applies to README HQ itself, not adopter repositories. Preserve the six engineering laws and single-agent execution.
+Read [README-HQ-LAW-RELEASE-001](docs/consolidation/RELEASE-LAW.md) before planning or releasing a README HQ version. Native exact-revision qualification, genuine defect resolution, internal audit, protection and owner authorization are mandatory. CodeRabbit and other optional external review providers are advisory; their unavailability alone is not a blocker. Preflight permissions early; follow the [native publication procedure](docs/consolidation/PUBLICATION.md) after it is integrated and qualified. The law applies to README HQ itself, not adopter repositories. Preserve the six engineering laws and single-agent execution.
 
 ## Agent capability discovery — v1
 

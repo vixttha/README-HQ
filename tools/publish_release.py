@@ -102,7 +102,7 @@ def preflight(version, source):
     require(os.environ.get("RELEASE_ACCEPTANCE") == "I authorize this exact qualified release",
             "missing owner acceptance")
     info = api("repos/" + REPO)
-    require(info["visibility"] == "public" and info["default_branch"] == "main",
+    require(info["visibility"] == "public" and info.get("private") is False and info["default_branch"] == "main",
             "unexpected repository visibility/default branch")
     branch = api("repos/" + REPO + "/branches/main")
     require(branch["protected"] and branch["commit"]["sha"] == source, "main unprotected or changed")
