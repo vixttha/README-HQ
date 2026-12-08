@@ -9,7 +9,7 @@ from unittest.mock import patch
 
 root = Path(sys.argv[1]).resolve()
 out = Path(sys.argv[2]).resolve()
-candidate = "ee4f9aaa328c8ac4fb84f952945b7089d7cd5c23"
+candidate = "87e29a8327c41486713d1f8a40a74543d4a4c399"
 if subprocess.check_output(["git","-C",str(root),"rev-parse","HEAD"]).decode().strip()!=candidate:
     raise ValueError("wrong candidate")
 sys.path.insert(0,str(root/"tools"))

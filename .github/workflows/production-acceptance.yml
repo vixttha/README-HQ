@@ -18,13 +18,13 @@ jobs:
           persist-credentials: false
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
-          ref: ee4f9aaa328c8ac4fb84f952945b7089d7cd5c23
+          ref: 87e29a8327c41486713d1f8a40a74543d4a4c399
           path: candidate
           fetch-depth: 0
           persist-credentials: false
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
-          ref: 0068f5384a1fba86022ca592f6f8b9786b9584fb
+          ref: ecee54aacb293d89a549a78aeac4c8af0053683e
           path: personal
           persist-credentials: false
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
@@ -85,6 +85,17 @@ jobs:
           assert 'merge_group:\n    types: [checks_requested]' in w
           assert w.count("github.event.repository.visibility == 'public' && toJSON(github.event.repository.private) == 'false'")==2
           print('31 package files pinned for rights review; merge_group source trigger verified (not live scheduling)')
+          PY
+      - name: Emit selected native public receipts for durable retention
+        if: always()
+        run: |
+          python - <<'PY'
+          import os,json
+          from pathlib import Path
+          root=Path(os.environ["RUNNER_TEMP"])/"acceptance"
+          for path in [root/"reader.json",root/"additional"/"adopter.json",root/"additional"/"package.json",*sorted((root/"additional"/"first-action").glob("*.json"))]:
+              if path.is_file() and not path.name.endswith("-spec.json"):
+                  print("V007_NATIVE_RECEIPT "+json.dumps({"path":path.relative_to(root).as_posix(),"receipt":json.loads(path.read_text(encoding="utf-8"))},ensure_ascii=True))
           PY
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()

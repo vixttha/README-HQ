@@ -1,5 +1,5 @@
 {
-  "candidate": "ee4f9aaa328c8ac4fb84f952945b7089d7cd5c23",
+  "candidate": "87e29a8327c41486713d1f8a40a74543d4a4c399",
   "status": "PROPOSED_NOT_APPROVED_NOT_A_GRANT",
   "license": "PolyForm Strict 1.0.0",
   "scope": "Owner to confirm ownership and authority of each exact file's independently owned protectable expression; no inferred ownership from repository metadata.",
@@ -12,13 +12,13 @@
     },
     {
       "path": "distribution/AGENTS.md",
-      "blob": "e355afe94e951284ed490422b43d65a306ecc600",
+      "blob": "891b811da7b461103b10f59a1ecaa7269f8d7c20",
       "mode": "100644",
       "rights": "proposed original covered material; rights-holder confirmation required"
     },
     {
       "path": "distribution/README-GUIDE.md",
-      "blob": "8e6a0030ab5d163e93ff47339e215b05dd691a1f",
+      "blob": "4a237ea2ff79875b627a067e63281ffbff5e38eb",
       "mode": "100644",
       "rights": "proposed original covered material; rights-holder confirmation required"
     },

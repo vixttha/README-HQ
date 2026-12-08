@@ -9,7 +9,7 @@ from html.parser import HTMLParser
 ROOT=Path(sys.argv[1]).resolve()
 OUT=Path(sys.argv[2]).resolve()
 OUT.mkdir(parents=True,exist_ok=True)
-CANDIDATE="ee4f9aaa328c8ac4fb84f952945b7089d7cd5c23"
+CANDIDATE="87e29a8327c41486713d1f8a40a74543d4a4c399"
 os.chdir(ROOT)
 sys.path[:0]=[str(ROOT/"tools"),str(ROOT/"graphify-hq/template/v0.0.8")]
 from hq_data import GitTree,physical_lines

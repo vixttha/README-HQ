@@ -18,7 +18,7 @@ from unittest.mock import patch
 
 ROOT = Path(sys.argv[1]).resolve()
 OUT = Path(sys.argv[2]).resolve()
-PIN = "ee4f9aaa328c8ac4fb84f952945b7089d7cd5c23"
+PIN = "87e29a8327c41486713d1f8a40a74543d4a4c399"
 assert subprocess.check_output(["git", "-C", str(ROOT), "rev-parse", "HEAD"], text=True).strip() == PIN
 sys.path[:0] = [str(ROOT / "tests"), str(ROOT / "tools"), str(ROOT / "graphify-hq"), str(ROOT / "graphify-hq/template/v0.0.8")]
 from test_readme_repairs import repository, ReaderTests
