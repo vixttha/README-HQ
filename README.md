@@ -4,7 +4,7 @@
 
 README HQ is a repository-native documentation authoring and verification toolkit. It helps you explain what a project does, guide readers to a first useful result, preserve README versions, and tie technical claims to evidence.
 
-**Current version** · [README HQ v0.0.6](versions/v0.0.6/README.md)
+**Current version** · [README HQ v0.0.6](versions/v0.0.6/README.md) (historical archive baseline, not a GitHub Release)
 
 **Development candidate:** v0.0.7 · [authoritative product version record](VERSION.json)
 
@@ -12,7 +12,7 @@ README HQ is a repository-native documentation authoring and verification toolki
 
 ## Start here
 
-**[Open the README authoring guide](README-GUIDE.md)** — identify your reader, select a first useful action, and check claims against the target repository. This guide is from the publication candidate, not a published package.
+**[Open the README authoring guide](README-GUIDE.md)** — identify your reader, select a first useful action, and check claims against the target repository. This guide is from the v0.0.7 review candidate, not a published package.
 
 | I want to… | Go to |
 | --- | --- |
@@ -50,7 +50,7 @@ python -m pip install --require-hashes -r tools/requirements.txt
 python examples/first_action_demo.py first-action-evidence
 ```
 
-The [first-action example](README-GUIDE.md#run-the-first-action-example) creates a disposable Git repository and three receipts: passing, failing, and unchecked. Choose a new output directory. See the [exact-candidate validation](https://github.com/vixttha/README-HQ/actions/runs/45676121514) and [dogfood smoke run](https://github.com/vixttha/README-HQ/actions/runs/48125178373) for bounded historical verification. The [standalone package review](distribution/README.md) is a candidate, not an approved distribution. For the source workspace's installation review procedure, see [the dedicated branch guide](README-GUIDE.md#install-on-a-dedicated-target-branch).
+The [first-action example](README-GUIDE.md#run-the-first-action-example) creates a disposable Git repository and three receipts: passing, failing, and unchecked. Choose a new output directory. See the [previous exact-revision validation](https://github.com/vixttha/README-HQ/actions/runs/48150477138) and [dogfood smoke run](https://github.com/vixttha/README-HQ/actions/runs/48125178373) for bounded historical verification. The [standalone package review](distribution/README.md) is a candidate, not an approved distribution. For the source workspace's installation review procedure, see [the dedicated branch guide](README-GUIDE.md#install-on-a-dedicated-target-branch).
 
 ## BNAI branch tools
 
@@ -58,7 +58,7 @@ These are separate development workspaces, not mandatory README HQ runtime depen
 
 | Workspace | Responsibility |
 | --- | --- |
-| [readme-hq](https://github.com/vixttha/README-HQ/tree/readme-hq) | Published archive and documentation history |
+| [readme-hq](https://github.com/vixttha/README-HQ/tree/readme-hq) | Historical archive baseline and documentation history |
 | [README Technique Library](https://github.com/vixttha/README-HQ/tree/README-Technique-Library) | Reusable documentation knowledge |
 | [Personal copy](https://github.com/vixttha/README-HQ/tree/Personal-Copy-README-HQ) | README HQ's own documentation trial |
 | [Provenistem](https://github.com/vixttha/README-HQ/tree/Provenistem) | Existing project ideas and features; legacy installation |
@@ -73,7 +73,7 @@ See the [consolidation record](docs/consolidation/README.md) for branch disposit
 
 ## Licensing and distribution
 
-The owner has selected PolyForm Strict 1.0.0 for cleared original README HQ material. [Licensing review #163](https://github.com/vixttha/README-HQ/pull/163) remains non-operative pending exact scope and supplemental permissions. Historical materials retain their own rights and notices. Do not infer general installation or redistribution permission from this review or public repository visibility. See [reuse issue #24](https://github.com/vixttha/README-HQ/issues/24).
+The owner has selected PolyForm Strict 1.0.0 for cleared original README HQ material. [Current proposed terms](distribution/licensing/PROPOSED-SCOPE.md) remain non-operative pending exact scope and supplemental permissions. Historical materials retain their own rights and notices. Do not infer general installation or redistribution permission from this review or public repository visibility. See [reuse issue #24](https://github.com/vixttha/README-HQ/issues/24).
 
 README HQ is designed to remain independent of any mandatory AI provider, paid execution service, or companion tool.
 

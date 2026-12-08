@@ -47,10 +47,11 @@ The root checkout is the development and historical archive workspace, not the a
 For an authorized fresh installation, confirm that the target's dedicated branch is absent and that the target worktree is clean. Record the target product HEAD. Fetch the approved full source commit to a separate source checkout and verify its SHA. Extract only its `distribution/` tree into a new empty directory:
 
 ```sh
-git archive APPROVED_SHA:distribution | tar -x -C EMPTY_DESTINATION
+git archive --format=zip --output=readme-hq-review.zip APPROVED_SHA:distribution
+python -m zipfile -e readme-hq-review.zip EMPTY_DESTINATION
 ```
 
-Replace both placeholders with the approved full SHA and empty destination. Check the extracted inventory against the exact Git tree and applicable notices. Initialize a separate clean branch/worktree using the target's authorized Git procedure, commit only the extracted package, and verify the resulting tree. Do not copy the root developer tree, historical foreign snapshots, or another project's workspace. Do not overwrite a pre-existing installation or adopter-owned records. Record the source and target commits, authorization, inventory, and verification results. Keep the product branch unchanged. Push only with explicit owner permission and applicable distribution rights.
+Replace APPROVED_SHA with the approved full SHA and EMPTY_DESTINATION with a new empty directory. Run these commands in the separate source checkout. The ZIP extraction route works with Git and Python on Windows and Linux; before creating the dedicated branch, compare every extracted byte and required file mode with the source tree. Do not install if the source is review-only. Check the extracted inventory against the exact Git tree and applicable notices. Initialize a separate clean branch/worktree using the target's authorized Git procedure, commit only the extracted package, and verify the resulting tree. Do not copy the root developer tree, historical foreign snapshots, or another project's workspace. Do not overwrite a pre-existing installation or adopter-owned records. Record the source and target commits, authorization, inventory, and verification results. Keep the product branch unchanged. Push only with explicit owner permission and applicable distribution rights.
 
 ## Draft, archive, and publish
 

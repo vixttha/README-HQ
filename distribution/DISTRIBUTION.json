@@ -17,8 +17,8 @@
     },
     {
       "path": "README-GUIDE.md",
-      "source_blob": "b5de23d1a4dd07d0c861ac6389a482872023b1e0",
-      "mode": "100644"
+      "mode": "100644",
+      "generated": true
     },
     {
       "path": "examples/first_action_demo.py",
@@ -125,7 +125,8 @@
     },
     {
       "path": "README.md",
-      "generated": true
+      "generated": true,
+      "mode": "100644"
     },
     {
       "path": "REUSE.md",
