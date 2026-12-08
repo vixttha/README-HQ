@@ -17,9 +17,11 @@ versions/
     CHANGELOG.md
 ```
 
-Keep a local index of accepted versions and publication status. Preserve old records during upgrades. Project records are adopter-owned and are not part of the neutral distribution. The original archive validator and historical Graphify evidence stay upstream pending separate portable implementation and rights review.
+Keep a local index of accepted versions and publication status. Preserve old records during upgrades. Project records are adopter-owned and are not part of the neutral distribution. Historical archive provenance and historical Graphify evidence stay upstream; the portable verifier checks the adopter-owned inventory and frozen bytes.
 
 ## Verify frozen archives
+
+Use the documentation repository root as `--repo`, with every tracked file under `versions/` indexed. Use version names such as `v1.2.3` (or `v1.2.3.4`), lowercase 40-hex Git commit IDs, and lowercase 64-hex SHA-256 digests.
 
 Copy the [blank archive index](archive-index.json) into `versions/index.json` in your project-owned documentation workspace. For each accepted version, add a record with `version`, `status` (accepted or published), `target_commit` (full Git SHA), and `files` (relative paths within the version folder to SHA-256 of frozen bytes, including README.md and CHANGELOG.md). A published record also requires `publication_commit`. Include every archived asset. Commit the records and files, then run from the toolkit root:
 

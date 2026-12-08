@@ -2,7 +2,7 @@
 
 Status: REVIEW_ONLY_NOT_A_GRANT. Owner direction: match VIB's current PolyForm Strict 1.0.0 selection and Option C, not tentative Apache-2.0. [README HQ #24](https://github.com/vixttha/README-HQ/issues/24#issuecomment-7133782277); [VIB #47](https://github.com/vixttha/Version-Issues-Hub/issues/47); [VIB review branch](https://github.com/vixttha/Version-Issues-Hub/tree/5d82ee98555bd0f19b20ec8719dbb57cadd92197/docs/licensing).
 
-This branch prepares a legal review, not a license grant or installable release. Existing [reuse terms](../../REUSE.md), platform terms, applicable law and third-party grants remain unchanged. Do not treat this draft as authorization to distribute README HQ or apply legal terms to another project. No root LICENSE or package changes.
+This document records the historical legal review; the consolidated candidate also contains a review-only portable package, not an authorized distribution. Existing [reuse terms](../../REUSE.md), platform terms, applicable law and third-party grants remain unchanged. Do not treat this draft as authorization to distribute README HQ or apply legal terms to another project. No operative root LICENSE or distribution grant has been approved.
 
 ## Reference and proposed scope
 
@@ -18,4 +18,4 @@ This branch prepares a legal review, not a license grant or installable release.
 3. After separate approval, prepare an operative root LICENSE with unchanged standard text and a scoped notice. Carry approved notices in the dedicated install branch without overwriting adopter root licenses. Validate pinned copies, collisions, upgrade/recovery, output rights boundaries and historical bytes. This review does not add an installer or run live distribution.
 4. Require exact public Ubuntu/Windows and Graphify checks, CodeRabbit review, foundation acceptance, main protection and explicit publication authorization. Keep #24 open until operative terms and rights scope are reviewed. No version, release or main merge authorized.
 
-The existing main integration PR #162 remains held independently. This branch adds review artifacts only.
+The original review remains preserved; the current production candidate is [PR #167](https://github.com/vixttha/README-HQ/pull/167).

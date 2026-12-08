@@ -78,6 +78,9 @@ class UnavailableGitBlob(ValueError):
 class GitTree:
     def __init__(self, root, ref="HEAD", *, draft=False, allow_git_fetch=False, track_draft_reads=False):
         self.root = Path(root).resolve()
+        top = Path(self.git("rev-parse", "--show-toplevel").decode("utf-8").rstrip("\r\n")).resolve()
+        if top != self.root:
+            raise ValueError("--repo must name the Git root; select a nested README with --subproject")
         self.allow_git_fetch = allow_git_fetch
         self.fetched_blobs = set()
         self.commit = self.git("rev-parse", "--verify", "--end-of-options", f"{ref}^{{commit}}").decode().strip()

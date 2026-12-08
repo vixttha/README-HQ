@@ -34,7 +34,7 @@ def main():
     git("init", "--quiet")
     git("add", ".")
     git("-c", "user.name=README HQ Example", "-c", "user.email=example@users.noreply.github.com",
-        "commit", "--quiet", "-m", "First-action example")
+        "-c", "commit.gpgSign=false", "commit", "--quiet", "-m", "First-action example")
     commit = git("rev-parse", "HEAD")
     command = [sys.executable, "run.py"]
     cases = (

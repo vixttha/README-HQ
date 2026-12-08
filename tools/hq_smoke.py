@@ -1,6 +1,7 @@
 """Record explicitly requested first-action outcomes for a pinned checkout."""
 
 from hashlib import sha256
+from http.client import IncompleteRead
 import json
 import os
 from pathlib import Path
@@ -125,7 +126,7 @@ def literal_shell_argv(value, language):
                 quote = None
         elif char in quotes:
             quote = char
-        elif char in "();|&<>*?[]~#" or (language == "bash" and char in "{}"):
+        elif char in "();|&<>*?[]~#" or (language in {"bash", "zsh"} and char in "{}"):
             return None
     if quote or escaped:
         return None
@@ -193,7 +194,7 @@ def run_first_action(tree, spec, *, allow_network=False, subproject=".", include
                     matched = expected["contains"] in body
         except ValueError:
             return {"result": "failed", "failure_codes": ["invalid-https-redirect"], **identity}
-        except (OSError, URLError):
+        except (OSError, URLError, IncompleteRead):
             return {"result": "unresolved", "detail": "network destination could not be reached", **identity}
         failures = []
         if status != expected["http_status"]:
@@ -248,7 +249,10 @@ def run_first_action(tree, spec, *, allow_network=False, subproject=".", include
             if result.returncode:
                 raise ValueError("could not prepare the isolated smoke checkout")
 
-        prepare("init", "--quiet", str(checkout))
+        object_format = tree.git("rev-parse", "--show-object-format").decode().strip()
+        if object_format not in {"sha1", "sha256"}:
+            raise ValueError("unsupported Git object format")
+        prepare("init", "--quiet", "--object-format=" + object_format, str(checkout))
         prepare("-C", str(checkout), "fetch", "--quiet", "--no-tags", "--depth=1", "--",
                 str(tree.root), tree.commit)
         prepare("-C", str(checkout), "checkout", "--quiet", "--detach", tree.commit)

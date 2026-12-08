@@ -389,9 +389,12 @@ async def verify_mcp(graph, receipt):
             stats = await query("graph_stats", {})
             expected = {
                 f"Nodes: {receipt['nodes']}", f"Edges: {receipt['edges']}",
-                f"Built at commit: {receipt['source_commit']}",
             }
-            if not expected <= set(stats.splitlines()):
+            lines = stats.splitlines()
+            commit_line = f"Built at commit: {receipt['source_commit']}"
+            observed_commits = [line for line in lines if line.startswith("Built at commit: ")]
+            if (not expected <= set(lines) or len(observed_commits) != 1 or
+                    observed_commits[0] not in {commit_line, commit_line + " (matches HEAD)"}):
                 raise ValueError("Graphify MCP returned different graph statistics or source SHA")
             for node, targets in destinations.items():
                 for relation in sorted({item[0] for item in targets}):

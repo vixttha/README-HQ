@@ -42,6 +42,14 @@ def repository(files):
 
 
 class ReaderTests(unittest.TestCase):
+    def test_git_tree_rejects_nested_root_identity(self):
+        with repository({"README.md": "root", "docs/README.md": "nested"}) as tree:
+            self.assertEqual(tree.read("README.md"), b"root")
+            self.assertEqual(tree.read("docs/README.md"), b"nested")
+            with self.assertRaisesRegex(ValueError, "must name the Git root"):
+                GitTree(tree.root / "docs")
+
+
     def test_review_publication_observation_refuses_mixed_or_changing_rules(self):
         from check_publication_rules import main
         from unittest.mock import Mock

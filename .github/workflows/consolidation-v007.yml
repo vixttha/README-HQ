@@ -49,6 +49,8 @@ jobs:
           assert not Path('provenistem').exists()
           print('80 original historical commits present, 11 review heads retained as ancestors, separate adoption excluded')
           PY
+      - name: Verify pinned licensing review (not a grant)
+        run: python docs/licensing/verify_review.py
       - name: Verify and extract standalone package
         run: |
           python - <<'PY'
