@@ -42,14 +42,14 @@ For private, internal, unknown or inaccessible targets, use an authorized offlin
 
 ## Install on a dedicated target branch
 
-Use the reviewed full source SHA, not a moving branch tip. Before copying or publishing files, confirm that applicable reuse terms authorize the installation. A trial or review-only licensing draft grants no additional rights. Until then, use the separate source checkout for read-only consumer audits.
+Use the reviewed full source SHA, not a moving branch tip. Before copying or publishing files, confirm that applicable reuse terms authorize the installation. A trial or review-only licensing draft grants no additional rights. Verify an official published release and its exact source tag and checksum before installation; until then, use a separate authorized source checkout for read-only audits.
 
-The root checkout is the development and historical archive workspace, not the adopter package. The [standalone review package](distribution/README.md) is the isolated payload. It remains review-only until the exact version and reuse terms are approved.
+The root checkout is the development and historical archive workspace, not the adopter package. The [standalone package](distribution/README.md) is the isolated payload. Use the official release ZIP and checksum when available; source extraction below is for authorized exact-revision verification and is not publication.
 
 For an authorized fresh installation, confirm that the target's dedicated `readme-hq` branch is absent and that the target worktree is clean. Record the target product HEAD. Fetch the approved full source commit to a separate source checkout and verify its SHA. Extract only its `distribution/` tree into a new empty directory:
 
 ```sh
-git -c core.autocrlf=false -c core.eol=lf archive --format=zip --output=readme-hq-review.zip APPROVED_SHA:distribution
+git -c core.autocrlf=false -c core.eol=lf archive --format=zip --output=readme-hq-verified-source.zip APPROVED_SHA:distribution
 python -m zipfile -e readme-hq-review.zip EMPTY_DESTINATION
 ```
 

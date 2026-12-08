@@ -4,15 +4,15 @@
 
 README HQ is a repository-native documentation authoring and verification toolkit. It helps you explain what a project does, guide readers to a first useful result, preserve README versions, and tie technical claims to evidence.
 
-**Current version** · [README HQ v0.0.6](versions/v0.0.6/README.md) (historical archive baseline, not a GitHub Release)
+**Historical archive baseline** · [README HQ v0.0.6](versions/v0.0.6/README.md)
 
-**Development candidate:** v0.0.7 · [authoritative product version record](VERSION.json)
+**Product version prepared here:** v0.0.7 · [version record](VERSION.json) · [official releases](https://github.com/vixttha/README-HQ/releases)
 
-> **Development status:** The v0.0.7 consolidation preserves the v0.0.6 repair program through checkpoint v0.0.6.140 as historical development evidence. No standalone installable release or operative reuse grant is asserted. See the [consolidation record](docs/consolidation/README.md).
+> The v0.0.7 consolidation preserves the v0.0.6 repair program through checkpoint v0.0.6.140 as historical development evidence. Official availability and authorized installation depend on a verified published release, not this source checkout. See the [consolidation record](docs/consolidation/README.md).
 
 ## Start here
 
-**[Open the README authoring guide](README-GUIDE.md)** — identify your reader, select a first useful action, and check claims against the target repository. This guide is from the v0.0.7 review candidate, not a published package.
+**[Open the README authoring guide](README-GUIDE.md)** — identify your reader, select a first useful action, and check claims against the target repository.
 
 | I want to… | Go to |
 | --- | --- |
@@ -33,7 +33,7 @@ README HQ is a repository-native documentation authoring and verification toolki
 | Technique discovery | Learn reusable practices from an independently versioned catalog. |
 | Evidence maps | Browse version-linked Graphify evidence and its provenance. |
 
-The development candidate implements these workflows with documented boundaries; it is not a promise of complete validation for every markup format, remote resource, or project type.
+The toolkit implements these workflows with documented boundaries; it is not a promise of complete validation for every markup format, remote resource, or project type.
 
 ## Use README HQ
 
@@ -43,14 +43,14 @@ The development candidate implements these workflows with documented boundaries;
 4. Draft the README, verify its navigation and first useful action, then record the results.
 5. Archive the accepted draft and publish it only after owner approval.
 
-For mechanical validation, use Git and Python 3.11+ in an authorized reviewed source checkout, not an unapproved consumer installation. From the candidate root:
+For mechanical validation, use Git and Python 3.11+ in an authorized source checkout. From the source root:
 
 ```sh
 python -m pip install --require-hashes -r tools/requirements.txt
 python examples/first_action_demo.py first-action-evidence
 ```
 
-The [first-action example](README-GUIDE.md#run-the-first-action-example) creates a disposable Git repository and three receipts: passing, failing, and unchecked. Choose a new output directory. See the [previous exact-revision validation](https://github.com/vixttha/README-HQ/actions/runs/48150477138) and [dogfood smoke run](https://github.com/vixttha/README-HQ/actions/runs/48125178373) for bounded historical verification. The [standalone package review](distribution/README.md) is a candidate, not an approved distribution. For the source workspace's installation review procedure, see [the dedicated branch guide](README-GUIDE.md#install-on-a-dedicated-target-branch).
+The [first-action example](README-GUIDE.md#run-the-first-action-example) creates a disposable Git repository and three receipts: passing, failing, and unchecked. Choose a new output directory. See the [previous exact-revision validation](https://github.com/vixttha/README-HQ/actions/runs/48150477138) and [dogfood smoke run](https://github.com/vixttha/README-HQ/actions/runs/48125178373) for bounded historical verification. Obtain the verified ZIP and checksum from the [official releases](https://github.com/vixttha/README-HQ/releases); do not install an unpublished or unauthorized snapshot. See [the dedicated branch guide](README-GUIDE.md#install-on-a-dedicated-target-branch).
 
 ## BNAI branch tools
 
@@ -73,7 +73,7 @@ See the [consolidation record](docs/consolidation/README.md) for branch disposit
 
 ## Licensing and distribution
 
-The owner approved [PolyForm Strict 1.0.0](LICENSE) and [scoped supplemental terms](NOTICE.md) for designated original README HQ material, effective only upon authorized publication. The [exact package scope](distribution/licensing/APPROVED-SCOPE.json) excludes independent and uncleared material. Historical materials retain their own rights and notices. Do not infer general installation or redistribution permission from this review or public repository visibility. See [reuse issue #24](https://github.com/vixttha/README-HQ/issues/24).
+The owner approved [PolyForm Strict 1.0.0](LICENSE) and [scoped supplemental terms](NOTICE.md) for designated original README HQ material, effective only upon authorized publication. The [exact package scope](distribution/licensing/APPROVED-SCOPE.json) excludes independent and uncleared material. Historical materials retain their own rights and notices. Do not infer general installation or redistribution permission from a source checkout or public repository visibility. See [reuse issue #24](https://github.com/vixttha/README-HQ/issues/24).
 
 README HQ is designed to remain independent of any mandatory AI provider, paid execution service, or companion tool.
 

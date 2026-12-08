@@ -3,7 +3,7 @@
   "product": "README HQ",
   "canonical_archive_version": "v0.0.6",
   "development_version": "v0.0.7",
-  "release_status": "OWNER_AUTHORIZED_CANDIDATE_PENDING_QUALIFICATION",
+  "release_status": "VERIFY_OFFICIAL_PUBLICATION_EXTERNALLY",
   "production_branch": "main",
   "production_sha": "a7a989ffb6b664df86aae0ea01053ea2fc0a4405",
   "release_candidate_branch": "repair/v0.0.7-release-candidate",
@@ -15,7 +15,7 @@
   },
   "historical_versions": "versions/README.md",
   "distribution": "distribution/",
-  "licensing_status": "Owner-approved core PolyForm Strict 1.0.0 and full-package supplemental installation permissions staged; owner-held rights only; effective on authorized publication",
+  "licensing_status": "Owner-approved core PolyForm Strict 1.0.0 and full-package supplemental installation permissions; owner-held rights only; effective on authorized publication",
   "release_gates": [
     "substantive acceptance and residual scope reconciliation including #156 and #158; verified release-blocking defects addressed",
     "mechanical verification of exact core and full-package supplemental rights scope; preserve third-party rights and prior grants",
@@ -32,6 +32,6 @@
     "approved_on": "2026-12-08",
     "external_review": "advisory; verified release-blocking defects remain mandatory",
     "publication_status_authority": "verified GitHub release, tag/source and package checksum; this record does not assert publication",
-    "implementation_status": "law recorded; native publication automation and release-neutral package metadata pending"
+    "implementation_status": "law recorded; verify native publisher qualification and actual protection separately"
   }
 }
