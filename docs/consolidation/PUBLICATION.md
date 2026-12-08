@@ -1,0 +1,11 @@
+# Native publication procedure
+
+Follow [the release law](RELEASE-LAW.md). Before authorizing a release, reconcile substantive acceptance (including #156 and #158 for v0.0.7), internal audit and licensing, ensure the approved ruleset is active with no unnecessary bypasses, and merge the qualified candidate through the normal PR. Confirm the six native checks passed on the actual integrated main SHA. CodeRabbit is advisory.
+
+The owner opens Actions → Publish README HQ → Run workflow on main, enters the version, exact current main SHA, and the confirmation `I authorize this exact qualified release`. This is the owner's explicit acceptance of substantive evidence and applicable rights, not a machine certification of those judgments. The publisher independently checks current main, active rules and native main push jobs. It uses no administrator credential and cannot enable protection. Only the publisher job receives contents-write; prepare and public readback are read-only.
+
+The package uses exact tracked Git blob bytes, deterministic ZIP ordering and file modes. The separate package step and publisher independently produce the same checksum. The publisher refuses existing tags or releases, creates the exact tag, creates a draft and downloads both assets for verification, then publishes. A final job anonymously downloads the actual public release and installs it into a disposable adopter branch. Check the final job and preserved artifacts before declaring completion. Upgrade/rollback evidence remains in the native portable qualification.
+
+**Recovery:** if execution stops after tag or draft creation, preserve it and record the failure; do not rerun blindly, move a tag, delete a published release, or overwrite assets. Inspect exact tag, draft and asset hashes and get an explicit bounded recovery decision before resuming publication. The owner must repair any administrative or platform permission failure. Use immutable releases where available and authorized. GitHub workflow dispatch is only available after the workflow is integrated into default main.
+
+Design verification runs as part of the ordinary reader suite; no test dispatch creates a release. Live publishing and public installation remain unverified until a real authorized execution succeeds.

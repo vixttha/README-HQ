@@ -1,0 +1,111 @@
+name: Publish README HQ
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: Intended product version (vX.Y.Z)
+        required: true
+        type: string
+      source:
+        description: Exact qualified main commit SHA
+        required: true
+        type: string
+      acceptance:
+        description: 'Type: I authorize this exact qualified release (attests substantive acceptance and rights)'
+        required: true
+        type: string
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: readme-hq-publication
+  cancel-in-progress: false
+env:
+  RELEASE_VERSION: ${{ inputs.version }}
+  RELEASE_SOURCE: ${{ inputs.source }}
+  RELEASE_ACCEPTANCE: ${{ inputs.acceptance }}
+  RELEASE_TRIGGERING_ACTOR: ${{ github.triggering_actor }}
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    outputs:
+      checksum: ${{ steps.package.outputs.checksum }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405
+        with:
+          python-version: '3.12'
+      - name: Verify exact owner dispatch and protected main qualification
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python tools/publish_release.py preflight --version "$RELEASE_VERSION" --source "$RELEASE_SOURCE"
+      - name: Verify exact rights scope
+        run: python docs/licensing/verify_review.py
+      - name: Run publisher regressions
+        run: python -m unittest discover -s tests -p 'test_readme_publish.py' -v
+      - name: Assemble exact reproducible package
+        id: package
+        run: |
+          checksum=$(python tools/publish_release.py package --version "$RELEASE_VERSION" --source "$RELEASE_SOURCE" --output "$RUNNER_TEMP/release-assets")
+          echo "checksum=$checksum" >> "$GITHUB_OUTPUT"
+      - name: Preserve qualified package
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: qualified-release-${{ github.sha }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/release-assets/
+  publish:
+    needs: prepare
+    if: github.ref == 'refs/heads/main' && github.actor == github.repository_owner && github.triggering_actor == github.repository_owner && github.event.repository.visibility == 'public'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405
+        with:
+          python-version: '3.12'
+      - name: Create exact tag and draft, verify assets, publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EXPECTED_SHA256: ${{ needs.prepare.outputs.checksum }}
+        run: python tools/publish_release.py publish --version "$RELEASE_VERSION" --source "$RELEASE_SOURCE" --checksum "$EXPECTED_SHA256" --output "$RUNNER_TEMP/release-assets"
+  verify:
+    needs: [prepare, publish]
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405
+        with:
+          python-version: '3.12'
+      - name: Verify publicly downloaded package and isolated installation
+        env:
+          EXPECTED_SHA256: ${{ needs.prepare.outputs.checksum }}
+        run: python tools/publish_release.py verify --version "$RELEASE_VERSION" --source "$RELEASE_SOURCE" --checksum "$EXPECTED_SHA256" --output "$RUNNER_TEMP/published-assets"
+      - name: Preserve published verification evidence
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: published-verification-${{ github.sha }}-${{ github.run_attempt }}
+          path: |
+            ${{ runner.temp }}/published-assets/
+            ${{ runner.temp }}/public-demo-receipts/
+            ${{ runner.temp }}/public-navigation.json
+          if-no-files-found: ignore
