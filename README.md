@@ -1,61 +1,75 @@
 # README HQ
 
-README HQ helps people understand a GitHub project and take their first useful step. It gives coding agents the same starting point, with links to repository instructions, test commands, and the evidence behind version and compatibility claims.
+**Write project documentation that people and coding agents can navigate, use, and verify.**
+
+README HQ is a repository-native documentation authoring and verification toolkit. It helps you explain what a project does, guide readers to a first useful result, preserve README versions, and tie technical claims to evidence.
 
 **Current version** · [README HQ v0.0.6](versions/v0.0.6/README.md)
 
-| If you want to | Start here |
+> **Development status:** The v0.0.6 repair program through checkpoint v0.0.6.140 is awaiting publication review. No standalone installable release or operative reuse grant is asserted. See [publication review #162](https://github.com/vixttha/README-HQ/pull/162).
+
+## Start here
+
+**[Open the README authoring guide](README-GUIDE.md)** — identify your reader, select a first useful action, and check claims against the target repository. This guide is from the publication candidate, not a published package.
+
+| I want to… | Go to |
 | --- | --- |
-| Find a current or historical README | [Version index](versions/README.md) |
-| Explore changes and evidence by version | [Graphify HQ](graphify-hq/README.md) |
-| Improve a README in your own repository | [README guide](README-GUIDE.md) |
-| Request a detailed repository review | [Repository audit](audits/README.md) |
-| Browse techniques learned from reviews | [README Technique Library](https://github.com/vixttha/README-HQ/tree/README-Technique-Library) |
-| Invoke README HQ from an agent | [Agent entry point](AGENTS.md) |
+| Improve a project README | [Authoring guide](README-GUIDE.md) |
+| Find reusable documentation practices | [Technique Library](https://github.com/vixttha/README-HQ/tree/88feb6971d2f49c530535f09d0defb1e9e1808bf) |
+| Review a repository | [Audit workflow](audits/README.md) |
+| Browse versioned documents | [Version archive](https://github.com/vixttha/README-HQ/tree/b1bbc9a72a5193afcaeaf823f097753070bfa43f/versions) |
+| Browse version-linked evidence maps | [Graphify HQ](graphify-hq/README.md) |
+| Start an agent-assisted review | [Agent entry point](AGENTS.md) |
 
-## Use README HQ
+## What the toolkit does
 
-For the current repair trial, ask your agent to use `vixttha/README-HQ` at `repair/v0.0.6-integration-candidate` (the combined v0.0.6 repair draft, not a published release) and name the target repository. Resolve the branch to an exact SHA and confirm it against the approved review evidence before use. The agent records the exact trial commit and reads the target repository’s own instructions. Use `readme-hq` for the published version archive.
+| Capability | Purpose |
+| --- | --- |
+| README authoring | Choose useful reader routes, document prerequisites and first actions, and verify claims. |
+| Documentation validation | Check supported markup navigation, links, media, and optional first-action smoke tests with receipts. |
+| Version history | Keep drafts, accepted archives, publication records, and evidence distinguishable. |
+| Technique discovery | Learn reusable practices from an independently versioned catalog. |
+| Evidence maps | Browse version-linked Graphify evidence and its provenance. |
 
-To check a README HQ checkout, use Python 3.11 or newer.
+The development candidate implements these workflows with documented boundaries; it is not a promise of complete validation for every markup format, remote resource, or project type.
+
+## Try the authoring workflow
+
+1. Select the target repository and record its exact commit.
+2. Read its applicable instructions and actual implementation.
+3. Choose techniques for the reader's goal from the pinned library.
+4. Draft the README, verify its navigation and first useful action, then record the results.
+5. Archive the accepted draft and publish it only after owner approval.
+
+For mechanical validation, use Git and Python 3.11+ in an authorized reviewed source checkout, not an unapproved consumer installation. From the candidate root:
 
 ```sh
-git clone --branch repair/v0.0.6-integration-candidate https://github.com/vixttha/README-HQ.git
-cd README-HQ
-# Replace with the full commit SHA from the accepted review, not a branch tip.
-approved_sha=REPLACE_WITH_APPROVED_40_CHARACTER_SHA
-case "$approved_sha" in
-  *[!0-9a-f]*|'') exit 1 ;;
-esac
-test "${#approved_sha}" -eq 40 &&
-git checkout --detach "$approved_sha" &&
-test "$(git rev-parse HEAD)" = "$approved_sha" &&
-python3 -m pip install --require-hashes -r tools/requirements.txt &&
-python3 tools/check_readme_hq.py
+python -m pip install --require-hashes -r tools/requirements.txt
+python examples/first_action_demo.py first-action-evidence
 ```
 
-To audit a consumer, run `python3 tools/check_readme_hq.py --repo /path/to/project --ref HEAD --receipt audit.json`. Point `--repo` at the Git root. Use `--subproject` for a monorepo package or `--profile reference` for reference-only documentation. A rich-text README whose navigation cannot be checked produces an incomplete receipt and exits 2. The receipt records the selected scope and identifies an origin-derived repository name as inferred. Git blob reads are offline by default. Use `--allow-git-fetch` for a partial clone when its promisor may supply missing blobs. The receipt lists blobs retrieved under that option.
+The [first-action example](README-GUIDE.md#run-the-first-action-example) creates a disposable Git repository and three receipts: passing, failing, and unchecked. Choose a new output directory. See the [exact-candidate validation](https://github.com/vixttha/README-HQ/actions/runs/45676121514) and [dogfood smoke run](https://github.com/vixttha/README-HQ/actions/runs/48125178373) for bounded historical verification. The [standalone installation review](https://github.com/vixttha/README-HQ/tree/repair/standalone-distribution-candidate) is a candidate, not an approved distribution. For the source workspace's installation review procedure, see [the dedicated branch guide](README-GUIDE.md#install-on-a-dedicated-target-branch).
 
-Follow the [first-action receipt example](README-GUIDE.md#run-the-first-action-example), or pass `--smoke smoke.json` to check a documented first action at the selected commit. A local spec uses `commit`, `argv`, and `expected.exit` with an output marker (`expected.contains`) or a file outcome (`expected.file`). Commands and expected files use the selected subproject in a temporary shallow Git checkout with independent metadata. The command runs with the caller’s privileges. A marker can select `expected.stream` as `stdout` or `stderr`. The default, `either`, matches within a single stream.
+## BNAI branch tools
 
-A remote spec uses `commit`, an HTTPS `url`, and `expected.http_status`. With `--allow-network`, the receipt records the effective URL’s origin and SHA-256 digest. You can require an exact match with `expected.final_url`. Use `expected.contains` for a marker in the first 1,000,000 bytes of the response body. HTTP 401, 403, and 429 are reported as gated.
+These are separate development workspaces, not mandatory README HQ runtime dependencies.
 
-On Windows, install the same requirements with `py -3 -m pip install --require-hashes -r tools/requirements.txt` and use `py -3 tools/check_readme_hq.py`. A passing check prints counts for the version index, archived technique registry, local navigation, and archived source files.
+| Workspace | Responsibility |
+| --- | --- |
+| [readme-hq](https://github.com/vixttha/README-HQ/tree/readme-hq) | Published archive and documentation history |
+| [README Technique Library](https://github.com/vixttha/README-HQ/tree/README-Technique-Library) | Reusable documentation knowledge |
+| [Personal copy](https://github.com/vixttha/README-HQ/tree/Personal-Copy-README-HQ) | README HQ's own documentation trial |
+| [Provenistem](https://github.com/vixttha/README-HQ/tree/Provenistem) | Existing project ideas and features; legacy installation |
+| [Version Issues Hub](https://github.com/vixttha/README-HQ/tree/Version-Issues-Hub) | Development checkpoints |
+| [Veraphify](https://github.com/vixttha/README-HQ/tree/Veraphify) | Version evidence; pinned preview installation |
+| [Lydite Test Vault](https://github.com/vixttha/README-HQ/tree/Lydite-Test-Vault) | Test catalog; pinned portable starter |
 
-The branch keeps versions and audit findings available between sessions. An authorized human or agent starts each audit, records each new finding, and reviews any resulting project changes.
+## Verification and development
 
-See the [learning intake](learning/README.md) and [reuse and attribution terms](REUSE.md).
+Follow the [integration acceptance issue](https://github.com/vixttha/README-HQ/issues/156) and [publication candidate](https://github.com/vixttha/README-HQ/pull/162) for outstanding checks. A passing mechanical check is not release approval. Report reproducible defects with the exact revision, command, environment, and redacted output in [GitHub Issues](https://github.com/vixttha/README-HQ/issues).
 
-## Engineering ecosystem
+## Licensing and distribution
 
-[Owner-approved six architectural laws](ENGINEERING-LAWS.md) apply to this product. Standalone operation and owner authority remain unchanged. The product has no mandatory coordination-tool dependency.
+The owner has selected PolyForm Strict 1.0.0 for cleared original README HQ material. [Licensing review #163](https://github.com/vixttha/README-HQ/pull/163) remains non-operative pending exact scope and supplemental permissions. Historical materials retain their own rights and notices. Do not infer general installation or redistribution permission from this review or public repository visibility. See [reuse issue #24](https://github.com/vixttha/README-HQ/issues/24).
 
-## Agent capability discovery — v1
-
-<!-- agent-capability:v1
-{"schema_version":1,"id":"readme-hq","branch":"readme-hq","entrypoint":"AGENTS.md","scope":"Documentation authoring and version history","required_ecosystem_tools":[],"authority":"owner","discovery":"read-only","versioning":"independent"}
--->
-
-A compatible agent may enumerate the target repository's branch refs, resolve this branch to a commit, and read its entry point at that exact commit. Read-only discovery confers no execution, write, integration or release authority. If this branch or marker is absent, the tool is absent or legacy/unverified; continue independently. Check the target's own instructions and owner scope before any action. The marker describes a capability, not a required registry or package version.
-
-Installation convention: human or agent selects a reviewed exact source SHA, checks the dedicated target branch and collisions, follows [this product's own installation guide](README-GUIDE.md#install-on-a-dedicated-target-branch), and records source/target SHA and preserved product state. Never merge a template workspace wholesale into product source. Existing installations require explicit reviewed upgrades; preserve local records and prior receipts. Optional evidence links do not authorize writes. No mandatory coordinator or other ecosystem tool.
+README HQ is designed to remain independent of any mandatory AI provider, paid execution service, or companion tool.
