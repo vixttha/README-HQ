@@ -253,6 +253,8 @@ def public_verify(version, source, expected, output):
         require(not git("ls-files", cwd=fixture), "fixture index is not empty")
         with zipfile.ZipFile(archive) as z:
             z.extractall(fixture)
+        for name, (mode, _) in inventory(source).items():
+            (fixture / name).chmod(0o755 if mode == "100755" else 0o644)
         git("add", ".", cwd=fixture)
         git("-c", "commit.gpgsign=false", "commit", "-qm", "Install published README HQ", cwd=fixture)
         require(git("rev-parse", "main", cwd=fixture) == main, "adopter main changed")
@@ -265,8 +267,11 @@ def public_verify(version, source, expected, output):
         subprocess.run([sys.executable, str(fixture / "tools/check_readme_hq.py"), "--repo", str(fixture),
                         "--profile", "reference", "--receipt", str(output.parent / "public-navigation.json")],
                        cwd=fixture, check=True)
-    print(json.dumps({"release": release["html_url"], "source": source, "sha256": expected,
-                      "actual_public_package": "verified", "disposable_install": "passed"}))
+    witness = {"release": release["html_url"], "release_id": release["id"], "source": source,
+               "sha256": expected, "actual_public_package": "verified", "disposable_install": "passed",
+               "scope": "public asset readback and disposable Git adopter, not a real external production adopter"}
+    (output.parent / "public-release-witness.json").write_text(json.dumps(witness, indent=2) + "\n", encoding="utf-8")
+    print(json.dumps(witness))
 
 
 if __name__ == "__main__":

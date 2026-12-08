@@ -110,4 +110,5 @@ jobs:
             ${{ runner.temp }}/published-assets/
             ${{ runner.temp }}/public-demo-receipts/
             ${{ runner.temp }}/public-navigation.json
+            ${{ runner.temp }}/public-release-witness.json
           if-no-files-found: ignore
