@@ -1,2 +1,3 @@
-# README-HQ
-Versioned README archives, repository audits, and a shared technique library for humans and coding agents.
+# v0.0.7 production acceptance review
+
+Pinned candidate: cfe96ecb8cb0ec741c8306119da8f8aedfaf486c. Single-agent direct GitHub review, no VIB. Replays the original focused and real-source controls and reviews every current unchecked observation. The 67-row original criterion ledger is preserved verbatim, not relabeled as passed. The 31-file licensing inventory is a review checklist, not a grant. The proposed main ruleset requires the six exact public check contexts and a PR with zero mandatory approvals for a solo owner, resolved threads, no force-push or deletion; owner exact-SHA authorization remains separate. No live queue is required for this personal repository; the queue trigger is checked as a portable source capability. No settings or product branches changed by this audit.
