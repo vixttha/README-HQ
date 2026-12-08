@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "pr": 163,
+      "head": "repair/v0.0.6-licensing-review",
+      "sha": "f78240ec4a481a63dffee119ab463261ce1ba0af",
+      "base": "repair/v0.0.6-publication-candidate",
+      "base_sha": "5adfd75f7a3a5864626bdbebff5d2249c381a975",
+      "disposition": "INCORPORATED_REVIEW_ONLY",
+      "reason": "retain exact legal review documents and ancestry; no grant until exact rights clearance"
+    },
+    {
+      "pr": 162,
+      "head": "repair/v0.0.6-publication-candidate",
+      "sha": "43e29074099742a2c73741176286a44ccdf861a1",
+      "base": "main",
+      "base_sha": "a7a989ffb6b664df86aae0ea01053ea2fc0a4405",
+      "disposition": "ANCESTRY_RETAINED",
+      "reason": "head is ancestor of full homepage source; preserve original evidence; no blanket issue acceptance"
+    },
+    {
+      "pr": 160,
+      "head": "repair/v0.0.6-integration-candidate",
+      "sha": "5adfd75f7a3a5864626bdbebff5d2249c381a975",
+      "base": "audit/v0.0.6-integration-rehearsal",
+      "base_sha": "95a54600184d7b95235fc401eb26797cf4ab5b57",
+      "disposition": "ANCESTRY_RETAINED",
+      "reason": "head is ancestor of full homepage source; preserve original evidence; no blanket issue acceptance"
+    },
+    {
+      "pr": 157,
+      "head": "audit/v0.0.6-integration-rehearsal",
+      "sha": "95a54600184d7b95235fc401eb26797cf4ab5b57",
+      "base": "repair/v0.0.6-batch-5",
+      "base_sha": "d12d5c6bd82fe448f64adb3ae48024296b8e6db4",
+      "disposition": "ANCESTRY_RETAINED",
+      "reason": "head is ancestor of full homepage source; preserve original evidence; no blanket issue acceptance"
+    },
+    {
+      "pr": 152,
+      "head": "adopt/provenistem-readme-hq",
+      "sha": "631a06c1abf31b27a982bfdec7a97806b10df7e8",
+      "base": "readme-hq",
+      "base_sha": "788f2127d3cf004ac5615d21364f5b56e4f7dd31",
+      "disposition": "EXCLUDED_INDEPENDENT_ADOPTION",
+      "reason": "30 added files install a separate tool inside product; preserve its branch, defer actual separate workspace migration"
+    },
+    {
+      "pr": 151,
+      "head": "repair/v0.0.6-batch-5",
+      "sha": "d12d5c6bd82fe448f64adb3ae48024296b8e6db4",
+      "base": "repair/v0.0.6-batch-4",
+      "base_sha": "921609e7a037d0ca37c66d8ef6438642cbeb17ea",
+      "disposition": "ANCESTRY_RETAINED",
+      "reason": "head is ancestor of full homepage source; preserve original evidence; no blanket issue acceptance"
+    },
+    {
+      "pr": 150,
+      "head": "repair/technique-library-routing",
+      "sha": "90c2944f9c293313af42042fa9a782a69f4e431b",
+      "base": "repair/v0.0.6",
+      "base_sha": "8d50caec2bc6fcb998994a1fd302294a029325f9",
+      "disposition": "ANCESTRY_RETAINED",
+      "reason": "head is ancestor of full homepage source; preserve original evidence; no blanket issue acceptance"
+    },
+    {
+      "pr": 145,
+      "head": "repair/v0.0.6-batch-4",
+      "sha": "921609e7a037d0ca37c66d8ef6438642cbeb17ea",
+      "base": "repair/v0.0.6-batch-3",
+      "base_sha": "dc8ef21763240168227d67445f02fc4a05ea071c",
+      "disposition": "ANCESTRY_RETAINED",
+      "reason": "head is ancestor of full homepage source; preserve original evidence; no blanket issue acceptance"
+    },
+    {
+      "pr": 144,
+      "head": "repair/v0.0.6-batch-3",
+      "sha": "dc8ef21763240168227d67445f02fc4a05ea071c",
+      "base": "repair/v0.0.6-batch-2",
+      "base_sha": "941f6b49aac6ab78076f088ad6b58a00e9f03477",
+      "disposition": "ANCESTRY_RETAINED",
+      "reason": "head is ancestor of full homepage source; preserve original evidence; no blanket issue acceptance"
+    },
+    {
+      "pr": 142,
+      "head": "repair/v0.0.6-batch-2",
+      "sha": "941f6b49aac6ab78076f088ad6b58a00e9f03477",
+      "base": "repair/v0.0.6-batch-1",
+      "base_sha": "774bf783850162f731f3e38aff0f52b99a5202fc",
+      "disposition": "ANCESTRY_RETAINED",
+      "reason": "head is ancestor of full homepage source; preserve original evidence; no blanket issue acceptance"
+    },
+    {
+      "pr": 141,
+      "head": "repair/v0.0.6-batch-1",
+      "sha": "774bf783850162f731f3e38aff0f52b99a5202fc",
+      "base": "repair/v0.0.6",
+      "base_sha": "8d50caec2bc6fcb998994a1fd302294a029325f9",
+      "disposition": "ANCESTRY_RETAINED",
+      "reason": "head is ancestor of full homepage source; preserve original evidence; no blanket issue acceptance"
+    },
+    {
+      "pr": 68,
+      "head": "repair/v0.0.6",
+      "sha": "8d50caec2bc6fcb998994a1fd302294a029325f9",
+      "base": "main",
+      "base_sha": "a7a989ffb6b664df86aae0ea01053ea2fc0a4405",
+      "disposition": "ANCESTRY_RETAINED",
+      "reason": "head is ancestor of full homepage source; preserve original evidence; no blanket issue acceptance"
+    }
+  ]
+}

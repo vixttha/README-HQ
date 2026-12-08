@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "product": "README HQ",
+  "canonical_archive_version": "v0.0.6",
+  "development_version": "v0.0.7",
+  "release_status": "VERIFY_OFFICIAL_PUBLICATION_EXTERNALLY",
+  "production_branch": "main",
+  "production_sha": "a7a989ffb6b664df86aae0ea01053ea2fc0a4405",
+  "release_candidate_branch": "repair/v0.0.7-release-candidate",
+  "source_full_candidate": "99301fbb685c8a933f9b52b7c28c6bb40d26c587",
+  "prior_checkpoints": {
+    "range": "v0.0.6.1–v0.0.6.140",
+    "meaning": "historical repair identifiers, not releases",
+    "evidence_ref": "c8a70ad2e1a06cad5f058fcc691c21860eb51915"
+  },
+  "historical_versions": "versions/README.md",
+  "distribution": "distribution/",
+  "licensing_status": "Owner-approved core PolyForm Strict 1.0.0 and full-package supplemental installation permissions; owner-held rights only; effective on authorized publication",
+  "release_gates": [
+    "substantive acceptance and residual scope reconciliation including #156 and #158; verified release-blocking defects addressed",
+    "mechanical verification of exact core and full-package supplemental rights scope; preserve third-party rights and prior grants",
+    "exact-revision native public-runner qualification and Internal Auditor acceptance; CodeRabbit advisory, actual findings evaluated",
+    "retain applicable v0.0.7 extended qualification: real-checkpoint Veraphify replay, isolated install/upgrade/recovery, rendered link witness; eligible adopter queue witness when available",
+    "authorized integration and publisher capability; optional protection is not a gate",
+    "owner-authorized integration, publication, checksum and actual published-package readback"
+  ],
+  "version_policy": "No VIB. A product version is a meaningful release; issue numbers and commit SHAs track work. Archive and companion versions independent. Intended version here; qualification by exact-revision evidence; official publication by verified GitHub release, tag and checksum. Update this record only by reviewed product decision.",
+  "production_sha_observation": "Historical main observation before v0.0.7 integration; verify live main and published release separately.",
+  "release_law": {
+    "id": "README-HQ-LAW-RELEASE-001",
+    "path": "docs/consolidation/RELEASE-LAW.md",
+    "approved_on": "2026-12-08",
+    "external_review": "advisory; verified release-blocking defects remain mandatory",
+    "publication_status_authority": "verified GitHub release, tag/source and package checksum; this record does not assert publication",
+    "implementation_status": "law and publisher implemented; verify native qualification and actual publication separately",
+    "protection": "optional; owner directs main remain unprotected (2026-12-08)"
+  }
+}

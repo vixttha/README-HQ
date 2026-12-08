@@ -1,0 +1,499 @@
+{
+  "schema_version": 1,
+  "observed_date": "2026-12-08",
+  "repository": "vixttha/README-HQ",
+  "scope": "all 80 pre-consolidation branches; labels are recorded dispositions, not ref renames or deletions",
+  "new_branch": {
+    "name": "repair/v0.0.7-release-candidate",
+    "status": "Active",
+    "sha": "resolve current candidate ref; no self-referential hash"
+  },
+  "counts": {
+    "Active": 6,
+    "Retired": 15,
+    "Legacy": 2,
+    "Historical": 57
+  },
+  "branches": [
+    {
+      "branch": "Lydite-Test-Vault",
+      "sha": "3e66b90725e3b1e8c99da9c890719454bdb1009e",
+      "status": "Active",
+      "reason": "durable workspace or default/canonical reference; product development only on consolidated candidate"
+    },
+    {
+      "branch": "Personal-Copy-README-HQ",
+      "sha": "14102efd88dcc2fc5244684ab8e96bf92d5140a5",
+      "status": "Active",
+      "reason": "durable workspace or default/canonical reference; product development only on consolidated candidate"
+    },
+    {
+      "branch": "Provenistem",
+      "sha": "526f07a0775fe515960d413d2ec0681eef30e6fa",
+      "status": "Legacy",
+      "reason": "older installed catalog or mapping baseline; preserve for reviewed migration"
+    },
+    {
+      "branch": "README-Technique-Library",
+      "sha": "88feb6971d2f49c530535f09d0defb1e9e1808bf",
+      "status": "Active",
+      "reason": "durable workspace or default/canonical reference; product development only on consolidated candidate"
+    },
+    {
+      "branch": "README-Technique-Library-v0.0.1",
+      "sha": "059f5fb4d1c0c738736f9050a016dc8e46b46178",
+      "status": "Historical",
+      "reason": "frozen evidence, plan, policy, snapshot or research reference; no new product work"
+    },
+    {
+      "branch": "Veraphify",
+      "sha": "ba61e2c8d485974742ed2c9dcca8c77de9a3308e",
+      "status": "Active",
+      "reason": "durable workspace or default/canonical reference; product development only on consolidated candidate"
+    },
+    {
+      "branch": "Version-Issues-Hub",
+      "sha": "163e3543cbbd45b3666c7f999689139876de8efa",
+      "status": "Retired",
+      "reason": "owner-retired marker"
+    },
+    {
+      "branch": "adopt/provenistem-readme-hq",
+      "sha": "631a06c1abf31b27a982bfdec7a97806b10df7e8",
+      "status": "Retired",
+      "reason": "superseded in-product adoption proposal; separate workspace required"
+    },
+    {
+      "branch": "archive/vib/1844f33a69e038d87e5bdb3f9fdef2b8a416e6c1",
+      "sha": "1844f33a69e038d87e5bdb3f9fdef2b8a416e6c1",
+      "status": "Historical",
+      "reason": "frozen evidence, plan, policy, snapshot or research reference; no new product work"
+    },
+    {
+      "branch": "audit/finalization-adoption-preflight",
+      "sha": "ac7531f2cfc72cb9db9f63b05f26c21d4a15d83b",
+      "status": "Historical",
+      "reason": "frozen evidence, plan, policy, snapshot or research reference; no new product work"
+    },
+    {
+      "branch": "audit/finalization-installations-2026-12-08",
+      "sha": "f001041857e882e413dae68fce15a187d2fe0079",
+      "status": "Historical",
+      "reason": "frozen evidence, plan, policy, snapshot or research reference; no new product work"
+    },
+    {
+      "branch": "audit/technique-library-indexing",
+      "sha": "6a94f4a2ff6cda280fc2366db6a8f118d06594d1",
+      "status": "Historical",
+      "reason": "frozen evidence, plan, policy, snapshot or research reference; no new product work"
+    },
+    {
+      "branch": "audit/technique-library-verify",
+      "sha": "3660a6b7fc94c19d6eea37536900635f45103d86",
+      "status": "Historical",
+      "reason": "frozen evidence, plan, policy, snapshot or research reference; no new product work"
+    },
+    {
+      "branch": "audit/v0.0.6-assurance",
+      "sha": "12d4ae9209f4c305c81b26a4e4be8a7f62a181b0",
+      "status": "Historical",
+      "reason": "frozen evidence, plan, policy, snapshot or research reference; no new product work"
+    },
+    {
+      "branch": "audit/v0.0.6-batch-1-evidence",
+      "sha": "cb5cc01879c6f8aff20b18ade44ceb52ea80a4f8",
+      "status": "Historical",
+      "reason": "frozen evidence, plan, policy, snapshot or research reference; no new product work"
+    },
+    {
+      "branch": "audit/v0.0.6-batch-2-evidence",
+      "sha": "c3e9159da16a0fce3d41ea436362617e2a1502d0",
+      "status": "Historical",
+      "reason": "frozen evidence, plan, policy, snapshot or research reference; no new product work"
+    },
+    {
+      "branch": "audit/v0.0.6-batch-3-evidence",
+      "sha": "95283368da8e7ff7e9c6c540d03fbffc52e43535",
+      "status": "Historical",
+      "reason": "frozen evidence, plan, policy, snapshot or research reference; no new product work"
+    },
+    {
+      "branch": "audit/v0.0.6-batch-4-evidence",
+      "sha": "6b8c0ed10d000a38c22612b614ea0233fa8d51db",
+      "status": "Historical",
+      "reason": "frozen evidence, plan, policy, snapshot or research reference; no new product work"
+    },
+    {
+      "branch": "audit/v0.0.6-batch-5-evidence",
+      "sha": "2a922d88933df5cebb90dd805367f731e60c0e93",
+      "status": "Historical",
+      "reason": "frozen evidence, plan, policy, snapshot or research reference; no new product work"
+    },
+    {
+      "branch": "audit/v0.0.6-boundaries",
+      "sha": "6fb7785c8ad8a983b03a400a104e3b7bbe8ea988",
+      "status": "Historical",
+      "reason": "frozen evidence, plan, policy, snapshot or research reference; no new product work"
+    },
+    {
+      "branch": "audit/v0.0.6-entrypoints",
+      "sha": "43c98fafc931cf6a1acc6e494b91c2118e02035a",
+      "status": "Historical",
+      "reason": "frozen evidence, plan, policy, snapshot or research reference; no new product work"
+    },
+    {
+      "branch": "audit/v0.0.6-foundation-reconciliation",
+      "sha": "320bd3901e5d3a94ff3101a03ee64d12bcec85af",
+      "status": "Historical",
+      "reason": "frozen evidence, plan, policy, snapshot or research reference; no new product work"
+    },
+    {
+      "branch": "audit/v0.0.6-graph-integrity",
+      "sha": "6cf0f32c3f50f57c541654b86cc017e752ccc46e",
+      "status": "Historical",
+      "reason": "frozen evidence, plan, policy, snapshot or research reference; no new product work"
+    },
+    {
+      "branch": "audit/v0.0.6-integration-gates",
+      "sha": "3b54235454149eb76dede4ccf33b8673d9c74670",
+      "status": "Historical",
+      "reason": "frozen evidence, plan, policy, snapshot or research reference; no new product work"
+    },
+    {
+      "branch": "audit/v0.0.6-integration-qualification-evidence",
+      "sha": "cbeabd9922d25291795a657950d467f744318738",
+      "status": "Historical",
+      "reason": "frozen evidence, plan, policy, snapshot or research reference; no new product work"
+    },
+    {
+      "branch": "audit/v0.0.6-integration-rehearsal",
+      "sha": "95a54600184d7b95235fc401eb26797cf4ab5b57",
+      "status": "Historical",
+      "reason": "frozen evidence, plan, policy, snapshot or research reference; no new product work"
+    },
+    {
+      "branch": "audit/v0.0.6-portability",
+      "sha": "97037dfb94241182b2471bcb33e7dc9a21557019",
+      "status": "Historical",
+      "reason": "frozen evidence, plan, policy, snapshot or research reference; no new product work"
+    },
+    {
+      "branch": "audit/v0.0.6-public-markup",
+      "sha": "466e440ae5d68cdebc554f435d7cdc5bc9aca33b",
+      "status": "Historical",
+      "reason": "frozen evidence, plan, policy, snapshot or research reference; no new product work"
+    },
+    {
+      "branch": "audit/v0.0.6-reader-evidence",
+      "sha": "13a2bbe235c859732a522d16d9ec5fddc436c7d3",
+      "status": "Historical",
+      "reason": "frozen evidence, plan, policy, snapshot or research reference; no new product work"
+    },
+    {
+      "branch": "audit/v0.0.6-rendered-navigation",
+      "sha": "030c72b099f06b83a8f64122ec9bf6ef7f4481ba",
+      "status": "Historical",
+      "reason": "frozen evidence, plan, policy, snapshot or research reference; no new product work"
+    },
+    {
+      "branch": "audit/v0.0.6-source-and-plan",
+      "sha": "bc096f7d8b2ec67a8e4a21aa18a15a2881d6764b",
+      "status": "Historical",
+      "reason": "frozen evidence, plan, policy, snapshot or research reference; no new product work"
+    },
+    {
+      "branch": "audit/v0.0.6",
+      "sha": "ecc6f43efabbccbdca32e0fdc22f40733f623e38",
+      "status": "Historical",
+      "reason": "frozen evidence, plan, policy, snapshot or research reference; no new product work"
+    },
+    {
+      "branch": "audit/v0.0.6.67-black",
+      "sha": "d317e3bf0a20979d74d0ae59d5ad9c260316d521",
+      "status": "Historical",
+      "reason": "frozen evidence, plan, policy, snapshot or research reference; no new product work"
+    },
+    {
+      "branch": "audit/v0.0.6.67-blue",
+      "sha": "4169be9bc3a6941901fc6efa4a5a567148c2e929",
+      "status": "Historical",
+      "reason": "frozen evidence, plan, policy, snapshot or research reference; no new product work"
+    },
+    {
+      "branch": "audit/v0.0.6.67-candidate",
+      "sha": "6d6dc0a4a744f5700078fa936ce635c4bd45ed91",
+      "status": "Historical",
+      "reason": "frozen evidence, plan, policy, snapshot or research reference; no new product work"
+    },
+    {
+      "branch": "audit/v0.0.6.67-deep-quality",
+      "sha": "a421de79244e2a4b0e3d4c987cfee5ddf28a2735",
+      "status": "Historical",
+      "reason": "frozen evidence, plan, policy, snapshot or research reference; no new product work"
+    },
+    {
+      "branch": "audit/v0.0.6.67-follow-up",
+      "sha": "cc0a8a0d4f018f4ef23b5a2f6248542498d7c5ad",
+      "status": "Historical",
+      "reason": "frozen evidence, plan, policy, snapshot or research reference; no new product work"
+    },
+    {
+      "branch": "audit/v0.0.6.67-full-stack",
+      "sha": "2f66dd6aa23928716f645cfebdce462b7574c4b3",
+      "status": "Historical",
+      "reason": "frozen evidence, plan, policy, snapshot or research reference; no new product work"
+    },
+    {
+      "branch": "audit/v0.0.6.67-publication-and-evidence",
+      "sha": "9314098127d07783dce6dd7e43acda923f4f32f1",
+      "status": "Historical",
+      "reason": "frozen evidence, plan, policy, snapshot or research reference; no new product work"
+    },
+    {
+      "branch": "audit/v0.0.6.67-purple",
+      "sha": "37a3eeb5fe00a68ec419e6f86439ed2e2b1fe260",
+      "status": "Historical",
+      "reason": "frozen evidence, plan, policy, snapshot or research reference; no new product work"
+    },
+    {
+      "branch": "audit/v0.0.6.67-refs-media-intake",
+      "sha": "2aef0555db75003dd2a714837e8d8d090f00cdc0",
+      "status": "Historical",
+      "reason": "frozen evidence, plan, policy, snapshot or research reference; no new product work"
+    },
+    {
+      "branch": "audit/v0.0.6.67-rendered-tables-and-intake",
+      "sha": "444762f596dae63d914cc7e7f3994124728ab8fb",
+      "status": "Historical",
+      "reason": "frozen evidence, plan, policy, snapshot or research reference; no new product work"
+    },
+    {
+      "branch": "audit/v0.0.6.67-scope-and-isolation",
+      "sha": "c8da1e1d192708c45a684395ee5c5f0416a97998",
+      "status": "Historical",
+      "reason": "frozen evidence, plan, policy, snapshot or research reference; no new product work"
+    },
+    {
+      "branch": "audit/v0.0.6.67-setup-and-source-links",
+      "sha": "70ba49cb55a091849911410efe45ab2ec958f312",
+      "status": "Historical",
+      "reason": "frozen evidence, plan, policy, snapshot or research reference; no new product work"
+    },
+    {
+      "branch": "audit/v0.0.6.67-white",
+      "sha": "948c45d2602aca2a8fc4b072b4631badf7886813",
+      "status": "Historical",
+      "reason": "frozen evidence, plan, policy, snapshot or research reference; no new product work"
+    },
+    {
+      "branch": "audit/v006-combined-qualification",
+      "sha": "7d66cad6eb6a61424ca1ef8960f28c187202290a",
+      "status": "Historical",
+      "reason": "frozen evidence, plan, policy, snapshot or research reference; no new product work"
+    },
+    {
+      "branch": "audit/v006-final-acceptance",
+      "sha": "9ad49eb5c672fb270aab6fd20e5d8f25e6a4842e",
+      "status": "Historical",
+      "reason": "frozen evidence, plan, policy, snapshot or research reference; no new product work"
+    },
+    {
+      "branch": "audit/v006-final-merge-conflicts",
+      "sha": "a37fa7705054092817dc286b8edfecfcdeafa442",
+      "status": "Historical",
+      "reason": "frozen evidence, plan, policy, snapshot or research reference; no new product work"
+    },
+    {
+      "branch": "audit/v006-foundation-79619d4",
+      "sha": "99666e5b1b2e6ff29cc607d1ad5539ad45a8dbaf",
+      "status": "Historical",
+      "reason": "frozen evidence, plan, policy, snapshot or research reference; no new product work"
+    },
+    {
+      "branch": "audit/v006-foundation-criterion-review",
+      "sha": "c1f4e44dd7ff87e0b18de351856957ca61f054e5",
+      "status": "Historical",
+      "reason": "frozen evidence, plan, policy, snapshot or research reference; no new product work"
+    },
+    {
+      "branch": "audit/v006-foundation-real-controls",
+      "sha": "6ba04d479ddc908d0a95b316cb4ce20484ae3fb8",
+      "status": "Historical",
+      "reason": "frozen evidence, plan, policy, snapshot or research reference; no new product work"
+    },
+    {
+      "branch": "audit/v006-publication-gate-proposal",
+      "sha": "1d155868f83d6e78fc016343fd59cc27286792d8",
+      "status": "Historical",
+      "reason": "frozen evidence, plan, policy, snapshot or research reference; no new product work"
+    },
+    {
+      "branch": "audit/v006-publication-review-replay",
+      "sha": "998bb985244575e4b78e96f10aa331f7913c4eca",
+      "status": "Historical",
+      "reason": "frozen evidence, plan, policy, snapshot or research reference; no new product work"
+    },
+    {
+      "branch": "audit/vib-foundation-008",
+      "sha": "838642ca4e6616893971939d8373685cd1a8892c",
+      "status": "Historical",
+      "reason": "frozen evidence, plan, policy, snapshot or research reference; no new product work"
+    },
+    {
+      "branch": "audit/vib-foundation-009",
+      "sha": "2531c3830d56380dbf47b53c3140fd0bfe289409",
+      "status": "Historical",
+      "reason": "frozen evidence, plan, policy, snapshot or research reference; no new product work"
+    },
+    {
+      "branch": "audit/vib-foundation-010",
+      "sha": "0badfbda7446a3332020d65b3a0eb689284cd30e",
+      "status": "Historical",
+      "reason": "frozen evidence, plan, policy, snapshot or research reference; no new product work"
+    },
+    {
+      "branch": "audit/vib-foundation-011",
+      "sha": "39081694e11ef3c5e7f52d9eb461b41319be3398",
+      "status": "Historical",
+      "reason": "frozen evidence, plan, policy, snapshot or research reference; no new product work"
+    },
+    {
+      "branch": "chore/veraphify-v0.0.9",
+      "sha": "d81acd7517f1985d26f385ba2794bdfc49ea44bf",
+      "status": "Retired",
+      "reason": "superseded adoption experiment"
+    },
+    {
+      "branch": "evidence/v0.0.6-repair",
+      "sha": "c8a70ad2e1a06cad5f058fcc691c21860eb51915",
+      "status": "Historical",
+      "reason": "frozen evidence, plan, policy, snapshot or research reference; no new product work"
+    },
+    {
+      "branch": "graphify-hq",
+      "sha": "f50e3749dab90ddfe35894284d1660097a1fb1a8",
+      "status": "Legacy",
+      "reason": "older installed catalog or mapping baseline; preserve for reviewed migration"
+    },
+    {
+      "branch": "learning/v0.0.6",
+      "sha": "a8d97d0559853538d4d814edf5c998e42cfec3d2",
+      "status": "Historical",
+      "reason": "frozen evidence, plan, policy, snapshot or research reference; no new product work"
+    },
+    {
+      "branch": "main",
+      "sha": "a7a989ffb6b664df86aae0ea01053ea2fc0a4405",
+      "status": "Active",
+      "reason": "durable workspace or default/canonical reference; product development only on consolidated candidate"
+    },
+    {
+      "branch": "plan/v0.0.6-repairs",
+      "sha": "7f4562b8f44544bc9dd4b479fcd1bc30ca07ca94",
+      "status": "Historical",
+      "reason": "frozen evidence, plan, policy, snapshot or research reference; no new product work"
+    },
+    {
+      "branch": "plan/v0.0.6.68-to-v0.0.6.77",
+      "sha": "ac07987cfe11d6592b8def2ff16b72a6b2c0a203",
+      "status": "Historical",
+      "reason": "frozen evidence, plan, policy, snapshot or research reference; no new product work"
+    },
+    {
+      "branch": "plan/v0.0.6.78-to-v0.0.6.128",
+      "sha": "cd2d05e21201c6f7a6bf699fb519ebcf66f89ec2",
+      "status": "Historical",
+      "reason": "frozen evidence, plan, policy, snapshot or research reference; no new product work"
+    },
+    {
+      "branch": "policy/capability-discovery-v1",
+      "sha": "d1ccfe33fb988c06c70dcb607f03aa6beaee3bdb",
+      "status": "Historical",
+      "reason": "frozen evidence, plan, policy, snapshot or research reference; no new product work"
+    },
+    {
+      "branch": "policy/six-engineering-laws",
+      "sha": "39c27b1d83819d8ef52655dd8fef823af09d7097",
+      "status": "Historical",
+      "reason": "frozen evidence, plan, policy, snapshot or research reference; no new product work"
+    },
+    {
+      "branch": "readme-hq",
+      "sha": "b1bbc9a72a5193afcaeaf823f097753070bfa43f",
+      "status": "Active",
+      "reason": "durable workspace or default/canonical reference; product development only on consolidated candidate"
+    },
+    {
+      "branch": "repair/final-homepage-candidate",
+      "sha": "99301fbb685c8a933f9b52b7c28c6bb40d26c587",
+      "status": "Retired",
+      "reason": "superseded as an independent development lane; preserve exact candidate and unresolved findings"
+    },
+    {
+      "branch": "repair/standalone-distribution-candidate",
+      "sha": "6bf35dc3ded31ff56ccb40f81181a05203aed8cc",
+      "status": "Retired",
+      "reason": "superseded as an independent development lane; preserve exact candidate and unresolved findings"
+    },
+    {
+      "branch": "repair/technique-library-routing",
+      "sha": "90c2944f9c293313af42042fa9a782a69f4e431b",
+      "status": "Retired",
+      "reason": "superseded as an independent development lane; preserve exact candidate and unresolved findings"
+    },
+    {
+      "branch": "repair/v0.0.6-batch-1",
+      "sha": "774bf783850162f731f3e38aff0f52b99a5202fc",
+      "status": "Retired",
+      "reason": "superseded as an independent development lane; preserve exact candidate and unresolved findings"
+    },
+    {
+      "branch": "repair/v0.0.6-batch-2",
+      "sha": "941f6b49aac6ab78076f088ad6b58a00e9f03477",
+      "status": "Retired",
+      "reason": "superseded as an independent development lane; preserve exact candidate and unresolved findings"
+    },
+    {
+      "branch": "repair/v0.0.6-batch-3",
+      "sha": "dc8ef21763240168227d67445f02fc4a05ea071c",
+      "status": "Retired",
+      "reason": "superseded as an independent development lane; preserve exact candidate and unresolved findings"
+    },
+    {
+      "branch": "repair/v0.0.6-batch-4",
+      "sha": "921609e7a037d0ca37c66d8ef6438642cbeb17ea",
+      "status": "Retired",
+      "reason": "superseded as an independent development lane; preserve exact candidate and unresolved findings"
+    },
+    {
+      "branch": "repair/v0.0.6-batch-5",
+      "sha": "d12d5c6bd82fe448f64adb3ae48024296b8e6db4",
+      "status": "Retired",
+      "reason": "superseded as an independent development lane; preserve exact candidate and unresolved findings"
+    },
+    {
+      "branch": "repair/v0.0.6-integration-candidate",
+      "sha": "5adfd75f7a3a5864626bdbebff5d2249c381a975",
+      "status": "Retired",
+      "reason": "superseded as an independent development lane; preserve exact candidate and unresolved findings"
+    },
+    {
+      "branch": "repair/v0.0.6-licensing-review",
+      "sha": "f78240ec4a481a63dffee119ab463261ce1ba0af",
+      "status": "Retired",
+      "reason": "superseded as an independent development lane; preserve exact candidate and unresolved findings"
+    },
+    {
+      "branch": "repair/v0.0.6-publication-candidate",
+      "sha": "43e29074099742a2c73741176286a44ccdf861a1",
+      "status": "Retired",
+      "reason": "superseded as an independent development lane; preserve exact candidate and unresolved findings"
+    },
+    {
+      "branch": "repair/v0.0.6",
+      "sha": "8d50caec2bc6fcb998994a1fd302294a029325f9",
+      "status": "Retired",
+      "reason": "superseded as an independent development lane; preserve exact candidate and unresolved findings"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-08",
+  "decision": "Owner selected B (complete package) and D (extended assurance); defer Codex CLI",
+  "baseline": "df1e4db8c6a45ce65526b91ceacd51c2083fee91",
+  "scope": "distribution/licensing/APPROVED-SCOPE.json",
+  "upstream_kit": {
+    "repository": "vixttha/Blender-Agent-Refinement-Toolkit",
+    "revision": "6af3c2025be3f51e02dca4e4502088c526aae6d1",
+    "path": "versions/v0.0.8",
+    "creation_commit": "062fb633838daa42204289d889850c03e89d45eb",
+    "license_observation": "No explicit license or notice located in pinned upstream tree. Owner authorization is limited to rights actually held; no independent title attestation."
+  },
+  "observations": [
+    "Pinned upstream tree has seven version kit files and no explicit license or notice path.",
+    "Version kit history reports one creation commit under repository account; this is provenance evidence, not proof of ownership.",
+    "Package includes eight kit files, shared policy, three dependency lockfiles (one kit lockfile counted in the eight). No third-party wheels or source package are vendored.",
+    "Permission limited to rights held by the licensor. No change to Veraphify, external Graphify engine, historical archive notices or prior grants."
+  ],
+  "limitations": "No independent counsel/ownership attestation. Any discovered third-party restriction must be resolved before publication. No effect before authorized publication."
+}

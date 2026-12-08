@@ -1,0 +1,3 @@
+# README HQ — scoped licensing notice
+
+Owner-approved 2026-12-08, effective only upon authorized publication. The [unchanged PolyForm Strict 1.0.0 text](LICENSE) and [supplemental permissions](distribution/NOTICE.md) apply only to the exact designated distribution material in [APPROVED-SCOPE.json](distribution/licensing/APPROVED-SCOPE.json). The repository root, historical snapshots, unrelated source and independent tools are not subject to a blanket new grant or restriction. Preserve prior valid grants, third-party notices, and adopter-owned rights. Read the package scope before copying or installing anything.
