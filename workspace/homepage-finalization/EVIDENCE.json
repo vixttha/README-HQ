@@ -2,7 +2,7 @@
   "status": "DRAFT_NOT_ACCEPTED_OR_PUBLISHED",
   "target": "main",
   "target_baseline": "a7a989ffb6b664df86aae0ea01053ea2fc0a4405",
-  "candidate": "1b5723c7f85bee564b99b1a3bbb40e890729b575",
+  "candidate": "ee4f9aaa328c8ac4fb84f952945b7089d7cd5c23",
   "catalog": "88feb6971d2f49c530535f09d0defb1e9e1808bf",
   "technique_records": [
     "techniques/project-purpose-statement.md",
@@ -15,7 +15,7 @@
   ],
   "rationale": "Purpose, archived versus development version, first action, prerequisites, package/source separation, original companion branch names, conditional rights and adoption.",
   "source_review": "Guide, agent entry point, publication PR, issue #156, licensing review, source branch inventory",
-  "validation": "Manual source review and seven pinned technique selections; exact current public runner verification not yet observed. Catalog practices are not automatically verified by selection.",
+  "validation": "Same exact homepage and guide blobs as the successful 1b5723c7f85bee564b99b1a3bbb40e890729b575 replay, refreshed candidate pin; full replay of current code pending.",
   "selected_technique_blobs": [
     {
       "path": "techniques/project-purpose-statement.md",
