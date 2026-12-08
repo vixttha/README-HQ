@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "product_version": "v0.0.7",
+  "status": "OWNER_APPROVED_EFFECTIVE_ON_AUTHORIZED_PUBLICATION",
+  "reviewed_candidate": "87e29a8327c41486713d1f8a40a74543d4a4c399",
+  "license": "PolyForm-Strict-1.0.0",
+  "covered_files": [
+    {
+      "path": ".gitattributes",
+      "mode": "100644",
+      "blob": "3e1cf5a71820aa5ddf9e7af77c717209d54abc09"
+    },
+    {
+      "path": "AGENTS.md",
+      "mode": "100644",
+      "blob": "653a1ee52e92894b27989acf7dc1fbf82d96fbdc"
+    },
+    {
+      "path": "README-GUIDE.md",
+      "mode": "100644",
+      "blob": "4a237ea2ff79875b627a067e63281ffbff5e38eb"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "blob": "13016ccef29c399c35bea005377ff1b9f475a1d5"
+    },
+    {
+      "path": "examples/first_action_demo.py",
+      "mode": "100644",
+      "blob": "e10b0acdef96eaba0a3392ceddb23ad67d7c8fbf"
+    },
+    {
+      "path": "learning/README.md",
+      "mode": "100644",
+      "blob": "025eb1f2a2de44aa8e832ba0e418454f3ea1d3e4"
+    },
+    {
+      "path": "learning/intake.py",
+      "mode": "100644",
+      "blob": "c1b17cf3fea5c0a76760812efbcd92b3ad249ba7"
+    },
+    {
+      "path": "templates/README.md",
+      "mode": "100644",
+      "blob": "8050b18734f6b414191dfa5ffdf16d1a282835d1"
+    },
+    {
+      "path": "templates/archive-index.json",
+      "mode": "100644",
+      "blob": "1745d7867ca226bb1e714707b7ffc32ce84a37af"
+    },
+    {
+      "path": "tests/test_archive.py",
+      "mode": "100644",
+      "blob": "af5cc8684f432e571420db6420f7b37b945dd6e6"
+    },
+    {
+      "path": "tools/check_archive.py",
+      "mode": "100644",
+      "blob": "cd7548dd577d8556e58eee88f3ec69276c093522"
+    },
+    {
+      "path": "tools/check_readme_hq.py",
+      "mode": "100644",
+      "blob": "787858a22cdcb53aaa623188819540835763bfcc"
+    },
+    {
+      "path": "tools/hq_data.py",
+      "mode": "100644",
+      "blob": "f9cc319a36a985cb4eafead11668e8d6791610db"
+    },
+    {
+      "path": "tools/hq_navigation.py",
+      "mode": "100644",
+      "blob": "e1250f25233e46378741db146410a9c7106b3d10"
+    },
+    {
+      "path": "tools/hq_smoke.py",
+      "mode": "100644",
+      "blob": "e33c7562023bdb2f6c737563bbfd63eb6b0a542f"
+    }
+  ],
+  "copy_in_paths": [
+    "templates/README.md",
+    "templates/archive-index.json"
+  ],
+  "excluded_paths": [
+    "DISTRIBUTION.json",
+    "ENGINEERING-LAWS.md",
+    "LICENSE",
+    "NOTICE.md",
+    "REUSE.md",
+    "graphify-hq/template/v0.0.8/CHANGELOG.md",
+    "graphify-hq/template/v0.0.8/README.md",
+    "graphify-hq/template/v0.0.8/evidence_map.py",
+    "graphify-hq/template/v0.0.8/github_provenance.py",
+    "graphify-hq/template/v0.0.8/requirements.txt",
+    "graphify-hq/template/v0.0.8/self-map.json",
+    "graphify-hq/template/v0.0.8/self_map.py",
+    "graphify-hq/template/v0.0.8/test_evidence_map.py",
+    "licensing/APPROVED-SCOPE.json",
+    "licensing/PROPOSED-SCOPE.md",
+    "licensing/PolyForm-Strict-1.0.0.md",
+    "licensing/PolyForm-text-permission.md",
+    "tools/markdown-requirements.txt",
+    "tools/requirements.txt"
+  ],
+  "limits": "Only rights held by the licensor in designated protectable expression; exclusions are not unrestricted or separately cleared. Historical records, prior grants, dependencies, optional Graphify kit and shared policy remain separate. No new license applies before authorized publication."
+}

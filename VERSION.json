@@ -3,7 +3,7 @@
   "product": "README HQ",
   "canonical_archive_version": "v0.0.6",
   "development_version": "v0.0.7",
-  "release_status": "REVIEW_CANDIDATE_NOT_APPROVED",
+  "release_status": "OWNER_AUTHORIZED_CANDIDATE_PENDING_QUALIFICATION",
   "production_branch": "main",
   "production_sha": "a7a989ffb6b664df86aae0ea01053ea2fc0a4405",
   "release_candidate_branch": "repair/v0.0.7-release-candidate",
@@ -15,13 +15,13 @@
   },
   "historical_versions": "versions/README.md",
   "distribution": "distribution/",
-  "licensing_status": "PolyForm Strict 1.0.0 selected; exact scope and supplemental terms pending clearance",
+  "licensing_status": "Owner-approved PolyForm Strict 1.0.0 and scoped supplement staged; effective only upon authorized publication; excluded material not cleared",
   "release_gates": [
-    "direct substantive issue acceptance including #156",
-    "exact rights clearance and operative license/notice",
-    "portable archive and evidence-map verification and residual parity review",
-    "exact public runner checks and review",
-    "owner approval of exact candidate and production merge"
+    "substantive acceptance and residual scope reconciliation including #156",
+    "mechanical verification of approved exact rights scope and notices; separate clearance for any excluded material to be distributed",
+    "exact public runner checks and final CodeRabbit review",
+    "live main publication protection",
+    "authorized merge and publication readback"
   ],
   "version_policy": "No VIB. A product version is a meaningful release; issue numbers and commit SHAs track work. Archive and companion versions independent. Update this record only by reviewed product decision."
 }

@@ -63,7 +63,7 @@ def verify(ref="HEAD"):
     for path in ("docs/licensing/README.md", "docs/licensing/README-HQ-NOTICE-REVIEW.md"):
         check(b"REVIEW_ONLY_NOT_A_GRANT" in read(tested, path), "missing review-only label")
     manifest = parse_json(read(tested, "distribution/DISTRIBUTION.json"), "distribution manifest")
-    check(manifest["status"] == "REVIEW_ONLY_NOT_A_GRANT", "package grant status")
+    check(manifest["status"] == "OWNER_APPROVED_EFFECTIVE_ON_AUTHORIZED_PUBLICATION", "package grant status")
     package = {p.removeprefix("distribution/"): v for p, v in after.items() if p.startswith("distribution/")}
     paths = [item["path"] for item in manifest["files"]]
     check(len(paths) == len(set(paths)) and set(package) == set(paths) | {"DISTRIBUTION.json"},
@@ -90,15 +90,45 @@ def verify(ref="HEAD"):
                   "derived source identity changed: " + path)
         if "mirror_path" in item:
             check(after[item["mirror_path"]] == package[path], "mirror diverged: " + path)
-    check(not any(p.lower().split(".")[0] in {"license", "licence", "notice", "copying"}
-                  for p in after if "/" not in p), "operative root notice")
-    check(not any(p.lower().split(".")[0] in {"license", "licence", "notice", "copying"}
-                  for p in package if "/" not in p), "operative package notice")
-    return {"result": "passed", "scope": "mechanical review only; ownership unverified; no grant",
+    scope_path = "distribution/licensing/APPROVED-SCOPE.json"
+    scope = parse_json(read(tested, scope_path), scope_path)
+    decision = parse_json(read(tested, "docs/licensing/approved-rights-decision.json"), "owner decision")
+    check(scope["status"] == manifest["status"] and
+          decision["status"] == "OWNER_APPROVED_PENDING_AUTHORIZED_PUBLICATION", "approval status")
+    check(scope["reviewed_candidate"] == decision["candidate"], "reviewed candidate identity")
+    baseline = entries(decision["candidate"])
+    approved = decision["proposed_covered_files"]
+    excluded = decision["excluded_from_automatic_coverage"]
+    original = approved + excluded
+    check(len(original) == len({x["path"] for x in original}) == 31 and
+          {x["path"]: (x["mode"], x["blob"]) for x in original} ==
+          {p: v for p, v in baseline.items() if p.startswith("distribution/")}, "approved baseline inventory")
+    covered = scope["covered_files"]
+    covered_paths = {x["path"] for x in covered}
+    check(len(covered) == len(covered_paths) == 15 and
+          covered_paths == {x["path"].removeprefix("distribution/") for x in approved}, "approved covered paths")
+    check(all(package[x["path"]] == (x["mode"], x["blob"]) for x in covered), "covered bytes changed")
+    excluded_paths = scope["excluded_paths"]
+    check(len(excluded_paths) == len(set(excluded_paths)) and
+          set(excluded_paths) == {x["path"].removeprefix("distribution/") for x in excluded} |
+          {"LICENSE", "NOTICE.md", "licensing/APPROVED-SCOPE.json"}, "excluded paths changed")
+    check(not covered_paths.intersection(excluded_paths) and
+          covered_paths | set(excluded_paths) == set(package), "scope coverage")
+    check(set(scope["copy_in_paths"]) == {"templates/README.md", "templates/archive-index.json"} and
+          set(scope["copy_in_paths"]).issubset(covered_paths), "copy-in scope")
+    check(after["LICENSE"] == package["LICENSE"] == ("100644", REFERENCES["PolyForm-Strict-1.0.0.md"]),
+          "standard license changed")
+    for path in ("NOTICE.md", "distribution/NOTICE.md"):
+        check(b"authorized publication" in read(tested, path), "publication condition missing")
+    check({p for p in after if "/" not in p and p.lower().split(".")[0] in
+          {"license", "licence", "notice", "copying"}} == {"LICENSE", "NOTICE.md"}, "unexpected root notice")
+    check({p for p in package if "/" not in p and p.lower().split(".")[0] in
+          {"license", "licence", "notice", "copying"}} == {"LICENSE", "NOTICE.md"}, "unexpected package notice")
+    return {"result": "passed", "scope": "mechanical approved-scope verification; ownership not independently attested; publication pending",
             "base": BASE, "original_review": REVIEW, "tested": tested,
             "historical_leaf_objects_preserved": len(retained),
             "historical_license_notices_preserved": len(notices), "package_files": len(package),
-            "exact_reference_blobs": len(REFERENCES)}
+            "exact_reference_blobs": len(REFERENCES), "approved_covered_paths": len(covered_paths)}
 
 
 if __name__ == "__main__":

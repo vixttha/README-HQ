@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "product_version": "v0.0.7",
-  "status": "REVIEW_ONLY_NOT_A_GRANT",
+  "status": "OWNER_APPROVED_EFFECTIVE_ON_AUTHORIZED_PUBLICATION",
   "prior_package_commit": "6bf35dc3ded31ff56ccb40f81181a05203aed8cc",
   "source_commit": "99301fbb685c8a933f9b52b7c28c6bb40d26c587",
   "files": [
@@ -216,6 +216,23 @@
       "mode": "100644",
       "source_revision": "99301fbb685c8a933f9b52b7c28c6bb40d26c587",
       "source_path": "ENGINEERING-LAWS.md"
+    },
+    {
+      "path": "LICENSE",
+      "mode": "100644",
+      "source_blob": "90abd0e6c64a135f42451762337a397bf27f4862",
+      "source_revision": "6bf35dc3ded31ff56ccb40f81181a05203aed8cc",
+      "source_path": "licensing/PolyForm-Strict-1.0.0.md"
+    },
+    {
+      "path": "NOTICE.md",
+      "mode": "100644",
+      "generated": true
+    },
+    {
+      "path": "licensing/APPROVED-SCOPE.json",
+      "mode": "100644",
+      "generated": true
     }
   ],
   "excluded": [
@@ -230,6 +247,6 @@
   "limitations": [
     "portable archive byte/inventory verifier; historical provenance validation remains upstream",
     "optional Graphify kit Linux only",
-    "exact rights clearance pending"
+    "approved exact scope; terms effective on authorized publication; excluded materials require separate rights"
   ]
 }

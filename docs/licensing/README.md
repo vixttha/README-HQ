@@ -2,6 +2,8 @@
 
 Status: REVIEW_ONLY_NOT_A_GRANT. Owner direction: match VIB's current PolyForm Strict 1.0.0 selection and Option C, not tentative Apache-2.0. [README HQ #24](https://github.com/vixttha/README-HQ/issues/24#issuecomment-7133782277); [VIB #47](https://github.com/vixttha/Version-Issues-Hub/issues/47); [VIB review branch](https://github.com/vixttha/Version-Issues-Hub/tree/5d82ee98555bd0f19b20ec8719dbb57cadd92197/docs/licensing).
 
+**Historical record:** this page describes the original review before the owner approval of 2026-12-08. See the [approval record](approved-rights-decision.json) and [final staged notice](../../distribution/NOTICE.md) for the current decision. The following original review remains non-operative.
+
 This document records the historical legal review; the consolidated candidate also contains a review-only portable package, not an authorized distribution. Existing [reuse terms](../../REUSE.md), platform terms, applicable law and third-party grants remain unchanged. Do not treat this draft as authorization to distribute README HQ or apply legal terms to another project. No operative root LICENSE or distribution grant has been approved.
 
 ## Reference and proposed scope

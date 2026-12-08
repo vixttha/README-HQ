@@ -73,7 +73,7 @@ See the [consolidation record](docs/consolidation/README.md) for branch disposit
 
 ## Licensing and distribution
 
-The owner has selected PolyForm Strict 1.0.0 for cleared original README HQ material. [Current proposed terms](distribution/licensing/PROPOSED-SCOPE.md) remain non-operative pending exact scope and supplemental permissions. Historical materials retain their own rights and notices. Do not infer general installation or redistribution permission from this review or public repository visibility. See [reuse issue #24](https://github.com/vixttha/README-HQ/issues/24).
+The owner approved [PolyForm Strict 1.0.0](LICENSE) and [scoped supplemental terms](NOTICE.md) for designated original README HQ material, effective only upon authorized publication. The [exact package scope](distribution/licensing/APPROVED-SCOPE.json) excludes independent and uncleared material. Historical materials retain their own rights and notices. Do not infer general installation or redistribution permission from this review or public repository visibility. See [reuse issue #24](https://github.com/vixttha/README-HQ/issues/24).
 
 README HQ is designed to remain independent of any mandatory AI provider, paid execution service, or companion tool.
 

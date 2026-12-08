@@ -1,6 +1,6 @@
-# README HQ v0.0.7 — standalone review candidate
+# README HQ v0.0.7 — standalone release candidate
 
-**Review only. Not a published release or an authorized external distribution.**
+**Owner-approved licensing scope; release candidate, not yet an officially published distribution.**
 
 This isolated package candidate contains the consumer README reader, evidence receipts, first-action demonstration and public learning intake from the pinned v0.0.6.140 publication candidate. Historical source snapshots, prebuilt Graphify maps, development plans and project archives remain in the upstream repository at the exact source revision. Those historical records are not included in this tree. The optional Graphify compiler is included for adopter-owned evidence.
 
@@ -33,6 +33,6 @@ Use [learning intake](learning/README.md) with an independently pinned [Techniqu
 
 ## Status and rights
 
-See [distribution inventory](DISTRIBUTION.json), [reuse terms](REUSE.md) and [agent instructions](AGENTS.md). PolyForm Strict 1.0.0 is the owner-selected direction. This candidate does not grant reuse rights. Exact source rights, final supplemental permission, review of remaining functional differences and release approval remain outstanding.
+See [distribution inventory](DISTRIBUTION.json), [reuse terms](REUSE.md) and [agent instructions](AGENTS.md). The owner approved [PolyForm Strict 1.0.0](LICENSE) for the exact covered material and the separate [supplemental notice](NOTICE.md), effective only upon authorized publication. The optional Graphify kit and other excluded materials are not cleared by this grant; do not infer distribution rights for them. Technical qualification and publication gates remain.
 
 The [engineering laws](ENGINEERING-LAWS.md) also apply to this independent package.
