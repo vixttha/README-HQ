@@ -1,0 +1,19 @@
+{
+  "status": "DRAFT_NOT_ACCEPTED_OR_PUBLISHED",
+  "target": "main",
+  "target_baseline": "a7a989ffb6b664df86aae0ea01053ea2fc0a4405",
+  "candidate": "43e29074099742a2c73741176286a44ccdf861a1",
+  "catalog": "88feb6971d2f49c530535f09d0defb1e9e1808bf",
+  "technique_records": [
+    "techniques/project-purpose-statement.md",
+    "techniques/project-status-and-maturity.md",
+    "techniques/one-prominent-first-action.md",
+    "techniques/scope-boundaries.md",
+    "techniques/prerequisites-next-to-the-task.md",
+    "techniques/copyable-quickstart.md",
+    "techniques/distinguish-source-from-the-shipped-product.md"
+  ],
+  "rationale": "First-use navigation, accurate maturity, source/distribution distinction, role-based branch routing; no invented branding. No claim of executable quickstart until runtime verified.",
+  "source_review": "Guide, agent entry point, publication PR, issue #156, licensing review, source branch inventory",
+  "validation": "Manual source-linked authoring only; mechanical README audit, rendering, runtime and owner acceptance pending."
+}
