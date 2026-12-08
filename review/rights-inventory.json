@@ -1,5 +1,5 @@
 {
-  "candidate": "cfe96ecb8cb0ec741c8306119da8f8aedfaf486c",
+  "candidate": "e632eea7fe72e731c6b6e2651e2068f82e4effef",
   "status": "RIGHTS_REVIEW_REQUIRED",
   "selected_license": "PolyForm Strict 1.0.0",
   "files": [
@@ -11,7 +11,7 @@
     },
     {
       "path": "distribution/AGENTS.md",
-      "blob": "8f5b1c0bd9c5b42f404da8bdec7bbc9beeebeaa4",
+      "blob": "e355afe94e951284ed490422b43d65a306ecc600",
       "mode": "100644",
       "rights": "proposed original covered material; rights-holder confirmation required"
     },

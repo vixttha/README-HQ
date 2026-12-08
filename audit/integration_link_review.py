@@ -11,20 +11,20 @@ import time
 
 root, receipt_path, out = map(pathlib.Path, sys.argv[1:])
 receipt = json.loads(receipt_path.read_text(encoding="utf-8"))
-expected = "cfe96ecb8cb0ec741c8306119da8f8aedfaf486c"
+expected = "e632eea7fe72e731c6b6e2651e2068f82e4effef"
 if receipt.get("commit") != expected or receipt.get("result") != "passed":
     raise SystemExit("expected a passing exact-candidate reader receipt")
 snapshots = json.loads((root / "history/sources.json").read_text(encoding="utf-8"))["snapshots"]
 class PublicGitHubOnly(urllib.request.HTTPRedirectHandler):
     def redirect_request(self, req, fp, code, msg, headers, newurl):
         if not allowed(newurl):
-            raise ValueError("redirect outside approved public GitHub origin")
+            raise ValueError("redirect outside approved public origin")
         return super().redirect_request(req, fp, code, msg, headers, newurl)
 def allowed(url):
     p = urllib.parse.urlsplit(url)
-    return (p.scheme == "https" and p.netloc == "github.com"
+    return (p.scheme == "https" and ((p.netloc == "github.com"
             and not p.query and not p.fragment
-            and bool(re.fullmatch(r"/vixttha/[A-Za-z0-9_.-]+(?:/[^?#]*)?", p.path, flags=re.I)))
+            and bool(re.fullmatch(r"/vixttha/[A-Za-z0-9_.-]+(?:/[^?#]*)?", p.path, flags=re.I))) or (p.netloc == "pillow.readthedocs.io" and p.path == "/en/stable/releasenotes/13.0.0.html") or (p.netloc == "pypi.org" and p.path == "/pypi/Pillow/13.0.0/json")))
 opener = urllib.request.build_opener(PublicGitHubOnly())
 cache = {}
 def observe(url):
