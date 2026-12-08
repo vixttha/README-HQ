@@ -9,6 +9,8 @@ import platform
 import re
 import shlex
 import subprocess
+import threading
+import time
 import sys
 from tempfile import TemporaryDirectory, TemporaryFile
 from urllib.error import HTTPError, URLError
@@ -279,22 +281,53 @@ def run_first_action(tree, spec, *, allow_network=False, subproject=".", include
         before = file_digest(result_file()) if mode != "exists" else None
         marker_bytes = marker.encode() if marker is not None else None
         combined = sha256()
-        # Redirect to disposable files rather than accumulating arbitrary command output in RAM.
-        # The scan preserves stdout-then-stderr aggregate identity and independent markers.
+        # Drain both inherited pipes to disk concurrently. EOF, not just parent
+        # process exit, bounds a complete observation. Never accumulate output in RAM.
         with TemporaryFile() as stdout, TemporaryFile() as stderr:
             streams = {"stdout": stdout, "stderr": stderr}
+            deadline = time.monotonic() + timeout
+            errors = []
+            done = {key: threading.Event() for key in streams}
+            def drain(key, pipe):
+                try:
+                    while chunk := pipe.read1(65536):
+                        streams[key].write(chunk)
+                except (OSError, ValueError) as error:
+                    errors.append(error)
+                finally:
+                    pipe.close()
+                    done[key].set()
+            process = None
+            workers = []
             try:
-                result = subprocess.run(argv, cwd=cwd, env=environment, stdout=stdout, stderr=stderr,
-                                        timeout=timeout, check=False)
+                process = subprocess.Popen(argv, cwd=cwd, env=environment,
+                                           stdout=subprocess.PIPE, stderr=subprocess.PIPE)
+                for key in streams:
+                    worker = threading.Thread(target=drain, args=(key, getattr(process, key)), daemon=True)
+                    workers.append(worker)
+                    worker.start()
+                result = process
+                process.wait(timeout=max(0, deadline - time.monotonic()))
+                for event in done.values():
+                    if not event.wait(max(0, deadline - time.monotonic())):
+                        raise subprocess.TimeoutExpired(argv, timeout)
+                if errors:
+                    raise OSError("command output could not be fully captured")
             except (OSError, subprocess.TimeoutExpired) as error:
+                if process is not None and process.poll() is None:
+                    process.kill()
+                    process.wait()
                 code = "command-timeout" if isinstance(error, subprocess.TimeoutExpired) else "command-start-failed"
                 outcome = {"result": "failed", "failure_codes": [code], "argv": argv,
                            "cwd": directory, "expected": expected}
                 if include_output:
                     outcome["private_output"] = {}
                     for key, handle in streams.items():
-                        handle.seek(0)
-                        outcome["private_output"][key] = bounded_output(handle.read(513))
+                        if done[key].is_set():
+                            handle.seek(0)
+                            outcome["private_output"][key] = bounded_output(handle.read(513))
+                        else:
+                            outcome["private_output"][key] = {"text": "", "truncated": True}
                 return outcome
             stream_results = {key: scan_output(handle, marker_bytes, combined)
                               for key, handle in streams.items()}

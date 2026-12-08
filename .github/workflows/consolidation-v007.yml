@@ -94,6 +94,17 @@ jobs:
           python "$kit/self_map.py" "$RUNNER_TEMP/portable-map.json"
           PYTHONHASHSEED=0 python "$kit/evidence_map.py" "$RUNNER_TEMP/portable-map.json" "$RUNNER_TEMP/portable-map"
           PYTHONHASHSEED=0 python "$kit/evidence_map.py" "$RUNNER_TEMP/portable-map.json" "$RUNNER_TEMP/portable-map" --check
+      - name: Preserve portable validation receipts
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: portable-evidence-${{ matrix.os }}-${{ github.sha }}-${{ github.run_attempt }}
+          path: |
+            ${{ runner.temp }}/portable-receipts/
+            ${{ runner.temp }}/portable-navigation.json
+            ${{ runner.temp }}/portable-map.json
+            ${{ runner.temp }}/portable-map/
+          if-no-files-found: ignore
       - name: Verify independent install upgrade rollback
         run: python tools/verify_release_assurance.py install --output install-witness.json
       - name: Preserve independent install evidence
