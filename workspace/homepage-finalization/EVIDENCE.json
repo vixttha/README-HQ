@@ -2,7 +2,7 @@
   "status": "DRAFT_NOT_ACCEPTED_OR_PUBLISHED",
   "target": "main",
   "target_baseline": "a7a989ffb6b664df86aae0ea01053ea2fc0a4405",
-  "candidate": "ee4f9aaa328c8ac4fb84f952945b7089d7cd5c23",
+  "candidate": "87e29a8327c41486713d1f8a40a74543d4a4c399",
   "catalog": "88feb6971d2f49c530535f09d0defb1e9e1808bf",
   "technique_records": [
     "techniques/project-purpose-statement.md",
@@ -15,7 +15,7 @@
   ],
   "rationale": "Purpose, archived versus development version, first action, prerequisites, package/source separation, original companion branch names, conditional rights and adoption.",
   "source_review": "Guide, agent entry point, publication PR, issue #156, licensing review, source branch inventory",
-  "validation": "Same exact homepage and guide blobs as the successful 1b5723c7f85bee564b99b1a3bbb40e890729b575 replay, refreshed candidate pin; full replay of current code pending.",
+  "validation": "Updated professional draft, actual branch labels and authoring boundaries; latest exact replay pending. Previous self-use passed at ee4f9aaa328c8ac4fb84f952945b7089d7cd5c23",
   "selected_technique_blobs": [
     {
       "path": "techniques/project-purpose-statement.md",
@@ -60,6 +60,6 @@
       "catalog_evidence": "unverified"
     }
   ],
-  "homepage_blob": "78de53ed9d5f9ad9f7ce0fd42a6e924451b3edbd",
-  "guide_blob": "5f06548ec9691b5c1e3a40a18a19f8ac4d34321d"
+  "homepage_blob": "c171c5c3cde1a4ff7815b6762e81345e566b761c",
+  "guide_blob": "ad3605edb140df2dc16a09935402411ac1a8d414"
 }

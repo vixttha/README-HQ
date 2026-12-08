@@ -54,16 +54,16 @@ The [first-action example](README-GUIDE.md#run-the-first-action-example) creates
 
 ## BNAI branch tools
 
-These are separate development workspaces, not mandatory README HQ runtime dependencies.
+These are separate development workspaces, not mandatory README HQ runtime dependencies. Navigation is read-only and does not authorize writes, installation or integration.
 
 | Workspace | Responsibility |
 | --- | --- |
 | [readme-hq](https://github.com/vixttha/README-HQ/tree/readme-hq) | Historical archive baseline and documentation history |
 | [README Technique Library](https://github.com/vixttha/README-HQ/tree/README-Technique-Library) | Reusable documentation knowledge |
-| [Personal copy](https://github.com/vixttha/README-HQ/tree/Personal-Copy-README-HQ) | README HQ's own documentation trial |
+| [Personal-Copy-README-HQ](https://github.com/vixttha/README-HQ/tree/Personal-Copy-README-HQ) | README HQ's own documentation trial |
 | [Provenistem](https://github.com/vixttha/README-HQ/tree/Provenistem) | Existing project ideas and features; legacy installation |
 | [Veraphify](https://github.com/vixttha/README-HQ/tree/Veraphify) | Version evidence; pinned preview installation |
-| [Lydite Test Vault](https://github.com/vixttha/README-HQ/tree/Lydite-Test-Vault) | Test catalog; pinned portable starter |
+| [Lydite-Test-Vault](https://github.com/vixttha/README-HQ/tree/Lydite-Test-Vault) | Test catalog; pinned portable starter |
 
 ## Verification and development
 
