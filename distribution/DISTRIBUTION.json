@@ -42,10 +42,14 @@
     },
     {
       "path": "learning/intake.py",
-      "source_blob": "c1b17cf3fea5c0a76760812efbcd92b3ad249ba7",
       "mode": "100644",
-      "source_revision": "99301fbb685c8a933f9b52b7c28c6bb40d26c587",
-      "source_path": "learning/intake.py"
+      "derived_from": {
+        "source_revision": "99301fbb685c8a933f9b52b7c28c6bb40d26c587",
+        "source_path": "learning/intake.py",
+        "source_blob": "c1b17cf3fea5c0a76760812efbcd92b3ad249ba7"
+      },
+      "generated": true,
+      "mirror_path": "learning/intake.py"
     },
     {
       "path": "licensing/PROPOSED-SCOPE.md",
@@ -163,10 +167,14 @@
     },
     {
       "path": "graphify-hq/template/v0.0.8/self_map.py",
-      "source_blob": "86bf3032835decabe2725bea004bbd5dc771971e",
       "mode": "100644",
-      "source_revision": "99301fbb685c8a933f9b52b7c28c6bb40d26c587",
-      "source_path": "graphify-hq/template/v0.0.8/self_map.py"
+      "derived_from": {
+        "source_revision": "99301fbb685c8a933f9b52b7c28c6bb40d26c587",
+        "source_path": "graphify-hq/template/v0.0.8/self_map.py",
+        "source_blob": "86bf3032835decabe2725bea004bbd5dc771971e"
+      },
+      "generated": true,
+      "mirror_path": "graphify-hq/template/v0.0.8/self_map.py"
     },
     {
       "path": "graphify-hq/template/v0.0.8/test_evidence_map.py",

@@ -1,5 +1,6 @@
 """Read-only pinned mechanical review; never decides rights or publishes a grant."""
 import json
+import re
 import subprocess
 import sys
 from pathlib import Path
@@ -124,8 +125,15 @@ def verify(ref="HEAD"):
           "supplement exact paths")
     for item in extra:
         expected = (item["mode"], item["blob"])
-        check(package[item["path"]] == expected == supplement_before["distribution/" + item["path"]],
-              "supplement bytes changed: " + item["path"])
+        prior = supplement_before["distribution/" + item["path"]]
+        if item["path"] == "graphify-hq/template/v0.0.8/self_map.py":
+            check(prior == (item["mode"], item["reviewed_baseline_blob"]),
+                  "supplement repair baseline changed")
+            check(item["repair_review"] == "PR #168 discussion_r4848430080",
+                  "supplement repair evidence absent")
+        else:
+            check(prior == expected, "supplement baseline changed: " + item["path"])
+        check(package[item["path"]] == expected, "supplement bytes changed: " + item["path"])
     metadata = supplement["accompanying_metadata_paths"]
     check(len(metadata) == len(set(metadata)) and set(metadata) == set(excluded_paths) - expected_extra,
           "accompanying metadata scope")
@@ -139,10 +147,8 @@ def verify(ref="HEAD"):
           "standard license changed")
     for path in ("NOTICE.md", "distribution/NOTICE.md"):
         check(b"authorized publication" in read(tested, path), "publication condition missing")
-    check({p for p in after if "/" not in p and p.lower().split(".")[0] in
-          {"license", "licence", "notice", "copying"}} == {"LICENSE", "NOTICE.md"}, "unexpected root notice")
-    check({p for p in package if "/" not in p and p.lower().split(".")[0] in
-          {"license", "licence", "notice", "copying"}} == {"LICENSE", "NOTICE.md"}, "unexpected package notice")
+    check({p for p in after if "/" not in p and re.match(r"^(?:license|licence|notice|copying)(?:[._-]|$)", p, re.I)} == {"LICENSE", "NOTICE.md"}, "unexpected root notice")
+    check({p for p in package if "/" not in p and re.match(r"^(?:license|licence|notice|copying)(?:[._-]|$)", p, re.I)} == {"LICENSE", "NOTICE.md"}, "unexpected package notice")
     return {"result": "passed", "scope": "mechanical approved-scope verification; ownership not independently attested; publication pending",
             "base": BASE, "original_review": REVIEW, "tested": tested,
             "historical_leaf_objects_preserved": len(retained),

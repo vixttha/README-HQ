@@ -6,6 +6,7 @@ from email.utils import parsedate_to_datetime
 from functools import lru_cache
 from hashlib import sha256
 import json
+from http.client import IncompleteRead
 import re
 from pathlib import Path
 import sys
@@ -42,8 +43,10 @@ def fetch_github(route):
     try:
         with urlopen(request, timeout=15) as response:
             return json.load(response)
-    except TimeoutError as error:
-        raise URLError("GitHub response timed out") from error
+    except (HTTPError, URLError):
+        raise
+    except (OSError, IncompleteRead) as error:
+        raise URLError("GitHub response transport failed") from error
 
 
 def public_checkpoint(tree, repo, fetch=fetch_github):

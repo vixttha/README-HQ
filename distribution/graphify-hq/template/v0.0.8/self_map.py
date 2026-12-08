@@ -13,7 +13,10 @@ def main():
     parser.add_argument("output", type=Path)
     args = parser.parse_args()
     manifest = read_manifest(Path(__file__).with_name("self-map.json"))
-    manifest["repository"] = origin_repository() or "vixttha/README-HQ"
+    repository = origin_repository()
+    if not repository:
+        parser.error("a recognized GitHub origin is required for the self-map repository identity")
+    manifest["repository"] = repository
     manifest["source_commit"] = subprocess.check_output(
         ["git", "--no-replace-objects", "rev-parse", "HEAD"], text=True
     ).strip()

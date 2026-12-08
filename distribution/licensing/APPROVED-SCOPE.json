@@ -38,7 +38,7 @@
     {
       "path": "learning/intake.py",
       "mode": "100644",
-      "blob": "c1b17cf3fea5c0a76760812efbcd92b3ad249ba7"
+      "blob": "9a4947c08454ea84fa2ebb20ea783c4866c6c44b"
     },
     {
       "path": "templates/README.md",
@@ -156,8 +156,11 @@
       {
         "path": "graphify-hq/template/v0.0.8/self_map.py",
         "mode": "100644",
-        "blob": "86bf3032835decabe2725bea004bbd5dc771971e",
-        "permission": "unchanged dedicated-branch installation; owner-held rights only; preserve prior and third-party terms"
+        "blob": "a9996a3e7d3699da9f867bcfe5037bf19d66653e",
+        "permission": "unchanged dedicated-branch installation; owner-held rights only; preserve prior and third-party terms",
+        "reviewed_baseline_blob": "86bf3032835decabe2725bea004bbd5dc771971e",
+        "repair_review": "PR #168 discussion_r4848430080",
+        "repair_status": "Candidate bug repair within same path and permission boundaries; final exact-revision publication authorization pending"
       },
       {
         "path": "graphify-hq/template/v0.0.8/test_evidence_map.py",
