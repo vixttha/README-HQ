@@ -37,8 +37,8 @@
     },
     {
       "path": "licensing/PROPOSED-SCOPE.md",
-      "source_blob": "be6e39c73e1723afcab0e1e280be959bf431e745",
-      "mode": "100644"
+      "mode": "100644",
+      "generated": true
     },
     {
       "path": "licensing/PolyForm-Strict-1.0.0.md",

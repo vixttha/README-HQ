@@ -8,7 +8,7 @@ README HQ is a repository-native documentation authoring and verification toolki
 
 **Development candidate:** v0.0.7 · [authoritative product version record](VERSION.json)
 
-> **Development status:** The v0.0.7 consolidation preserves the v0.0.6 repair program through checkpoint v0.0.6.140 as historical development evidence. No standalone installable release or operative reuse grant is asserted. See [publication review #162](https://github.com/vixttha/README-HQ/pull/162).
+> **Development status:** The v0.0.7 consolidation preserves the v0.0.6 repair program through checkpoint v0.0.6.140 as historical development evidence. No standalone installable release or operative reuse grant is asserted. See the [consolidation record](docs/consolidation/README.md).
 
 ## Start here
 
@@ -69,7 +69,7 @@ These are separate development workspaces, not mandatory README HQ runtime depen
 
 Development uses direct GitHub issues and pull requests under the BNAI single-agent workflow. Version Issues Hub is retired; its [historical records](https://github.com/vixttha/README-HQ/tree/1844f33a69e038d87e5bdb3f9fdef2b8a416e6c1) are retained for reference only and are not a development dependency.
 
-See the [consolidation record](docs/consolidation/README.md) for branch dispositions and draft PR reconciliation. Follow the [integration acceptance issue](https://github.com/vixttha/README-HQ/issues/156) and [publication candidate](https://github.com/vixttha/README-HQ/pull/162) for outstanding checks. A passing mechanical check is not release approval. Report reproducible defects with the exact revision, command, environment, and redacted output in [GitHub Issues](https://github.com/vixttha/README-HQ/issues).
+See the [consolidation record](docs/consolidation/README.md) for branch dispositions and draft PR reconciliation. Follow the [integration acceptance issue](https://github.com/vixttha/README-HQ/issues/156) and [current version record](VERSION.json) for outstanding checks. A passing mechanical check is not release approval. Report reproducible defects with the exact revision, command, environment, and redacted output in [GitHub Issues](https://github.com/vixttha/README-HQ/issues).
 
 ## Licensing and distribution
 

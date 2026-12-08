@@ -42,26 +42,15 @@ For private, internal, unknown or inaccessible targets, use an authorized offlin
 
 Use the reviewed full source SHA, not a moving branch tip. Before copying or publishing files, confirm that applicable reuse terms authorize the installation. A trial or review-only licensing draft grants no additional rights. Until then, use the separate source checkout for read-only consumer audits.
 
-For an authorized fresh installation, start at the root of a clean target clone. Record its current branch and HEAD. Check the local and remote `readme-hq` branch first; if either exists, stop and review an upgrade rather than replacing it. Fetch the approved source commit into the target clone and create the dedicated branch directly from that commit, not from the product branch. This installs the complete reviewed tree (AGENTS.md, guides, tools, locked requirements, version records and tests) without mixing it into product history.
+The root checkout is the development and historical archive workspace, not the adopter package. The [standalone review package](distribution/README.md) is the isolated payload. It remains review-only until the exact version and reuse terms are approved.
+
+For an authorized fresh installation, confirm that the target's dedicated branch is absent and that the target worktree is clean. Record the target product HEAD. Fetch the approved full source commit to a separate source checkout and verify its SHA. Extract only its `distribution/` tree into a new empty directory:
 
 ```sh
-git status --short
-git rev-parse HEAD
-git branch --list readme-hq
-git ls-remote --heads origin refs/heads/readme-hq
-# Stop if dirty, if either branch exists, or if a check failed.
-approved_sha=REPLACE_WITH_APPROVED_40_CHARACTER_SHA
-case "$approved_sha" in
-  *[!0-9a-f]*|'') exit 1 ;;
-esac
-test "${#approved_sha}" -eq 40 &&
-git fetch --no-tags https://github.com/vixttha/README-HQ.git "$approved_sha" &&
-test "$(git rev-parse FETCH_HEAD)" = "$approved_sha" &&
-git branch readme-hq "$approved_sha" &&
-git rev-parse readme-hq
+git archive APPROVED_SHA:distribution | tar -x -C EMPTY_DESTINATION
 ```
 
-Confirm the branch SHA exactly matches the reviewed source. Record the original product HEAD, installed SHA, target branch, authorization and verification receipt. The commands leave the product checkout on its original branch. Use a separate worktree to inspect or validate the installed branch; do not merge it into the product branch. Push the dedicated branch only with explicit owner permission and applicable distribution rights. Keep local records during upgrades and do not force-push.
+Replace both placeholders with the approved full SHA and empty destination. Check the extracted inventory against the exact Git tree and applicable notices. Initialize a separate clean branch/worktree using the target's authorized Git procedure, commit only the extracted package, and verify the resulting tree. Do not copy the root developer tree, historical foreign snapshots, or another project's workspace. Do not overwrite a pre-existing installation or adopter-owned records. Record the source and target commits, authorization, inventory, and verification results. Keep the product branch unchanged. Push only with explicit owner permission and applicable distribution rights.
 
 ## Draft, archive, and publish
 
