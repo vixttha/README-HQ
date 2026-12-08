@@ -45,7 +45,7 @@ class ReaderTests(unittest.TestCase):
     def test_second_review_rendered_table_columns_and_references(self):
         from hq_navigation import rendered_table_cell_links
         body = "| Version | Guide | Map |\n| --- | --- | --- |\n| v1 | [Guide][g] | [Map][m] | [Discarded](extra.md) |\n\n[g]: guide.md\n[m]: map.md\n"
-        row = next(iter(rendered_table_cell_links(body).values()))
+        row = next(cells for source, cells in rendered_table_cell_links(body).items() if source.startswith("| v1 |"))
         self.assertEqual([[link.path for link in cell] for cell in row], [[], ["guide.md"], ["map.md"]])
         tree = GitTree(ROOT)
         original = tree.read
