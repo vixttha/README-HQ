@@ -1,0 +1,286 @@
+{
+  "candidate": "ee4f9aaa328c8ac4fb84f952945b7089d7cd5c23",
+  "base": "a7a989ffb6b664df86aae0ea01053ea2fc0a4405",
+  "merge_preview": "86431811733bfb0627da3aaee95ccf82251185d9",
+  "source_runs": [
+    {
+      "id": 48157717208,
+      "name": "README HQ",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success",
+      "attempt": 1
+    },
+    {
+      "id": 48157716901,
+      "name": "Engineering law contract",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success",
+      "attempt": 1
+    },
+    {
+      "id": 48157713715,
+      "name": "README HQ",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success",
+      "attempt": 1
+    },
+    {
+      "id": 48157713582,
+      "name": "Engineering law contract",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success",
+      "attempt": 1
+    },
+    {
+      "id": 48157713828,
+      "name": "README HQ portable distribution",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success",
+      "attempt": 1
+    },
+    {
+      "id": 48157702677,
+      "name": "README HQ",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "attempt": 1
+    },
+    {
+      "id": 48157702699,
+      "name": "Engineering law contract",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "attempt": 1
+    },
+    {
+      "id": 48157702672,
+      "name": "README HQ portable distribution",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "attempt": 1
+    }
+  ],
+  "replay": {
+    "run": 48158035734,
+    "job": 147802680366,
+    "steps": [
+      {
+        "name": "Set up job",
+        "result": "success"
+      },
+      {
+        "name": "Run actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683",
+        "result": "success"
+      },
+      {
+        "name": "Run actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683",
+        "result": "success"
+      },
+      {
+        "name": "Run actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683",
+        "result": "success"
+      },
+      {
+        "name": "Run actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683",
+        "result": "success"
+      },
+      {
+        "name": "Run actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405",
+        "result": "success"
+      },
+      {
+        "name": "Install pinned requirements",
+        "result": "success"
+      },
+      {
+        "name": "Replay original focused controls",
+        "result": "success"
+      },
+      {
+        "name": "Replay schema, frozen bytes and source coordinates",
+        "result": "success"
+      },
+      {
+        "name": "Replay original real-source and MCP controls",
+        "result": "success"
+      },
+      {
+        "name": "Replay additional original criteria and isolated self-use",
+        "result": "success"
+      },
+      {
+        "name": "Reconcile current unchecked observations",
+        "result": "success"
+      },
+      {
+        "name": "Check all package rights review pins and queue trigger",
+        "result": "success"
+      },
+      {
+        "name": "Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02",
+        "result": "success"
+      },
+      {
+        "name": "Post Run actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405",
+        "result": "success"
+      },
+      {
+        "name": "Post Run actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683",
+        "result": "success"
+      },
+      {
+        "name": "Post Run actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683",
+        "result": "success"
+      },
+      {
+        "name": "Post Run actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683",
+        "result": "success"
+      },
+      {
+        "name": "Post Run actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683",
+        "result": "success"
+      },
+      {
+        "name": "Complete job",
+        "result": "success"
+      }
+    ],
+    "structured_observations": [
+      {
+        "2": {
+          "status": "passed",
+          "snapshots": [
+            {
+              "commit": "386e7670c3efb7e89f9e35321efabbfb39826579",
+              "readme_sha256": "b416ea76fe5d826a669ffcbb7fd34f938dd0271b880bf0bcf557a82392ad1eff",
+              "five_reported_targets": true,
+              "checked_local_links": 17,
+              "unchecked": 5
+            },
+            {
+              "commit": "3e7f9e02e61739825b56bcafecebbd0221cc9657",
+              "readme_sha256": "c682575523534ab62b86960310f50206efe432474a263f0d6577e7a0e7231073",
+              "five_reported_targets": true,
+              "checked_local_links": 17,
+              "unchecked": 6
+            }
+          ]
+        }
+      },
+      {
+        "9": {
+          "status": "passed",
+          "second_map_fault": true,
+          "retry_maps": 6
+        }
+      },
+      {
+        "23": {
+          "status": "passed",
+          "synthetic_private_request_default_and_json_logs_clean": true,
+          "scope": "declared private request, not a proof of every mixed-visibility error path"
+        }
+      },
+      {
+        "41,48,54,64": {
+          "status": "passed",
+          "mcp_feature_refs": 48,
+          "relations": 4,
+          "bracketed_filename": true,
+          "crlf_and_unicode_physical_line": 3,
+          "emoji_and_plain_anchors": true
+        }
+      },
+      {
+        "63": {
+          "status": "passed",
+          "sources": [
+            {
+              "repo": "psf/requests",
+              "commit": "3c7baaa05ab4aa49cc819ce3a819d260de19c157",
+              "path": "README.md",
+              "line": 1,
+              "anchor": "# Requests",
+              "sha256": "2a9268c9be5f4dc9abe9105740be7c5234babc3dd2b25eb11ca376c538a0c67b"
+            },
+            {
+              "repo": "sphinx-doc/sphinx",
+              "commit": "035a07c32c3241fd3356f4d827800c1f88525272",
+              "path": "README.rst",
+              "line": 2,
+              "anchor": "Sphinx",
+              "sha256": "b30425a9c740c1c240fdadc520743483fad0f6d272879723c77612f3588fae98"
+            },
+            {
+              "repo": "asciidoctor/asciidoctor",
+              "commit": "743f47d5e4d12049744e6d5236ad16cdfb6dca3d",
+              "path": "README.adoc",
+              "line": 1,
+              "anchor": "= Asciidoctor",
+              "sha256": "06a9e83bb9419fa968b94763c1f48aabafbe60862df878d2ee7c11a3160986f7"
+            }
+          ],
+          "scope": "actual auto-selected source anchors; external application tests not executed"
+        }
+      },
+      {
+        "66,67": {
+          "status": "passed",
+          "github_rendered_named_and_alternate": true,
+          "valid_links": 2,
+          "missing_link_rejected": true
+        }
+      },
+      {
+        "4,5": {
+          "status": "passed",
+          "frozen_changelog_real_commit": true,
+          "wrong_existing_map_rejected": true,
+          "rollback_rejected": true
+        }
+      },
+      {
+        "7": {
+          "status": "passed",
+          "per_record_validator_citations": 17,
+          "mcp_maps": 6
+        }
+      },
+      {
+        "6,15,36,38,66": {
+          "status": "passed",
+          "rendered_negative_links": 3,
+          "nested_root_and_relative": true,
+          "line_range_controls": 6,
+          "symlink_mode_rejected": true
+        }
+      },
+      {
+        "standalone-self-use": {
+          "status": "passed",
+          "self_use_draft_matches": true,
+          "pinned_techniques": 7,
+          "package_tree_matches": true,
+          "orphan_installation": true,
+          "target_main_unchanged": true,
+          "consumer_audit": true,
+          "first_action": true
+        }
+      }
+    ],
+    "scope_limits": [
+      "No live external adoption, merge queue scheduling, owner approval or license grant.",
+      "Routes indicate response rather than semantic anchor correctness.",
+      "Raw source-job receipts remain Actions artifacts; this record preserves selected structured observations, not a byte-identical backup of all artifacts."
+    ]
+  },
+  "public_runner_only": true
+}
