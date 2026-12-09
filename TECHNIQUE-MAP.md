@@ -293,3 +293,133 @@ Search titles and aliases before adding an entry. Reuse the existing record ID w
 - [Link evaluation results to dataset identity](techniques/link-evaluation-results-to-dataset-identity.md) — Model scores are reported for named evaluation datasets.
 - [Document model library integration metadata](techniques/document-model-library-integration-metadata.md) — A model host uses library metadata for loading routes.
 - [Document model license metadata alignment](techniques/document-model-license-metadata-alignment.md) — A model host displays license metadata separately from license files.
+
+## Documentation practices: writing
+
+- [State the action before its explanatory detail](techniques/state-the-action-before-its-explanatory-detail.md) — A numbered procedure contains rationale and actions.
+- [Identify the interface before the control](techniques/identify-the-interface-before-the-control.md) — The same control name appears in several screens.
+- [Split a choice from the action sequence](techniques/split-a-choice-from-the-action-sequence.md) — An optional branch interrupts a mandatory procedure.
+- [Name the actor in a multi-role procedure](techniques/name-the-actor-in-a-multi-role-procedure.md) — A task switches from developer to administrator or operator.
+- [Document a waiting state and its completion signal](techniques/document-a-waiting-state-and-its-completion-signal.md) — A step initiates an operation that takes time.
+- [State when a step is intentionally optional](techniques/state-when-a-step-is-intentionally-optional.md) — A workflow includes a useful but nonessential action.
+- [Clarify whether a step is repeated per item](techniques/clarify-whether-a-step-is-repeated-per-item.md) — A task applies to multiple files, modules or accounts.
+- [Expose the procedure starting state](techniques/expose-the-procedure-starting-state.md) — An action depends on a particular UI state or prior session.
+- [Disambiguate destructive and non-destructive choices](techniques/disambiguate-destructive-and-non-destructive-choices.md) — A UI presents similarly named actions with different side effects.
+- [Explain what a completed step changes](techniques/explain-what-a-completed-step-changes.md) — The effect of a procedure is not immediately visible.
+
+## Documentation practices: code-presentation
+
+- [Distinguish command grammar from executable input](techniques/distinguish-command-grammar-from-executable-input.md) — A reference describes a family of possible commands.
+- [Explain mutually exclusive command options](techniques/explain-mutually-exclusive-command-options.md) — A CLI exposes alternatives that cannot be used together.
+- [Document option scope before and after a subcommand](techniques/document-option-scope-before-and-after-a-subcommand.md) — A CLI interprets options differently at different command levels.
+- [Identify the argument separator](techniques/identify-the-argument-separator.md) — A command forwards arguments to another program or accepts names resembling options.
+- [Document shell quoting for paths with spaces](techniques/document-shell-quoting-for-paths-with-spaces.md) — Commands accept user-controlled paths.
+- [Distinguish environment assignment from command arguments](techniques/distinguish-environment-assignment-from-command-arguments.md) — Configuration examples mix shell variables and CLI flags.
+- [Show literal versus substituted example values](techniques/show-literal-versus-substituted-example-values.md) — Sample commands contain values readers must replace.
+- [Show line continuation for the actual shell](techniques/show-line-continuation-for-the-actual-shell.md) — A long command spans several display lines.
+- [Explain interactive input boundaries](techniques/explain-interactive-input-boundaries.md) — An example requires responses to prompts.
+- [Document standard input and output piping](techniques/document-standard-input-and-output-piping.md) — A tool consumes or emits streamed data.
+
+## Documentation practices: information-design
+
+- [Introduce the decision a table supports](techniques/introduce-the-decision-a-table-supports.md) — A README uses a comparison table.
+- [Define the meaning of unavailable table cells](techniques/define-the-meaning-of-unavailable-table-cells.md) — A matrix contains missing or inapplicable entries.
+- [Keep a single comparison dimension per column](techniques/keep-a-single-comparison-dimension-per-column.md) — A table mixes several properties within one cell.
+- [Use a list instead of a layout-only table](techniques/use-a-list-instead-of-a-layout-only-table.md) — A table is used merely to arrange prose or controls.
+- [Identify row scope in complex matrices](techniques/identify-row-scope-in-complex-matrices.md) — A comparison row describes one of several variants with similar names.
+- [Keep critical prose outside a wide matrix](techniques/keep-critical-prose-outside-a-wide-matrix.md) — A matrix is too wide for narrow viewports.
+- [Mark a table's data cutoff](techniques/mark-a-table-s-data-cutoff.md) — A matrix describes changing measurements or statuses.
+- [Sort comparison entries by reader decision](techniques/sort-comparison-entries-by-reader-decision.md) — A long matrix includes many equivalent-looking choices.
+- [Keep related table units in headers](techniques/keep-related-table-units-in-headers.md) — A matrix reports numeric values of different types.
+- [Separate baseline and optional feature cells](techniques/separate-baseline-and-optional-feature-cells.md) — A feature matrix mixes included and opt-in behavior.
+
+## Documentation practices: accessibility
+
+- [Keep executable examples as selectable text](techniques/keep-executable-examples-as-selectable-text.md) — An image depicts a terminal or source snippet.
+- [Replace position-only navigation instructions](techniques/replace-position-only-navigation-instructions.md) — An instruction depends on screen position.
+- [Describe the meaning of a symbolic icon](techniques/describe-the-meaning-of-a-symbolic-icon.md) — A symbol carries a task-critical status or action.
+- [Introduce abbreviations on first use](techniques/introduce-abbreviations-on-first-use.md) — A README uses unfamiliar acronyms.
+- [Describe the reader goal rather than input device](techniques/describe-the-reader-goal-rather-than-input-device.md) — An instruction can be performed with multiple input methods.
+- [Explain a focus transition after an action](techniques/explain-a-focus-transition-after-an-action.md) — A UI action moves focus to a different dialog or region.
+- [Document the accessible product route](techniques/document-the-accessible-product-route.md) — A product offers a specific accessible mode or interaction path.
+- [Avoid a visual-only legend](techniques/avoid-a-visual-only-legend.md) — A chart or architecture image uses markers or line styles.
+- [Describe an image-linked destination](techniques/describe-an-image-linked-destination.md) — An image also serves as a navigation link.
+- [Explain interaction without relying on hover](techniques/explain-interaction-without-relying-on-hover.md) — A README points to information shown by a hover interaction.
+
+## Documentation practices: cli-search
+
+- [Explain search exclusion precedence](techniques/explain-search-exclusion-precedence.md) — Search results depend on multiple exclusion sources.
+- [Show hidden-file inclusion explicitly](techniques/show-hidden-file-inclusion-explicitly.md) — A search intentionally excludes hidden paths by default.
+- [Explain binary detection boundaries](techniques/explain-binary-detection-boundaries.md) — A search tool treats binary content differently from text.
+- [Document input encoding selection](techniques/document-input-encoding-selection.md) — A tool reads text that may use different encodings.
+- [Explain literal versus pattern matching](techniques/explain-literal-versus-pattern-matching.md) — A search language interprets special characters.
+- [Document case-matching policy](techniques/document-case-matching-policy.md) — Search defaults or options change case sensitivity.
+- [Explain multiline matching capability](techniques/explain-multiline-matching-capability.md) — A query may span line boundaries.
+- [Show file-type filter inclusion and exclusion](techniques/show-file-type-filter-inclusion-and-exclusion.md) — A search supports named file-type filters.
+- [Distinguish a no-match result from a search failure](techniques/distinguish-a-no-match-result-from-a-search-failure.md) — An automated search consumes exit status.
+- [Explain preprocessing before search](techniques/explain-preprocessing-before-search.md) — A search tool can transform supported inputs before matching.
+
+## Documentation practices: shell-integration
+
+- [Separate shell key bindings from binary availability](techniques/separate-shell-key-bindings-from-binary-availability.md) — An installed CLI offers optional shell integrations.
+- [Name the shell initialization file affected](techniques/name-the-shell-initialization-file-affected.md) — Integration modifies shell startup configuration.
+- [Distinguish current-session and future-session activation](techniques/distinguish-current-session-and-future-session-activation.md) — Shell configuration changes take effect at different times.
+- [Document binding conflicts and override behavior](techniques/document-binding-conflicts-and-override-behavior.md) — A project adds shortcuts that may replace existing shortcuts.
+- [Explain shell completion trigger behavior](techniques/explain-shell-completion-trigger-behavior.md) — A CLI offers special completion triggers.
+- [Distinguish a shell plugin from its underlying tool](techniques/distinguish-a-shell-plugin-from-its-underlying-tool.md) — An editor or shell wrapper is released separately from a CLI.
+- [Document input-source selection for interactive tools](techniques/document-input-source-selection-for-interactive-tools.md) — An interactive picker consumes different input sources depending on invocation.
+- [Explain preview action side effects](techniques/explain-preview-action-side-effects.md) — An interactive UI invokes a preview command for selections.
+- [Show multi-selection output semantics](techniques/show-multi-selection-output-semantics.md) — An interactive command permits selection of several items.
+- [Document cancellation versus confirmed selection](techniques/document-cancellation-versus-confirmed-selection.md) — An interactive action can be dismissed.
+
+## Documentation practices: python-packaging
+
+- [Distinguish build backend from package runtime](techniques/distinguish-build-backend-from-package-runtime.md) — A Python project declares a build system separately from runtime dependencies.
+- [Document dynamic package metadata origin](techniques/document-dynamic-package-metadata-origin.md) — A package derives version or other metadata at build time.
+- [Distinguish optional extras from mandatory dependencies](techniques/distinguish-optional-extras-from-mandatory-dependencies.md) — A Python package exposes named dependency extras.
+- [Document Python environment markers](techniques/document-python-environment-markers.md) — Package dependencies are conditional on interpreter or platform.
+- [Identify package command entry points](techniques/identify-package-command-entry-points.md) — A distribution creates console or GUI entry points.
+- [Distinguish distribution name from namespace package structure](techniques/distinguish-distribution-name-from-namespace-package-structure.md) — A project uses a shared or namespace import layout.
+- [Document package metadata project URLs](techniques/document-package-metadata-project-urls.md) — A package registry exposes links derived from metadata.
+- [Document source distribution versus wheel contents](techniques/document-source-distribution-versus-wheel-contents.md) — A package publishes different build artifact types.
+- [Explain package data inclusion](techniques/explain-package-data-inclusion.md) — Runtime behavior depends on non-code files shipped with a Python package.
+- [Document metadata interpreter constraints](techniques/document-metadata-interpreter-constraints.md) — A package declares supported Python versions in metadata.
+
+## Documentation practices: rust-packaging
+
+- [Explain Cargo default-feature behavior](techniques/explain-cargo-default-feature-behavior.md) — A Rust crate enables optional behavior by default.
+- [Document Cargo additive feature composition](techniques/document-cargo-additive-feature-composition.md) — Multiple dependencies request crate features.
+- [Document feature implication relationships](techniques/document-feature-implication-relationships.md) — One named build feature activates other features.
+- [Describe incompatible feature selections](techniques/describe-incompatible-feature-selections.md) — A crate has genuinely conflicting build modes.
+- [Separate feature availability from runtime activation](techniques/separate-feature-availability-from-runtime-activation.md) — A build includes optional code that still requires runtime configuration.
+- [Explain dependency feature forwarding](techniques/explain-dependency-feature-forwarding.md) — A wrapper crate forwards selected features to a dependency.
+- [Name the feature configuration used for examples](techniques/name-the-feature-configuration-used-for-examples.md) — A crate example requires a nondefault feature.
+- [Document feature-dependent public API surface](techniques/document-feature-dependent-public-api-surface.md) — Public symbols are available only under certain build features.
+- [Explain how downstream defaults are suppressed](techniques/explain-how-downstream-defaults-are-suppressed.md) — A consumer wishes to avoid optional dependency behavior.
+- [Document feature test matrix boundaries](techniques/document-feature-test-matrix-boundaries.md) — A crate tests selected feature configurations rather than every subset.
+
+## Documentation practices: go-modules
+
+- [Document major-version import paths](techniques/document-major-version-import-paths.md) — A Go module has multiple semantic major releases.
+- [Explain module replacement scope](techniques/explain-module-replacement-scope.md) — A Go workspace uses replace directives for development.
+- [Document module exclusion behavior](techniques/document-module-exclusion-behavior.md) — A project excludes specific dependency versions in its root module.
+- [Explain vendor-mode dependency selection](techniques/explain-vendor-mode-dependency-selection.md) — A Go repository maintains a vendor directory.
+- [Distinguish module cache from vendored sources](techniques/distinguish-module-cache-from-vendored-sources.md) — A Go build can use local cached or vendored dependencies.
+- [Document workspace membership boundaries](techniques/document-workspace-membership-boundaries.md) — A Go workspace spans several modules.
+- [Explain private module retrieval configuration](techniques/explain-private-module-retrieval-configuration.md) — A Go project consumes private modules.
+- [Document module graph selection semantics](techniques/document-module-graph-selection-semantics.md) — A dependency version list is not identical to the selected build graph.
+- [Explain toolchain and language-version declarations](techniques/explain-toolchain-and-language-version-declarations.md) — A Go module declares a language version and may suggest a toolchain.
+- [Document platform-specific build constraints](techniques/document-platform-specific-build-constraints.md) — A Go package selects source files by build constraints.
+
+## Documentation practices: workflow-ci
+
+- [Document workflow trigger event coverage](techniques/document-workflow-trigger-event-coverage.md) — A CI check runs only for selected events.
+- [Explain workflow path filter applicability](techniques/explain-workflow-path-filter-applicability.md) — A CI job may not run for changes outside selected paths.
+- [Document allowed-failure matrix entries](techniques/document-allowed-failure-matrix-entries.md) — A matrix intentionally permits selected experimental jobs to fail.
+- [Explain matrix fail-fast cancellation](techniques/explain-matrix-fail-fast-cancellation.md) — A matrix can cancel remaining jobs after a failure.
+- [Name the actual execution shell in CI](techniques/name-the-actual-execution-shell-in-ci.md) — A workflow uses runner-specific or explicit shells.
+- [Document workflow job dependency order](techniques/document-workflow-job-dependency-order.md) — A job waits on named prerequisite jobs.
+- [Distinguish workflow job output from an artifact](techniques/distinguish-workflow-job-output-from-an-artifact.md) — A downstream workflow consumes values or retained files.
+- [Explain skipped workflow job conditions](techniques/explain-skipped-workflow-job-conditions.md) — A workflow has conditional jobs that may not run.
+- [Document timeout applicability](techniques/document-timeout-applicability.md) — A workflow sets a time limit for a job or step.
+- [Document reusable workflow input contracts](techniques/document-reusable-workflow-input-contracts.md) — One workflow calls another with named inputs.
