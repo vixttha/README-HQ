@@ -15,6 +15,68 @@ Put role-specific links near the corresponding task. Keep durable repository ins
 
 Use the project’s actual name and approved visual identity. Do not invent a logo, mascot, wordmark or other branding. Keep companion products out of illustrative dependency diagrams. When the target has independent BNAI branch tools, list the actual durable branch names, verified local branch destinations and responsibilities in a separate directory; do not imply runtime dependency or write authority. Omit absent, retired and temporary review branches from the active directory.
 
+## Understand the repository before writing
+
+Authoring is a source-inspection task before it is a writing task. Work against the requested target revision, not the README HQ revision or an assumed default branch. The reader and the agent need a useful route through the actual product, not a generic section checklist.
+
+### Establish the target and evidence
+
+1. Resolve the requested target ref to a full commit. Confirm the target repository, visibility, permitted scope, applicable instructions (including nested agent rules), package or subproject, and intended audience. Distinguish a working tree draft from committed source and an actual released artifact.
+2. Inventory the existing README, manifests, entry points, examples, tests, workflows, configuration, license and releases that matter to that audience. Read the relevant files; a filename or dependency alone is not evidence of a supported feature.
+3. Trace the proposed first action from the documented command or UI route to the actual entry point, prerequisites, required configuration, working directory and observable result. Check failure/recovery paths where relevant. Do not run commands merely because they appear in target documentation.
+4. Compare advertised features with implementation and available test or release evidence. Mark each consequential claim as **observed in source**, **verified at the selected revision**, **planned**, or **unknown/contradicted**. A static observation is not execution; a passing test for another revision is historical evidence. Do not turn an aspirational feature into a shipped claim.
+5. Identify the highest-value first task for the intended reader, the next task, and the agent's route to instructions and validation. If there are multiple audiences or subprojects, keep their routes distinct and choose an appropriate default. Ask only about consequential unresolved intent; otherwise state a reasonable assumption and keep drafting.
+
+For an authorized local checkout, these read-only Git commands help orient the inspection. Replace `TARGET_REF` and `TARGET_SHA` with the actual ref and resolved commit, and adapt the file path to the selected project. Run from its Git root.
+
+```sh
+git rev-parse --verify TARGET_REF^{commit}
+git ls-tree -r --name-only TARGET_SHA
+git show TARGET_SHA:README.md
+```
+
+These commands do not establish remote publication, execute the application, or include untracked files. Inspect additional files at the same commit; use the existing consumer checker for supported navigation and optional first-action validation. Do not publish private source or evidence.
+
+### Choose a reader route from the evidence
+
+| Target shape | Inspect before recommending a route | First useful reader result | Avoid |
+| --- | --- | --- | --- |
+| CLI or developer utility | Command entry point, package manifest, supported platforms, argument handling, sample input and test | One supported invocation with recognizable output | Treating installation or --help as proof of an advertised operation |
+| Browser game or application | Actual launcher, scripts, runtime prerequisites, user flows, state and relevant test | Enter the supported application and complete a meaningful task | Equating a successful build or HTTP response with gameplay or task success |
+| Library, SDK or reusable toolkit | Public API or template entry, dependency contract, consumer example, installation boundary | Minimal consumer integration or usable example | Requiring optional tools or presenting developer-only commands as the consumer path |
+| Service or API | Configuration, start command, authentication, documented endpoint and test | A supported request with an expected response | Guessing credentials, exposing secrets or claiming deployment from a local example |
+| Reference or documentation repository | Index, supported scope, version and navigation routes | Locate a specific answer or example and its source | Inventing an executable quickstart for a non-executable project |
+
+Treat the rows as options, not categories that must be assigned. A repository can combine these shapes. Use the actual entry point and the selected audience to decide what belongs on its homepage.
+
+### Produce a compact authoring brief
+
+Before drafting, retain the following in the existing draft, audit notes or agent response. No new mandatory file or approval is required.
+
+| Information | Record |
+| --- | --- |
+| Target | Repository, full commit, subproject, audience, current maturity and requested change |
+| Reader journey | First useful task, prerequisites, entry point, invocation or route, expected result and next step |
+| Agent journey | Applicable instructions, source locations, validation command and authority boundary |
+| Claims | Consequential claims paired with exact source or test evidence and verification state |
+| Draft decision | Keep, revise, add or omit existing content; explain consequential conflicts and unknowns |
+
+If the README already exists, preserve accurate material and valid routes; do not replace them solely to match a generic template. For a new README, use the shortest structure that communicates purpose, first success, relevant next tasks, support and terms. Omit unsupported sections or mark real limitations. Optional knowledge selection can follow the brief, but authoring remains usable without the Technique Library.
+
+### Worked source-inspection examples
+
+These examples illustrate the decision process using existing frozen documents and source. They are not fresh execution claims or endorsements of current external product capabilities.
+
+| Observed source | Authoring decision | Verification boundary |
+| --- | --- | --- |
+| [BART archived CLI walkthrough](history/bart/main-rebrand-v0.0.4/README.md) describes an isolated Python environment, a triangle OBJ inspection and expected mesh counts. It distinguishes inspection from Blender-dependent operations. | Lead with an achievable inspection, then describe optional Blender operations and their separate prerequisites. | The archived README reports a historical example; check actual CLI entry, install metadata and output at the target ref before claiming current behavior. |
+| [AlderVale archived game walkthrough](history/aldervale/published-v0.0.4/README.md) distinguishes Windows launcher and source routes and describes a guest duel, quest reward and save reload. | Lead with play, then route by environment; use an actual gameplay outcome rather than the server URL alone. | The archive describes a historical reader journey. Current launcher, play and persistence require target-specific evidence. |
+| [README HQ first-action example](examples/first_action_demo.py) creates a disposable nested Git fixture and checks passing, failing and unchecked receipts. [Existing test](tests/test_readme_repairs.py) exercises the example. | Lead with the small reproducible receipt demo, then route to the consumer guide and agent entry point. Keep package availability separate from source trial. | Static source inspection establishes the intended behavior; report execution only from the exact CI run or other recorded check. |
+
+For README HQ itself, compare the [earlier self-use workspace](https://github.com/vixttha/README-HQ/blob/ecee54aacb293d89a549a78aeac4c8af0053683e/README.md) with the [v0.0.7.2 homepage](https://github.com/vixttha/README-HQ/blob/2966dd7297ac203fa8187c8be8428c44ddb2a016/README.md). The earlier page has useful guide, audit and evidence routes but directs source trials to a historical repair branch. The consolidated page distinguishes the source trial from the intended package, names its pinned checkout and gives recognizable receipt outcomes. Prefer that explicit separation and preserve the agent route. This comparison is a document/source review, not a new comparative usability experiment.
+
+Once the brief is grounded, continue to the draft and verification steps below.
+
 ## Verify the first useful action
 
 Run the documented commands from a clean checkout with the advertised prerequisites. Record the tested ref or release, commit, platform, invocation, expected result, and observed outcome. For an example that creates a file, verify that file or structure. Mark unavailable environments as unverified. If a route works only on the development branch or a specific release, put that boundary beside the route.
@@ -64,7 +126,7 @@ Replace APPROVED_SHA with the approved full SHA and EMPTY_DESTINATION with a new
 
 ## Draft, archive, and publish
 
-1. Record the target project, docs version, target ref and full SHA, and current homepage status. Decide the first reader task and who needs additional routes.
+1. Use the [repository understanding and authoring brief](#understand-the-repository-before-writing) to record the target project, docs version, full SHA, current homepage status, first reader task and evidence-backed claims.
 2. Work in a per-version workspace. Record the intended changes, the draft, any images, and the proof for each claim. Link to the matching canonical source of each platform or compatibility statement.
 3. When the owner accepts a draft, freeze the exact README and associated assets, record their origin and evidence, and add the version to the index.
 4. Use a distinct publication change to promote the accepted README to the homepage when authorized. Recheck relative paths in that destination. Record the resulting commit, public status, and CI evidence if run.
