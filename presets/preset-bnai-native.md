@@ -4,7 +4,11 @@
   "summary": "A branch-native product with real independently maintained workspaces.",
   "tasks": [
     "overview",
+    "demo",
     "quickstart",
+    "first-result",
+    "navigation",
+    "verification",
     "handoff"
   ],
   "tags": [

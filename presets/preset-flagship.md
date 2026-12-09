@@ -4,7 +4,11 @@
   "summary": "A mature toolkit with substantial documented capabilities and separate reader goals.",
   "tasks": [
     "overview",
+    "demo",
     "quickstart",
+    "first-result",
+    "navigation",
+    "verification",
     "handoff"
   ],
   "tags": [

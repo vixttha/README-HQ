@@ -5,7 +5,7 @@
   "tasks": [
     "overview",
     "quickstart",
-    "handoff"
+    "first-result"
   ],
   "tags": [
     "utility"

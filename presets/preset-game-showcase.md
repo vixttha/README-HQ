@@ -4,8 +4,10 @@
   "summary": "A playable game with real screenshots and an entry path.",
   "tasks": [
     "overview",
+    "demo",
     "quickstart",
-    "handoff"
+    "first-result",
+    "navigation"
   ],
   "tags": [
     "game"

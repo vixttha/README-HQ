@@ -4,7 +4,7 @@
   "summary": "A research artifact with measurable outcomes and reproducible inputs.",
   "tasks": [
     "overview",
-    "quickstart",
+    "verification",
     "handoff"
   ],
   "tags": [

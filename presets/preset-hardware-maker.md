@@ -4,7 +4,9 @@
   "summary": "A documented physical build with matching design and firmware.",
   "tasks": [
     "overview",
+    "demo",
     "quickstart",
+    "first-result",
     "handoff"
   ],
   "tags": [

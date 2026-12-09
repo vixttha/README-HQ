@@ -5,6 +5,8 @@
   "tasks": [
     "overview",
     "quickstart",
+    "first-result",
+    "verification",
     "handoff"
   ],
   "tags": [

@@ -209,6 +209,10 @@ class CatalogTests(unittest.TestCase):
         for tag in ("cli", "game", "bnai"):
             found = json.loads(self.invoke("recommend", tag, "--json").stdout)
             self.assertTrue(found["results"])
+        for tag, identity in (("research", "preset-research-grade"), ("verification", "preset-evidence-first")):
+            found = json.loads(self.invoke("recommend", tag, "--task", "verification", "--json").stdout)
+            self.assertIn(identity, [r["id"] for r in found["results"]])
+        self.assertEqual(json.loads(self.invoke("recommend", "utility", "--task", "verification", "--json").stdout)["results"], [])
         self.assertFalse((self.root / ".git").exists())
         self.assertFalse((self.root / "distribution").exists())
 
