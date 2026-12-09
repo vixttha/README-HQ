@@ -1,0 +1,34 @@
+<!-- catalog
+{
+  "title": "Explain conditional module entry resolution",
+  "summary": "Give separate ESM and CommonJS snippets and name the selected condition.",
+  "tasks": [
+    "quickstart"
+  ],
+  "tags": [
+    "node-packages",
+    "research-expansion",
+    "expansion-v014"
+  ],
+  "aliases": [],
+  "evidence": "unverified",
+  "status": "active",
+  "use_when": "A package exposes different implementations to import and require."
+}
+-->
+
+# Explain conditional module entry resolution
+
+**Use when.** A package exposes different implementations to import and require.
+
+**Problem.** An example works in one module system but not another.
+
+**Practice.** Give separate ESM and CommonJS snippets and name the selected condition.
+
+**Example (illustrative).** import loads the ESM entry; require loads the CJS entry.
+
+**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+
+**Result to check.** Run both supported examples against the distributed package.
+
+**Evidence.** [Primary research lead](https://github.com/nodejs/node/blob/main/doc/api/packages.md). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.

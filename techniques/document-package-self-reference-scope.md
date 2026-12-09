@@ -1,0 +1,34 @@
+<!-- catalog
+{
+  "title": "Document package self-reference scope",
+  "summary": "Show where self-reference is supported and which export map governs it.",
+  "tasks": [
+    "quickstart"
+  ],
+  "tags": [
+    "node-packages",
+    "research-expansion",
+    "expansion-v014"
+  ],
+  "aliases": [],
+  "evidence": "unverified",
+  "status": "active",
+  "use_when": "A package uses its own public name internally."
+}
+-->
+
+# Document package self-reference scope
+
+**Use when.** A package uses its own public name internally.
+
+**Problem.** Contributors confuse relative source imports with public contract imports.
+
+**Practice.** Show where self-reference is supported and which export map governs it.
+
+**Example (illustrative).** A package test imports example/parser by its own package name.
+
+**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+
+**Result to check.** Run the self-reference example from within the package.
+
+**Evidence.** [Primary research lead](https://github.com/nodejs/node/blob/main/doc/api/packages.md). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.

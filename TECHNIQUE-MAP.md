@@ -682,3 +682,152 @@ Search titles and aliases before adding an entry. Reuse the existing record ID w
 - [Document selective restore path mapping](techniques/document-selective-restore-path-mapping.md) — A backup tool can restore a subtree or selected file.
 - [Distinguish backup repository integrity from restored application readiness](techniques/distinguish-backup-repository-integrity-from-restored-application-readiness.md) — A backup repository passes an internal check.
 - [Document snapshot comparison route](techniques/document-snapshot-comparison-route.md) — A backup repository retains successive snapshots.
+
+## v0.1.4 specialist research expansion
+
+### node packages
+
+- [Map public package subpath imports](techniques/map-public-package-subpath-imports.md) — List supported import specifiers beside their purpose; avoid exposing internal disk paths.
+- [Explain conditional module entry resolution](techniques/explain-conditional-module-entry-resolution.md) — Give separate ESM and CommonJS snippets and name the selected condition.
+- [Document module type interpretation boundary](techniques/document-module-type-interpretation-boundary.md) — Identify the package type and exceptions for .mjs and .cjs files.
+- [Explain private package import mappings](techniques/explain-private-package-import-mappings.md) — Show the internal alias and its scope separately from the external package API.
+- [Document dual package state separation](techniques/document-dual-package-state-separation.md) — State whether mixed loading shares state and show the supported integration pattern.
+- [Document package self-reference scope](techniques/document-package-self-reference-scope.md) — Show where self-reference is supported and which export map governs it.
+
+### npm distribution
+
+- [Document peer dependency responsibility](techniques/document-peer-dependency-responsibility.md) — Name the host package and supported range separately from the plugin installation.
+- [Document optional peer absence behavior](techniques/document-optional-peer-absence-behavior.md) — Identify which operations work without the peer and which need it.
+- [Document package distribution allowlist](techniques/document-package-distribution-allowlist.md) — Describe which generated files and assets are included; link the manifest rule.
+- [Document dependency override ownership](techniques/document-dependency-override-ownership.md) — Show where the consuming root declares the override and when to remove it.
+- [Explain publish access versus package naming](techniques/explain-publish-access-versus-package-naming.md) — State registry visibility and the intended publish access separately from the scope name.
+- [Document package install lifecycle execution](techniques/document-package-install-lifecycle-execution.md) — Name scripts that execute during installation and what the package needs from the host.
+
+### dotnet deployment
+
+- [Distinguish bundled and host-provided dotnet runtime](techniques/distinguish-bundled-and-host-provided-dotnet-runtime.md) — State whether each artifact requires a separately installed runtime.
+- [Document runtime identifier per distribution artifact](techniques/document-runtime-identifier-per-distribution-artifact.md) — Map each file to the runtime identifier, OS and architecture.
+- [Distinguish apphost executable from portable dll launch](techniques/distinguish-apphost-executable-from-portable-dll-launch.md) — Give the supported launch command for each distributed form.
+- [Document native AOT compatibility exclusions](techniques/document-native-aot-compatibility-exclusions.md) — Name unsupported or modified functionality and link the managed alternative.
+- [Document trimming-sensitive application features](techniques/document-trimming-sensitive-application-features.md) — Identify the functionality validated with trimming and route incompatible use to an untrimmed build.
+- [Document single-file extraction assumptions](techniques/document-single-file-extraction-assumptions.md) — Describe whether the chosen build extracts native components and which environment matters.
+
+### cmake build
+
+- [Pair configure and build preset identities](techniques/pair-configure-and-build-preset-identities.md) — Show the configure preset and corresponding build preset as a pair.
+- [Separate shared presets from private build overrides](techniques/separate-shared-presets-from-private-build-overrides.md) — Point to the shared preset and the local override file separately.
+- [Document single versus multi configuration selection](techniques/document-single-versus-multi-configuration-selection.md) — Name the generator and where Debug or Release is selected.
+- [Document out of source build directory identity](techniques/document-out-of-source-build-directory-identity.md) — Give each supported configuration its own build directory and name it in subsequent commands.
+- [Distinguish CMake preset inheritance from runnable presets](techniques/distinguish-cmake-preset-inheritance-from-runnable-presets.md) — List only runnable presets as commands and describe hidden bases as maintainer details.
+- [Document test preset association](techniques/document-test-preset-association.md) — Pair the test preset with the matching configure preset and required build step.
+
+### cmake cross
+
+- [Distinguish build host from compilation target](techniques/distinguish-build-host-from-compilation-target.md) — Name the host and target independently and identify where tests can execute.
+- [Document cross compilation toolchain selection](techniques/document-cross-compilation-toolchain-selection.md) — Link the target toolchain file and show how it is selected on initial configuration.
+- [Separate host utilities from target binaries](techniques/separate-host-utilities-from-target-binaries.md) — Identify which utilities are compiled for the host and which files are deployed to the target.
+- [Document cross build staging versus runtime install paths](techniques/document-cross-build-staging-versus-runtime-install-paths.md) — Label host staging and target runtime destinations separately.
+
+### gradle build
+
+- [Document build wrapper bootstrap dependency](techniques/document-build-wrapper-bootstrap-dependency.md) — Show the wrapper invocation and initial distribution retrieval requirement.
+- [Document wrapper distribution integrity reference](techniques/document-wrapper-distribution-integrity-reference.md) — Point to the wrapper properties and checksum when configured.
+- [Distinguish wrapper runtime from application java target](techniques/distinguish-wrapper-runtime-from-application-java-target.md) — Name the JVM needed to start Gradle separately from the application target.
+- [Document wrapper distribution flavor selection](techniques/document-wrapper-distribution-flavor-selection.md) — Explain which distribution flavor the project chooses and whether sources are needed.
+
+### gradle cache
+
+- [Distinguish cached configuration from cached task outputs](techniques/distinguish-cached-configuration-from-cached-task-outputs.md) — Name the cache reported and what stage it avoids.
+- [Document configuration cache invalidation inputs](techniques/document-configuration-cache-invalidation-inputs.md) — Identify important configuration inputs and how to recognize invalidation.
+- [Document configuration cache compatibility boundary](techniques/document-configuration-cache-compatibility-boundary.md) — State which tasks support the cache and give a normal uncached route.
+
+### gradle dependencies
+
+- [Document dependency lock coverage by configuration](techniques/document-dependency-lock-coverage-by-configuration.md) — List the configurations covered by locks and the deliberate exclusions.
+- [Separate intentional lock refresh from ordinary build](techniques/separate-intentional-lock-refresh-from-ordinary-build.md) — Give a dedicated update route and describe the expected lock diff.
+- [Document missing lock state failure interpretation](techniques/document-missing-lock-state-failure-interpretation.md) — Explain where valid lock state belongs and how maintainers repair it.
+
+### compose networking
+
+- [Separate container service name from host address](techniques/separate-container-service-name-from-host-address.md) — Give a host-side address and a service-to-service address as separate examples.
+- [Document published versus container port mapping](techniques/document-published-versus-container-port-mapping.md) — Label both sides of the mapping and where each is used.
+- [Document compose project identity isolation](techniques/document-compose-project-identity-isolation.md) — State how a distinct project name scopes generated resources and which names are fixed.
+- [Document replacement container address stability](techniques/document-replacement-container-address-stability.md) — Use the stable service name and describe reconnection expectations.
+- [Document network membership as connectivity prerequisite](techniques/document-network-membership-as-connectivity-prerequisite.md) — Map communicating services to their common network and identify intentionally isolated services.
+
+### compose storage
+
+- [Distinguish host bind mount from managed volume](techniques/distinguish-host-bind-mount-from-managed-volume.md) — Name each mount type, source, destination and data ownership.
+- [Document externally managed compose volume requirement](techniques/document-externally-managed-compose-volume-requirement.md) — Name the required external volume and explain who creates it.
+- [Document explicit volume name across project copies](techniques/document-explicit-volume-name-across-project-copies.md) — Call out each fixed volume name and whether shared use is intended.
+
+### compose profiles
+
+- [Document profile dependent service activation](techniques/document-profile-dependent-service-activation.md) — List which services start in the default route and which profile adds optional ones.
+- [Explain targeted profiled service activation](techniques/explain-targeted-profiled-service-activation.md) — Distinguish explicitly targeting a service from enabling its full profile.
+- [Document combined profile activation](techniques/document-combined-profile-activation.md) — Show the required profile combination and the services it is intended to activate.
+
+### kubernetes storage
+
+- [Document volume access mode implications](techniques/document-volume-access-mode-implications.md) — Name the access mode and the supported workload placement pattern.
+- [Document storage reclaim policy before teardown](techniques/document-storage-reclaim-policy-before-teardown.md) — State the reclaim behavior for the actual storage class before giving cleanup steps.
+- [Distinguish claim identity from bound storage identity](techniques/distinguish-claim-identity-from-bound-storage-identity.md) — Show how the namespaced claim maps to the bound volume and its storage provider.
+- [Document storage class selection behavior](techniques/document-storage-class-selection-behavior.md) — Name the class expected by the example and whether default selection is intentional.
+- [Document delayed volume binding symptom](techniques/document-delayed-volume-binding-symptom.md) — Explain the dependency on scheduling and the expected transition after a consumer exists.
+
+### kubernetes services
+
+- [Document service exposure type and reachability](techniques/document-service-exposure-type-and-reachability.md) — Name the exposure type and give the expected connection origin.
+- [Document service selector to workload relationship](techniques/document-service-selector-to-workload-relationship.md) — Show the relevant selector and matching workload labels.
+- [Document service port versus target port](techniques/document-service-port-versus-target-port.md) — Label the exposed service port and backend target port separately.
+- [Explain selectorless service backend ownership](techniques/explain-selectorless-service-backend-ownership.md) — Identify the component responsible for creating or maintaining the backend records.
+
+### kubernetes policy
+
+- [Document network policy enforcement prerequisite](techniques/document-network-policy-enforcement-prerequisite.md) — Name the supported enforcing network plugin or environment and a negative connectivity test.
+- [Distinguish ingress and egress isolation](techniques/distinguish-ingress-and-egress-isolation.md) — State which traffic direction is isolated and the required peer rules.
+- [Document additive network policy allowances](techniques/document-additive-network-policy-allowances.md) — Show the combined permitted connections rather than a last-rule-wins order.
+
+### django production
+
+- [Separate collected static files from uploaded media](techniques/separate-collected-static-files-from-uploaded-media.md) — Document the separate roots, collection operation and data preservation expectations.
+- [Document production settings validation invocation](techniques/document-production-settings-validation-invocation.md) — Give the deployment check with the actual settings selection and explain its scope.
+- [Document permitted host name configuration](techniques/document-permitted-host-name-configuration.md) — List the intended hostnames and where operators configure them.
+- [Document uploaded content serving boundary](techniques/document-uploaded-content-serving-boundary.md) — Explain that uploaded content is untrusted and route serving to the supported non-executing storage path.
+- [Document production email delivery substitution](techniques/document-production-email-delivery-substitution.md) — Name the development and production delivery paths and give a test-recipient check.
+
+### orm sessions
+
+- [Document ORM session ownership per operation](techniques/document-orm-session-ownership-per-operation.md) — Show the lifecycle boundary and which function or context owns the session.
+- [Distinguish ORM flush from committed persistence](techniques/distinguish-orm-flush-from-committed-persistence.md) — Explain the difference between sending statements and committing the transaction.
+- [Document expired ORM state after commit](techniques/document-expired-orm-state-after-commit.md) — Explain the selected expiration configuration and how consumers receive stable values.
+- [Document detached object access boundary](techniques/document-detached-object-access-boundary.md) — Name which values are loaded before detachment and the supported access route.
+- [Document transaction rollback after failed flush](techniques/document-transaction-rollback-after-failed-flush.md) — Show the required rollback or session disposal before a new unit of work.
+
+### helm charts
+
+- [Distinguish chart version from application version](techniques/distinguish-chart-version-from-application-version.md) — Show both version identities and how the deployed image is selected.
+- [Document chart values schema validation route](techniques/document-chart-values-schema-validation-route.md) — Link the schema and show a harmless local values validation route.
+- [Document chart dependency version identity](techniques/document-chart-dependency-version-identity.md) — Link the dependency declaration and lock information when present.
+- [Document chart global value visibility](techniques/document-chart-global-value-visibility.md) — Distinguish parent-only, subchart and global settings in the customization guide.
+- [Distinguish chart release notes from persistent docs](techniques/distinguish-chart-release-notes-from-persistent-docs.md) — Keep immediate next actions in the notes and link enduring setup and recovery instructions.
+
+### ansible inventory
+
+- [Document inventory host alias versus connection address](techniques/document-inventory-host-alias-versus-connection-address.md) — Show inventory identity and connection destination in a fictional example.
+- [Document inventory group membership targeting](techniques/document-inventory-group-membership-targeting.md) — Link the group definitions and show a list-hosts preview before execution.
+- [Document multiple inventory source loading order](techniques/document-multiple-inventory-source-loading-order.md) — Name the intended source order and show how to inspect the merged result.
+- [Distinguish static inventory from dynamic discovery](techniques/distinguish-static-inventory-from-dynamic-discovery.md) — Label each route and the credentials or environment needed for dynamic discovery.
+
+### ansible variables
+
+- [Distinguish role defaults from role internal variables](techniques/distinguish-role-defaults-from-role-internal-variables.md) — Document user-facing defaults and separately identify role-controlled values.
+- [Document host versus group variable specificity](techniques/document-host-versus-group-variable-specificity.md) — Show the intended host-specific value and how to inspect effective configuration.
+- [Document extra variable override scope](techniques/document-extra-variable-override-scope.md) — Label command-line overrides as invocation-specific and document the durable alternative.
+
+### oidc deployment
+
+- [Distinguish token issuance permission from cloud authorization](techniques/distinguish-token-issuance-permission-from-cloud-authorization.md) — Document the CI token permission and the separate provider trust and resource permissions.
+- [Document federated identity subject boundary](techniques/document-federated-identity-subject-boundary.md) — Name the approved repository, ref or environment represented in the trust rule.
+- [Document identity token audience agreement](techniques/document-identity-token-audience-agreement.md) — State the audience the integration requests and the value accepted by the trust configuration.
+- [Document federated credential lifetime boundary](techniques/document-federated-credential-lifetime-boundary.md) — State when the job obtains temporary credentials and how long-running tasks renew them if supported.

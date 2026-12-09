@@ -1,0 +1,34 @@
+<!-- catalog
+{
+  "title": "Document delayed volume binding symptom",
+  "summary": "Explain the dependency on scheduling and the expected transition after a consumer exists.",
+  "tasks": [
+    "handoff"
+  ],
+  "tags": [
+    "kubernetes-storage",
+    "research-expansion",
+    "expansion-v014"
+  ],
+  "aliases": [],
+  "evidence": "unverified",
+  "status": "active",
+  "use_when": "A storage class delays provisioning until workload placement."
+}
+-->
+
+# Document delayed volume binding symptom
+
+**Use when.** A storage class delays provisioning until workload placement.
+
+**Problem.** A pending claim is mistaken for an immediate storage failure.
+
+**Practice.** Explain the dependency on scheduling and the expected transition after a consumer exists.
+
+**Example (illustrative).** A claim remains pending until the test workload can be scheduled.
+
+**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+
+**Result to check.** Inspect claim and pod events together.
+
+**Evidence.** [Primary research lead](https://kubernetes.io/docs/concepts/storage/persistent-volumes/). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.

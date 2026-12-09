@@ -1,0 +1,34 @@
+<!-- catalog
+{
+  "title": "Document storage reclaim policy before teardown",
+  "summary": "State the reclaim behavior for the actual storage class before giving cleanup steps.",
+  "tasks": [
+    "handoff"
+  ],
+  "tags": [
+    "kubernetes-storage",
+    "research-expansion",
+    "expansion-v014"
+  ],
+  "aliases": [],
+  "evidence": "unverified",
+  "status": "active",
+  "use_when": "A Kubernetes example creates persistent volumes."
+}
+-->
+
+# Document storage reclaim policy before teardown
+
+**Use when.** A Kubernetes example creates persistent volumes.
+
+**Problem.** Deleting a claim may delete data unexpectedly.
+
+**Practice.** State the reclaim behavior for the actual storage class before giving cleanup steps.
+
+**Example (illustrative).** A disposable test class deletes its backing volume when reclaimed.
+
+**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+
+**Result to check.** Inspect the provisioned policy and exercise cleanup only in a disposable environment.
+
+**Evidence.** [Primary research lead](https://kubernetes.io/docs/concepts/storage/persistent-volumes/). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.

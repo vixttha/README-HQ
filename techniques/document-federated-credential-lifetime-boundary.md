@@ -1,0 +1,34 @@
+<!-- catalog
+{
+  "title": "Document federated credential lifetime boundary",
+  "summary": "State when the job obtains temporary credentials and how long-running tasks renew them if supported.",
+  "tasks": [
+    "verification"
+  ],
+  "tags": [
+    "oidc-deployment",
+    "research-expansion",
+    "expansion-v014"
+  ],
+  "aliases": [],
+  "evidence": "unverified",
+  "status": "active",
+  "use_when": "A deployment exchanges workload identity for temporary access."
+}
+-->
+
+# Document federated credential lifetime boundary
+
+**Use when.** A deployment exchanges workload identity for temporary access.
+
+**Problem.** Readers reuse credentials beyond their supported session.
+
+**Practice.** State when the job obtains temporary credentials and how long-running tasks renew them if supported.
+
+**Example (illustrative).** A later deployment job authenticates independently rather than storing a prior token.
+
+**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+
+**Result to check.** Verify the documented authentication occurs in each authorized job.
+
+**Evidence.** [Primary research lead](https://docs.github.com/en/actions/how-tos/secure-your-work/security-harden-deployments/oidc-in-cloud-providers). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.

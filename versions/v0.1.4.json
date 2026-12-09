@@ -1,0 +1,205 @@
+{
+  "version": "v0.1.4",
+  "previous": "v0.1.3",
+  "status": "candidate",
+  "baseline_commit": "e1c42ff080b609eeafdcaaa20941798878a3a945",
+  "scope": "Additional distinct specialist documentation practices toward 1,000; all previous record files preserved.",
+  "counts": {
+    "techniques": 587,
+    "combinations": 107,
+    "presets": 31,
+    "total": 725
+  },
+  "new_technique_ids": [
+    "map-public-package-subpath-imports",
+    "explain-conditional-module-entry-resolution",
+    "document-module-type-interpretation-boundary",
+    "explain-private-package-import-mappings",
+    "document-dual-package-state-separation",
+    "document-package-self-reference-scope",
+    "document-peer-dependency-responsibility",
+    "document-optional-peer-absence-behavior",
+    "document-package-distribution-allowlist",
+    "document-dependency-override-ownership",
+    "explain-publish-access-versus-package-naming",
+    "document-package-install-lifecycle-execution",
+    "distinguish-bundled-and-host-provided-dotnet-runtime",
+    "document-runtime-identifier-per-distribution-artifact",
+    "distinguish-apphost-executable-from-portable-dll-launch",
+    "document-native-aot-compatibility-exclusions",
+    "document-trimming-sensitive-application-features",
+    "document-single-file-extraction-assumptions",
+    "pair-configure-and-build-preset-identities",
+    "separate-shared-presets-from-private-build-overrides",
+    "document-single-versus-multi-configuration-selection",
+    "document-out-of-source-build-directory-identity",
+    "distinguish-cmake-preset-inheritance-from-runnable-presets",
+    "document-test-preset-association",
+    "distinguish-build-host-from-compilation-target",
+    "document-cross-compilation-toolchain-selection",
+    "separate-host-utilities-from-target-binaries",
+    "document-cross-build-staging-versus-runtime-install-paths",
+    "document-build-wrapper-bootstrap-dependency",
+    "document-wrapper-distribution-integrity-reference",
+    "distinguish-wrapper-runtime-from-application-java-target",
+    "document-wrapper-distribution-flavor-selection",
+    "distinguish-cached-configuration-from-cached-task-outputs",
+    "document-configuration-cache-invalidation-inputs",
+    "document-configuration-cache-compatibility-boundary",
+    "document-dependency-lock-coverage-by-configuration",
+    "separate-intentional-lock-refresh-from-ordinary-build",
+    "document-missing-lock-state-failure-interpretation",
+    "separate-container-service-name-from-host-address",
+    "document-published-versus-container-port-mapping",
+    "document-compose-project-identity-isolation",
+    "document-replacement-container-address-stability",
+    "document-network-membership-as-connectivity-prerequisite",
+    "distinguish-host-bind-mount-from-managed-volume",
+    "document-externally-managed-compose-volume-requirement",
+    "document-explicit-volume-name-across-project-copies",
+    "document-profile-dependent-service-activation",
+    "explain-targeted-profiled-service-activation",
+    "document-combined-profile-activation",
+    "document-volume-access-mode-implications",
+    "document-storage-reclaim-policy-before-teardown",
+    "distinguish-claim-identity-from-bound-storage-identity",
+    "document-storage-class-selection-behavior",
+    "document-delayed-volume-binding-symptom",
+    "document-service-exposure-type-and-reachability",
+    "document-service-selector-to-workload-relationship",
+    "document-service-port-versus-target-port",
+    "explain-selectorless-service-backend-ownership",
+    "document-network-policy-enforcement-prerequisite",
+    "distinguish-ingress-and-egress-isolation",
+    "document-additive-network-policy-allowances",
+    "separate-collected-static-files-from-uploaded-media",
+    "document-production-settings-validation-invocation",
+    "document-permitted-host-name-configuration",
+    "document-uploaded-content-serving-boundary",
+    "document-production-email-delivery-substitution",
+    "document-orm-session-ownership-per-operation",
+    "distinguish-orm-flush-from-committed-persistence",
+    "document-expired-orm-state-after-commit",
+    "document-detached-object-access-boundary",
+    "document-transaction-rollback-after-failed-flush",
+    "distinguish-chart-version-from-application-version",
+    "document-chart-values-schema-validation-route",
+    "document-chart-dependency-version-identity",
+    "document-chart-global-value-visibility",
+    "distinguish-chart-release-notes-from-persistent-docs",
+    "document-inventory-host-alias-versus-connection-address",
+    "document-inventory-group-membership-targeting",
+    "document-multiple-inventory-source-loading-order",
+    "distinguish-static-inventory-from-dynamic-discovery",
+    "distinguish-role-defaults-from-role-internal-variables",
+    "document-host-versus-group-variable-specificity",
+    "document-extra-variable-override-scope",
+    "distinguish-token-issuance-permission-from-cloud-authorization",
+    "document-federated-identity-subject-boundary",
+    "document-identity-token-audience-agreement",
+    "document-federated-credential-lifetime-boundary"
+  ],
+  "research_families": [
+    {
+      "tag": "node-packages",
+      "source": "https://github.com/nodejs/node/blob/main/doc/api/packages.md",
+      "count": 6
+    },
+    {
+      "tag": "npm-distribution",
+      "source": "https://docs.npmjs.com/cli/configuring-npm/package-json/",
+      "count": 6
+    },
+    {
+      "tag": "dotnet-deployment",
+      "source": "https://learn.microsoft.com/en-us/dotnet/core/deploying/",
+      "count": 6
+    },
+    {
+      "tag": "cmake-build",
+      "source": "https://cmake.org/cmake/help/latest/manual/cmake-presets.7.html",
+      "count": 6
+    },
+    {
+      "tag": "cmake-cross",
+      "source": "https://cmake.org/cmake/help/latest/manual/cmake-toolchains.7.html",
+      "count": 4
+    },
+    {
+      "tag": "gradle-build",
+      "source": "https://docs.gradle.org/current/userguide/gradle_wrapper.html",
+      "count": 4
+    },
+    {
+      "tag": "gradle-cache",
+      "source": "https://docs.gradle.org/current/userguide/configuration_cache.html",
+      "count": 3
+    },
+    {
+      "tag": "gradle-dependencies",
+      "source": "https://docs.gradle.org/current/userguide/dependency_locking.html",
+      "count": 3
+    },
+    {
+      "tag": "compose-networking",
+      "source": "https://docs.docker.com/compose/how-tos/networking/",
+      "count": 5
+    },
+    {
+      "tag": "compose-storage",
+      "source": "https://docs.docker.com/reference/compose-file/volumes/",
+      "count": 3
+    },
+    {
+      "tag": "compose-profiles",
+      "source": "https://docs.docker.com/compose/how-tos/profiles",
+      "count": 3
+    },
+    {
+      "tag": "kubernetes-storage",
+      "source": "https://kubernetes.io/docs/concepts/storage/persistent-volumes/",
+      "count": 5
+    },
+    {
+      "tag": "kubernetes-services",
+      "source": "https://kubernetes.io/docs/concepts/services-networking/service/",
+      "count": 4
+    },
+    {
+      "tag": "kubernetes-policy",
+      "source": "https://kubernetes.io/docs/concepts/services-networking/network-policies/",
+      "count": 3
+    },
+    {
+      "tag": "django-production",
+      "source": "https://docs.djangoproject.com/en/5.2/howto/deployment/checklist/",
+      "count": 5
+    },
+    {
+      "tag": "orm-sessions",
+      "source": "https://docs.sqlalchemy.org/en/20/orm/session_basics.html",
+      "count": 5
+    },
+    {
+      "tag": "helm-charts",
+      "source": "https://github.com/helm/helm-www/blob/main/versioned_docs/version-3/topics/charts.md",
+      "count": 5
+    },
+    {
+      "tag": "ansible-inventory",
+      "source": "https://docs.ansible.com/projects/ansible/latest/user_guide/intro_inventory.html",
+      "count": 4
+    },
+    {
+      "tag": "ansible-variables",
+      "source": "https://docs.ansible.com/projects/ansible/latest/user_guide/playbooks_variables.html",
+      "count": 3
+    },
+    {
+      "tag": "oidc-deployment",
+      "source": "https://docs.github.com/en/actions/how-tos/secure-your-work/security-harden-deployments/oidc-in-cloud-providers",
+      "count": 4
+    }
+  ],
+  "evidence": "Research-informed original proposals; individual target results and complete semantic distinctness are unverified."
+}

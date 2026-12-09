@@ -1,0 +1,34 @@
+<!-- catalog
+{
+  "title": "Explain private package import mappings",
+  "summary": "Show the internal alias and its scope separately from the external package API.",
+  "tasks": [
+    "quickstart"
+  ],
+  "tags": [
+    "node-packages",
+    "research-expansion",
+    "expansion-v014"
+  ],
+  "aliases": [],
+  "evidence": "unverified",
+  "status": "active",
+  "use_when": "A package defines internal import aliases."
+}
+-->
+
+# Explain private package import mappings
+
+**Use when.** A package defines internal import aliases.
+
+**Problem.** Contributors mistake internal aliases for consumer imports.
+
+**Practice.** Show the internal alias and its scope separately from the external package API.
+
+**Example (illustrative).** Inside the package, #config resolves to the local configuration module.
+
+**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+
+**Result to check.** Resolve the alias inside the package and confirm the external example does not depend on it.
+
+**Evidence.** [Primary research lead](https://github.com/nodejs/node/blob/main/doc/api/packages.md). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.

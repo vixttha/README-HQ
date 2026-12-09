@@ -1,0 +1,34 @@
+<!-- catalog
+{
+  "title": "Document package install lifecycle execution",
+  "summary": "Name scripts that execute during installation and what the package needs from the host.",
+  "tasks": [
+    "handoff"
+  ],
+  "tags": [
+    "npm-distribution",
+    "research-expansion",
+    "expansion-v014"
+  ],
+  "aliases": [],
+  "evidence": "unverified",
+  "status": "active",
+  "use_when": "A package defines install-time scripts."
+}
+-->
+
+# Document package install lifecycle execution
+
+**Use when.** A package defines install-time scripts.
+
+**Problem.** Consumers may not expect local build or setup actions during installation.
+
+**Practice.** Name scripts that execute during installation and what the package needs from the host.
+
+**Example (illustrative).** A native add-on compiles during installation when a binary is unavailable.
+
+**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+
+**Result to check.** Inspect installation logs in a clean test environment.
+
+**Evidence.** [Primary research lead](https://docs.npmjs.com/cli/configuring-npm/package-json/). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
