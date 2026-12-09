@@ -24,9 +24,13 @@
 
 **Reader task.** Verification and trust.
 
+**Problem.** Updating a README file does not necessarily change the document displayed by the hosting service.
+
 **Practice.** When multiple eligible README files exist, check which one the host surfaces and publish the expected content there. GitHub checks `.github/`, the repository root, and `docs/` in that order.
 
 **Example (illustrative).** Check the repository homepage and identify which README location and branch GitHub rendered.
+
+**Limits.** Inspect the actual homepage for the intended default branch and revision. Do not generalize README selection behavior across hosts or assume a branch-local file is published.
 
 **Result to check.** The rendered introduction matches the intended file and default revision.
 

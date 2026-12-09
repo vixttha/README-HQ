@@ -24,6 +24,8 @@
 
 **Reader task.** First result and recovery.
 
+**Problem.** Readers and scripts can mistake variable values for required output or miss a change to a stable field.
+
 **Practice.** Name stable output fields, paths and status values, and explicitly identify generated values that vary. Put example output after the command; do not include it in copyable input.
 
 **Example.** README HQ describes three expected receipt filenames and result states, and notes that commit IDs and absolute paths vary by run.

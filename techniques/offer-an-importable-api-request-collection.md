@@ -24,9 +24,13 @@
 
 **Reader task.** Quickstart and adoption.
 
+**Problem.** Manually reconstructing related requests can introduce mistakes in their ordering, variables or endpoints.
+
 **Practice.** Link a reusable request collection so readers can run the same requests in their API client. Identify the target environment and show which values they need to supply locally.
 
 **Example (illustrative).** Link an importable collection and list the environment variables needed for its first request.
+
+**Limits.** Provide an authorized, version-matched collection with synthetic values. Verify its supported client format; do not include live tokens or automatically target production.
 
 **Result to check.** After import, a reader can run the sample in a clean client configuration.
 

@@ -23,9 +23,13 @@
 
 **Reader task.** Handoff and maintenance.
 
+**Problem.** A designer may edit an exported manufacturing file instead of the authoritative design, while a builder may select an unsuitable source file.
+
 **Practice.** Give separate links to the preferred files for modifying the design, files prepared for fabrication, and human-readable drawings where provided. Label the toolchain and revision that produced the exports.
 
 **Example (illustrative).** Link the editable CAD project and label the generated manufacturing archives.
+
+**Limits.** Identify the exact design revision and supported export purpose. Verify manufacturing readiness separately; possession of a file does not establish reuse rights.
 
 **Result to check.** A designer can find the source, and a fabricator can choose the correct output.
 

@@ -1,0 +1,110 @@
+{
+  "version": "v0.1.9",
+  "previous": "v0.1.8",
+  "status": "candidate",
+  "baseline_commit": "77654e47b795412f4fec21b203eb59d148954732",
+  "scope": "Browser, frontend and integration behavior documentation.",
+  "counts": {
+    "techniques": 903,
+    "combinations": 107,
+    "presets": 31,
+    "total": 1041
+  },
+  "new_technique_ids": [
+    "distinguish-server-html-availability-from-client-hydration",
+    "document-server-and-client-initial-markup-agreement",
+    "explain-intentionally-divergent-client-render-phase",
+    "identify-hydration-recoverable-error-observation",
+    "document-unique-identifier-prefix-across-roots",
+    "show-asynchronous-fallback-and-resolved-component-states",
+    "explain-nested-loading-boundary-reveal-order",
+    "distinguish-stale-content-transition-from-blank-loading-state",
+    "document-boundary-reset-identity-during-navigation",
+    "publish-service-worker-registration-scope",
+    "differentiate-installed-worker-from-controlling-worker",
+    "document-worker-cache-version-cleanup",
+    "separate-offline-fallback-route-from-cached-successful-response",
+    "specify-service-worker-secure-context-prerequisite",
+    "differentiate-browser-constraint-checks-from-server-validation",
+    "document-custom-validity-clearing-behavior",
+    "explain-programmatic-submission-validation-boundary",
+    "document-form-value-step-alignment",
+    "distinguish-custom-element-registration-from-markup-insertion",
+    "document-custom-element-attribute-observation",
+    "explain-custom-element-connection-callback-recurrence",
+    "separate-custom-element-property-input-from-attribute-syntax",
+    "document-stylesheet-origin-precedence-assumptions",
+    "explain-cascade-layer-ordering-contract",
+    "differentiate-selector-specificity-from-earlier-cascade-decisions",
+    "document-source-order-tie-resolution",
+    "document-browser-database-upgrade-transaction-boundary",
+    "explain-blocked-browser-database-upgrade-recovery",
+    "distinguish-request-success-from-transaction-completion",
+    "document-key-path-and-generated-key-choices",
+    "separate-webhook-event-receipt-from-downstream-work-completion",
+    "document-webhook-signature-input-preservation",
+    "explain-webhook-arrival-order-uncertainty",
+    "describe-webhook-delivery-attempt-versus-event-identity",
+    "publish-webhook-subscription-event-selection",
+    "document-idempotency-key-operation-identity",
+    "explain-changed-request-parameters-with-reused-keys",
+    "publish-idempotency-retention-boundary",
+    "document-dependency-layer-ordering-for-build-caching",
+    "distinguish-build-cache-mount-from-image-contents",
+    "describe-external-build-cache-portability-boundary",
+    "document-build-context-exclusion-effect-on-cache-inputs"
+  ],
+  "research_families": [
+    {
+      "tag": "react-hydration",
+      "source": "https://react.dev/reference/react-dom/client/hydrateRoot",
+      "count": 5
+    },
+    {
+      "tag": "react-suspense",
+      "source": "https://react.dev/reference/react/Suspense",
+      "count": 4
+    },
+    {
+      "tag": "service-worker",
+      "source": "https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API/Using_Service_Workers",
+      "count": 5
+    },
+    {
+      "tag": "html-validation",
+      "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Guides/Constraint_validation",
+      "count": 4
+    },
+    {
+      "tag": "custom-elements",
+      "source": "https://developer.mozilla.org/en-US/docs/Web/API/Web_Components/Using_custom_elements",
+      "count": 4
+    },
+    {
+      "tag": "css-cascade",
+      "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascade/Introduction",
+      "count": 4
+    },
+    {
+      "tag": "indexeddb",
+      "source": "https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API/Using_IndexedDB",
+      "count": 4
+    },
+    {
+      "tag": "webhooks",
+      "source": "https://docs.stripe.com/webhooks",
+      "count": 5
+    },
+    {
+      "tag": "idempotent-api",
+      "source": "https://docs.stripe.com/api/idempotent_requests",
+      "count": 3
+    },
+    {
+      "tag": "docker-build-cache",
+      "source": "https://docs.docker.com/build/cache/optimize/",
+      "count": 4
+    }
+  ],
+  "evidence": "Research-informed original proposals; target-specific effectiveness and complete semantic distinctness are unverified."
+}

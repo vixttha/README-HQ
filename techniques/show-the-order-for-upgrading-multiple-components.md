@@ -23,9 +23,13 @@
 
 **Reader task.** Quickstart and adoption.
 
+**Problem.** Independently upgraded components can enter an incompatible intermediate state.
+
 **Practice.** When components evolve independently, show the upgrade sequence and which version combinations can coexist during the transition. Kubernetes documents both the skew limits and the supported component order.
 
 **Example (illustrative).** Upgrade the controller first, then workers in batches within the documented version-skew window.
+
+**Limits.** Use the actual compatibility matrix and supported order. Verify rollback and intermediate-version assumptions separately; do not change a live deployment merely to demonstrate the sequence.
 
 **Result to check.** Every intermediate state uses a supported version combination.
 

@@ -23,9 +23,13 @@
 
 **Reader task.** Handoff and maintenance.
 
+**Problem.** A machine-readable inventory may be difficult for humans to interpret without knowing its purpose and field meanings.
+
 **Practice.** Pair a machine-readable manifest with an explanation of its reader-facing purpose.
 
 **Example (illustrative).** Link the inventory manifest and explain how to find the record for a supported artifact.
+
+**Limits.** Keep the explanation linked to the authoritative inventory and schema. Avoid duplicating volatile values or interpreting missing fields as negative findings.
 
 **Result to check.** A person can select the correct record using the documented structure and identifiers.
 

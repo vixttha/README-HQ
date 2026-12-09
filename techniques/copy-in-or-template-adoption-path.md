@@ -23,9 +23,13 @@
 
 **Reader task.** Quickstart and adoption.
 
+**Problem.** Copying a template without a clear file boundary may overwrite existing project content or leave required files behind.
+
 **Practice.** Identify what to copy, where it goes, and how to check the resulting project.
 
 **Example (illustrative).** Copy the named files to the documented paths and replace the marked placeholders.
+
+**Limits.** Respect reuse terms and existing target files. Identify merge conflicts, optional files and version-specific instructions; use a disposable consumer to check the path.
 
 **Result to check.** A clean consumer checkout can use the copied content without pulling in unrelated files.
 

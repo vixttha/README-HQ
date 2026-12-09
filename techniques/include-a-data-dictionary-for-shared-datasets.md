@@ -23,9 +23,13 @@
 
 **Reader task.** Handoff and maintenance.
 
+**Problem.** Field names alone may hide units, missing-value conventions or relationships needed for correct interpretation.
+
 **Practice.** Explain file relationships, field names, units, and missing-value codes so another person can interpret the data. Link the full dictionary when it needs its own file.
 
 **Example (illustrative).** Document row meaning, field units, join keys, and missing-value codes beside the data.
+
+**Limits.** Describe the actual schema and revision. Record unknowns and sensitive fields without publishing restricted values; do not treat a dictionary as proof of data quality.
 
 **Result to check.** A reader can correctly interpret a sample row and join it to its companion table.
 

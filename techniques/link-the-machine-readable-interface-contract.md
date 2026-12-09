@@ -24,9 +24,13 @@
 
 **Reader task.** Handoff and maintenance.
 
+**Problem.** A prose example may omit fields or behavior defined by the actual interface contract.
+
 **Practice.** Point to the specification or schema for the interface addressed by the README and identify its version. Integrators can inspect operations and field requirements in the contract while following the short example in the README.
 
 **Example (illustrative).** Link a versioned API contract and label which release implements it.
+
+**Limits.** Identify the contract version and relevant interface. A schema link does not establish that the deployed service conforms to it.
 
 **Result to check.** A consumer can open a parseable definition whose version matches the described endpoint.
 

@@ -23,9 +23,13 @@
 
 **Reader task.** Verification and trust.
 
+**Problem.** A frozen document or asset may become impossible to identify if its origin and exact bytes are not recorded.
+
 **Practice.** Record the origin and digest of frozen README or asset bytes when exact archival identity matters.
 
 **Example (illustrative).** Record the original README’s commit, path, and SHA-256 beside the frozen copy.
+
+**Limits.** Record the actual source revision, path and digest algorithm; distinguish content identity from authorship or publication rights.
 
 **Result to check.** The stored bytes match the recorded digest and the source location resolves.
 

@@ -24,9 +24,13 @@
 
 **Reader task.** Quickstart and adoption.
 
+**Problem.** A builder may purchase incompatible components when the parts list does not match the selected design revision.
+
 **Practice.** Give builders a bill of materials that matches the design they are assembling. Include part identifiers, quantities, and any documented substitutions, with a way to map each item to the design.
 
 **Example (illustrative).** Link the rev-B assembly list with quantities and connector part numbers.
+
+**Limits.** Identify the exact board or assembly variant and required specifications. Verify substitutions separately and distinguish optional parts from required ones.
 
 **Result to check.** A builder can match each part and variant to the board revision they have.
 

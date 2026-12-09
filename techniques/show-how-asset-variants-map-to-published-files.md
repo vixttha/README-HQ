@@ -23,9 +23,13 @@
 
 **Reader task.** Demos and visuals.
 
+**Problem.** Similar filenames can cause readers to select an asset with the wrong dimensions, format or style.
+
 **Practice.** Give the file naming pattern, label the dimensions or styles that change the filename, and show where to check whether a combination exists. Fluent UI’s SVG README specifies the names and which file inventory determines availability.
 
 **Example (illustrative).** Map the SVG master to PNG exports by filename, size, and theme.
+
+**Limits.** Verify the published inventory rather than inventing filename combinations. Distinguish available variants from planned or source-only assets.
 
 **Result to check.** A maintainer can pick the right published file without interpreting opaque filenames.
 

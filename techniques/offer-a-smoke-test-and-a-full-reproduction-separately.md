@@ -24,9 +24,13 @@
 
 **Reader task.** Verification and trust.
 
+**Problem.** A costly full run can delay identification of setup problems, while a smoke result may be misrepresented as reproduction.
+
 **Practice.** Use a small run to establish that setup works and a separate run to reproduce the full result. State the inputs, expected outputs, and resource needs for each.
 
 **Example (illustrative).** Use a two-row fixture for setup and a separate command for the full study.
+
+**Limits.** Identify separate inputs, commands, resource costs and success criteria. Do not substitute a smoke run for the full claim.
 
 **Result to check.** Each route has independent prerequisites, runtime expectations, and a visible success check.
 

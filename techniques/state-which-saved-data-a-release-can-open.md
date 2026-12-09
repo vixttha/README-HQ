@@ -23,9 +23,13 @@
 
 **Reader task.** First result and recovery.
 
+**Problem.** A new release may reject or irreversibly migrate files that an older release could open.
+
 **Practice.** Name which older saves, archives, or project files the new version can read, and describe rollback separately where supported. OpenTTD documents loading saves from older revisions.
 
 **Example (illustrative).** This release can open files from version 2 onward. Export old version 1 projects using the named bridge release.
+
+**Limits.** Distinguish read compatibility, write format and rollback. Test representative copies, preserve originals, and identify unsupported versions explicitly.
 
 **Result to check.** Representative old files take the documented direct or migration route.
 

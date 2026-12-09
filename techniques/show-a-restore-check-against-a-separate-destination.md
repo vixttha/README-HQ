@@ -24,9 +24,13 @@
 
 **Reader task.** First result and recovery.
 
+**Problem.** A backup can appear successful even if the stored artifact cannot restore the required state.
+
 **Practice.** Pair a backup path with a small restore exercise into a separate destination and show what to inspect in the restored copy. The restic restore guide explains selecting the snapshot and destination.
 
 **Example (illustrative).** Restore a named snapshot into a temporary directory and inspect two expected files.
+
+**Limits.** Use a disposable destination and trusted backup. Compare expected data and configuration; avoid overwriting the source or equating a limited restore with complete recovery.
 
 **Result to check.** The restored data matches the checks while the live location stays unchanged.
 

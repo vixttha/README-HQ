@@ -23,6 +23,8 @@
 
 **Reader task.** Quickstart and adoption.
 
+**Problem.** Competing calls to action can make a new reader uncertain which step demonstrates the project's core value.
+
 **Practice.** Make the primary action visually distinguishable from secondary routes and put its prerequisites near the destination. Use one descriptive link rather than several competing calls to action.
 
 **Example.** README HQ puts a bold Start authoring link ahead of the example, adoption, agent and verification routes.

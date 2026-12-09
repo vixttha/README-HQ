@@ -24,9 +24,13 @@
 
 **Reader task.** Demos and visuals.
 
+**Problem.** A reader may mistake saved notebook output for a runnable environment, or launch a different notebook revision.
+
 **Practice.** Label the link for inspecting saved results and the link for launching the notebook at the corresponding revision. GitHub renders notebooks statically, while Binder can open a particular notebook for execution.
 
 **Example (illustrative).** Preview the notebook on GitHub, or open the same revision in a notebook runtime to execute it.
+
+**Limits.** Label preview and execution links separately, including their revisions and access requirements. A rendered notebook is not evidence that its cells execute successfully.
 
 **Result to check.** Both routes use the same notebook revision and the runnable route reaches the first result.
 

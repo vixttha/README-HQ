@@ -23,9 +23,13 @@
 
 **Reader task.** First result and recovery.
 
+**Problem.** Simultaneous writes can create conflicts or misleading results when a reader assumes the tool serializes every change.
+
 **Practice.** Say which shared state is protected, when writers wait or fail, and whether the behavior depends on the storage backend or deployment mode. Terraform scopes locking to supported backends. SQLite distinguishes concurrent readers from writers in WAL mode.
 
 **Example (illustrative).** A second process waits for the workspace lock. The backend table explains which storage supports locking.
+
+**Limits.** State the actual storage backend and coordination boundary. Do not infer distributed locking or conflict-free writes from a single-process check.
 
 **Result to check.** A two-writer test matches the documented wait, rejection, or serialization behavior.
 

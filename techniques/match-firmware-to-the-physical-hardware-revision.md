@@ -24,9 +24,13 @@
 
 **Reader task.** Quickstart and adoption.
 
+**Problem.** A similar firmware filename can lead a builder to install a binary intended for different hardware.
+
 **Practice.** Help readers identify the device revision and map it to the correct build or download target. QMK distinguishes buildable keyboard revisions and documents target selection.
 
 **Example (illustrative).** Map rev-A and rev-B boards to their corresponding firmware filenames and published digests.
+
+**Limits.** Verify the physical revision and exact firmware target before flashing. Follow documented power and recovery precautions; do not treat an untested variant as compatible.
 
 **Result to check.** A reader can identify their board and select its supported firmware before flashing.
 

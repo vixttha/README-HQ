@@ -23,9 +23,13 @@
 
 **Reader task.** Handoff and maintenance.
 
+**Problem.** A consumer can duplicate effects or lose updates if it assumes every event arrives exactly once and in order.
+
 **Practice.** Say whether event delivery can repeat or arrive out of order and where to find the identifier needed to recognize a repeat. Stripe’s webhook guidance documents both cases.
 
 **Example (illustrative).** State that events may arrive more than once and name the identifier used to detect duplicates.
+
+**Limits.** Describe the actual provider's delivery and retry semantics. Check deduplication and ordering with synthetic events; avoid promising stronger guarantees than supported.
 
 **Result to check.** A consumer can process the sample duplicate events according to the documented contract.
 

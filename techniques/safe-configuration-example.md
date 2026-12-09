@@ -24,9 +24,13 @@
 
 **Reader task.** Quickstart and adoption.
 
+**Problem.** An example may accidentally expose a secret or direct a reader toward production services.
+
 **Practice.** Use labeled placeholders and explain where values belong.
 
 **Example (illustrative).** Use a local test endpoint and a named environment variable for the API token.
+
+**Limits.** Use clearly marked synthetic placeholders and safe endpoints. Explain secret storage and minimum permissions without placing actual credentials in the README.
 
 **Result to check.** The example works with test values and contains no real credentials.
 

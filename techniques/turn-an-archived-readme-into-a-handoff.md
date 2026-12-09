@@ -24,9 +24,13 @@
 
 **Reader task.** Handoff and maintenance.
 
+**Problem.** Readers may attempt to adopt an inactive project because the archived README does not identify a maintained alternative.
+
 **Practice.** Put the maintained successor and new project name, if any, at the top of the archive. State what remains accessible at the old location. Prisma Next explains its move and archive status before its historical README content.
 
 **Example (illustrative).** Label the project archived and point to the maintained replacement and final supported release.
+
+**Limits.** Preserve the historical context and link an actual successor only when established. Do not promise support or imply an unrelated project inherits the original rights.
 
 **Result to check.** A reader opening the old homepage can find the successor and the last usable version.
 

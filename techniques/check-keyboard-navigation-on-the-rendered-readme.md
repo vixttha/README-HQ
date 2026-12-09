@@ -24,9 +24,13 @@
 
 **Reader task.** Verification and trust.
 
+**Problem.** A link or interactive control that works with a pointer can remain unreachable or unclear to keyboard users.
+
 **Practice.** Use the keyboard on the published view to reach the primary links and any collapsible controls. Check for visible focus and an order that follows the content. W3C includes these in its preliminary accessibility checks.
 
 **Example (illustrative).** Tab from the README navigation links to the collapsible example and activate it with the keyboard.
+
+**Limits.** Inspect the actual published host and supported controls, including focus visibility and order. A keyboard smoke check is not a complete accessibility-conformance audit.
 
 **Result to check.** Focus follows the reading order and the controls can be operated without a pointer.
 

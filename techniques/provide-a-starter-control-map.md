@@ -24,9 +24,13 @@
 
 **Reader task.** Quickstart and adoption.
 
+**Problem.** A new player may not know which input performs the first important action.
+
 **Practice.** List the actions a player needs in the first minute and map them to each supported input type. Point to remapping settings where they exist.
 
 **Example (illustrative).** Map Move, Confirm, and Back to the default keyboard and controller inputs.
+
+**Limits.** Show the supported input devices and current bindings. Distinguish default and custom mappings and do not promise unsupported controllers.
 
 **Result to check.** A new player can complete the intro using each supported input mode.
 

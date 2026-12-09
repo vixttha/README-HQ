@@ -24,9 +24,13 @@
 
 **Reader task.** First result and recovery.
 
+**Problem.** A successful first response can be mistaken for the entire dataset when pagination is not handled.
+
 **Practice.** Give an example that spans multiple pages, follows the continuation link or cursor, and states when to stop. GitHub’s REST guide demonstrates following the next-page link until it is absent.
 
 **Example (illustrative).** Show the first request and how to follow the returned cursor until it is absent.
+
+**Limits.** Use the service's documented continuation and termination rules. Account for changing data and rate limits; do not assume every traversal is a consistent snapshot.
 
 **Result to check.** A fixture spanning several pages returns each expected item exactly once.
 

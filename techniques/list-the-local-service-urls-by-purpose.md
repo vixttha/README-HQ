@@ -24,9 +24,13 @@
 
 **Reader task.** Quickstart and adoption.
 
+**Problem.** Multiple services can start successfully while readers still choose the wrong address or expose a sensitive endpoint.
+
 **Practice.** When setup starts several services, tell readers which address opens the app, dashboard, API, or other local tool. Supabase CLI labels the addresses it prints for its development stack.
 
 **Example (illustrative).** List the UI, health endpoint, and development API with a purpose beside each URL.
+
+**Limits.** Name the actual bind address and configurable port; distinguish local access from public exposure. Do not suggest opening unauthenticated administration interfaces to the network.
 
 **Result to check.** Each documented URL reaches the named service after the prescribed startup.
 

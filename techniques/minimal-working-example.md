@@ -24,9 +24,13 @@
 
 **Reader task.** Demos and visuals.
 
+**Problem.** An example with unnecessary prerequisites can obscure the smallest action that demonstrates the core capability.
+
 **Practice.** Show the smallest realistic input and operation that demonstrate the capability.
 
 **Example (illustrative).** Run one command on one small fixture and show the exact output produced.
+
+**Limits.** Use a small realistic fixture and the documented environment. A successful minimal case does not establish coverage of production workloads or optional features.
 
 **Result to check.** The example runs independently from the larger tutorial using the stated prerequisites.
 

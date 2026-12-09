@@ -24,9 +24,13 @@
 
 **Reader task.** Quickstart and adoption.
 
+**Problem.** A command can fail because a required tool, credential or service was not identified before the command.
+
 **Practice.** Name tools, versions, access, and prior setup before any commands depend on them.
 
 **Example (illustrative).** Put the database version and sample credentials setup directly above the import command.
+
+**Limits.** Name the minimum requirements for this task and distinguish optional tools. Never include actual credentials or suggest broad permissions by default.
 
 **Result to check.** A clean environment can follow the task without discovering a missing dependency mid-run.
 

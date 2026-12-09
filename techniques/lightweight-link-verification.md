@@ -23,9 +23,13 @@
 
 **Reader task.** Verification and trust.
 
+**Problem.** Moved files and changed headings can break important navigation even when the Markdown source looks valid.
+
 **Practice.** Check that critical relative targets and anchors resolve at the claimed revision.
 
 **Example (illustrative).** Check local links and heading fragments on every documentation change.
+
+**Limits.** Check the claimed revision and actual renderer; relative-path existence alone does not validate anchors, external access, or destination contents.
 
 **Result to check.** A broken example link fails the check and the diagnostic names its source file and target.
 

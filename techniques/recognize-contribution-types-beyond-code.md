@@ -23,9 +23,13 @@
 
 **Reader task.** Handoff and maintenance.
 
+**Problem.** Potential contributors may assume only code changes are welcome and overlook other useful work.
+
 **Practice.** Label what people contributed, such as documentation, design, translation, or testing, in the README or linked credits. The All Contributors specification describes these recognitions and a generated contributor table.
 
 **Example (illustrative).** List translation, bug triage, design, and testing alongside code contributions with links to start.
+
+**Limits.** Describe accepted contribution types and their actual submission paths. Credit contributors with consent and avoid implying every submission is automatically accepted.
 
 **Result to check.** Each listed contribution type has a real entry point and a response route.
 

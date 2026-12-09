@@ -24,9 +24,13 @@
 
 **Reader task.** Quickstart and adoption.
 
+**Problem.** Readers may avoid a useful first trial because installing into their existing project could change persistent state.
+
 **Practice.** Give the reader a short way to try a tool without installing it into their project. State what runner is required and what can be cached. uv demonstrates a temporary tool environment with `uvx`.
 
 **Example (illustrative).** Run the trial in a temporary directory or disposable container with the example input.
+
+**Limits.** Name the isolation mechanism and its actual limits, including network, credentials, and cleanup. Do not assume a temporary directory is a security sandbox.
 
 **Result to check.** The trial can be repeated and leaves the documented project state intact.
 

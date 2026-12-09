@@ -216,6 +216,187 @@ class CatalogTests(unittest.TestCase):
         self.assertFalse((self.root / ".git").exists())
         self.assertFalse((self.root / "distribution").exists())
 
+    def test_portfolio_design_family(self):
+        source = SCRIPT.parent.parent
+        manifest_path = source / "versions" / "v0.1.1.json"
+        if not manifest_path.is_file():
+            self.skipTest("portfolio design family not present")
+        manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+        for name in ("techniques", "combinations", "presets", "versions"):
+            shutil.copytree(source / name, self.root / name)
+        self.invoke("build")
+        self.invoke("check")
+        records = json.loads((self.root / "catalog/index.json").read_text(encoding="utf-8"))["records"]
+        by_id = {r["id"]: r for r in records}
+        design = manifest["source_design"]
+        small = design["small_combinations"]
+        self.assertEqual(len(small), 50)
+        self.assertEqual(len({frozenset(r["steps"]) for r in small}), 50)
+        placements = [step for row in small for step in row["steps"]]
+        self.assertEqual(len(placements), 200)
+        self.assertEqual(len(set(placements)), 107)
+        for row in small:
+            self.assertEqual(by_id[row["id"]]["steps"], row["steps"])
+            self.assertEqual(len(row["steps"]), 4)
+        for mega in design["mega_combinations"]:
+            expected = list(dict.fromkeys(s for c in mega["components"] for s in by_id[c]["steps"]))
+            self.assertEqual(by_id[mega["id"]]["steps"], expected)
+            self.assertEqual(len(expected), mega["distinct_techniques"])
+        master = json.loads(self.invoke("resolve", design["master_preset"], "--json").stdout)
+        self.assertEqual([r["id"] for r in master["techniques"]], list(dict.fromkeys(placements)))
+        self.assertEqual(len(master["techniques"]), 107)
+        for key, kind in (("new_technique_ids", "technique"), ("new_combination_ids", "combination"),
+                          ("new_preset_ids", "preset")):
+            self.assertTrue(all(by_id[i]["kind"] == kind for i in manifest[key]))
+
+    def test_specialist_expansion(self):
+        source = SCRIPT.parent.parent
+        manifest_path = source / "versions" / "v0.1.2.json"
+        if not manifest_path.is_file():
+            self.skipTest("specialist expansion not present")
+        manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+        for name in ("techniques", "combinations", "presets", "versions"):
+            shutil.copytree(source / name, self.root / name)
+        self.invoke("build")
+        self.invoke("check")
+        records = json.loads((self.root / "catalog/index.json").read_text(encoding="utf-8"))["records"]
+        by_id = {r["id"]: r for r in records}
+        for field, kind in (("new_technique_ids", "technique"), ("new_combination_ids", "combination"),
+                            ("new_preset_ids", "preset")):
+            self.assertEqual(len(manifest[field]), len(set(manifest[field])))
+            self.assertTrue(all(by_id[i]["kind"] == kind for i in manifest[field]))
+        for identity in manifest["new_combination_ids"]:
+            selected = frozenset(by_id[identity]["steps"])
+            self.assertEqual(sum(r["kind"] == "combination" and frozenset(r.get("steps", [])) == selected
+                                 for r in records), 1, identity)
+        for identity in manifest["new_preset_ids"]:
+            result = json.loads(self.invoke("resolve", identity, "--json").stdout)
+            ids = [r["id"] for r in result["techniques"]]
+            self.assertGreaterEqual(len(ids), 2)
+            self.assertEqual(len(ids), len(set(ids)))
+
+    def test_research_expansion_roster(self):
+        source = SCRIPT.parent.parent
+        manifest_path = source / "versions" / "v0.1.3.json"
+        if not manifest_path.is_file():
+            self.skipTest("research expansion not present")
+        manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+        for name in ("techniques", "combinations", "presets", "versions"):
+            shutil.copytree(source / name, self.root / name)
+        self.invoke("build")
+        self.invoke("check")
+        records = json.loads((self.root / "catalog/index.json").read_text(encoding="utf-8"))["records"]
+        by_id = {r["id"]: r for r in records}
+        new_ids = manifest["new_technique_ids"]
+        self.assertEqual(len(new_ids), 299)
+        self.assertEqual(len(set(new_ids)), 299)
+        self.assertTrue(all(by_id[i]["kind"] == "technique" for i in new_ids))
+        self.assertGreaterEqual(sum(r["kind"] == "technique" for r in records), 500)
+        # Keep v0.1.3's fixed roster while allowing manifest-declared extensions.
+        all_research_ids = set(new_ids)
+        previous = manifest
+        for path in sorted((source / "versions").glob("v0.1.*.json"),
+                           key=lambda p: int(p.stem.rsplit(".", 1)[1])):
+            if int(path.stem.rsplit(".", 1)[1]) <= 3:
+                continue
+            extension = json.loads(path.read_text(encoding="utf-8"))
+            self.assertEqual(extension["previous"], previous["version"])
+            if "new_technique_ids" not in extension:
+                previous = extension
+                continue
+            added = extension["new_technique_ids"]
+            self.assertEqual(len(added), len(set(added)))
+            self.assertFalse(all_research_ids.intersection(added))
+            self.assertTrue(all(by_id[i]["kind"] == "technique" for i in added))
+            self.assertEqual(extension["counts"]["techniques"],
+                             previous["counts"]["techniques"] + len(added))
+            self.assertEqual(extension["counts"]["total"],
+                             sum(extension["counts"][k] for k in ("techniques", "combinations", "presets")))
+            all_research_ids.update(added)
+            previous = extension
+        tagged_ids = {r["id"] for r in records
+                      if r["kind"] == "technique" and "research-expansion" in r["tags"]}
+        self.assertEqual(tagged_ids, all_research_ids)
+        self.assertEqual(self.search("--tag", "research-expansion", "--kind", "technique", "--status", "all")["total"],
+                         len(all_research_ids))
+        self.assertEqual(sum(r["kind"] == "technique" for r in records),
+                         previous["counts"]["techniques"])
+        for identity in all_research_ids:
+            body = (self.root / by_id[identity]["path"]).read_text(encoding="utf-8")
+            for heading in ("**Use when.**", "**Problem.**", "**Practice.**",
+                            "**Example (illustrative).**", "**Limits.**", "**Result to check.**", "**Evidence.**"):
+                self.assertTrue(any(line.startswith(heading + ' ') and line[len(heading):].strip()
+                                    for line in body.splitlines()), f'{identity}: missing or empty {heading}')
+
+
+    def test_retired_replacement_and_short_query(self):
+        self.record("canonical", "Canonical guide", tags=["javascript"], evidence="verified")
+        self.record("legacy", "Legacy guide", status="retired", replacement="canonical")
+        self.record("json", "JSON format", tags=["json"])
+        self.invoke("build")
+        self.assertEqual(self.search("js")["results"][0]["id"], "canonical")
+        self.assertEqual(self.search("js")["total"], 1)
+        result = json.loads(self.invoke("resolve", "legacy", "--json").stdout)
+        self.assertEqual([r["id"] for r in result["techniques"]], ["canonical"])
+        self.record("legacy", "Legacy guide", status="retired", replacement="missing")
+        self.assertIn("replacement must be", self.invoke("build", expected=1).stderr)
+
+    def test_maintenance_manifest_and_map(self):
+        self.record("one", "First guide")
+        self.record("two", "Second guide")
+        (self.root / "versions").mkdir()
+        manifest = self.root / "versions" / "v0.1.11.json"
+        data = {"inventory_schema": 1, "version": "v0.1.11",
+                "counts": {"techniques": 2, "combinations": 0, "presets": 0, "total": 2},
+                "technique_ids": ["one", "two"]}
+        manifest.write_text(json.dumps(data), encoding="utf-8")
+        mapping = self.root / "TECHNIQUE-MAP.md"
+        mapping.write_text("[One](techniques/one.md)\n[Two](techniques/two.md)\n", encoding="utf-8")
+        self.invoke("build")
+        self.invoke("check")
+        mapping.write_text("[One](techniques/one.md)\n[One](techniques/one.md)\n", encoding="utf-8")
+        self.assertIn("technique map", self.invoke("check", expected=1).stderr)
+        mapping.unlink()
+        data["counts"]["presets"] = 1
+        manifest.write_text(json.dumps(data), encoding="utf-8")
+        self.assertIn("inventory counts", self.invoke("check", expected=1).stderr)
+
+
+    def test_exact_names_and_compound_synonyms(self):
+        self.record("literal-js", "Literal JS", aliases=["JS"], tags=["cli"])
+        self.record("javascript-cache", "JavaScript cache", tags=["javascript"])
+        self.record("kube-storage", "Kubernetes storage", tags=["kubernetes", "storage"])
+        self.record("json-format", "JSON format", tags=["json"])
+        self.record("old-storage", "Legacy storage", status="retired", replacement="kube-storage")
+        self.invoke("build")
+        self.assertEqual(self.search("JS")["results"][0]["id"], "literal-js")
+        self.assertEqual(self.search("js cache")["results"][0]["id"], "javascript-cache")
+        self.assertEqual(self.search("k8s storage")["results"][0]["id"], "kube-storage")
+        self.assertNotIn("json-format", [r["id"] for r in self.search("JS")["results"]])
+        self.assertEqual(self.search("old-storage")["results"][0]["id"], "kube-storage")
+        self.assertEqual(self.search("old-storage", "--status", "all")["results"][0]["id"], "old-storage")
+        self.assertEqual(self.search("old-storage", "--tag", "cli")["total"], 0)
+        self.assertIn("../techniques/kube-storage.md", (self.root / "catalog/retired.md").read_text(encoding="utf-8"))
+
+    def test_maintenance_inventory_allows_a_later_declared_version(self):
+        self.record("one", "First guide")
+        self.record("two", "Second guide")
+        (self.root / "versions").mkdir()
+        old = {"inventory_schema": 1, "version": "v0.1.11",
+               "counts": {"techniques": 1, "combinations": 0, "presets": 0, "total": 1},
+               "technique_ids": ["one"]}
+        new = {"version": "v0.1.12",
+               "counts": {"techniques": 2, "combinations": 0, "presets": 0, "total": 2},
+               "new_technique_ids": ["two"]}
+        for manifest in (old, new):
+            (self.root / "versions" / (manifest["version"] + ".json")).write_text(
+                json.dumps(manifest), encoding="utf-8")
+        self.invoke("build")
+        self.invoke("check")
+        (self.root / "techniques/one.md").unlink()
+        self.record("three", "Third guide")
+        self.assertIn("historical maintenance technique roster", self.invoke("build", expected=1).stderr)
+
 
 if __name__ == "__main__":
     unittest.main()

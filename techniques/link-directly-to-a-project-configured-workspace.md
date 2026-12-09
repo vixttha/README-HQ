@@ -24,9 +24,13 @@
 
 **Reader task.** Quickstart and adoption.
 
+**Problem.** A generic environment link can open an unexpected repository, branch or configuration.
+
 **Practice.** Point readers to a preconfigured development workspace tied to the repository and intended branch. State what account or local tooling it needs. GitHub Codespaces and VS Code Dev Containers document repository links for this.
 
 **Example (illustrative).** Open the repository’s development container using a workspace link that selects the correct config.
+
+**Limits.** Check the actual workspace configuration, selected ref, account requirements and potential costs. Do not embed credentials or promise that provisioning completes.
 
 **Result to check.** A fresh user reaches a ready terminal and can run the first command.
 

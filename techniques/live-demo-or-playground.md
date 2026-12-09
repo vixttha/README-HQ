@@ -23,9 +23,13 @@
 
 **Reader task.** Demos and visuals.
 
+**Problem.** A reader may have to install the product before discovering whether its central interaction is useful.
+
 **Practice.** Link directly to a usable experience and state access requirements.
 
 **Example (illustrative).** Open the demo with an example dataset already loaded and a reset control.
+
+**Limits.** State access requirements, limitations and demo revision. Use synthetic data and do not imply the hosted demo proves the complete local product works.
 
 **Result to check.** The first interaction works in a fresh session with the stated access requirements.
 

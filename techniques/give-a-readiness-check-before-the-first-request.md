@@ -23,9 +23,13 @@
 
 **Reader task.** First result and recovery.
 
+**Problem.** An immediately issued request can fail because startup and service readiness are different states.
+
 **Practice.** After the startup command, show what indicates the dependency can accept traffic and how the reader can check it. A service may be running before its dependencies are ready.
 
 **Example (illustrative).** Wait for the readiness endpoint to report ready before sending the example request.
+
+**Limits.** Use a check supported by the actual service. A readiness signal does not prove every dependency or subsequent application operation works.
 
 **Result to check.** The check distinguishes slow startup from a service ready to handle the request.
 

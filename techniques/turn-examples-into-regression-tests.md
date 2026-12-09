@@ -23,9 +23,13 @@
 
 **Reader task.** Verification and trust.
 
+**Problem.** Documentation examples can drift from working interfaces as code or fixtures evolve.
+
 **Practice.** Generate test cases from examples in the maintained documentation source so changing an example also changes what gets tested. jq’s docs README describes the process and its Makefile connects manual examples to the test suite.
 
 **Example (illustrative).** Run the quickstart command against the fixture whenever examples or CLI behavior change.
+
+**Limits.** Use the maintained example source and safe synthetic fixtures. Identify non-executable examples, dependencies and expected outputs; never treat unexecuted prose as a passing test.
 
 **Result to check.** An intentional mismatch in the example makes the documentation test report the error.
 

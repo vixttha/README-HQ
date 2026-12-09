@@ -23,9 +23,13 @@
 
 **Reader task.** Quickstart and adoption.
 
+**Problem.** Unexpected resource requirements or billing can cause a reader to abandon setup or incur costs.
+
 **Practice.** State how long the example usually takes and whether it can create billable resources, with a link to current terms when pricing depends on an account or provider. AWS examples show
 
 **Example (illustrative).** Typical setup takes 10 minutes and needs about 1 GB of free disk space.
+
+**Limits.** Label measurements or estimates with their environment and date; link applicable current terms. Do not guarantee runtime or price across accounts and workloads.
 
 **Result to check.** Repeat setup in the specified environment and check the published time and resource bounds.
 

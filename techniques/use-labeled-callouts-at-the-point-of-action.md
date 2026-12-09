@@ -24,9 +24,13 @@
 
 **Reader task.** Navigation and accessibility.
 
+**Problem.** A reader may miss an important warning when it is separated from the action that creates the consequence.
+
 **Practice.** Use short labeled notices for important context or consequences beside the relevant step. Keep essential information readable in plain text when the renderer handles callouts differently.
 
 **Example (illustrative).** Put a data-removal warning directly above the reset step it qualifies.
+
+**Limits.** Keep material warnings near the relevant step and use text labels that survive the supported renderer. Avoid burying essential instructions in decorative callouts.
 
 **Result to check.** Readers see the consequence before they reach the affected command.
 

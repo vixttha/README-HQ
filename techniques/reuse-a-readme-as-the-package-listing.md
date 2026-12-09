@@ -23,9 +23,13 @@
 
 **Reader task.** Handoff and maintenance.
 
+**Problem.** A package listing can drift from its maintained README, leaving consumers with different setup or scope information.
+
 **Practice.** Wire the maintained README into package metadata so package users see the same introduction in their registry. Check the description from the built package and resolve links in the target renderer.
 
 **Example (illustrative).** Use the project README as the package description and check its links in the package preview.
+
+**Limits.** Check the package format's supported rendering, link resolution and included metadata. Do not assume all hosts render repository-relative assets identically.
 
 **Result to check.** The packaged preview renders the intended README and the linked resources resolve.
 

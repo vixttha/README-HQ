@@ -23,9 +23,13 @@
 
 **Reader task.** Demos and visuals.
 
+**Problem.** Spoken instructions or audible completion cues can disappear for readers who cannot hear or play the recording.
+
 **Practice.** Demonstrate a longer workflow with captions or a transcript.
 
 **Example (illustrative).** Show a one-minute walkthrough with accurate captions and a transcript link.
+
+**Limits.** Captions should convey relevant speech and sound cues; offer a text route and identify the recording's version. A video does not replace executable setup or evidence checks.
 
 **Result to check.** The same setup and success cues are available with audio muted.
 

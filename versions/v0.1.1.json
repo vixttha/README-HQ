@@ -1,0 +1,679 @@
+{
+  "version": "v0.1.1",
+  "previous": "v0.1.0",
+  "status": "candidate",
+  "baseline_commit": "f88087c64562fef0e9bd4064d64af2a8958df3c6",
+  "scope": "Knowledge expansion; preserve 50 source micro-combinations, five mega-combinations and 107-technique master strategy; add four individual practices, two supplemental combinations and four additional presets.",
+  "counts": {
+    "techniques": 166,
+    "combinations": 72,
+    "presets": 19,
+    "total": 257
+  },
+  "source_design": {
+    "placements": 200,
+    "unique_techniques": 107,
+    "small_combinations": [
+      {
+        "source": "C01",
+        "id": "reader-identity-and-value",
+        "steps": [
+          "project-purpose-statement",
+          "value-proposition",
+          "audience-and-use-cases",
+          "capabilities-at-a-glance"
+        ]
+      },
+      {
+        "source": "C02",
+        "id": "reader-release-at-a-glance",
+        "steps": [
+          "project-status-and-maturity",
+          "published-release-link",
+          "changelog-and-version-navigation",
+          "independent-version-lines"
+        ]
+      },
+      {
+        "source": "C03",
+        "id": "reader-honest-scope",
+        "steps": [
+          "scope-boundaries",
+          "known-limitations-and-workarounds",
+          "claim-scope-labels",
+          "declared-versus-observed-evidence"
+        ]
+      },
+      {
+        "source": "C04",
+        "id": "reader-choose-the-right-tool",
+        "steps": [
+          "alternatives-and-tradeoffs",
+          "concise-comparison-table",
+          "audience-and-use-cases",
+          "scope-boundaries"
+        ]
+      },
+      {
+        "source": "C05",
+        "id": "reader-reader-routing",
+        "steps": [
+          "role-based-entry-points",
+          "one-prominent-first-action",
+          "table-of-contents-or-jump-links",
+          "descriptive-link-labels"
+        ]
+      },
+      {
+        "source": "C06",
+        "id": "reader-component-architecture",
+        "steps": [
+          "architecture-or-flow-diagram",
+          "text-equivalent-for-a-chart-or-diagram",
+          "capabilities-at-a-glance",
+          "consistent-terms"
+        ]
+      },
+      {
+        "source": "C07",
+        "id": "reader-public-source-private-state",
+        "steps": [
+          "distinguish-source-from-the-shipped-product",
+          "license-and-reuse-link",
+          "scope-boundaries",
+          "map-application-files-by-purpose"
+        ]
+      },
+      {
+        "source": "C08",
+        "id": "reader-capability-inventory",
+        "steps": [
+          "human-guide-for-a-structured-inventory",
+          "capabilities-at-a-glance",
+          "link-the-machine-readable-interface-contract",
+          "progressive-disclosure"
+        ]
+      },
+      {
+        "source": "C09",
+        "id": "reader-data-formats-boundaries",
+        "steps": [
+          "list-what-each-format-can-read-write-and-preserve",
+          "consistent-terms",
+          "human-guide-for-a-structured-inventory",
+          "known-limitations-and-workarounds"
+        ]
+      },
+      {
+        "source": "C10",
+        "id": "reader-roadmap-vs-shipped-work",
+        "steps": [
+          "roadmap-pointer",
+          "project-status-and-maturity",
+          "declared-versus-observed-evidence",
+          "changelog-and-version-navigation"
+        ]
+      },
+      {
+        "source": "C11",
+        "id": "reader-offline-first-quick-win",
+        "steps": [
+          "guest-or-offline-first-run",
+          "one-prominent-first-action",
+          "sample-fixture-or-starter-input",
+          "first-success-milestone"
+        ]
+      },
+      {
+        "source": "C12",
+        "id": "reader-visual-result-proof",
+        "steps": [
+          "screenshot-or-result-preview",
+          "asset-caption-and-provenance",
+          "purpose-specific-image-alternatives",
+          "theme-aware-images"
+        ]
+      },
+      {
+        "source": "C13",
+        "id": "reader-guided-visual-walkthrough",
+        "steps": [
+          "annotated-screenshot",
+          "screenshot-or-result-preview",
+          "text-equivalent-for-a-chart-or-diagram",
+          "next-action-after-success"
+        ]
+      },
+      {
+        "source": "C14",
+        "id": "reader-clean-package-trial",
+        "steps": [
+          "offer-an-isolated-trial-command",
+          "prerequisites-next-to-the-task",
+          "prerequisite-or-installation-check",
+          "starting-directory-and-checkout"
+        ]
+      },
+      {
+        "source": "C15",
+        "id": "reader-runtime-first-query",
+        "steps": [
+          "minimal-working-example",
+          "copyable-quickstart",
+          "prerequisites-next-to-the-task",
+          "expected-output-contract"
+        ]
+      },
+      {
+        "source": "C16",
+        "id": "reader-fictional-data-demo",
+        "steps": [
+          "sample-fixture-or-starter-input",
+          "give-service-examples-a-sandbox-route",
+          "expected-output-contract",
+          "first-successful-result-link"
+        ]
+      },
+      {
+        "source": "C17",
+        "id": "reader-reproducible-viewer-result",
+        "steps": [
+          "exact-revision-walkthrough",
+          "first-success-milestone",
+          "first-successful-result-link",
+          "expected-output-contract"
+        ]
+      },
+      {
+        "source": "C18",
+        "id": "reader-platform-command-route",
+        "steps": [
+          "separate-platform-commands",
+          "starting-directory-and-checkout",
+          "copyable-quickstart",
+          "prerequisite-or-installation-check"
+        ]
+      },
+      {
+        "source": "C19",
+        "id": "reader-overview-to-next-task",
+        "steps": [
+          "next-action-after-success",
+          "role-based-entry-points",
+          "task-local-help-link",
+          "separate-guide-types"
+        ]
+      },
+      {
+        "source": "C20",
+        "id": "reader-disposable-demo-cleanup",
+        "steps": [
+          "cleanup-or-reset-instructions",
+          "explain-what-happens-when-a-step-is-repeated",
+          "recovery-beside-the-failed-step",
+          "known-limitations-and-workarounds"
+        ]
+      },
+      {
+        "source": "C21",
+        "id": "reader-official-download-route",
+        "steps": [
+          "installation-methods",
+          "published-release-link",
+          "label-ownership-of-installation-channels",
+          "artifact-verification-instructions"
+        ]
+      },
+      {
+        "source": "C22",
+        "id": "reader-package-identity-and-rights",
+        "steps": [
+          "distinguish-source-from-the-shipped-product",
+          "license-and-reuse-link",
+          "snapshot-source-identity",
+          "artifact-verification-instructions"
+        ]
+      },
+      {
+        "source": "C23",
+        "id": "reader-installer-effects",
+        "steps": [
+          "copy-in-or-template-adoption-path",
+          "describe-what-the-installer-changes",
+          "show-the-permissions-automation-needs",
+          "safe-configuration-example"
+        ]
+      },
+      {
+        "source": "C24",
+        "id": "reader-private-setup-and-permissions",
+        "steps": [
+          "safe-configuration-example",
+          "show-the-permissions-automation-needs",
+          "scope-boundaries",
+          "use-labeled-callouts-at-the-point-of-action"
+        ]
+      },
+      {
+        "source": "C25",
+        "id": "reader-read-only-vs-writable-hosts",
+        "steps": [
+          "concise-comparison-table",
+          "claim-scope-labels",
+          "show-how-to-enable-optional-capabilities",
+          "scope-boundaries"
+        ]
+      },
+      {
+        "source": "C26",
+        "id": "reader-independent-branch-adoption",
+        "steps": [
+          "copy-in-or-template-adoption-path",
+          "clean-consumer-adoption-test",
+          "describe-what-the-installer-changes",
+          "save-or-persistence-checkpoint"
+        ]
+      },
+      {
+        "source": "C27",
+        "id": "reader-versioned-upgrade-path",
+        "steps": [
+          "upgrade-or-migration-route",
+          "give-readers-an-upgrade-preflight",
+          "state-which-saved-data-a-release-can-open",
+          "send-readers-to-docs-for-their-installed-version"
+        ]
+      },
+      {
+        "source": "C28",
+        "id": "reader-safe-migration-preview",
+        "steps": [
+          "preview-changes-before-applying-them",
+          "show-a-restore-check-against-a-separate-destination",
+          "upgrade-or-migration-route",
+          "save-or-persistence-checkpoint"
+        ]
+      },
+      {
+        "source": "C29",
+        "id": "reader-concurrent-writing-and-recovery",
+        "steps": [
+          "document-what-happens-with-concurrent-writers",
+          "document-automatic-retry-boundaries",
+          "explain-what-happens-when-a-step-is-repeated",
+          "recovery-beside-the-failed-step"
+        ]
+      },
+      {
+        "source": "C30",
+        "id": "reader-state-preservation-and-removal",
+        "steps": [
+          "explain-what-uninstall-removes-and-retains",
+          "map-application-files-by-purpose",
+          "show-a-restore-check-against-a-separate-destination",
+          "diagnostic-decision-guide"
+        ]
+      },
+      {
+        "source": "C31",
+        "id": "reader-claim-to-proof-map",
+        "steps": [
+          "map-each-claim-to-the-check-that-can-reproduce-it",
+          "permanent-proof-links",
+          "claim-scope-labels",
+          "declared-versus-observed-evidence"
+        ]
+      },
+      {
+        "source": "C32",
+        "id": "reader-exact-revision-replay",
+        "steps": [
+          "exact-revision-walkthrough",
+          "snapshot-source-identity",
+          "expected-output-contract",
+          "offer-a-smoke-test-and-a-full-reproduction-separately"
+        ]
+      },
+      {
+        "source": "C33",
+        "id": "reader-merge-and-publication-evidence",
+        "steps": [
+          "combined-commit-proof",
+          "publication-path-verification",
+          "published-release-link",
+          "permanent-proof-links"
+        ]
+      },
+      {
+        "source": "C34",
+        "id": "reader-download-integrity",
+        "steps": [
+          "artifact-verification-instructions",
+          "show-how-to-verify-the-artifact-s-producer",
+          "snapshot-source-identity",
+          "license-and-reuse-link"
+        ]
+      },
+      {
+        "source": "C35",
+        "id": "reader-mechanical-interface-contract",
+        "steps": [
+          "link-the-machine-readable-interface-contract",
+          "document-the-scripting-interface",
+          "human-guide-for-a-structured-inventory",
+          "consistent-terms"
+        ]
+      },
+      {
+        "source": "C36",
+        "id": "reader-test-coverage-without-inflation",
+        "steps": [
+          "offer-a-smoke-test-and-a-full-reproduction-separately",
+          "turn-examples-into-regression-tests",
+          "declared-versus-observed-evidence",
+          "claim-scope-labels"
+        ]
+      },
+      {
+        "source": "C37",
+        "id": "reader-privacy-aware-diagnostics",
+        "steps": [
+          "separate-diagnostic-capture-from-sharing",
+          "security-reporting-route",
+          "support-and-issue-route",
+          "safe-configuration-example"
+        ]
+      },
+      {
+        "source": "C38",
+        "id": "reader-capacity-evidence",
+        "steps": [
+          "benchmark-method-and-scope",
+          "show-a-benchmark-case-that-changes-the-takeaway",
+          "known-limitations-and-workarounds",
+          "claim-scope-labels"
+        ]
+      },
+      {
+        "source": "C39",
+        "id": "reader-rendered-accessibility",
+        "steps": [
+          "rendered-review-at-two-widths",
+          "check-keyboard-navigation-on-the-rendered-readme",
+          "give-color-coded-information-a-text-label",
+          "purpose-specific-image-alternatives"
+        ]
+      },
+      {
+        "source": "C40",
+        "id": "reader-homepage-verification",
+        "steps": [
+          "verify-which-readme-appears-on-the-repository-homepage",
+          "lightweight-link-verification",
+          "relative-navigation",
+          "section-deep-links"
+        ]
+      },
+      {
+        "source": "C41",
+        "id": "reader-agent-entry-and-authority",
+        "steps": [
+          "agent-instruction-pointer",
+          "explain-where-project-decisions-are-made",
+          "role-based-entry-points",
+          "show-the-permissions-automation-needs"
+        ]
+      },
+      {
+        "source": "C42",
+        "id": "reader-bnai-branch-directory",
+        "steps": [
+          "independent-version-lines",
+          "human-guide-for-a-structured-inventory",
+          "descriptive-link-labels",
+          "explain-where-project-decisions-are-made"
+        ]
+      },
+      {
+        "source": "C43",
+        "id": "reader-repository-to-project-map",
+        "steps": [
+          "architecture-or-flow-diagram",
+          "text-equivalent-for-a-chart-or-diagram",
+          "consistent-terms",
+          "concise-comparison-table"
+        ]
+      },
+      {
+        "source": "C44",
+        "id": "reader-version-and-archive-navigation",
+        "steps": [
+          "changelog-and-version-navigation",
+          "draft-archive-and-publication-stages",
+          "versioned-section-map",
+          "turn-an-archived-readme-into-a-handoff"
+        ]
+      },
+      {
+        "source": "C45",
+        "id": "reader-memory-continuity-handoff",
+        "steps": [
+          "turn-an-archived-readme-into-a-handoff",
+          "snapshot-source-identity",
+          "save-or-persistence-checkpoint",
+          "agent-instruction-pointer"
+        ]
+      },
+      {
+        "source": "C46",
+        "id": "reader-documentation-routing",
+        "steps": [
+          "separate-guide-types",
+          "relative-navigation",
+          "section-deep-links",
+          "progressive-disclosure"
+        ]
+      },
+      {
+        "source": "C47",
+        "id": "reader-maintain-consistent-facts",
+        "steps": [
+          "generate-repetitive-readme-sections-from-their-source",
+          "expose-discovery-metadata-through-the-readme",
+          "human-guide-for-a-structured-inventory",
+          "consistent-terms"
+        ]
+      },
+      {
+        "source": "C48",
+        "id": "reader-issue-and-security-support",
+        "steps": [
+          "support-and-issue-route",
+          "security-reporting-route",
+          "recognize-contribution-types-beyond-code",
+          "separate-diagnostic-capture-from-sharing"
+        ]
+      },
+      {
+        "source": "C49",
+        "id": "reader-compatibility-changes",
+        "steps": [
+          "give-a-deprecation-notice-a-replacement-and-timeline",
+          "send-readers-to-docs-for-their-installed-version",
+          "upgrade-or-migration-route",
+          "known-limitations-and-workarounds"
+        ]
+      },
+      {
+        "source": "C50",
+        "id": "reader-developer-and-agent-work-routes",
+        "steps": [
+          "developer-entry-point",
+          "contribution-route",
+          "agent-instruction-pointer",
+          "task-local-help-link"
+        ]
+      }
+    ],
+    "mega_combinations": [
+      {
+        "id": "mega-reader-identity",
+        "components": [
+          "reader-identity-and-value",
+          "reader-release-at-a-glance",
+          "reader-honest-scope",
+          "reader-choose-the-right-tool",
+          "reader-reader-routing",
+          "reader-component-architecture",
+          "reader-public-source-private-state",
+          "reader-capability-inventory",
+          "reader-data-formats-boundaries",
+          "reader-roadmap-vs-shipped-work"
+        ],
+        "distinct_techniques": 29
+      },
+      {
+        "id": "mega-reader-experience",
+        "components": [
+          "reader-offline-first-quick-win",
+          "reader-visual-result-proof",
+          "reader-guided-visual-walkthrough",
+          "reader-clean-package-trial",
+          "reader-runtime-first-query",
+          "reader-fictional-data-demo",
+          "reader-reproducible-viewer-result",
+          "reader-platform-command-route",
+          "reader-overview-to-next-task",
+          "reader-disposable-demo-cleanup"
+        ],
+        "distinct_techniques": 29
+      },
+      {
+        "id": "mega-reader-adoption",
+        "components": [
+          "reader-official-download-route",
+          "reader-package-identity-and-rights",
+          "reader-installer-effects",
+          "reader-private-setup-and-permissions",
+          "reader-read-only-vs-writable-hosts",
+          "reader-independent-branch-adoption",
+          "reader-versioned-upgrade-path",
+          "reader-safe-migration-preview",
+          "reader-concurrent-writing-and-recovery",
+          "reader-state-preservation-and-removal"
+        ],
+        "distinct_techniques": 31
+      },
+      {
+        "id": "mega-reader-evidence",
+        "components": [
+          "reader-claim-to-proof-map",
+          "reader-exact-revision-replay",
+          "reader-merge-and-publication-evidence",
+          "reader-download-integrity",
+          "reader-mechanical-interface-contract",
+          "reader-test-coverage-without-inflation",
+          "reader-privacy-aware-diagnostics",
+          "reader-capacity-evidence",
+          "reader-rendered-accessibility",
+          "reader-homepage-verification"
+        ],
+        "distinct_techniques": 34
+      },
+      {
+        "id": "mega-reader-continuity",
+        "components": [
+          "reader-agent-entry-and-authority",
+          "reader-bnai-branch-directory",
+          "reader-repository-to-project-map",
+          "reader-version-and-archive-navigation",
+          "reader-memory-continuity-handoff",
+          "reader-documentation-routing",
+          "reader-maintain-consistent-facts",
+          "reader-issue-and-security-support",
+          "reader-compatibility-changes",
+          "reader-developer-and-agent-work-routes"
+        ],
+        "distinct_techniques": 34
+      }
+    ],
+    "master_preset": "preset-portfolio-intelligence"
+  },
+  "new_technique_ids": [
+    "document-independent-branch-workspace-directory",
+    "label-cached-data-freshness",
+    "disclose-inventory-coverage-and-unknowns",
+    "explain-identity-across-renames-and-transfers"
+  ],
+  "new_combination_ids": [
+    "reader-identity-and-value",
+    "reader-release-at-a-glance",
+    "reader-honest-scope",
+    "reader-choose-the-right-tool",
+    "reader-reader-routing",
+    "reader-component-architecture",
+    "reader-public-source-private-state",
+    "reader-capability-inventory",
+    "reader-data-formats-boundaries",
+    "reader-roadmap-vs-shipped-work",
+    "reader-offline-first-quick-win",
+    "reader-visual-result-proof",
+    "reader-guided-visual-walkthrough",
+    "reader-clean-package-trial",
+    "reader-runtime-first-query",
+    "reader-fictional-data-demo",
+    "reader-reproducible-viewer-result",
+    "reader-platform-command-route",
+    "reader-overview-to-next-task",
+    "reader-disposable-demo-cleanup",
+    "reader-official-download-route",
+    "reader-package-identity-and-rights",
+    "reader-installer-effects",
+    "reader-private-setup-and-permissions",
+    "reader-read-only-vs-writable-hosts",
+    "reader-independent-branch-adoption",
+    "reader-versioned-upgrade-path",
+    "reader-safe-migration-preview",
+    "reader-concurrent-writing-and-recovery",
+    "reader-state-preservation-and-removal",
+    "reader-claim-to-proof-map",
+    "reader-exact-revision-replay",
+    "reader-merge-and-publication-evidence",
+    "reader-download-integrity",
+    "reader-mechanical-interface-contract",
+    "reader-test-coverage-without-inflation",
+    "reader-privacy-aware-diagnostics",
+    "reader-capacity-evidence",
+    "reader-rendered-accessibility",
+    "reader-homepage-verification",
+    "reader-agent-entry-and-authority",
+    "reader-bnai-branch-directory",
+    "reader-repository-to-project-map",
+    "reader-version-and-archive-navigation",
+    "reader-memory-continuity-handoff",
+    "reader-documentation-routing",
+    "reader-maintain-consistent-facts",
+    "reader-issue-and-security-support",
+    "reader-compatibility-changes",
+    "reader-developer-and-agent-work-routes",
+    "mega-reader-identity",
+    "mega-reader-experience",
+    "mega-reader-adoption",
+    "mega-reader-evidence",
+    "mega-reader-continuity",
+    "reader-freshness-and-coverage",
+    "reader-identity-continuity"
+  ],
+  "new_preset_ids": [
+    "preset-portfolio-intelligence",
+    "preset-offline-dashboard",
+    "preset-private-state-tool",
+    "preset-sync-client",
+    "preset-project-lifecycle"
+  ],
+  "limitations": [
+    "Owner-supplied design is a proposal, not evidence of implementation in RepoTracelith.",
+    "New technique source leads are marked unverified except the directly observed branch-directory example.",
+    "No changes to README HQ main, external projects, rights or publication."
+  ]
+}

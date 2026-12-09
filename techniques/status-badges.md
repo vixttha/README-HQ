@@ -24,9 +24,13 @@
 
 **Reader task.** Purpose and audience.
 
+**Problem.** A badge can imply current success or availability even when it represents a different branch, workflow or release.
+
 **Practice.** Surface meaningful build, release, or license signals and link each badge to its source.
 
 **Example (illustrative).** Show the default branch CI badge and link it to the named workflow.
+
+**Limits.** Use meaningful badges tied to their actual source and scope. A green status indicator does not establish unrelated tests, publication or product correctness.
 
 **Result to check.** Check that the badge's branch and workflow match the claim it labels.
 

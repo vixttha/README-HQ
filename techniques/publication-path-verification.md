@@ -24,9 +24,13 @@
 
 **Reader task.** Verification and trust.
 
+**Problem.** A README that works in its source directory can fail after being published through another surface.
+
 **Practice.** Test links and assets from the path where the README will actually ship. The Python Packaging User Guide also runs this check against the built distribution.
 
 **Example (illustrative).** After publishing, open the public release documentation route and follow its onboarding links.
+
+**Limits.** Inspect the actual publication path and rendering context. Local path checks do not prove deployed assets, anchors, or permissions work.
 
 **Result to check.** An unauthenticated reader can reach the published content and its target links at that revision.
 

@@ -23,9 +23,13 @@
 
 **Reader task.** Verification and trust.
 
+**Problem.** A single test summary can obscure which claims were independently exercised and which were only described.
+
 **Practice.** Pair the claim or reported result with its command, expected outcome, and the data it produces. Label claims that fall outside the reproduction instructions.
 
 **Example (illustrative).** For Figure 2, list the plotting command, output filename, and settings used.
+
+**Limits.** Link each actual claim to its corresponding method and revision. Preserve failed or unavailable checks; a nearby passing test is not proof of an unrelated claim.
 
 **Result to check.** A reader can produce the specified result and relate it to the exact claim.
 
