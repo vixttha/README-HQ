@@ -17,7 +17,11 @@
     "Record the human and agent routes and any gaps in the dedicated self-use proposal."
   ],
   "testing": {
-    "status": "untested"
+    "status": "tested",
+    "outcome": "inconclusive",
+    "refs": [
+      "https://github.com/vixttha/README-HQ/actions/runs/48295546182"
+    ]
   },
   "evidence": [
     {
@@ -33,6 +37,13 @@
       "source_sha": "ecee54aacb293d89a549a78aeac4c8af0053683e",
       "source_path": "README.md",
       "receipt": "https://github.com/vixttha/README-HQ/blob/ecee54aacb293d89a549a78aeac4c8af0053683e/README.md"
+    },
+    {
+      "kind": "audit",
+      "claim": "Pinned old/new homepage source comparison, direct guide and agent routes, and both construction fixture cases verified. Fresh independent comparative usability witness remains open. Tested merge preview 3582d9f10ff42a675cfb7f8daf158b53382e84b9 has identical tree to integrated .9.",
+      "source_sha": "3582d9f10ff42a675cfb7f8daf158b53382e84b9",
+      "source_path": "README-GUIDE.md",
+      "receipt": "https://github.com/vixttha/README-HQ/actions/runs/48295546182"
     }
   ],
   "release_membership": "NOT_ASSERTED"

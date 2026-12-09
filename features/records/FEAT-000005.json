@@ -17,7 +17,8 @@
     "status": "tested",
     "outcome": "pass",
     "refs": [
-      "https://github.com/vixttha/README-HQ/actions/runs/48194435904"
+      "https://github.com/vixttha/README-HQ/actions/runs/48194435904",
+      "https://github.com/vixttha/README-HQ/actions/runs/48295546182"
     ]
   },
   "evidence": [
@@ -34,6 +35,13 @@
       "source_sha": "1f2bd364b698f9f144500a6be3dc937714105e41",
       "source_path": "tests/test_readme_repairs.py",
       "receipt": "https://github.com/vixttha/README-HQ/actions/runs/48194435904"
+    },
+    {
+      "kind": "test",
+      "claim": "Reader regression passed both platforms including first-action output controls and matching command evidence. Tested merge preview 3582d9f10ff42a675cfb7f8daf158b53382e84b9 has identical tree to integrated .9.",
+      "source_sha": "3582d9f10ff42a675cfb7f8daf158b53382e84b9",
+      "source_path": "tests/test_readme_repairs.py",
+      "receipt": "https://github.com/vixttha/README-HQ/actions/runs/48295546182"
     }
   ],
   "release_membership": "NOT_ASSERTED"

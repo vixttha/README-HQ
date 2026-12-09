@@ -15,7 +15,11 @@
     "The walkthrough describes the documented reuse decision and project-specific follow-up."
   ],
   "testing": {
-    "status": "untested"
+    "status": "tested",
+    "outcome": "inconclusive",
+    "refs": [
+      "https://github.com/vixttha/README-HQ/actions/runs/48295546141"
+    ]
   },
   "evidence": [
     {
@@ -31,6 +35,13 @@
       "source_sha": "1f2bd364b698f9f144500a6be3dc937714105e41",
       "source_path": "README-GUIDE.md",
       "receipt": "https://github.com/vixttha/README-HQ/blob/1f2bd364b698f9f144500a6be3dc937714105e41/README-GUIDE.md"
+    },
+    {
+      "kind": "test",
+      "claim": "Both portable jobs passed exact 34-file install, upgrade, rollback, recovery and collision/tamper rejection with local records preserved. Public ZIP adoption remains unverified. Tested merge preview 3582d9f10ff42a675cfb7f8daf158b53382e84b9 has identical tree to integrated .9.",
+      "source_sha": "3582d9f10ff42a675cfb7f8daf158b53382e84b9",
+      "source_path": "distribution/README-GUIDE.md",
+      "receipt": "https://github.com/vixttha/README-HQ/actions/runs/48295546141"
     }
   ],
   "release_membership": "NOT_ASSERTED"

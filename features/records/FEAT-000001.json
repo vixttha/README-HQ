@@ -14,7 +14,11 @@
     "A reviewer can trace imported documents to the recorded Git source."
   ],
   "testing": {
-    "status": "untested"
+    "status": "tested",
+    "outcome": "pass",
+    "refs": [
+      "https://github.com/vixttha/README-HQ/actions/runs/48295546182"
+    ]
   },
   "evidence": [
     {
@@ -37,6 +41,13 @@
       "source_sha": "1f2bd364b698f9f144500a6be3dc937714105e41",
       "source_path": "versions/README.md",
       "receipt": "https://github.com/vixttha/README-HQ/blob/1f2bd364b698f9f144500a6be3dc937714105e41/versions/README.md"
+    },
+    {
+      "kind": "test",
+      "claim": "Prior-commit continuity regression rejects rewritten and rehashed history; accepts new versions and publication transitions. Public release readback pending. Tested merge preview 3582d9f10ff42a675cfb7f8daf158b53382e84b9 has identical tree to integrated .9.",
+      "source_sha": "3582d9f10ff42a675cfb7f8daf158b53382e84b9",
+      "source_path": "tools/check_archive.py",
+      "receipt": "https://github.com/vixttha/README-HQ/actions/runs/48295546182"
     }
   ],
   "release_membership": "NOT_ASSERTED"

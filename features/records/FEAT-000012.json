@@ -19,7 +19,11 @@
     "A command unrelated to the advertised first action cannot satisfy the execution check."
   ],
   "testing": {
-    "status": "untested"
+    "status": "tested",
+    "outcome": "inconclusive",
+    "refs": [
+      "https://github.com/vixttha/README-HQ/actions/runs/48295546182"
+    ]
   },
   "evidence": [
     {
@@ -49,6 +53,13 @@
       "source_sha": "1f2bd364b698f9f144500a6be3dc937714105e41",
       "source_path": "learning/README.md",
       "receipt": "https://github.com/vixttha/README-HQ/blob/1f2bd364b698f9f144500a6be3dc937714105e41/learning/README.md"
+    },
+    {
+      "kind": "test",
+      "claim": "Native large combinations and presets passed both reader suites; pinned catalog, members and ordered steps verified in fixtures. Independent clean adopter discovery, selection, execution and handoff remain unverified. Tested merge preview 3582d9f10ff42a675cfb7f8daf158b53382e84b9 has identical tree to integrated .9.",
+      "source_sha": "3582d9f10ff42a675cfb7f8daf158b53382e84b9",
+      "source_path": "learning/intake.py",
+      "receipt": "https://github.com/vixttha/README-HQ/actions/runs/48295546182"
     }
   ],
   "release_membership": "NOT_ASSERTED"

@@ -35,6 +35,13 @@
       "source_sha": "1f2bd364b698f9f144500a6be3dc937714105e41",
       "source_path": "VERSION.json",
       "receipt": "https://github.com/vixttha/README-HQ/blob/1f2bd364b698f9f144500a6be3dc937714105e41/VERSION.json"
+    },
+    {
+      "kind": "audit",
+      "claim": "Historical combined repair candidate retained; no reimplementation or new qualification of historical repair version.",
+      "source_sha": "471938794058f70e931227cfb8acae3ac673327a",
+      "source_path": "VERSION.json",
+      "receipt": "https://github.com/vixttha/README-HQ/blob/471938794058f70e931227cfb8acae3ac673327a/VERSION.json"
     }
   ],
   "release_membership": "NOT_ASSERTED"

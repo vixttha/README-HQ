@@ -35,6 +35,13 @@
       "source_sha": "1f2bd364b698f9f144500a6be3dc937714105e41",
       "source_path": "audits/README.md",
       "receipt": "https://github.com/vixttha/README-HQ/blob/1f2bd364b698f9f144500a6be3dc937714105e41/audits/README.md"
+    },
+    {
+      "kind": "implementation",
+      "claim": "Audit links authoring, selection and distinct reader/agent verification; external target audits remain separate.",
+      "source_sha": "471938794058f70e931227cfb8acae3ac673327a",
+      "source_path": "audits/README.md",
+      "receipt": "https://github.com/vixttha/README-HQ/blob/471938794058f70e931227cfb8acae3ac673327a/audits/README.md"
     }
   ],
   "release_membership": "NOT_ASSERTED"
