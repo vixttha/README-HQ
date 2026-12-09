@@ -2310,6 +2310,21 @@ class EvidenceTests(unittest.TestCase):
             result = subprocess.run([sys.executable, str(package / "examples/first_action_demo.py"), str(Path(folder) / "demo")],
                                     cwd=package, capture_output=True, text=True)
             self.assertEqual(result.returncode, 0, result.stderr)
+            manifest = json.loads((package / "DISTRIBUTION.json").read_bytes())
+            self.assertEqual(manifest["status"], "REVIEW_ONLY_NOT_A_GRANT")
+            expected = {item["path"] for item in manifest["files"]} | {"DISTRIBUTION.json"}
+            tracked = GitTree(ROOT).entries()
+            self.assertEqual({name.removeprefix("distribution/") for name in tracked
+                              if name.startswith("distribution/")}, expected)
+            result = subprocess.run([sys.executable, str(ROOT / "tools/verify_release_assurance.py"),
+                                     "install", "--output", str(Path(folder) / "install.json")],
+                                    cwd=ROOT, capture_output=True, text=True)
+            self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+            outcome = json.loads((Path(folder) / "install.json").read_bytes())
+            for key in ("collision_rejected", "main_unchanged", "adopter_record_preserved",
+                        "rollback_exact", "recovery_exact", "tampered_archive_rejected"):
+                self.assertTrue(outcome[key], key)
+            self.assertEqual(outcome["source"], GitTree(ROOT).commit)
 
     def test_learning_hashes_the_pinned_catalog_record_used_by_the_decision(self):
         loader = importlib.util.spec_from_file_location("intake", ROOT / "learning/intake.py")

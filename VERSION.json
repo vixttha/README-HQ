@@ -6,7 +6,7 @@
   "release_status": "REVISED_PACKAGE_REVIEW_ONLY",
   "production_branch": "main",
   "production_sha": "31387b2f2d94b8eee121ed7366459d2494e40499",
-  "release_candidate_branch": "development/v0.0.7.8",
+  "release_candidate_branch": "development/v0.0.7.9",
   "source_full_candidate": "99301fbb685c8a933f9b52b7c28c6bb40d26c587",
   "prior_checkpoints": {
     "range": "v0.0.6.1–v0.0.6.140",
@@ -45,7 +45,7 @@
     "combination": "combinations/readme-hq-unified-master.md",
     "selected_techniques": 57
   },
-  "development_revision": "v0.0.7.8",
+  "development_revision": "v0.0.7.9",
   "product_identity": {
     "scope": "Branch-native README authoring, knowledge selection and application, reader/agent verification, and documentation history.",
     "responsibilities": [
@@ -149,5 +149,21 @@
     "package_status": "REVIEW_ONLY_NOT_A_GRANT",
     "prior_approved_distribution": "31387b2f2d94b8eee121ed7366459d2494e40499",
     "limits": "Exact changed package bytes need owner rights clearance; official publication and live adopter readback remain open."
+  },
+  "completion_revision": {
+    "baseline": "c3c7e8a420c476100b92e7b6304c635fc6d37efe",
+    "scope": "Consolidated product paths and cumulative qualification; preserve historical and owner authority boundaries.",
+    "checkpoints": {
+      "v0.0.7.5": "fff39b1acc4de5bb642d5ab024147a726b67e5d2",
+      "v0.0.7.6": "200fea26abe4081a1ac33cf9ff1838f25795f5aa",
+      "v0.0.7.7": "1e8737c5fd3760bf7d4e82e780995ab0d28d21e5",
+      "v0.0.7.8": "c3c7e8a420c476100b92e7b6304c635fc6d37efe"
+    },
+    "remaining": [
+      "Exact-scope rights clearance for changed package bytes; preserve prior approval as history",
+      "Fresh-agent and clean live adopter witnesses where required; do not infer from fixtures",
+      "Substantive acceptance reconciliation and explicitly authorized publication with public asset readback"
+    ],
+    "catalog_status": "13 ideas and 12 features retained on independent Provenistem; evidence mapping in consolidation guide. No lifecycle closure asserted."
   }
 }

@@ -6,21 +6,21 @@ Turn a repository into a navigable, evidence-linked project guide. README HQ hel
 
 **[Start authoring](README-GUIDE.md)** · [Try the example](#quickstart) · [Adopt README HQ](#install-and-upgrade) · [For agents](#for-coding-agents) · [Verification](#verification-and-evidence) · [BNAI Branch Tools](#bnai-branch-tools)
 
-**Development revision:** v0.0.7.8 · **Intended standalone package:** v0.0.7 · **Reader:** Git + Python 3.11 or newer (CI uses 3.12).
+**Development revision:** v0.0.7.9 · **Intended standalone package:** v0.0.7 · **Reader:** Git + Python 3.11 or newer (CI uses 3.12).
 
 [Version record](VERSION.json) · [Official releases](https://github.com/vixttha/README-HQ/releases) · [Current source checks](https://github.com/vixttha/README-HQ/actions/workflows/readme-hq.yml)
 
-**Current version** · [README HQ v0.0.6](versions/v0.0.6/README.md) (historical documentation archive only). The current development revision is v0.0.7.8; archive version and official package publication are independent.
+**Current version** · [README HQ v0.0.6](versions/v0.0.6/README.md) (historical documentation archive only). The current development revision is v0.0.7.9; archive version and official package publication are independent.
 
-**Source baseline:** [v0.0.7 integrated commit](https://github.com/vixttha/README-HQ/tree/87f61d20778dd6acd7e5d3b135225d25872f8441) passed production qualification. The v0.0.7.8 development revision prepares revised standalone adoption guidance, expanded learning intake and archive continuity; package bytes are review-only pending exact-scope clearance. Package version and prior approved terms are not changed. Check the official releases page for actual availability; a source commit or successful build alone does not establish publication.
+**Source baseline:** [v0.0.7 integrated commit](https://github.com/vixttha/README-HQ/tree/87f61d20778dd6acd7e5d3b135225d25872f8441) passed production qualification. The v0.0.7.9 candidate consolidates the Author, Learn, Verify and Preserve workflows. Revised package bytes are review-only pending exact-scope clearance; the intended package version and prior approved terms are unchanged. Check the official releases page for actual availability; a source commit or successful build alone does not establish publication.
 
 ## Choose your starting point
 
 | I want to… | Start here |
 | --- | --- |
 | Write or improve a README | [Understand the repository and plan a README](README-GUIDE.md#understand-the-repository-before-writing) |
-| Find documentation techniques | [Technique Library v0.1.11](https://github.com/vixttha/README-HQ/tree/792c4647fe7746206acf68627e82adaff1af7013) |
-| Review my repository | [Audit workflow](audits/README.md) |
+| Find documentation techniques | [Selection guide](README-GUIDE.md#select-and-apply-documentation-techniques) · [Technique Library v0.1.11](https://github.com/vixttha/README-HQ/tree/792c4647fe7746206acf68627e82adaff1af7013) |
+| Review my repository | [Audit workflow](audits/README.md) · [Reader and agent verification](README-GUIDE.md#verify-reader-and-agent-journeys) |
 | Try a repeatable example | [Quickstart](#quickstart) |
 | Install in a separate branch | [Install and upgrade](#install-and-upgrade) |
 | Guide a coding agent | [Agent instructions](AGENTS.md) |

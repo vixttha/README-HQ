@@ -1,6 +1,6 @@
 # Write a README for people and agents
 
-Start by identifying the project, what works now, and the first useful action. Choose the route that matches the product. A game might begin with **Play**, a CLI with **Install and run**, and a template with **Copy and verify**.
+Start with [understanding the repository](#understand-the-repository-before-writing), [select applicable techniques](#select-and-apply-documentation-techniques), [construct or improve the README](#construct-or-improve-the-readme), [verify the reader and agent journeys](#verify-reader-and-agent-journeys), then [preserve accepted history](#preserve-documentation-history-and-continuity). Start by identifying the project, what works now, and the first useful action. Choose the route that matches the product. A game might begin with **Play**, a CLI with **Install and run**, and a template with **Copy and verify**.
 
 | Section | What readers should be able to determine | Source to check |
 | --- | --- | --- |
@@ -279,6 +279,8 @@ Replace the placeholders with the authorized documentation repository and exact 
 For a continuation handoff, retain the latest accepted archive commit, selected product revision, current working draft, outstanding evidence and publication status in existing project records. A new agent reads those records rather than reconstructing history from a moving branch or starting over.
 
 ## Inspect the publication gate
+
+The revised package remains review-only. The existing exact-scope license verifier must reject unapproved changed bytes. Do not interpret behavioral fixture passes as rights clearance or publication authority. Follow the [native publication procedure](docs/consolidation/PUBLICATION.md) only after substantive gaps and exact-scope rights are resolved.
 
 ```bash
 python tools/check_publication_rules.py vixttha/README-HQ main \

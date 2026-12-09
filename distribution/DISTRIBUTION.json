@@ -263,7 +263,7 @@
     "core and full-package supplemental installation permissions staged; owner-held rights only; no vendored third-party dependencies"
   ],
   "review_candidate": {
-    "revision": "v0.0.7.8",
+    "revision": "v0.0.7.9",
     "prior_approved_package_commit": "31387b2f2d94b8eee121ed7366459d2494e40499",
     "status": "pending exact-byte scope review; no publication authorized"
   }
