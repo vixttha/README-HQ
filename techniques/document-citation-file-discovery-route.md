@@ -33,3 +33,5 @@
 **Evidence.** [Primary research lead](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository). Proposed documentation adaptation, not an independently executed target check.
 
 **Source reconciliation (2026-12-08).** [Repository citation UI](https://github.com/github/docs/blob/1786ead80137c817211938e68b02e3cf23b848dd/content/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-citation-files.md#L66). The guide explicitly documents the generated citation link and gives a root-level file example. Observed in pinned source documentation; reader outcome not executed.
+
+**Related technique.** [citation instructions](citation-instructions.md). This record is specifically about finding a host's machine-readable citation file and generated UI; the general citation practice concerns choosing the appropriate release citation regardless of host.

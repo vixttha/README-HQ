@@ -32,8 +32,10 @@
 
 **Limits.** Check the actual host renderer and supported file type. A static preview is not execution, validation of all bytes or proof that every data row is shown. The example is illustrative, not an executed result.
 
-**Result to check.** Run it in a documented clean environment to verify outputs.
+**Result to check.** Open the exact notebook revision in the target host preview; compare the displayed cells with the stored output and identify whether the view supports kernel execution. If fresh execution is claimed, inspect a separately retained clean-run result rather than inferring it from the preview.
 
-**Evidence.** [Primary research lead](https://docs.github.com/en/repositories/working-with-files/using-files/working-with-non-code-files). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
+**Evidence.** [GitHub Docs — working with Jupyter Notebook files](https://docs.github.com/en/repositories/working-with-files/using-files/working-with-non-code-files#working-with-jupyter-notebook-files-on-github). The repository view renders notebooks statically and does not support their full interactive behavior. Live reference; target execution and README adoption remain unverified.
 
 **Related technique.** [Link both a notebook preview and a runnable notebook](link-both-a-notebook-preview-and-a-runnable-notebook.md). The linked technique supplies navigation routes; this record prevents a static preview from being treated as an executed witness.
+
+**Related technique.** [document fresh kernel execution as notebook witness](document-fresh-kernel-execution-as-notebook-witness.md). The host preview record concerns whether displayed cells are static; the fresh-kernel record concerns running the exact notebook in a clean execution environment.

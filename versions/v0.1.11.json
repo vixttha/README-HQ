@@ -1212,6 +1212,16 @@
           "open-telemetry/opentelemetry.io": "183b94bdc77ff12a9da51b7aeb58eac2492d555c",
           "open-telemetry/opentelemetry-specification": "d3b3d66813f3aa0ca7206eb5a58e366cabfbe492"
         }
+      },
+      "semantic_followup": {
+        "active_metadata_records": 997,
+        "cross_family_pair_screen": "IDF-weighted binary token cosine over title, summary and use_when; distinct primary tags; threshold 0.22",
+        "candidate_pairs": 231,
+        "top_metadata_pairs_examined": 28,
+        "record_bodies_examined": 17,
+        "records_refined": 9,
+        "confirmed_additional_duplicates": 0,
+        "scope": "Nine targeted general/specialist distinctions; existing systemd readiness distinction retained. Remaining candidates and all other semantic obligations not cleared."
       }
     }
   }

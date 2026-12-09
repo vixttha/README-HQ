@@ -31,6 +31,8 @@
 
 **Limits.** Match target framework, runtime identifier, operating system and publish mode. Self-contained, framework-dependent, trimmed and native AOT artifacts have different prerequisites and supported behavior. The example is illustrative, not an executed result.
 
-**Result to check.** Match the selected artifact to the test machine runtime.
+**Result to check.** For each synthetic distribution artifact, inspect the exact publish invocation and build metadata for RuntimeIdentifier, target framework and publish mode. Match these with its named OS/architecture and run only the artifact appropriate to a disposable supported target.
 
-**Evidence.** [Primary research lead](https://learn.microsoft.com/en-us/dotnet/core/deploying/). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
+**Evidence.** [Microsoft .NET RID catalog](https://learn.microsoft.com/en-us/dotnet/core/rid-catalog). Runtime identifiers select target-platform assets and can be set in project or command-line configuration. Live reference; target execution and README adoption remain unverified.
+
+**Related technique.** [publish release asset naming selection rules](publish-release-asset-naming-selection-rules.md). This specialization maps the actual .NET publish RuntimeIdentifier and build metadata; the general record explains how a reader chooses among named release downloads.

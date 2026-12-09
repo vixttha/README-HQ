@@ -25,7 +25,7 @@
 
 **Use when.** A downstream workflow consumes values or retained files.
 
-**Problem.** A downstream workflow consumes values or retained files. An unexplained boundary makes the reader's next action or interpretation ambiguous.
+**Problem.** A reader can try to retrieve a transient named output as a file or expect an uploaded file to be directly available as a downstream job value.
 
 **Practice.** Name which results are short job outputs and which are uploaded artifacts with separate retrieval.
 
@@ -36,3 +36,5 @@
 **Result to check.** In a disposable workflow, inspect a nonsecret job output consumed via needs and a separate uploaded test file. Verify the downstream value and the retrieved artifact's digest independently.
 
 **Evidence.** [GitHub Actions workflow syntax](https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax#jobsjob_idoutputs). Job outputs convey named values to downstream jobs; retained files are workflow artifacts. Live reference; target execution and README adoption remain unverified.
+
+**Related technique.** [show how another workflow consumes an output](show-how-another-workflow-consumes-an-output.md). This technique distinguishes value transport from file retention; the general consumer example demonstrates the concrete handoff after a transport has been selected.

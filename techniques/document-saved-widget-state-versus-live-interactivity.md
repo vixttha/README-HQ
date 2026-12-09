@@ -22,7 +22,7 @@
 
 **Use when.** A notebook stores interactive widget output.
 
-**Problem.** Readers assume a static export offers the same behavior as a running kernel.
+**Problem.** A saved widget representation can preserve some interactions but does not establish that operations requiring a running kernel remain available.
 
 **Practice.** Label the capabilities of the saved display and the live route.
 
@@ -30,6 +30,8 @@
 
 **Limits.** Use a fresh supported kernel, stated working directory and authorized fixtures. Saved outputs or widget state do not establish fresh execution, live interactivity or absence of cell errors. The example is illustrative, not an executed result.
 
-**Result to check.** Open the exported view and the running notebook and compare available interactions.
+**Result to check.** Inspect the saved notebook metadata for the documented widget-state representation. Open the supported rendered export and test a harmless client-side interaction, then separately exercise an authorized live kernel action that requires recomputation. Record each capability independently.
 
-**Evidence.** [Primary research lead](https://nbconvert.readthedocs.io/en/stable/execute_api.html). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
+**Evidence.** [nbconvert 7.17.2 — widget state](https://nbconvert.readthedocs.io/en/7.17.2/execute_api.html#widget-state). Saved widget metadata can support rendering in selected views; execution and browser behavior are distinct. Edition-specific reference; target execution and README adoption remain unverified.
+
+**Related technique.** [document fresh kernel execution as notebook witness](document-fresh-kernel-execution-as-notebook-witness.md). Stored widget state may permit some client-side interaction even without a live kernel; the fresh-kernel witness separately establishes actual cell execution and generated output.
