@@ -1,0 +1,34 @@
+<!-- catalog
+{
+  "title": "Link changelog version comparison ranges",
+  "summary": "Link the comparison between appropriate release tags.",
+  "tasks": [
+    "handoff"
+  ],
+  "tags": [
+    "changelog",
+    "research-expansion",
+    "expansion-v0110"
+  ],
+  "aliases": [],
+  "evidence": "unverified",
+  "status": "active",
+  "use_when": "Readers need to inspect underlying changes."
+}
+-->
+
+# Link changelog version comparison ranges
+
+**Use when.** Readers need to inspect underlying changes.
+
+**Problem.** A release note lacks a precise source range.
+
+**Practice.** Link the comparison between appropriate release tags.
+
+**Example (illustrative).** Version B links the changes since version A.
+
+**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+
+**Result to check.** Open the comparison and inspect its endpoints.
+
+**Evidence.** [Primary research lead](https://keepachangelog.com/en/1.1.0/). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.

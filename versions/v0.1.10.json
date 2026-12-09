@@ -1,0 +1,215 @@
+{
+  "version": "v0.1.10",
+  "previous": "v0.1.9",
+  "status": "candidate",
+  "baseline_commit": "0056d39c646effd0b529ad488efc072e793b87af",
+  "scope": "Repository operations, release semantics, runtime configuration and data exchange documentation. Reach 1,000 individually documented techniques.",
+  "counts": {
+    "techniques": 1000,
+    "combinations": 107,
+    "presets": 31,
+    "total": 1138
+  },
+  "new_technique_ids": [
+    "document-reproducible-regression-search-endpoints",
+    "describe-untestable-regression-search-revisions",
+    "publish-automated-regression-search-exit-contract",
+    "retain-regression-search-decision-log",
+    "describe-regression-search-restoration-procedure",
+    "distinguish-local-ref-movement-history-from-commit-history",
+    "explain-reflog-locality-boundary",
+    "document-reflog-time-selector-interpretation",
+    "describe-reflog-expiration-limitations",
+    "show-nonmutating-inspection-before-ref-recovery",
+    "explain-recorded-merge-conflict-resolution-reuse",
+    "distinguish-reused-resolution-from-accepted-staged-content",
+    "document-local-conflict-resolution-cache-boundary",
+    "describe-incorrect-remembered-resolution-recovery",
+    "differentiate-release-draft-from-published-version-availability",
+    "distinguish-source-archive-from-maintainer-uploaded-binary",
+    "document-release-tag-target-identity",
+    "describe-latest-release-designation-policy",
+    "publish-release-asset-naming-selection-rules",
+    "distinguish-repository-file-preview-from-complete-dataset",
+    "explain-notebook-rendering-without-kernel-execution",
+    "document-spatial-file-preview-support-boundary",
+    "explain-rich-document-diff-versus-raw-source-diff",
+    "document-large-binary-preview-fallback-route",
+    "explain-exact-and-prefix-cache-restoration-outcomes",
+    "document-cache-accessibility-across-branch-scopes",
+    "explain-cache-save-after-successful-job-boundary",
+    "distinguish-cache-version-metadata-from-user-cache-key",
+    "publish-cache-eviction-tolerance",
+    "document-matrix-include-expansion-effects",
+    "explain-matrix-exclude-omissions",
+    "distinguish-matrix-parallel-limit-from-total-job-count",
+    "explain-dynamic-matrix-input-producer-contract",
+    "identify-matrix-independent-job-output-ambiguity",
+    "document-public-compatibility-surface-before-applying-semantic-versioning",
+    "explain-premajor-stability-convention",
+    "distinguish-prerelease-precedence-from-build-metadata",
+    "document-deprecation-before-incompatible-removal-policy",
+    "explain-immutable-published-version-content-expectation",
+    "separate-unreleased-changes-from-published-changelog-entries",
+    "categorize-user-facing-change-intent",
+    "document-changelog-withdrawn-release-notation",
+    "link-changelog-version-comparison-ranges",
+    "use-unambiguous-changelog-date-format",
+    "document-commit-type-to-release-automation-mapping",
+    "explain-optional-commit-scope-semantics",
+    "distinguish-breaking-change-footer-from-ordinary-description",
+    "document-squash-message-as-release-analysis-input",
+    "separate-structured-commit-convention-from-semantic-correctness",
+    "document-cli-long-option-abbreviation-policy",
+    "explain-mutually-exclusive-command-option-groups",
+    "document-repeatable-cli-option-accumulation",
+    "distinguish-subcommand-option-ownership",
+    "explain-cli-argument-file-expansion",
+    "document-named-logger-hierarchy-and-propagation",
+    "distinguish-logger-level-from-handler-threshold",
+    "explain-logging-configuration-schema-version",
+    "describe-logging-configuration-replacement-of-existing-loggers",
+    "explain-incremental-logging-configuration-scope",
+    "distinguish-process-startup-from-service-readiness-declaration",
+    "document-oneshot-service-active-state-meaning",
+    "explain-service-restart-policy-versus-manual-stop",
+    "publish-service-exit-status-success-mapping",
+    "document-service-stop-timeout-escalation-boundary",
+    "differentiate-calendar-timer-from-monotonic-timer",
+    "explain-persistent-timer-missed-activation-behavior",
+    "describe-timer-accuracy-window",
+    "document-randomized-timer-delay",
+    "identify-timer-target-unit-relationship",
+    "distinguish-environment-activation-from-interpreter-selection",
+    "document-virtual-environment-recreation-over-directory-relocation",
+    "explain-base-interpreter-inheritance-boundary",
+    "describe-system-site-packages-opt-in",
+    "document-virtual-environment-executable-layout-across-platforms",
+    "document-iana-time-zone-identifier-instead-of-fixed-offset",
+    "explain-repeated-local-time-disambiguation",
+    "publish-time-zone-database-dependency",
+    "document-time-zone-key-serialization-boundary",
+    "describe-time-zone-search-path-configuration",
+    "publish-csv-dialect-rather-than-extension-alone",
+    "document-csv-newline-handling-at-file-open",
+    "distinguish-csv-header-names-from-field-order",
+    "explain-csv-missing-versus-empty-value-representation",
+    "publish-csv-quoting-behavior-for-embedded-special-characters",
+    "document-decimal-construction-from-textual-amounts",
+    "publish-decimal-rounding-mode-for-output-amounts",
+    "explain-decimal-context-precision-versus-displayed-scale",
+    "document-decimal-exception-trap-policy",
+    "distinguish-decimal-numeric-equality-from-representation-significance",
+    "document-geojson-coordinate-axis-order",
+    "distinguish-geojson-feature-from-geometry-object",
+    "explain-polygon-exterior-and-interior-ring-roles",
+    "document-antimeridian-crossing-representation",
+    "explain-geojson-bounding-box-dimension-ordering",
+    "describe-dry-run-module-coverage-limitations",
+    "distinguish-dry-run-prediction-from-actual-execution-evidence",
+    "document-sensitive-diff-output-suppression"
+  ],
+  "research_families": [
+    {
+      "tag": "git-bisect",
+      "source": "https://git-scm.com/docs/git-bisect",
+      "count": 5
+    },
+    {
+      "tag": "git-reflog",
+      "source": "https://git-scm.com/docs/git-reflog",
+      "count": 5
+    },
+    {
+      "tag": "git-rerere",
+      "source": "https://git-scm.com/docs/git-rerere",
+      "count": 4
+    },
+    {
+      "tag": "github-releases",
+      "source": "https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository",
+      "count": 5
+    },
+    {
+      "tag": "github-rendering",
+      "source": "https://docs.github.com/en/repositories/working-with-files/using-files/working-with-non-code-files",
+      "count": 5
+    },
+    {
+      "tag": "actions-cache",
+      "source": "https://docs.github.com/en/actions/reference/workflows-and-actions/dependency-caching",
+      "count": 5
+    },
+    {
+      "tag": "actions-matrix",
+      "source": "https://docs.github.com/en/actions/how-tos/write-workflows/choose-what-workflows-do/run-job-variations",
+      "count": 5
+    },
+    {
+      "tag": "semver",
+      "source": "https://semver.org/",
+      "count": 5
+    },
+    {
+      "tag": "changelog",
+      "source": "https://keepachangelog.com/en/1.1.0/",
+      "count": 5
+    },
+    {
+      "tag": "conventional-commits",
+      "source": "https://www.conventionalcommits.org/en/v1.0.0/",
+      "count": 5
+    },
+    {
+      "tag": "python-argparse",
+      "source": "https://docs.python.org/3/library/argparse.html",
+      "count": 5
+    },
+    {
+      "tag": "python-logging",
+      "source": "https://docs.python.org/3/library/logging.config.html",
+      "count": 5
+    },
+    {
+      "tag": "systemd-service",
+      "source": "https://www.freedesktop.org/software/systemd/man/latest/systemd.service.html",
+      "count": 5
+    },
+    {
+      "tag": "systemd-timer",
+      "source": "https://www.freedesktop.org/software/systemd/man/latest/systemd.timer.html",
+      "count": 5
+    },
+    {
+      "tag": "python-venv",
+      "source": "https://docs.python.org/3/library/venv.html",
+      "count": 5
+    },
+    {
+      "tag": "python-zoneinfo",
+      "source": "https://docs.python.org/3/library/zoneinfo.html",
+      "count": 5
+    },
+    {
+      "tag": "csv-contract",
+      "source": "https://docs.python.org/3/library/csv.html",
+      "count": 5
+    },
+    {
+      "tag": "decimal-arithmetic",
+      "source": "https://docs.python.org/3/library/decimal.html",
+      "count": 5
+    },
+    {
+      "tag": "geojson-contract",
+      "source": "https://www.rfc-editor.org/rfc/rfc7946",
+      "count": 5
+    },
+    {
+      "tag": "ansible-check",
+      "source": "https://docs.ansible.com/projects/ansible/latest/playbook_guide/playbooks_checkmode.html",
+      "count": 3
+    }
+  ],
+  "evidence": "Research-informed original proposals; target-specific effectiveness and complete semantic distinctness are unverified."
+}

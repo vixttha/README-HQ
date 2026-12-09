@@ -1,0 +1,34 @@
+<!-- catalog
+{
+  "title": "Document commit type to release automation mapping",
+  "summary": "State actual configured type-to-release behavior.",
+  "tasks": [
+    "handoff"
+  ],
+  "tags": [
+    "conventional-commits",
+    "research-expansion",
+    "expansion-v0110"
+  ],
+  "aliases": [],
+  "evidence": "unverified",
+  "status": "active",
+  "use_when": "A repository uses structured commits."
+}
+-->
+
+# Document commit type to release automation mapping
+
+**Use when.** A repository uses structured commits.
+
+**Problem.** Contributors assume every type changes release numbering.
+
+**Practice.** State actual configured type-to-release behavior.
+
+**Example (illustrative).** A documentation-only type may not trigger publication.
+
+**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+
+**Result to check.** Inspect the release automation configuration.
+
+**Evidence.** [Primary research lead](https://www.conventionalcommits.org/en/v1.0.0/). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.

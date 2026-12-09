@@ -1,0 +1,34 @@
+<!-- catalog
+{
+  "title": "Distinguish matrix parallel limit from total job count",
+  "summary": "Document total planned jobs separately from concurrency.",
+  "tasks": [
+    "handoff"
+  ],
+  "tags": [
+    "actions-matrix",
+    "research-expansion",
+    "expansion-v0110"
+  ],
+  "aliases": [],
+  "evidence": "unverified",
+  "status": "active",
+  "use_when": "A workflow constrains concurrent matrix jobs."
+}
+-->
+
+# Distinguish matrix parallel limit from total job count
+
+**Use when.** A workflow constrains concurrent matrix jobs.
+
+**Problem.** Readers interpret the limit as skipping combinations.
+
+**Practice.** Document total planned jobs separately from concurrency.
+
+**Example (illustrative).** Six jobs run with two concurrent slots.
+
+**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+
+**Result to check.** Inspect all completed job identities.
+
+**Evidence.** [Primary research lead](https://docs.github.com/en/actions/how-tos/write-workflows/choose-what-workflows-do/run-job-variations). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.

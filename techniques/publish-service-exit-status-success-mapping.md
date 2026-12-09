@@ -1,0 +1,34 @@
+<!-- catalog
+{
+  "title": "Publish service exit status success mapping",
+  "summary": "Document configured success statuses and application meanings.",
+  "tasks": [
+    "handoff"
+  ],
+  "tags": [
+    "systemd-service",
+    "research-expansion",
+    "expansion-v0110"
+  ],
+  "aliases": [],
+  "evidence": "unverified",
+  "status": "active",
+  "use_when": "A service recognizes selected exit statuses as successful."
+}
+-->
+
+# Publish service exit status success mapping
+
+**Use when.** A service recognizes selected exit statuses as successful.
+
+**Problem.** Operators misread nonzero exit outcomes.
+
+**Practice.** Document configured success statuses and application meanings.
+
+**Example (illustrative).** A designated fixture exit code is treated as successful.
+
+**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+
+**Result to check.** Inspect the unit result for that fixture.
+
+**Evidence.** [Primary research lead](https://www.freedesktop.org/software/systemd/man/latest/systemd.service.html). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.

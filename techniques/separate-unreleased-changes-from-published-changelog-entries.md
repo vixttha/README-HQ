@@ -1,0 +1,34 @@
+<!-- catalog
+{
+  "title": "Separate unreleased changes from published changelog entries",
+  "summary": "Keep pending changes in an explicitly unreleased section.",
+  "tasks": [
+    "handoff"
+  ],
+  "tags": [
+    "changelog",
+    "research-expansion",
+    "expansion-v0110"
+  ],
+  "aliases": [],
+  "evidence": "unverified",
+  "status": "active",
+  "use_when": "A changelog is maintained during development."
+}
+-->
+
+# Separate unreleased changes from published changelog entries
+
+**Use when.** A changelog is maintained during development.
+
+**Problem.** Users mistake upcoming features for released features.
+
+**Practice.** Keep pending changes in an explicitly unreleased section.
+
+**Example (illustrative).** A planned enhancement is not listed under the last release.
+
+**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+
+**Result to check.** Compare release notes with the unreleased section.
+
+**Evidence.** [Primary research lead](https://keepachangelog.com/en/1.1.0/). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.

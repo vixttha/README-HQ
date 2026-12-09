@@ -1,0 +1,34 @@
+<!-- catalog
+{
+  "title": "Document oneshot service active state meaning",
+  "summary": "Explain the unit's configured active-state behavior after exit.",
+  "tasks": [
+    "handoff"
+  ],
+  "tags": [
+    "systemd-service",
+    "research-expansion",
+    "expansion-v0110"
+  ],
+  "aliases": [],
+  "evidence": "unverified",
+  "status": "active",
+  "use_when": "A unit executes finite work."
+}
+-->
+
+# Document oneshot service active state meaning
+
+**Use when.** A unit executes finite work.
+
+**Problem.** Readers interpret a completed command as a continuously running daemon.
+
+**Practice.** Explain the unit's configured active-state behavior after exit.
+
+**Example (illustrative).** A oneshot unit performs a setup step and exits.
+
+**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+
+**Result to check.** Inspect the resulting unit and process state.
+
+**Evidence.** [Primary research lead](https://www.freedesktop.org/software/systemd/man/latest/systemd.service.html). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.

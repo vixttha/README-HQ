@@ -1,0 +1,34 @@
+<!-- catalog
+{
+  "title": "Describe reflog expiration limitations",
+  "summary": "Document applicable retention settings and avoid guarantees.",
+  "tasks": [
+    "handoff"
+  ],
+  "tags": [
+    "git-reflog",
+    "research-expansion",
+    "expansion-v0110"
+  ],
+  "aliases": [],
+  "evidence": "unverified",
+  "status": "active",
+  "use_when": "Local recovery records may expire."
+}
+-->
+
+# Describe reflog expiration limitations
+
+**Use when.** Local recovery records may expire.
+
+**Problem.** Readers assume old commits remain recoverable forever.
+
+**Practice.** Document applicable retention settings and avoid guarantees.
+
+**Example (illustrative).** A historic entry may no longer be present after expiration.
+
+**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+
+**Result to check.** Inspect configured retention and available entries.
+
+**Evidence.** [Primary research lead](https://git-scm.com/docs/git-reflog). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.

@@ -1,0 +1,34 @@
+<!-- catalog
+{
+  "title": "Distinguish subcommand option ownership",
+  "summary": "Show where each option belongs in the invocation.",
+  "tasks": [
+    "handoff"
+  ],
+  "tags": [
+    "python-argparse",
+    "research-expansion",
+    "expansion-v0110"
+  ],
+  "aliases": [],
+  "evidence": "unverified",
+  "status": "active",
+  "use_when": "A CLI exposes global and subcommand-specific arguments."
+}
+-->
+
+# Distinguish subcommand option ownership
+
+**Use when.** A CLI exposes global and subcommand-specific arguments.
+
+**Problem.** Users place flags at an unsupported parser level.
+
+**Practice.** Show where each option belongs in the invocation.
+
+**Example (illustrative).** A global verbosity flag precedes the subcommand.
+
+**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+
+**Result to check.** Test accepted and rejected placements.
+
+**Evidence.** [Primary research lead](https://docs.python.org/3/library/argparse.html). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.

@@ -1,0 +1,34 @@
+<!-- catalog
+{
+  "title": "Publish cache eviction tolerance",
+  "summary": "Document a complete cold-build path and cache as optimization.",
+  "tasks": [
+    "handoff"
+  ],
+  "tags": [
+    "actions-cache",
+    "research-expansion",
+    "expansion-v0110"
+  ],
+  "aliases": [],
+  "evidence": "unverified",
+  "status": "active",
+  "use_when": "Shared caches can disappear."
+}
+-->
+
+# Publish cache eviction tolerance
+
+**Use when.** Shared caches can disappear.
+
+**Problem.** Build instructions depend on cached state as if it were permanent.
+
+**Practice.** Document a complete cold-build path and cache as optimization.
+
+**Example (illustrative).** A new runner installs dependencies when no cache exists.
+
+**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+
+**Result to check.** Run the workflow without a cache.
+
+**Evidence.** [Primary research lead](https://docs.github.com/en/actions/reference/workflows-and-actions/dependency-caching). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.

@@ -1,0 +1,34 @@
+<!-- catalog
+{
+  "title": "Explain GeoJSON bounding box dimension ordering",
+  "summary": "Show the coordinate-axis sequence and dimension count.",
+  "tasks": [
+    "handoff"
+  ],
+  "tags": [
+    "geojson-contract",
+    "research-expansion",
+    "expansion-v0110"
+  ],
+  "aliases": [],
+  "evidence": "unverified",
+  "status": "active",
+  "use_when": "Spatial metadata includes a bounding box."
+}
+-->
+
+# Explain GeoJSON bounding box dimension ordering
+
+**Use when.** Spatial metadata includes a bounding box.
+
+**Problem.** Readers interpret minima and maxima in the wrong axis order.
+
+**Practice.** Show the coordinate-axis sequence and dimension count.
+
+**Example (illustrative).** A two-dimensional box lists its lower and upper corners.
+
+**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+
+**Result to check.** Compare the bounding box against fixture coordinates.
+
+**Evidence.** [Primary research lead](https://www.rfc-editor.org/rfc/rfc7946). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.

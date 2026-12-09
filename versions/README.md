@@ -23,3 +23,4 @@ The original v0.0.1 roster remains frozen. Later records are development candida
 | [v0.1.7](v0.1.7.json) | Cloud and engineering expansion: 805 techniques, 107 combinations, 31 presets; candidate |
 | [v0.1.8](v0.1.8.json) | Data and accessibility expansion: 861 techniques, 107 combinations, 31 presets; candidate |
 | [v0.1.9](v0.1.9.json) | Browser and integration expansion: 903 techniques, 107 combinations, 31 presets; candidate |
+| [v0.1.10](v0.1.10.json) | Repository operations and runtime expansion: 1000 techniques, 107 combinations, 31 presets; candidate |

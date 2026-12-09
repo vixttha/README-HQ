@@ -1,0 +1,34 @@
+<!-- catalog
+{
+  "title": "Use unambiguous changelog date format",
+  "summary": "Use a clearly specified date format for release entries.",
+  "tasks": [
+    "handoff"
+  ],
+  "tags": [
+    "changelog",
+    "research-expansion",
+    "expansion-v0110"
+  ],
+  "aliases": [],
+  "evidence": "unverified",
+  "status": "active",
+  "use_when": "A changelog serves international users."
+}
+-->
+
+# Use unambiguous changelog date format
+
+**Use when.** A changelog serves international users.
+
+**Problem.** Numeric dates are interpreted differently by locale.
+
+**Practice.** Use a clearly specified date format for release entries.
+
+**Example (illustrative).** A date is written year-month-day.
+
+**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+
+**Result to check.** Verify date interpretation against release metadata.
+
+**Evidence.** [Primary research lead](https://keepachangelog.com/en/1.1.0/). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.

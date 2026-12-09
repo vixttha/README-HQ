@@ -1,0 +1,34 @@
+<!-- catalog
+{
+  "title": "Retain regression search decision log",
+  "summary": "Preserve the search decisions alongside the result.",
+  "tasks": [
+    "handoff"
+  ],
+  "tags": [
+    "git-bisect",
+    "research-expansion",
+    "expansion-v0110"
+  ],
+  "aliases": [],
+  "evidence": "unverified",
+  "status": "active",
+  "use_when": "A maintainer narrows a bug to a commit range."
+}
+-->
+
+# Retain regression search decision log
+
+**Use when.** A maintainer narrows a bug to a commit range.
+
+**Problem.** The conclusion cannot be reconstructed from the final revision alone.
+
+**Practice.** Preserve the search decisions alongside the result.
+
+**Example (illustrative).** A bisect log records the known states and chosen midpoints.
+
+**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+
+**Result to check.** Replay the recorded decisions in a disposable clone.
+
+**Evidence.** [Primary research lead](https://git-scm.com/docs/git-bisect). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.

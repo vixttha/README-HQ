@@ -1415,3 +1415,162 @@ Search titles and aliases before adding an entry. Reuse the existing record ID w
 - [Distinguish build cache mount from image contents](techniques/distinguish-build-cache-mount-from-image-contents.md) — Explain that cache contents are not automatically runtime artifacts.
 - [Describe external build cache portability boundary](techniques/describe-external-build-cache-portability-boundary.md) — Identify cache source, compatibility and fallback when unavailable.
 - [Document build context exclusion effect on cache inputs](techniques/document-build-context-exclusion-effect-on-cache-inputs.md) — List relevant ignored paths and explain their relation to build input scope.
+
+## v0.1.10 repository operations, releases and runtime research expansion
+
+### git bisect
+
+- [Document reproducible regression search endpoints](techniques/document-reproducible-regression-search-endpoints.md) — Record a demonstrably working and failing revision and the exact predicate.
+- [Describe untestable regression search revisions](techniques/describe-untestable-regression-search-revisions.md) — Explain how to record an untestable revision rather than invent a result.
+- [Publish automated regression search exit contract](techniques/publish-automated-regression-search-exit-contract.md) — State how the script distinguishes pass, fail and skip.
+- [Retain regression search decision log](techniques/retain-regression-search-decision-log.md) — Preserve the search decisions alongside the result.
+- [Describe regression search restoration procedure](techniques/describe-regression-search-restoration-procedure.md) — Document the normal reset of the search session and protect uncommitted work.
+
+### git reflog
+
+- [Distinguish local ref movement history from commit history](techniques/distinguish-local-ref-movement-history-from-commit-history.md) — Show where previous local ref values are recorded.
+- [Explain reflog locality boundary](techniques/explain-reflog-locality-boundary.md) — State that local reference history is not a shared remote backup.
+- [Document reflog time selector interpretation](techniques/document-reflog-time-selector-interpretation.md) — Resolve the chosen entry to an exact commit before citing it.
+- [Describe reflog expiration limitations](techniques/describe-reflog-expiration-limitations.md) — Document applicable retention settings and avoid guarantees.
+- [Show nonmutating inspection before ref recovery](techniques/show-nonmutating-inspection-before-ref-recovery.md) — Show inspection of the recovered commit and creation of a separate recovery branch if needed.
+
+### git rerere
+
+- [Explain recorded merge conflict resolution reuse](techniques/explain-recorded-merge-conflict-resolution-reuse.md) — Describe optional reuse of recorded resolutions and review requirements.
+- [Distinguish reused resolution from accepted staged content](techniques/distinguish-reused-resolution-from-accepted-staged-content.md) — Document review of working-tree and index state before committing.
+- [Document local conflict resolution cache boundary](techniques/document-local-conflict-resolution-cache-boundary.md) — State where reuse knowledge exists and its portability limits.
+- [Describe incorrect remembered resolution recovery](techniques/describe-incorrect-remembered-resolution-recovery.md) — Document the supported route for discarding that remembered resolution and resolving afresh.
+
+### github releases
+
+- [Differentiate release draft from published version availability](techniques/differentiate-release-draft-from-published-version-availability.md) — Label preparation and publication as separate states.
+- [Distinguish source archive from maintainer uploaded binary](techniques/distinguish-source-archive-from-maintainer-uploaded-binary.md) — Label each download by artifact kind.
+- [Document release tag target identity](techniques/document-release-tag-target-identity.md) — Record the tag and resolved source commit.
+- [Describe latest release designation policy](techniques/describe-latest-release-designation-policy.md) — Explain the host's latest designation and project recommendation.
+- [Publish release asset naming selection rules](techniques/publish-release-asset-naming-selection-rules.md) — Map artifact naming fields to platform and architecture.
+
+### github rendering
+
+- [Distinguish repository file preview from complete dataset](techniques/distinguish-repository-file-preview-from-complete-dataset.md) — State preview limitations and provide a full-data inspection route.
+- [Explain notebook rendering without kernel execution](techniques/explain-notebook-rendering-without-kernel-execution.md) — Label saved rendering separately from execution evidence.
+- [Document spatial file preview support boundary](techniques/document-spatial-file-preview-support-boundary.md) — Identify the supported preview format and an external inspection route.
+- [Explain rich document diff versus raw source diff](techniques/explain-rich-document-diff-versus-raw-source-diff.md) — State which view establishes source changes and which helps visual review.
+- [Document large binary preview fallback route](techniques/document-large-binary-preview-fallback-route.md) — Offer an authorized download and appropriate viewer route.
+
+### actions cache
+
+- [Explain exact and prefix cache restoration outcomes](techniques/explain-exact-and-prefix-cache-restoration-outcomes.md) — Label exact hit, fallback and miss separately.
+- [Document cache accessibility across branch scopes](techniques/document-cache-accessibility-across-branch-scopes.md) — State applicable cache visibility for the intended workflow event.
+- [Explain cache save after successful job boundary](techniques/explain-cache-save-after-successful-job-boundary.md) — Describe the configured save mechanism and success conditions.
+- [Distinguish cache version metadata from user cache key](techniques/distinguish-cache-version-metadata-from-user-cache-key.md) — Document relevant path and compression compatibility boundaries.
+- [Publish cache eviction tolerance](techniques/publish-cache-eviction-tolerance.md) — Document a complete cold-build path and cache as optimization.
+
+### actions matrix
+
+- [Document matrix include expansion effects](techniques/document-matrix-include-expansion-effects.md) — Publish the resulting intended matrix and include semantics.
+- [Explain matrix exclude omissions](techniques/explain-matrix-exclude-omissions.md) — State excluded combinations and their rationale.
+- [Distinguish matrix parallel limit from total job count](techniques/distinguish-matrix-parallel-limit-from-total-job-count.md) — Document total planned jobs separately from concurrency.
+- [Explain dynamic matrix input producer contract](techniques/explain-dynamic-matrix-input-producer-contract.md) — Document producer output shape and consumer interpretation.
+- [Identify matrix independent job output ambiguity](techniques/identify-matrix-independent-job-output-ambiguity.md) — Describe distinct output naming or per-job artifact strategy.
+
+### semver
+
+- [Document public compatibility surface before applying semantic versioning](techniques/document-public-compatibility-surface-before-applying-semantic-versioning.md) — Define its public API or contract before explaining increments.
+- [Explain premajor stability convention](techniques/explain-premajor-stability-convention.md) — State actual compatibility expectations during initial development.
+- [Distinguish prerelease precedence from build metadata](techniques/distinguish-prerelease-precedence-from-build-metadata.md) — Explain which identifiers affect version precedence.
+- [Document deprecation before incompatible removal policy](techniques/document-deprecation-before-incompatible-removal-policy.md) — Record the deprecation release and planned replacement under project policy.
+- [Explain immutable published version content expectation](techniques/explain-immutable-published-version-content-expectation.md) — Describe corrected-release practice rather than changing existing version contents.
+
+### changelog
+
+- [Separate unreleased changes from published changelog entries](techniques/separate-unreleased-changes-from-published-changelog-entries.md) — Keep pending changes in an explicitly unreleased section.
+- [Categorize user facing change intent](techniques/categorize-user-facing-change-intent.md) — Group changes by meaningful user impact such as fixes and removals.
+- [Document changelog withdrawn release notation](techniques/document-changelog-withdrawn-release-notation.md) — Preserve the entry and clearly mark its withdrawn state.
+- [Link changelog version comparison ranges](techniques/link-changelog-version-comparison-ranges.md) — Link the comparison between appropriate release tags.
+- [Use unambiguous changelog date format](techniques/use-unambiguous-changelog-date-format.md) — Use a clearly specified date format for release entries.
+
+### conventional commits
+
+- [Document commit type to release automation mapping](techniques/document-commit-type-to-release-automation-mapping.md) — State actual configured type-to-release behavior.
+- [Explain optional commit scope semantics](techniques/explain-optional-commit-scope-semantics.md) — Describe project-specific scope vocabulary and its purpose.
+- [Distinguish breaking change footer from ordinary description](techniques/distinguish-breaking-change-footer-from-ordinary-description.md) — Show accepted breaking-change markers and migration detail.
+- [Document squash message as release analysis input](techniques/document-squash-message-as-release-analysis-input.md) — Identify which resulting commit message the automation consumes.
+- [Separate structured commit convention from semantic correctness](techniques/separate-structured-commit-convention-from-semantic-correctness.md) — Require the actual change to justify the declared type.
+
+### python argparse
+
+- [Document CLI long option abbreviation policy](techniques/document-cli-long-option-abbreviation-policy.md) — State whether abbreviations are supported and prefer complete flags in examples.
+- [Explain mutually exclusive command option groups](techniques/explain-mutually-exclusive-command-option-groups.md) — List mutually exclusive flags and required selection if applicable.
+- [Document repeatable CLI option accumulation](techniques/document-repeatable-cli-option-accumulation.md) — Explain accumulation versus replacement behavior.
+- [Distinguish subcommand option ownership](techniques/distinguish-subcommand-option-ownership.md) — Show where each option belongs in the invocation.
+- [Explain CLI argument file expansion](techniques/explain-cli-argument-file-expansion.md) — Specify the configured prefix and argument file parsing rules.
+
+### python logging
+
+- [Document named logger hierarchy and propagation](techniques/document-named-logger-hierarchy-and-propagation.md) — Explain logger names and propagation settings.
+- [Distinguish logger level from handler threshold](techniques/distinguish-logger-level-from-handler-threshold.md) — Describe both filtering boundaries.
+- [Explain logging configuration schema version](techniques/explain-logging-configuration-schema-version.md) — Identify the supported schema version and validation route.
+- [Describe logging configuration replacement of existing loggers](techniques/describe-logging-configuration-replacement-of-existing-loggers.md) — State the chosen existing-logger policy.
+- [Explain incremental logging configuration scope](techniques/explain-incremental-logging-configuration-scope.md) — Document the settings that can change in that mode.
+
+### systemd service
+
+- [Distinguish process startup from service readiness declaration](techniques/distinguish-process-startup-from-service-readiness-declaration.md) — Document the service type and intended readiness signal.
+- [Document oneshot service active state meaning](techniques/document-oneshot-service-active-state-meaning.md) — Explain the unit's configured active-state behavior after exit.
+- [Explain service restart policy versus manual stop](techniques/explain-service-restart-policy-versus-manual-stop.md) — State which exit conditions invoke restart and distinguish administrative stop.
+- [Publish service exit status success mapping](techniques/publish-service-exit-status-success-mapping.md) — Document configured success statuses and application meanings.
+- [Document service stop timeout escalation boundary](techniques/document-service-stop-timeout-escalation-boundary.md) — Describe configured stop deadline and application shutdown obligations.
+
+### systemd timer
+
+- [Differentiate calendar timer from monotonic timer](techniques/differentiate-calendar-timer-from-monotonic-timer.md) — State which timer mechanism governs the schedule.
+- [Explain persistent timer missed activation behavior](techniques/explain-persistent-timer-missed-activation-behavior.md) — Document persistence setting and supported catch-up behavior.
+- [Describe timer accuracy window](techniques/describe-timer-accuracy-window.md) — State the accuracy setting and timing expectations.
+- [Document randomized timer delay](techniques/document-randomized-timer-delay.md) — Explain the configured randomized delay range.
+- [Identify timer target unit relationship](techniques/identify-timer-target-unit-relationship.md) — Show the timer-to-service mapping and distinguish their roles.
+
+### python venv
+
+- [Distinguish environment activation from interpreter selection](techniques/distinguish-environment-activation-from-interpreter-selection.md) — Show direct environment interpreter invocation as a supported alternative.
+- [Document virtual environment recreation over directory relocation](techniques/document-virtual-environment-recreation-over-directory-relocation.md) — Explain recreation from dependency declarations rather than promising portability.
+- [Explain base interpreter inheritance boundary](techniques/explain-base-interpreter-inheritance-boundary.md) — Identify the base interpreter version and required host installation.
+- [Describe system site packages opt in](techniques/describe-system-site-packages-opt-in.md) — State whether system packages are included.
+- [Document virtual environment executable layout across platforms](techniques/document-virtual-environment-executable-layout-across-platforms.md) — Show platform-specific executable locations.
+
+### python zoneinfo
+
+- [Document IANA time zone identifier instead of fixed offset](techniques/document-iana-time-zone-identifier-instead-of-fixed-offset.md) — Use the supported regional zone identifier and explain its purpose.
+- [Explain repeated local time disambiguation](techniques/explain-repeated-local-time-disambiguation.md) — Document how ambiguous local timestamps select an occurrence.
+- [Publish time zone database dependency](techniques/publish-time-zone-database-dependency.md) — Identify the supported zone database source or fallback dependency.
+- [Document time zone key serialization boundary](techniques/document-time-zone-key-serialization-boundary.md) — Explain whether the representation stores a key rather than frozen rules.
+- [Describe time zone search path configuration](techniques/describe-time-zone-search-path-configuration.md) — Document intended data search path when customized.
+
+### csv contract
+
+- [Publish CSV dialect rather than extension alone](techniques/publish-csv-dialect-rather-than-extension-alone.md) — Specify delimiter, quote convention and relevant escaping.
+- [Document CSV newline handling at file open](techniques/document-csv-newline-handling-at-file-open.md) — State the appropriate newline opening mode for the supported parser.
+- [Distinguish CSV header names from field order](techniques/distinguish-csv-header-names-from-field-order.md) — State whether consumers use column names or positions.
+- [Explain CSV missing versus empty value representation](techniques/explain-csv-missing-versus-empty-value-representation.md) — Document the project's explicit null and empty-string policy.
+- [Publish CSV quoting behavior for embedded special characters](techniques/publish-csv-quoting-behavior-for-embedded-special-characters.md) — Provide a small quoted fixture and the supported parsing route.
+
+### decimal arithmetic
+
+- [Document decimal construction from textual amounts](techniques/document-decimal-construction-from-textual-amounts.md) — Show the supported input representation for exact decimal values.
+- [Publish decimal rounding mode for output amounts](techniques/publish-decimal-rounding-mode-for-output-amounts.md) — Specify the project's rounding mode and output scale.
+- [Explain decimal context precision versus displayed scale](techniques/explain-decimal-context-precision-versus-displayed-scale.md) — State calculation context and final display quantization separately.
+- [Document decimal exception trap policy](techniques/document-decimal-exception-trap-policy.md) — Identify relevant traps and error handling.
+- [Distinguish decimal numeric equality from representation significance](techniques/distinguish-decimal-numeric-equality-from-representation-significance.md) — Explain where significant scale matters in the application.
+
+### geojson contract
+
+- [Document GeoJSON coordinate axis order](techniques/document-geojson-coordinate-axis-order.md) — State the prescribed axis order and use a recognizable sample point.
+- [Distinguish GeoJSON feature from geometry object](techniques/distinguish-geojson-feature-from-geometry-object.md) — Show the required top-level object and nested geometry.
+- [Explain polygon exterior and interior ring roles](techniques/explain-polygon-exterior-and-interior-ring-roles.md) — Describe ring ordering and closure expectations.
+- [Document antimeridian crossing representation](techniques/document-antimeridian-crossing-representation.md) — Describe supported splitting and representation conventions.
+- [Explain GeoJSON bounding box dimension ordering](techniques/explain-geojson-bounding-box-dimension-ordering.md) — Show the coordinate-axis sequence and dimension count.
+
+### ansible check
+
+- [Describe dry run module coverage limitations](techniques/describe-dry-run-module-coverage-limitations.md) — List relevant module support and skipped prediction boundaries.
+- [Distinguish dry run prediction from actual execution evidence](techniques/distinguish-dry-run-prediction-from-actual-execution-evidence.md) — Label simulation output separately from applied-state evidence.
+- [Document sensitive diff output suppression](techniques/document-sensitive-diff-output-suppression.md) — Describe where the project suppresses diffs for sensitive tasks.

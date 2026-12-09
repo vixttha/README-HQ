@@ -1,0 +1,34 @@
+<!-- catalog
+{
+  "title": "Identify matrix independent job output ambiguity",
+  "summary": "Describe distinct output naming or per-job artifact strategy.",
+  "tasks": [
+    "handoff"
+  ],
+  "tags": [
+    "actions-matrix",
+    "research-expansion",
+    "expansion-v0110"
+  ],
+  "aliases": [],
+  "evidence": "unverified",
+  "status": "active",
+  "use_when": "Multiple matrix jobs publish output values."
+}
+-->
+
+# Identify matrix independent job output ambiguity
+
+**Use when.** Multiple matrix jobs publish output values.
+
+**Problem.** Consumers expect one unspecified job's value to represent every result.
+
+**Practice.** Describe distinct output naming or per-job artifact strategy.
+
+**Example (illustrative).** Each platform uploads its own result artifact.
+
+**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+
+**Result to check.** Verify every platform result is separately identifiable.
+
+**Evidence.** [Primary research lead](https://docs.github.com/en/actions/how-tos/write-workflows/choose-what-workflows-do/run-job-variations). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.

@@ -1,0 +1,34 @@
+<!-- catalog
+{
+  "title": "Separate structured commit convention from semantic correctness",
+  "summary": "Require the actual change to justify the declared type.",
+  "tasks": [
+    "handoff"
+  ],
+  "tags": [
+    "conventional-commits",
+    "research-expansion",
+    "expansion-v0110"
+  ],
+  "aliases": [],
+  "evidence": "unverified",
+  "status": "active",
+  "use_when": "A commit message passes format checks."
+}
+-->
+
+# Separate structured commit convention from semantic correctness
+
+**Use when.** A commit message passes format checks.
+
+**Problem.** Readers treat syntactic compliance as evidence of correct compatibility classification.
+
+**Practice.** Require the actual change to justify the declared type.
+
+**Example (illustrative).** A fix label is reviewed against behavior rather than syntax alone.
+
+**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+
+**Result to check.** Compare the stated type with the actual diff.
+
+**Evidence.** [Primary research lead](https://www.conventionalcommits.org/en/v1.0.0/). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.

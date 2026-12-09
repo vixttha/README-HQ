@@ -1,0 +1,34 @@
+<!-- catalog
+{
+  "title": "Categorize user facing change intent",
+  "summary": "Group changes by meaningful user impact such as fixes and removals.",
+  "tasks": [
+    "handoff"
+  ],
+  "tags": [
+    "changelog",
+    "research-expansion",
+    "expansion-v0110"
+  ],
+  "aliases": [],
+  "evidence": "unverified",
+  "status": "active",
+  "use_when": "A release contains several change types."
+}
+-->
+
+# Categorize user facing change intent
+
+**Use when.** A release contains several change types.
+
+**Problem.** A raw commit list obscures what users need to know.
+
+**Practice.** Group changes by meaningful user impact such as fixes and removals.
+
+**Example (illustrative).** A removed flag is listed separately from a new feature.
+
+**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+
+**Result to check.** Find the relevant migration item without reading commits.
+
+**Evidence.** [Primary research lead](https://keepachangelog.com/en/1.1.0/). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.

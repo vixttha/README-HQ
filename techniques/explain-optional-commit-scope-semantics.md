@@ -1,0 +1,34 @@
+<!-- catalog
+{
+  "title": "Explain optional commit scope semantics",
+  "summary": "Describe project-specific scope vocabulary and its purpose.",
+  "tasks": [
+    "handoff"
+  ],
+  "tags": [
+    "conventional-commits",
+    "research-expansion",
+    "expansion-v0110"
+  ],
+  "aliases": [],
+  "evidence": "unverified",
+  "status": "active",
+  "use_when": "Commit messages include component scopes."
+}
+-->
+
+# Explain optional commit scope semantics
+
+**Use when.** Commit messages include component scopes.
+
+**Problem.** Readers invent unrelated scope names.
+
+**Practice.** Describe project-specific scope vocabulary and its purpose.
+
+**Example (illustrative).** A parser scope identifies that subsystem.
+
+**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+
+**Result to check.** Check sample messages against repository conventions.
+
+**Evidence.** [Primary research lead](https://www.conventionalcommits.org/en/v1.0.0/). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
