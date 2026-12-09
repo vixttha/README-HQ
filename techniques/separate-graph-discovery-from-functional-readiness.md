@@ -33,3 +33,5 @@
 **Result to check.** Observe the graph and readiness output separately.
 
 **Evidence.** [Primary research lead](https://github.com/ros2/ros2_documentation/blob/rolling/source/ROS-Framework/About-Nodes.rst). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
+
+**Related technique.** [Give a readiness check before the first request](give-a-readiness-check-before-the-first-request.md). This record distinguishes ROS graph discovery from functional readiness, which needs its own safe observation.

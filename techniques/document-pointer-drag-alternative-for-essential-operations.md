@@ -34,3 +34,5 @@
 **Result to check.** Reorder the fixture without dragging.
 
 **Evidence.** [Primary research lead](https://www.w3.org/TR/WCAG22/). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
+
+**Source reconciliation (2026-12-08).** [2.5.7](https://www.w3.org/TR/2024/REC-WCAG22-20241212/#dragging-movements). The criterion requires a non-drag single-pointer alternative unless an exception applies. Reference supports the stated mechanism only; no target execution or observed README outcome is asserted.

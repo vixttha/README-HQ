@@ -31,3 +31,5 @@
 **Result to check.** Search a known encoded fixture and confirm the expected match.
 
 **Evidence.** [Primary research lead](https://github.com/BurntSushi/ripgrep/blob/master/GUIDE.md). Original adaptation proposal; the cited guide or repository informs the practice, not an independent target execution witness.
+
+**Source reconciliation (2026-12-08).** [File encoding](https://github.com/BurntSushi/ripgrep/blob/3e85c6c148fdce38a99ceeb9d2780dc7b03b4a4f/GUIDE.md#L629). The guide has a dedicated encoding section; check the actual file encoding and flag support. Reference supports the stated mechanism only; no target execution or observed README outcome is asserted.

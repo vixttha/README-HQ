@@ -50,12 +50,12 @@ Pages: **1** · [2](first-result-2.md)
 - [Document worker cache version cleanup](../techniques/document-worker-cache-version-cleanup.md) · unverified · Explain when obsolete caches are retired and what data is unaffected.
 - [Execute the documented walkthrough](../techniques/exact-revision-walkthrough.md) · verified · Replay the reader’s published steps at the named revision and verify the result.
 - [Expected output contract](../techniques/expected-output-contract.md) · observed · Separate stable result fields from variable example values when exact comparison matters.
-- [Explain binary detection boundaries](../techniques/explain-binary-detection-boundaries.md) · unverified · Describe the detection criterion or documented behavior and the supported binary search mode, if any.
+- [Explain binary detection boundaries](../techniques/explain-binary-detection-boundaries.md) · observed · Describe the detection criterion or documented behavior and the supported binary search mode, if any.
 - [Explain blocked browser database upgrade recovery](../techniques/explain-blocked-browser-database-upgrade-recovery.md) · unverified · Describe why a new version can wait and how supported clients release connections.
 - [Explain defaults that change what readers see](../techniques/explain-defaults-that-change-what-readers-see.md) · unverified · Name the input the tool omits or transforms by default, what a reader may miss, and how to change the behavior.
 - [Explain intentionally divergent client render phase](../techniques/explain-intentionally-divergent-client-render-phase.md) · unverified · Describe the initial shared rendering and subsequent client-only update.
-- [Explain literal versus pattern matching](../techniques/explain-literal-versus-pattern-matching.md) · unverified · Show when a query is literal versus a pattern and give the supported literal-mode route.
-- [Explain multiline matching capability](../techniques/explain-multiline-matching-capability.md) · unverified · State whether matches can cross lines and what supported mode changes that behavior.
+- [Explain literal versus pattern matching](../techniques/explain-literal-versus-pattern-matching.md) · observed · Show when a query is literal versus a pattern and give the supported literal-mode route.
+- [Explain multiline matching capability](../techniques/explain-multiline-matching-capability.md) · observed · State whether matches can cross lines and what supported mode changes that behavior.
 - [Explain nested loading boundary reveal order](../techniques/explain-nested-loading-boundary-reveal-order.md) · unverified · Document which content can appear while another region remains pending.
 - [Explain preprocessing before search](../techniques/explain-preprocessing-before-search.md) · unverified · Identify the optional preprocessor, its role and its supported input/output contract; do not imply native parsing of all formats.
 - [Explain programmatic submission validation boundary](../techniques/explain-programmatic-submission-validation-boundary.md) · unverified · Specify whether the chosen submission path invokes constraint validation.
@@ -81,7 +81,7 @@ Pages: **1** · [2](first-result-2.md)
 - [Show a restore check against a separate destination](../techniques/show-a-restore-check-against-a-separate-destination.md) · unverified · Pair a backup path with a small restore exercise into a separate destination and show what to inspect in the restored copy.
 - [Show asynchronous fallback and resolved component states](../techniques/show-asynchronous-fallback-and-resolved-component-states.md) · unverified · Illustrate both pending and completed user-visible states.
 - [Show file-type filter inclusion and exclusion](../techniques/show-file-type-filter-inclusion-and-exclusion.md) · unverified · Explain the filter's mapping to file patterns and the difference between include and exclude selections.
-- [Show hidden-file inclusion explicitly](../techniques/show-hidden-file-inclusion-explicitly.md) · unverified · Name the hidden-file behavior and the supported opt-in when the reader needs those files.
+- [Show hidden-file inclusion explicitly](../techniques/show-hidden-file-inclusion-explicitly.md) · observed · Name the hidden-file behavior and the supported opt-in when the reader needs those files.
 - [Show how to activate an installed extension](../techniques/show-how-to-activate-an-installed-extension.md) · unverified · Name the first command, view, or event that activates the extension and the behavior a reader should see.
 - [Show how to retrieve every page of results](../techniques/show-how-to-retrieve-every-page-of-results.md) · unverified · Give an example that spans multiple pages, follows the continuation link or cursor, and states when to stop.
 - [Specify service worker secure context prerequisite](../techniques/specify-service-worker-secure-context-prerequisite.md) · unverified · Explain the permitted development and deployment origins.

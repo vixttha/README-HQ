@@ -13,7 +13,7 @@
     "python"
   ],
   "aliases": [],
-  "evidence": "unverified",
+  "evidence": "observed",
   "status": "active",
   "use_when": "A command parser accepts or rejects abbreviated flags."
 }
@@ -34,3 +34,5 @@
 **Result to check.** Test the documented abbreviation policy.
 
 **Evidence.** [Primary research lead](https://docs.python.org/3/library/argparse.html). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
+
+**Source reconciliation (2026-12-08).** [ArgumentParser allow_abbrev](https://github.com/python/cpython/blob/4f2ab514693748456eb28ff1cfe2f8a4911093e4/Doc/library/argparse.rst#L110). The reference identifies abbreviation as configurable; use the target's full option names and test whether a shortened spelling is accepted. Observed in pinned source documentation; reader outcome not executed.

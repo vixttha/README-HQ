@@ -39,3 +39,5 @@
 **Evidence.** [Primary research lead](https://react.dev/reference/react-dom/client/hydrateRoot). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
 
 **Source review (2026-12-08).** [Inspected reference](https://react.dev/reference/react-dom/client/hydrateRoot). React hydration caveats require matching initial markup. Live reference. No target execution is asserted.
+
+**Source reconciliation (2026-12-08).** [Caveats](https://react.dev/reference/react-dom/client/hydrateRoot). Initial markup must match; recovery should not be treated as a correct rendering result. This is a live reference, not an immutable revision. Reference supports the stated mechanism only; no target execution or observed README outcome is asserted.

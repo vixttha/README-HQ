@@ -38,3 +38,5 @@
 **Evidence.** [Primary research lead](https://docs.docker.com/build/cache/optimize/). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
 
 **Source review (2026-12-08).** [Inspected reference](https://docs.docker.com/build/cache/optimize/). Docker recommends small build contexts to avoid unnecessary invalidation. Live reference. No target execution is asserted.
+
+**Source reconciliation (2026-12-08).** [Keep the context small](https://docs.docker.com/build/cache/optimize/#keep-the-context-small). The guide documents excluding irrelevant files from the build context. This is a live reference, not an immutable revision. Reference supports the stated mechanism only; no target execution or observed README outcome is asserted.

@@ -10,7 +10,7 @@
     "research-expansion"
   ],
   "aliases": [],
-  "evidence": "unverified",
+  "evidence": "observed",
   "status": "active",
   "use_when": "A query may span line boundaries."
 }
@@ -31,3 +31,5 @@
 **Result to check.** The reader can reproduce which mode returns the intended match.
 
 **Evidence.** [Primary research lead](https://github.com/BurntSushi/ripgrep/blob/master/GUIDE.md). Original adaptation proposal; the cited guide or repository informs the practice, not an independent target execution witness.
+
+**Source reconciliation (2026-12-08).** [multiline flag summary](https://github.com/BurntSushi/ripgrep/blob/3e85c6c148fdce38a99ceeb9d2780dc7b03b4a4f/GUIDE.md#L1017). The guide explicitly names the mode allowing cross-line matching. Observed in pinned source documentation; reader outcome not executed.

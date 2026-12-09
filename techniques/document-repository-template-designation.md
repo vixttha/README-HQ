@@ -31,3 +31,5 @@
 **Result to check.** Inspect the repository's actual template status and documented adoption route.
 
 **Evidence.** [Primary research lead](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository). Proposed documentation adaptation, not an independently executed target check.
+
+**Source reconciliation (2026-12-08).** [Template repository introduction](https://github.com/github/docs/blob/1786ead80137c817211938e68b02e3cf23b848dd/content/repositories/creating-and-managing-repositories/creating-a-template-repository.md#L2-L3). The reference explains generating repositories from a template rather than treating a template as a normal branch. Reference supports the stated mechanism only; no target execution or observed README outcome is asserted.

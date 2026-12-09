@@ -13,7 +13,7 @@
     "python"
   ],
   "aliases": [],
-  "evidence": "unverified",
+  "evidence": "observed",
   "status": "active",
   "use_when": "A parser supports flags supplied multiple times."
 }
@@ -34,3 +34,5 @@
 **Result to check.** Inspect parsed values for repeated options.
 
 **Evidence.** [Primary research lead](https://docs.python.org/3/library/argparse.html). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
+
+**Source reconciliation (2026-12-08).** [append action](https://github.com/python/cpython/blob/4f2ab514693748456eb28ff1cfe2f8a4911093e4/Doc/library/argparse.rst#L795). The reference documents repeated arguments accumulating into a list, including interaction with defaults. Observed in pinned source documentation; reader outcome not executed.

@@ -27,7 +27,7 @@ Pages: [1](quickstart.md) · **2** · [3](quickstart-3.md) · [4](quickstart-4.m
 - [Document native AOT compatibility exclusions](../techniques/document-native-aot-compatibility-exclusions.md) · unverified · Name unsupported or modified functionality and link the managed alternative.
 - [Document network membership as connectivity prerequisite](../techniques/document-network-membership-as-connectivity-prerequisite.md) · unverified · Map communicating services to their common network and identify intentionally isolated services.
 - [Document network policy enforcement prerequisite](../techniques/document-network-policy-enforcement-prerequisite.md) · unverified · Name the supported enforcing network plugin or environment and a negative connectivity test.
-- [Document option scope before and after a subcommand](../techniques/document-option-scope-before-and-after-a-subcommand.md) · unverified · Place global options and subcommand options in their correct positions and name their scope.
+- [Document option scope before and after a subcommand](../techniques/document-option-scope-before-and-after-a-subcommand.md) · observed · Place global options and subcommand options in their correct positions and name their scope.
 - [Document optional transitive dependency consumer action](../techniques/document-optional-transitive-dependency-consumer-action.md) · unverified · Name the optional integration and the direct declaration required when using it.
 - [Document ORM session ownership per operation](../techniques/document-orm-session-ownership-per-operation.md) · unverified · Show the lifecycle boundary and which function or context owns the session.
 - [Document out of source build directory identity](../techniques/document-out-of-source-build-directory-identity.md) · unverified · Give each supported configuration its own build directory and name it in subsequent commands.
@@ -42,7 +42,7 @@ Pages: [1](quickstart.md) · **2** · [3](quickstart-3.md) · [4](quickstart-4.m
 - [Document profile dependent service activation](../techniques/document-profile-dependent-service-activation.md) · unverified · List which services start in the default route and which profile adds optional ones.
 - [Document provider source and version constraints](../techniques/document-provider-source-and-version-constraints.md) · unverified · State provider source addresses, compatible constraints and how they relate to the consuming root module.
 - [Document published versus container port mapping](../techniques/document-published-versus-container-port-mapping.md) · unverified · Label both sides of the mapping and where each is used.
-- [Document repeatable CLI option accumulation](../techniques/document-repeatable-cli-option-accumulation.md) · unverified · Explain accumulation versus replacement behavior.
+- [Document repeatable CLI option accumulation](../techniques/document-repeatable-cli-option-accumulation.md) · observed · Explain accumulation versus replacement behavior.
 - [Document replacement container address stability](../techniques/document-replacement-container-address-stability.md) · unverified · Use the stable service name and describe reconnection expectations.
 - [Document requested environment dependencies versus resolved inventory](../techniques/document-requested-environment-dependencies-versus-resolved-inventory.md) · unverified · Label the maintained direct requirements separately from the solved inventory.
 - [Document requested versus actual representation type](../techniques/document-requested-versus-actual-representation-type.md) · unverified · Pair each supported request media preference with the actual response content type.
@@ -82,7 +82,7 @@ Pages: [1](quickstart.md) · **2** · [3](quickstart-3.md) · [4](quickstart-4.m
 - [Explain base interpreter inheritance boundary](../techniques/explain-base-interpreter-inheritance-boundary.md) · unverified · Identify the base interpreter version and required host installation.
 - [Explain blocked browser database upgrade recovery](../techniques/explain-blocked-browser-database-upgrade-recovery.md) · unverified · Describe why a new version can wait and how supported clients release connections.
 - [Explain cascade layer ordering contract](../techniques/explain-cascade-layer-ordering-contract.md) · unverified · Publish intended layer ordering for extension authors.
-- [Explain CLI argument file expansion](../techniques/explain-cli-argument-file-expansion.md) · unverified · Specify the configured prefix and argument file parsing rules.
+- [Explain CLI argument file expansion](../techniques/explain-cli-argument-file-expansion.md) · observed · Specify the configured prefix and argument file parsing rules.
 - [Explain conditional module entry resolution](../techniques/explain-conditional-module-entry-resolution.md) · unverified · Give separate ESM and CommonJS snippets and name the selected condition.
 - [Explain CSV missing versus empty value representation](../techniques/explain-csv-missing-versus-empty-value-representation.md) · unverified · Document the project's explicit null and empty-string policy.
 - [Explain custom element connection callback recurrence](../techniques/explain-custom-element-connection-callback-recurrence.md) · unverified · Describe repeated setup and cleanup expectations.
@@ -94,7 +94,7 @@ Pages: [1](quickstart.md) · **2** · [3](quickstart-3.md) · [4](quickstart-4.m
 - [Explain how to obtain restricted inputs](../techniques/explain-how-to-obtain-restricted-inputs.md) · unverified · List the legitimate access route, eligibility, agreement and affected steps; never expose restricted data.
 - [Explain intentionally divergent client render phase](../techniques/explain-intentionally-divergent-client-render-phase.md) · unverified · Describe the initial shared rendering and subsequent client-only update.
 - [Explain interactive input boundaries](../techniques/explain-interactive-input-boundaries.md) · unverified · Separate typed commands from prompt text and show where reader input begins and ends.
-- [Explain mutually exclusive command options](../techniques/explain-mutually-exclusive-command-options.md) · unverified · Group exclusive flags in the syntax explanation and give one valid concrete choice for each relevant mode.
+- [Explain mutually exclusive command options](../techniques/explain-mutually-exclusive-command-options.md) · observed · Group exclusive flags in the syntax explanation and give one valid concrete choice for each relevant mode.
 - [Explain nested loading boundary reveal order](../techniques/explain-nested-loading-boundary-reveal-order.md) · unverified · Document which content can appear while another region remains pending.
 - [Explain partial large-asset checkout applicability](../techniques/explain-partial-large-asset-checkout-applicability.md) · unverified · Describe supported selective object retrieval and which tasks require the remaining files.
 - [Explain peripheral bus address selection](../techniques/explain-peripheral-bus-address-selection.md) · unverified · State how the configured address or chip select maps to the actual module and link its authoritative specifications.

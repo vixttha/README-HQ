@@ -33,3 +33,5 @@
 **Result to check.** Compare artifact metadata with supported configuration.
 
 **Evidence.** [Primary research lead](https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-reference/system/ota.html). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
+
+**Related technique.** [Match firmware to the physical hardware revision](match-firmware-to-the-physical-hardware-revision.md). This specialization adds OTA partition and compatibility constraints; use the generic board-revision mapping when no OTA-specific boundary exists.

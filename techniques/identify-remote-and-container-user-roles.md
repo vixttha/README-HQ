@@ -11,7 +11,7 @@
     "expansion-v017"
   ],
   "aliases": [],
-  "evidence": "unverified",
+  "evidence": "observed",
   "status": "active",
   "use_when": "A container uses separate user settings."
 }
@@ -32,3 +32,5 @@
 **Result to check.** Inspect effective user and workspace ownership.
 
 **Evidence.** [Primary research lead](https://github.com/devcontainers/spec/blob/main/docs/specs/devcontainerjson-reference.md). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
+
+**Source reconciliation (2026-12-08).** [remoteUser and containerUser](https://github.com/devcontainers/spec/blob/c95ffeed1d059abfe9ffbe79762dc2fa4e7c2421/docs/specs/devcontainerjson-reference.md#L17-L18). The table distinguishes the user of supporting tools from the user of the container. Observed in pinned source documentation; reader outcome not executed.

@@ -39,3 +39,5 @@
 **Evidence.** [Primary research lead](https://react.dev/reference/react-dom/client/hydrateRoot). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
 
 **Source review (2026-12-08).** [Inspected reference](https://react.dev/reference/react-dom/client/hydrateRoot). React hydrateRoot documents server HTML/client interaction distinction. Live reference. No target execution is asserted.
+
+**Source reconciliation (2026-12-08).** [Reference](https://react.dev/reference/react-dom/client/hydrateRoot). Hydration attaches React to existing server-generated markup; interactive readiness must be checked. This is a live reference, not an immutable revision. Reference supports the stated mechanism only; no target execution or observed README outcome is asserted.

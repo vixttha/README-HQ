@@ -32,3 +32,5 @@
 **Result to check.** Inspect the configured preview and verify its provenance.
 
 **Evidence.** [Primary research lead](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository). Proposed documentation adaptation, not an independently executed target check.
+
+**Source reconciliation (2026-12-08).** [Social preview defaults](https://github.com/github/docs/blob/1786ead80137c817211938e68b02e3cf23b848dd/content/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/customizing-your-repositorys-social-media-preview.md#L16). The reference explains the separate social-preview surface. Actual asset rights and visual accuracy require inspection. Reference supports the stated mechanism only; no target execution or observed README outcome is asserted.

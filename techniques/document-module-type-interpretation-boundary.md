@@ -36,3 +36,5 @@
 **Result to check.** Run the documented script with the declared Node version.
 
 **Evidence.** [Primary research lead](https://github.com/nodejs/node/blob/main/doc/api/packages.md). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
+
+**Source reconciliation (2026-12-08).** [Package type field and module-system determination](https://github.com/nodejs/node/blob/30718d411d52f37b9638be3ea29b9230b22f5dc4/doc/api/packages.md). The package reference distinguishes type metadata and module interpretation. Check file extensions and the supported runtime. Reference supports the stated mechanism only; no target execution or observed README outcome is asserted.

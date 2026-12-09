@@ -34,3 +34,5 @@
 **Result to check.** Inspect the accessibility tree and voice interaction.
 
 **Evidence.** [Primary research lead](https://www.w3.org/TR/WCAG22/). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
+
+**Source reconciliation (2026-12-08).** [2.5.3](https://www.w3.org/TR/2024/REC-WCAG22-20241212/#label-in-name). The accessible name must contain the visible label text where applicable. Reference supports the stated mechanism only; no target execution or observed README outcome is asserted.

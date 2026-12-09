@@ -32,3 +32,5 @@
 **Result to check.** Follow the reference and compare it with the package metadata.
 
 **Evidence.** [Primary research lead](https://github.com/spdx/spdx-spec/blob/develop/docs/annexes/spdx-license-expressions.md). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
+
+**Source reconciliation (2026-12-08).** [license-ref grammar (line 20)](https://github.com/spdx/spdx-spec/blob/bc6f1c0bb3cc5a84fc665df11819a1d3af51b42d/docs/annexes/spdx-license-expressions.md). A local license reference has a document-scoped identity; link the actual applicable terms. Reference supports the stated mechanism only; no target execution or observed README outcome is asserted.

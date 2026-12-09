@@ -34,3 +34,5 @@
 **Result to check.** Verify date interpretation against release metadata.
 
 **Evidence.** [Primary research lead](https://keepachangelog.com/en/1.1.0/). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
+
+**Source reconciliation (2026-12-08).** [Changelog example](https://keepachangelog.com/en/1.1.0/). The guide's examples use year-month-day release dates. Reference supports the stated mechanism only; no target execution or observed README outcome is asserted.

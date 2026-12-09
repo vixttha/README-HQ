@@ -31,3 +31,5 @@
 **Result to check.** Use a controlled directory and compare the documented rule precedence.
 
 **Evidence.** [Primary research lead](https://github.com/BurntSushi/ripgrep/blob/master/GUIDE.md). Original adaptation proposal; the cited guide or repository informs the practice, not an independent target execution witness.
+
+**Source reconciliation (2026-12-08).** [Automatic filtering](https://github.com/BurntSushi/ripgrep/blob/3e85c6c148fdce38a99ceeb9d2780dc7b03b4a4f/GUIDE.md#L176-L201). The guide describes default exclusions; precedence needs the exact rule combination and version to be checked. Reference supports the stated mechanism only; no target execution or observed README outcome is asserted.

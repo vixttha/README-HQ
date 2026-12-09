@@ -38,3 +38,5 @@
 **Evidence.** [Primary research lead](https://docs.docker.com/build/cache/optimize/). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
 
 **Source review (2026-12-08).** [Inspected reference](https://docs.docker.com/build/cache/optimize/). Docker describes ordering stable dependency inputs ahead of changing sources. Live reference. No target execution is asserted.
+
+**Source reconciliation (2026-12-08).** [Order your layers](https://docs.docker.com/build/cache/optimize/#order-your-layers). The guide demonstrates keeping stable dependency steps before often-changing sources. This is a live reference, not an immutable revision. Reference supports the stated mechanism only; no target execution or observed README outcome is asserted.

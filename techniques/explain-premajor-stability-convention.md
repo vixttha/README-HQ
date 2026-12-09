@@ -36,3 +36,5 @@
 **Evidence.** [Primary research lead](https://semver.org/). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
 
 **Source review (2026-12-08).** [Inspected reference](https://semver.org/spec/v2.0.0.html). SemVer 2.0.0 clause 4 defines initial-development semantics. No target execution is asserted.
+
+**Source reconciliation (2026-12-08).** [Clause 4](https://semver.org/spec/v2.0.0.html). Major version zero is initial development; any stronger guarantees are explicitly project-specific. Reference supports the stated mechanism only; no target execution or observed README outcome is asserted.

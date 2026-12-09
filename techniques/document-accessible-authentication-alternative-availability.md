@@ -34,3 +34,5 @@
 **Result to check.** Complete the test login using the documented route.
 
 **Evidence.** [Primary research lead](https://www.w3.org/TR/WCAG22/). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
+
+**Source reconciliation (2026-12-08).** [3.3.8](https://www.w3.org/TR/2024/REC-WCAG22-20241212/#accessible-authentication-minimum). The criterion has defined alternatives and exceptions; document the actual supported route without claiming total conformance. Reference supports the stated mechanism only; no target execution or observed README outcome is asserted.

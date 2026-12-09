@@ -31,3 +31,5 @@
 **Result to check.** Inspect the available host features and follow the advertised reader route.
 
 **Evidence.** [Primary research lead](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository). Proposed documentation adaptation, not an independently executed target check.
+
+**Source reconciliation (2026-12-08).** [Disabling issues](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/enabling-features-for-your-repository/disabling-issues). GitHub documents that Issues can be disabled or restricted; check Discussions separately and provide a real fallback. Live reference. Reference supports the stated mechanism only; no target execution or observed README outcome is asserted.

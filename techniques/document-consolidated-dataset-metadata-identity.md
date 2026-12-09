@@ -13,7 +13,7 @@
     "research"
   ],
   "aliases": [],
-  "evidence": "unverified",
+  "evidence": "observed",
   "status": "active",
   "use_when": "A multi-file dataset provides metadata summaries."
 }
@@ -34,3 +34,5 @@
 **Result to check.** Inspect metadata and confirm the underlying files remain necessary.
 
 **Evidence.** [Primary research lead](https://github.com/apache/arrow/blob/main/docs/source/python/parquet/parquet_datasets.rst). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
+
+**Source reconciliation (2026-12-08).** [Writing metadata files](https://github.com/apache/arrow/blob/5cc4952f2af8b5cdf2fdedf3955426ef809182f2/docs/source/python/parquet/parquet_datasets.rst#L94-L107). The guide describes dataset-level metadata and distinguishes it from the underlying data. Observed in pinned source documentation; reader outcome not executed.

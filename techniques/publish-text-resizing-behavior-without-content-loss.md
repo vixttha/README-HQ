@@ -34,3 +34,5 @@
 **Result to check.** Verify labels and actions remain available.
 
 **Evidence.** [Primary research lead](https://www.w3.org/TR/WCAG22/). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
+
+**Source reconciliation (2026-12-08).** [1.4.4](https://www.w3.org/TR/2024/REC-WCAG22-20241212/#resize-text). The criterion covers resizing up to 200 percent with defined exceptions; test the actual content. Reference supports the stated mechanism only; no target execution or observed README outcome is asserted.

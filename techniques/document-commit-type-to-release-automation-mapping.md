@@ -34,3 +34,5 @@
 **Result to check.** Inspect the release automation configuration.
 
 **Evidence.** [Primary research lead](https://www.conventionalcommits.org/en/v1.0.0/). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
+
+**Source reconciliation (2026-12-08).** [Specification and SemVer FAQ](https://www.conventionalcommits.org/en/v1.0.0/). feat/fix and breaking-change mappings are described by the convention; actual release automation must be inspected. Reference supports the stated mechanism only; no target execution or observed README outcome is asserted.

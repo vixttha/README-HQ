@@ -13,7 +13,7 @@
     "python"
   ],
   "aliases": [],
-  "evidence": "unverified",
+  "evidence": "observed",
   "status": "active",
   "use_when": "A parser reads arguments from a file."
 }
@@ -34,3 +34,5 @@
 **Result to check.** Compare parsed values with the direct invocation.
 
 **Evidence.** [Primary research lead](https://docs.python.org/3/library/argparse.html). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
+
+**Source reconciliation (2026-12-08).** [fromfile_prefix_chars](https://github.com/python/cpython/blob/4f2ab514693748456eb28ff1cfe2f8a4911093e4/Doc/library/argparse.rst#L99). Argument-file loading is explicitly configurable, not a universal shell expansion rule. Observed in pinned source documentation; reader outcome not executed.

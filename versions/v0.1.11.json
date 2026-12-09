@@ -1027,7 +1027,7 @@
     "source_reference_reviews": 18,
     "source_review_complete": false,
     "semantic_review_complete": false,
-    "license": "unresolved; no new redistribution grant",
+    "license": "unresolved; owner-approved prior integration retained licensing scope unchanged; no standalone reuse grant",
     "additional_problem_rewrites": 199,
     "family_specific_limit_rewrites": 199,
     "canonical_guidance_reconciled": 3,
@@ -1035,6 +1035,12 @@
     "lexical_candidates_remaining": 4,
     "lexical_candidates_disposition": "Reviewed as distinct mechanisms; lexical screening does not establish exhaustive semantic clearance.",
     "additional_family_limit_rewrites": 500,
-    "additional_limit_families": 126
+    "additional_limit_families": 126,
+    "followup_source_notes": 81,
+    "followup_pinned_or_versioned_references": 56,
+    "followup_live_references": 25,
+    "followup_observed_upgrades": 20,
+    "followup_concrete_check_rewrites": 16,
+    "followup_related_technique_distinctions": 10
   }
 }

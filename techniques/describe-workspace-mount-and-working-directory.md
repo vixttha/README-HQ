@@ -11,7 +11,7 @@
     "expansion-v017"
   ],
   "aliases": [],
-  "evidence": "unverified",
+  "evidence": "observed",
   "status": "active",
   "use_when": "A repository is mounted into a container."
 }
@@ -32,3 +32,5 @@
 **Result to check.** Confirm pwd and repository root.
 
 **Evidence.** [Primary research lead](https://github.com/devcontainers/spec/blob/main/docs/specs/devcontainerjson-reference.md). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
+
+**Source reconciliation (2026-12-08).** [workspaceMount and workspaceFolder](https://github.com/devcontainers/spec/blob/c95ffeed1d059abfe9ffbe79762dc2fa4e7c2421/docs/specs/devcontainerjson-reference.md#L48-L49). The table separates workspace mounting from the folder opened by tooling. Observed in pinned source documentation; reader outcome not executed.

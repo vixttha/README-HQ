@@ -10,7 +10,7 @@
     "research-expansion"
   ],
   "aliases": [],
-  "evidence": "unverified",
+  "evidence": "observed",
   "status": "active",
   "use_when": "A CLI exposes alternatives that cannot be used together."
 }
@@ -33,3 +33,5 @@
 **Evidence.** [Primary research lead](https://developers.google.com/style/code-syntax). Original adaptation proposal; the cited guide or repository informs the practice, not an independent target execution witness.
 
 **Source review (2026-12-08).** [Inspected reference](https://docs.python.org/3.12/library/argparse.html#mutual-exclusion). Python 3.12 argparse mutual-exclusion guidance supports the parser behavior; version-scoped, not an immutable source. No target execution is asserted.
+
+**Source reconciliation (2026-12-08).** [Mutual exclusion (also Python 3.12 reference)](https://github.com/python/cpython/blob/4f2ab514693748456eb28ff1cfe2f8a4911093e4/Doc/library/argparse.rst#L2145). The reference explicitly demonstrates alternatives, conflict rejection and required groups; the target parser still needs a harmless acceptance check. Observed in pinned source documentation; reader outcome not executed.

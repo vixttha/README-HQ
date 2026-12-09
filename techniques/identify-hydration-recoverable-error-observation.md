@@ -39,3 +39,5 @@
 **Evidence.** [Primary research lead](https://react.dev/reference/react-dom/client/hydrateRoot). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
 
 **Source review (2026-12-08).** [Inspected reference](https://react.dev/reference/react-dom/client/hydrateRoot). React documents onRecoverableError; this supports diagnostics, not a fixture outcome. No target execution is asserted.
+
+**Source reconciliation (2026-12-08).** [Error logging in production](https://react.dev/reference/react-dom/client/hydrateRoot). The reference lists recoverable-error callbacks; an actual diagnostic fixture is still required. This is a live reference, not an immutable revision. Reference supports the stated mechanism only; no target execution or observed README outcome is asserted.

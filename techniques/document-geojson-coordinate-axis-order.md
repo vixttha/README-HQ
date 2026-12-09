@@ -30,6 +30,8 @@
 
 **Limits.** Use RFC 7946 semantics and the actual geometry type. Coordinate order, ring structure, bounding boxes and antimeridian handling require representative fixtures; visual preview alone is insufficient. The example is illustrative, not an executed result.
 
-**Result to check.** Plot the fixture and confirm its intended location.
+**Result to check.** Parse a fictional point with clearly different longitude and latitude values; assert their exact decoded values and reject a swapped or out-of-range latitude where the consumer validates it.
 
 **Evidence.** [Primary research lead](https://www.rfc-editor.org/rfc/rfc7946). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
+
+**Source reconciliation (2026-12-08).** [Sections 3.1.1 and 4](https://www.rfc-editor.org/rfc/rfc7946.txt). RFC 7946 geographic positions use longitude then latitude in degrees; altitude is optional. Reference supports the stated mechanism only; no target execution or observed README outcome is asserted.

@@ -12,7 +12,7 @@
     "expansion-v017"
   ],
   "aliases": [],
-  "evidence": "unverified",
+  "evidence": "observed",
   "status": "active",
   "use_when": "Development environments execute lifecycle hooks."
 }
@@ -33,3 +33,5 @@
 **Result to check.** Check the hook runs on the intended filesystem.
 
 **Evidence.** [Primary research lead](https://github.com/devcontainers/spec/blob/main/docs/specs/devcontainerjson-reference.md). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
+
+**Source reconciliation (2026-12-08).** [lifecycle command table](https://github.com/devcontainers/spec/blob/c95ffeed1d059abfe9ffbe79762dc2fa4e7c2421/docs/specs/devcontainerjson-reference.md#L67-L74). Host initialization and container creation hooks have different execution contexts. Observed in pinned source documentation; reader outcome not executed.

@@ -32,3 +32,5 @@
 **Evidence.** Research leads, not a verified reader outcome: [Semantic Versioning 2.0.0](https://semver.org/)
 
 **Source review (2026-12-08).** [Semantic Versioning 2.0.0, clauses 1 and 4–8](https://semver.org/spec/v2.0.0.html). Version-specific specification reviewed; no target execution asserted.
+
+**Source reconciliation (2026-12-08).** [Clause 1](https://semver.org/spec/v2.0.0.html). The specification requires a declared public API when adopting SemVer. Reference supports the stated mechanism only; no target execution or observed README outcome is asserted.

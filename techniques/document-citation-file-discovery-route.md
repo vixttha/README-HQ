@@ -10,7 +10,7 @@
     "research-expansion"
   ],
   "aliases": [],
-  "evidence": "unverified",
+  "evidence": "observed",
   "status": "active",
   "use_when": "A host surfaces machine-readable citation metadata."
 }
@@ -28,6 +28,8 @@
 
 **Limits.** Compare the actual repository settings, enabled features and published destinations. Do not assume that a similarly named fork, owner profile or template has the same support policy. The illustrative example is not an executed result.
 
-**Result to check.** Inspect the file and rendered citation information for matching identity.
+**Result to check.** At the exact target default branch, inspect CITATION.cff and the host citation UI; verify the project title, version and citation match, without inventing metadata.
 
 **Evidence.** [Primary research lead](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository). Proposed documentation adaptation, not an independently executed target check.
+
+**Source reconciliation (2026-12-08).** [Repository citation UI](https://github.com/github/docs/blob/1786ead80137c817211938e68b02e3cf23b848dd/content/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-citation-files.md#L66). The guide explicitly documents the generated citation link and gives a root-level file example. Observed in pinned source documentation; reader outcome not executed.

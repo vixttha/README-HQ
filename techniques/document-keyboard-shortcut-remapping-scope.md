@@ -34,3 +34,5 @@
 **Result to check.** Test typing outside and inside that editor.
 
 **Evidence.** [Primary research lead](https://www.w3.org/TR/WCAG22/). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
+
+**Source reconciliation (2026-12-08).** [2.1.4](https://www.w3.org/TR/2024/REC-WCAG22-20241212/#character-key-shortcuts). The criterion concerns single-character shortcuts and specified disable/remap/focus alternatives. Reference supports the stated mechanism only; no target execution or observed README outcome is asserted.

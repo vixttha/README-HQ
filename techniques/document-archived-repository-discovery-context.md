@@ -31,3 +31,5 @@
 **Result to check.** Compare host archive metadata and the README's maintenance statement.
 
 **Evidence.** [Primary research lead](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository). Proposed documentation adaptation, not an independently executed target check.
+
+**Source reconciliation (2026-12-08).** [About repository archival](https://github.com/github/docs/blob/1786ead80137c817211938e68b02e3cf23b848dd/content/repositories/archiving-a-github-repository/archiving-repositories.md#L35). The pinned text identifies read-only archive behavior. The actual successor remains a project-specific claim. Reference supports the stated mechanism only; no target execution or observed README outcome is asserted.

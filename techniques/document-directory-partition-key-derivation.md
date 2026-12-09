@@ -34,3 +34,5 @@
 **Result to check.** Compare reading the dataset root and an individual file.
 
 **Evidence.** [Primary research lead](https://github.com/apache/arrow/blob/main/docs/source/python/parquet/parquet_datasets.rst). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
+
+**Source reconciliation (2026-12-08).** [Partitioned datasets](https://github.com/apache/arrow/blob/5cc4952f2af8b5cdf2fdedf3955426ef809182f2/docs/source/python/parquet/parquet_datasets.rst#L22-L29). The guide documents nested directory partition layouts; inspect actual partition discovery. Reference supports the stated mechanism only; no target execution or observed README outcome is asserted.

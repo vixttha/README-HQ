@@ -33,3 +33,5 @@
 **Result to check.** Observe the service state and application readiness.
 
 **Evidence.** [Primary research lead](https://www.freedesktop.org/software/systemd/man/latest/systemd.service.html). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
+
+**Related technique.** [Give a readiness check before the first request](give-a-readiness-check-before-the-first-request.md). This specialization documents systemd unit readiness; the generic technique documents an observable dependency readiness check.

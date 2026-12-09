@@ -31,3 +31,5 @@
 **Result to check.** Compare the displayed short description with the current homepage.
 
 **Evidence.** [Primary research lead](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository). Proposed documentation adaptation, not an independently executed target check.
+
+**Source reconciliation (2026-12-08).** [Create a repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/quickstart-for-repositories). The guide demonstrates a short description field; its alignment with actual purpose is an original quality recommendation. Live reference. Reference supports the stated mechanism only; no target execution or observed README outcome is asserted.

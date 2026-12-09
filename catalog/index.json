@@ -2242,7 +2242,7 @@
         "expansion-v017"
       ],
       "aliases": [],
-      "evidence": "unverified",
+      "evidence": "observed",
       "status": "active",
       "use_when": "A repository is mounted into a container."
     },
@@ -4048,7 +4048,7 @@
         "expansion-v017"
       ],
       "aliases": [],
-      "evidence": "unverified",
+      "evidence": "observed",
       "status": "active",
       "use_when": "Development environments execute lifecycle hooks."
     },
@@ -4471,7 +4471,7 @@
         "research"
       ],
       "aliases": [],
-      "evidence": "unverified",
+      "evidence": "observed",
       "status": "active",
       "use_when": "A columnar file consists of multiple independently readable row groups."
     },
@@ -6507,7 +6507,7 @@
         "research-expansion"
       ],
       "aliases": [],
-      "evidence": "unverified",
+      "evidence": "observed",
       "status": "active",
       "use_when": "A host surfaces machine-readable citation metadata."
     },
@@ -6528,7 +6528,7 @@
         "python"
       ],
       "aliases": [],
-      "evidence": "unverified",
+      "evidence": "observed",
       "status": "active",
       "use_when": "A command parser accepts or rejects abbreviated flags."
     },
@@ -6688,7 +6688,7 @@
         "research"
       ],
       "aliases": [],
-      "evidence": "unverified",
+      "evidence": "observed",
       "status": "active",
       "use_when": "A multi-file dataset provides metadata summaries."
     },
@@ -9865,7 +9865,7 @@
         "research-expansion"
       ],
       "aliases": [],
-      "evidence": "unverified",
+      "evidence": "observed",
       "status": "active",
       "use_when": "A CLI interprets options differently at different command levels."
     },
@@ -10677,7 +10677,7 @@
         "python"
       ],
       "aliases": [],
-      "evidence": "unverified",
+      "evidence": "observed",
       "status": "active",
       "use_when": "A parser supports flags supplied multiple times."
     },
@@ -11037,7 +11037,7 @@
         "research"
       ],
       "aliases": [],
-      "evidence": "unverified",
+      "evidence": "observed",
       "status": "active",
       "use_when": "A columnar data reader selects a subset of fields."
     },
@@ -13202,7 +13202,7 @@
         "expansion-v017"
       ],
       "aliases": [],
-      "evidence": "unverified",
+      "evidence": "observed",
       "status": "active",
       "use_when": "An editor reconnects repeatedly."
     },
@@ -13277,7 +13277,7 @@
         "research-expansion"
       ],
       "aliases": [],
-      "evidence": "unverified",
+      "evidence": "observed",
       "status": "active",
       "use_when": "A search tool treats binary content differently from text."
     },
@@ -13448,7 +13448,7 @@
         "python"
       ],
       "aliases": [],
-      "evidence": "unverified",
+      "evidence": "observed",
       "status": "active",
       "use_when": "A parser reads arguments from a file."
     },
@@ -14235,7 +14235,7 @@
         "research-expansion"
       ],
       "aliases": [],
-      "evidence": "unverified",
+      "evidence": "observed",
       "status": "active",
       "use_when": "A search language interprets special characters."
     },
@@ -14469,7 +14469,7 @@
         "research-expansion"
       ],
       "aliases": [],
-      "evidence": "unverified",
+      "evidence": "observed",
       "status": "active",
       "use_when": "A query may span line boundaries."
     },
@@ -14509,7 +14509,7 @@
         "research-expansion"
       ],
       "aliases": [],
-      "evidence": "unverified",
+      "evidence": "observed",
       "status": "active",
       "use_when": "A CLI exposes alternatives that cannot be used together."
     },
@@ -15592,7 +15592,7 @@
         "expansion-v017"
       ],
       "aliases": [],
-      "evidence": "unverified",
+      "evidence": "observed",
       "status": "active",
       "use_when": "Setup tasks complete asynchronously."
     },
@@ -16574,7 +16574,7 @@
         "expansion-v017"
       ],
       "aliases": [],
-      "evidence": "unverified",
+      "evidence": "observed",
       "status": "active",
       "use_when": "A container uses separate user settings."
     },
@@ -17667,7 +17667,7 @@
         "expansion-v017"
       ],
       "aliases": [],
-      "evidence": "unverified",
+      "evidence": "observed",
       "status": "active",
       "use_when": "Reusable container features accept options."
     },
@@ -21416,7 +21416,7 @@
         "expansion-v017"
       ],
       "aliases": [],
-      "evidence": "unverified",
+      "evidence": "observed",
       "status": "active",
       "use_when": "Settings have distinct process scopes."
     },
@@ -21792,7 +21792,7 @@
         "research-expansion"
       ],
       "aliases": [],
-      "evidence": "unverified",
+      "evidence": "observed",
       "status": "active",
       "use_when": "A search intentionally excludes hidden paths by default."
     },

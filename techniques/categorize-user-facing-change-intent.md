@@ -34,3 +34,5 @@
 **Result to check.** Find the relevant migration item without reading commits.
 
 **Evidence.** [Primary research lead](https://keepachangelog.com/en/1.1.0/). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
+
+**Source reconciliation (2026-12-08).** [Types of changes](https://keepachangelog.com/en/1.1.0/). The guide documents user-facing change categories and demonstrates them in its changelog. Reference supports the stated mechanism only; no target execution or observed README outcome is asserted.

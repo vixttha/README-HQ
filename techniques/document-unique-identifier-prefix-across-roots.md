@@ -39,3 +39,5 @@
 **Evidence.** [Primary research lead](https://react.dev/reference/react-dom/client/hydrateRoot). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
 
 **Source review (2026-12-08).** [Inspected reference](https://react.dev/reference/react/useId). React useId guidance describes matching server and client prefixes. Live reference. No target execution is asserted.
+
+**Source reconciliation (2026-12-08).** [Using the same ID prefix on the client and server](https://react.dev/reference/react/useId). The reference demonstrates distinct root prefixes and matching server-client prefixes. This is a live reference, not an immutable revision. Reference supports the stated mechanism only; no target execution or observed README outcome is asserted.

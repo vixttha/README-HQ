@@ -10,7 +10,7 @@
     "research-expansion"
   ],
   "aliases": [],
-  "evidence": "unverified",
+  "evidence": "observed",
   "status": "active",
   "use_when": "A CLI interprets options differently at different command levels."
 }
@@ -33,3 +33,5 @@
 **Evidence.** [Primary research lead](https://developers.google.com/style/code-syntax). Original adaptation proposal; the cited guide or repository informs the practice, not an independent target execution witness.
 
 **Source review (2026-12-08).** [Inspected reference](https://docs.python.org/3.12/library/argparse.html#sub-commands). Python 3.12 subparser guidance supports parent and subcommand argument distinctions; inspect the target parser for actual placement. No target execution is asserted.
+
+**Source reconciliation (2026-12-08).** [Subcommands](https://github.com/python/cpython/blob/4f2ab514693748456eb28ff1cfe2f8a4911093e4/Doc/library/argparse.rst#L1783). Separate parser definitions and invocation examples establish command-level option ownership; other parser implementations may allow different placements. Observed in pinned source documentation; reader outcome not executed.

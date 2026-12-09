@@ -36,3 +36,5 @@
 **Result to check.** Resolve the alias inside the package and confirm the external example does not depend on it.
 
 **Evidence.** [Primary research lead](https://github.com/nodejs/node/blob/main/doc/api/packages.md). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
+
+**Source reconciliation (2026-12-08).** [Subpath imports](https://github.com/nodejs/node/blob/30718d411d52f37b9638be3ea29b9230b22f5dc4/doc/api/packages.md). The reference describes internal import mappings; these are not ordinary public export names. Reference supports the stated mechanism only; no target execution or observed README outcome is asserted.

@@ -53,7 +53,7 @@ Pages: [1](handoff.md) · [2](handoff-2.md) · **3** · [4](handoff-4.md) · [5]
 - [Document rebuild versus restart effects](../techniques/document-rebuild-versus-restart-effects.md) · unverified · Identify changes requiring rebuild and state what persists.
 - [Document reflog time selector interpretation](../techniques/document-reflog-time-selector-interpretation.md) · unverified · Resolve the chosen entry to an exact commit before citing it.
 - [Document release tag target identity](../techniques/document-release-tag-target-identity.md) · unverified · Record the tag and resolved source commit.
-- [Document repeatable CLI option accumulation](../techniques/document-repeatable-cli-option-accumulation.md) · unverified · Explain accumulation versus replacement behavior.
+- [Document repeatable CLI option accumulation](../techniques/document-repeatable-cli-option-accumulation.md) · observed · Explain accumulation versus replacement behavior.
 - [Document reproducible regression search endpoints](../techniques/document-reproducible-regression-search-endpoints.md) · unverified · Record a demonstrably working and failing revision and the exact predicate.
 - [Document reservation of removed schema fields](../techniques/document-reservation-of-removed-schema-fields.md) · unverified · Record reserved field numbers and names and their purpose in the migration guide.
 - [Document schema compiler versus runtime compatibility](../techniques/document-schema-compiler-versus-runtime-compatibility.md) · unverified · Identify the supported compiler/runtime pairing and regeneration route.
@@ -106,7 +106,7 @@ Pages: [1](handoff.md) · [2](handoff-2.md) · **3** · [4](handoff-4.md) · [5]
 - [Document workspace membership boundaries](../techniques/document-workspace-membership-boundaries.md) · unverified · Identify the modules included by the workspace and distinguish workspace development from individual module consumption.
 - [Document worktree-specific uncommitted state](../techniques/document-worktree-specific-uncommitted-state.md) · unverified · Report local status for the intended worktree instead of inferring cleanliness from another.
 - [Draft, archive, and publication stages](../techniques/draft-archive-and-publication-stages.md) · unverified · Keep proposed text, frozen snapshots, and the published default-branch README distinguishable.
-- [Explain attachment hook recurrence](../techniques/explain-attachment-hook-recurrence.md) · unverified · Describe attachment hooks as recurring and make commands idempotent.
+- [Explain attachment hook recurrence](../techniques/explain-attachment-hook-recurrence.md) · observed · Describe attachment hooks as recurring and make commands idempotent.
 - [Explain backup consistency scope](../techniques/explain-backup-consistency-scope.md) · unverified · Describe the documented consistency boundary and which external files or services are outside it.
 
 ## Combinations

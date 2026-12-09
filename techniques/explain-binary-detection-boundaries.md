@@ -10,7 +10,7 @@
     "research-expansion"
   ],
   "aliases": [],
-  "evidence": "unverified",
+  "evidence": "observed",
   "status": "active",
   "use_when": "A search tool treats binary content differently from text."
 }
@@ -31,3 +31,5 @@
 **Result to check.** Inspect the documented result and exit behavior for both fixture types.
 
 **Evidence.** [Primary research lead](https://github.com/BurntSushi/ripgrep/blob/master/GUIDE.md). Original adaptation proposal; the cited guide or repository informs the practice, not an independent target execution witness.
+
+**Source reconciliation (2026-12-08).** [automatic filtering and binary data](https://github.com/BurntSushi/ripgrep/blob/3e85c6c148fdce38a99ceeb9d2780dc7b03b4a4f/GUIDE.md#L176-L201). The guide identifies the NUL-byte heuristic and binary filtering; actual output varies with mode. Observed in pinned source documentation; reader outcome not executed.

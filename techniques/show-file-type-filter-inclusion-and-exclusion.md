@@ -31,3 +31,5 @@
 **Result to check.** Inspect the returned paths against the controlled file set.
 
 **Evidence.** [Primary research lead](https://github.com/BurntSushi/ripgrep/blob/master/GUIDE.md). Original adaptation proposal; the cited guide or repository informs the practice, not an independent target execution witness.
+
+**Source reconciliation (2026-12-08).** [Manual filtering: file types](https://github.com/BurntSushi/ripgrep/blob/3e85c6c148fdce38a99ceeb9d2780dc7b03b4a4f/GUIDE.md#L266). The guide explains file-type filtering in its dedicated section. Reference supports the stated mechanism only; no target execution or observed README outcome is asserted.

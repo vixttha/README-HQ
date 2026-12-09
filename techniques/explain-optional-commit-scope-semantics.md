@@ -34,3 +34,5 @@
 **Result to check.** Check sample messages against repository conventions.
 
 **Evidence.** [Primary research lead](https://www.conventionalcommits.org/en/v1.0.0/). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
+
+**Source reconciliation (2026-12-08).** [Specification clause 4](https://www.conventionalcommits.org/en/v1.0.0/). Scope is optional and describes a codebase section; allowed local vocabulary is project-specific. Reference supports the stated mechanism only; no target execution or observed README outcome is asserted.

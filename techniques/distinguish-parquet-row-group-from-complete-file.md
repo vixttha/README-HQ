@@ -13,7 +13,7 @@
     "research"
   ],
   "aliases": [],
-  "evidence": "unverified",
+  "evidence": "observed",
   "status": "active",
   "use_when": "A columnar file consists of multiple independently readable row groups."
 }
@@ -34,3 +34,5 @@
 **Result to check.** Compare group counts and full fixture row count.
 
 **Evidence.** [Primary research lead](https://github.com/apache/arrow/blob/main/docs/source/python/parquet/parquet.rst). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
+
+**Source reconciliation (2026-12-08).** [Reading row groups](https://github.com/apache/arrow/blob/5cc4952f2af8b5cdf2fdedf3955426ef809182f2/docs/source/python/parquet/parquet.rst#L215). The guide contrasts complete-table reads with row group access. Observed in pinned source documentation; reader outcome not executed.

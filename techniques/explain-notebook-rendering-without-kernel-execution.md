@@ -35,3 +35,5 @@
 **Result to check.** Run it in a documented clean environment to verify outputs.
 
 **Evidence.** [Primary research lead](https://docs.github.com/en/repositories/working-with-files/using-files/working-with-non-code-files). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
+
+**Related technique.** [Link both a notebook preview and a runnable notebook](link-both-a-notebook-preview-and-a-runnable-notebook.md). The linked technique supplies navigation routes; this record prevents a static preview from being treated as an executed witness.

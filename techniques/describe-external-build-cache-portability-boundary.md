@@ -38,3 +38,5 @@
 **Evidence.** [Primary research lead](https://docs.docker.com/build/cache/optimize/). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
 
 **Source review (2026-12-08).** [Inspected reference](https://docs.docker.com/build/cache/backends/). Docker's cache backend guide describes supported backends and prerequisites. Live reference. No target execution is asserted.
+
+**Source reconciliation (2026-12-08).** [Cache storage backends](https://docs.docker.com/build/cache/backends/). External caches depend on backend and builder support; a clean build must not require a cache hit. This is a live reference, not an immutable revision. Reference supports the stated mechanism only; no target execution or observed README outcome is asserted.

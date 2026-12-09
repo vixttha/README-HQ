@@ -52,7 +52,7 @@ Pages: [1](handoff.md) · **2** · [3](handoff-3.md) · [4](handoff-4.md) · [5]
 - [Document chart dependency version identity](../techniques/document-chart-dependency-version-identity.md) · unverified · Link the dependency declaration and lock information when present.
 - [Document chart global value visibility](../techniques/document-chart-global-value-visibility.md) · unverified · Distinguish parent-only, subchart and global settings in the customization guide.
 - [Document chart values schema validation route](../techniques/document-chart-values-schema-validation-route.md) · unverified · Link the schema and show a harmless local values validation route.
-- [Document CLI long option abbreviation policy](../techniques/document-cli-long-option-abbreviation-policy.md) · unverified · State whether abbreviations are supported and prefer complete flags in examples.
+- [Document CLI long option abbreviation policy](../techniques/document-cli-long-option-abbreviation-policy.md) · observed · State whether abbreviations are supported and prefer complete flags in examples.
 - [Document commit type to release automation mapping](../techniques/document-commit-type-to-release-automation-mapping.md) · unverified · State actual configured type-to-release behavior.
 - [Document compound license expression grouping](../techniques/document-compound-license-expression-grouping.md) · unverified · Display the complete expression with intentional parentheses and link its authoritative metadata.
 - [Document configured data-loss window assumption](../techniques/document-configured-data-loss-window-assumption.md) · unverified · State the configured synchronization policy and its failure-model limits.

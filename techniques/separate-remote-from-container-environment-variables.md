@@ -11,7 +11,7 @@
     "expansion-v017"
   ],
   "aliases": [],
-  "evidence": "unverified",
+  "evidence": "observed",
   "status": "active",
   "use_when": "Settings have distinct process scopes."
 }
@@ -32,3 +32,5 @@
 **Result to check.** Inspect variables in the intended process only.
 
 **Evidence.** [Primary research lead](https://github.com/devcontainers/spec/blob/main/docs/specs/devcontainerjson-reference.md). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
+
+**Source reconciliation (2026-12-08).** [containerEnv and remoteEnv](https://github.com/devcontainers/spec/blob/c95ffeed1d059abfe9ffbe79762dc2fa4e7c2421/docs/specs/devcontainerjson-reference.md#L15-L16). The reference describes container-wide and tool-process environment scopes separately. Observed in pinned source documentation; reader outcome not executed.

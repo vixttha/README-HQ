@@ -39,7 +39,7 @@ Pages: **1** · [2](handoff-2.md) · [3](handoff-3.md) · [4](handoff-4.md) · [
 - [Describe timer accuracy window](../techniques/describe-timer-accuracy-window.md) · unverified · State the accuracy setting and timing expectations.
 - [Describe untestable regression search revisions](../techniques/describe-untestable-regression-search-revisions.md) · unverified · Explain how to record an untestable revision rather than invent a result.
 - [Describe webhook delivery attempt versus event identity](../techniques/describe-webhook-delivery-attempt-versus-event-identity.md) · unverified · Document which identity associates repeated deliveries with one event.
-- [Describe workspace mount and working directory](../techniques/describe-workspace-mount-and-working-directory.md) · unverified · Publish mount destination and editor workspace directory separately.
+- [Describe workspace mount and working directory](../techniques/describe-workspace-mount-and-working-directory.md) · observed · Publish mount destination and editor workspace directory separately.
 - [Describe workspace secret availability timing](../techniques/describe-workspace-secret-availability-timing.md) · unverified · Explain when secret changes become available and necessary restart actions.
 - [Developer entry point](../techniques/developer-entry-point.md) · unverified · Link the source layout, setup, and shortest routine development check.
 - [Differentiate browser constraint checks from server validation](../techniques/differentiate-browser-constraint-checks-from-server-validation.md) · unverified · Explain why server-side acceptance remains a separate contract.
@@ -91,7 +91,7 @@ Pages: **1** · [2](handoff-2.md) · [3](handoff-3.md) · [4](handoff-4.md) · [
 - [Distinguish generated reference signature from stable public signature](../techniques/distinguish-generated-reference-signature-from-stable-public-signature.md) · unverified · Compare displayed signature with the public callable contract and explain any override.
 - [Distinguish GeoJSON feature from geometry object](../techniques/distinguish-geojson-feature-from-geometry-object.md) · unverified · Show the required top-level object and nested geometry.
 - [Distinguish host bind mount from managed volume](../techniques/distinguish-host-bind-mount-from-managed-volume.md) · unverified · Name each mount type, source, destination and data ownership.
-- [Distinguish host initialization from container setup](../techniques/distinguish-host-initialization-from-container-setup.md) · unverified · Label each hook with its execution host and prerequisites.
+- [Distinguish host initialization from container setup](../techniques/distinguish-host-initialization-from-container-setup.md) · observed · Label each hook with its execution host and prerequisites.
 - [Distinguish instrumentation and telemetry export](../techniques/distinguish-instrumentation-and-telemetry-export.md) · unverified · Explain which instrumentation creates signals and which exporter sends them to the chosen backend.
 - [Distinguish intended checks from results](../techniques/declared-versus-observed-evidence.md) · verified · Show which checks were planned and which actually ran, with a scoped outcome for each.
 - [Distinguish linked and appended asset ownership](../techniques/distinguish-linked-and-appended-asset-ownership.md) · unverified · Explain whether the imported object retains a library link or becomes local editable data.

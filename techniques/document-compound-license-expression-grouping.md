@@ -32,3 +32,5 @@
 **Result to check.** Compare the README expression character-for-character with the approved source.
 
 **Evidence.** [Primary research lead](https://github.com/spdx/spdx-spec/blob/develop/docs/annexes/spdx-license-expressions.md). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
+
+**Source reconciliation (2026-12-08).** [Normative grammar and parentheses](https://github.com/spdx/spdx-spec/blob/bc6f1c0bb3cc5a84fc665df11819a1d3af51b42d/docs/annexes/spdx-license-expressions.md). The grammar defines compound expressions and explicit grouping; retain the complete authoritative expression. Reference supports the stated mechanism only; no target execution or observed README outcome is asserted.

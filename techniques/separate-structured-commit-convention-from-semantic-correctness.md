@@ -34,3 +34,5 @@
 **Result to check.** Compare the stated type with the actual diff.
 
 **Evidence.** [Primary research lead](https://www.conventionalcommits.org/en/v1.0.0/). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
+
+**Source reconciliation (2026-12-08).** [Specification clauses 2–3](https://www.conventionalcommits.org/en/v1.0.0/). The specification ties types to the actual nature of changes; a parser cannot establish correctness. Reference supports the stated mechanism only; no target execution or observed README outcome is asserted.

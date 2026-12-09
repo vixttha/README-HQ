@@ -65,7 +65,7 @@ Pages: [1](verification.md) · **2** · [3](verification-3.md) · [4](verificati
 - [Document saved widget state versus live interactivity](../techniques/document-saved-widget-state-versus-live-interactivity.md) · unverified · Label the capabilities of the saved display and the live route.
 - [Document security event time basis](../techniques/document-security-event-time-basis.md) · unverified · Identify the timestamp basis and known synchronization or precision limits.
 - [Document security log event schema](../techniques/document-security-log-event-schema.md) · unverified · Name stable event fields and their meaning without exposing secret values or private payloads.
-- [Document selected-column projection coverage](../techniques/document-selected-column-projection-coverage.md) · unverified · List projected fields and label the example's validation scope.
+- [Document selected-column projection coverage](../techniques/document-selected-column-projection-coverage.md) · observed · List projected fields and label the example's validation scope.
 - [Document sensitive diff output suppression](../techniques/document-sensitive-diff-output-suppression.md) · unverified · Describe where the project suppresses diffs for sensitive tasks.
 - [Document server and client initial markup agreement](../techniques/document-server-and-client-initial-markup-agreement.md) · unverified · Identify the inputs that must agree at initial render.
 - [Document service stop timeout escalation boundary](../techniques/document-service-stop-timeout-escalation-boundary.md) · unverified · Describe configured stop deadline and application shutdown obligations.

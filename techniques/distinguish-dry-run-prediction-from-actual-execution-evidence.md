@@ -33,3 +33,5 @@
 **Result to check.** Compare check output with a controlled applied fixture.
 
 **Evidence.** [Primary research lead](https://docs.ansible.com/projects/ansible/latest/playbook_guide/playbooks_checkmode.html). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
+
+**Related technique.** [Preview changes before applying them](preview-changes-before-applying-them.md). The linked technique explains how to navigate preview and apply; this record labels the evidence boundary, which remains important even if the reader never applies the change.

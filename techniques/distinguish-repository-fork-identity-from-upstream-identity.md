@@ -31,3 +31,5 @@
 **Result to check.** Compare actual repository ancestry and the stated source relationship.
 
 **Evidence.** [Primary research lead](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository). Proposed documentation adaptation, not an independently executed target check.
+
+**Source reconciliation (2026-12-08).** [What makes forks distinct from branches](https://docs.github.com/en/pull-requests/reference/forks). The live GitHub guide distinguishes fork settings and identity from the upstream. Not an immutable reference. Reference supports the stated mechanism only; no target execution or observed README outcome is asserted.

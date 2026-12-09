@@ -34,3 +34,5 @@
 **Result to check.** Enter an invalid fixture and correct it using the message.
 
 **Evidence.** [Primary research lead](https://www.w3.org/TR/WCAG22/). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
+
+**Source reconciliation (2026-12-08).** [3.3.3](https://www.w3.org/TR/2024/REC-WCAG22-20241212/#error-suggestion). Known correction suggestions should be provided unless doing so would undermine security or purpose. Reference supports the stated mechanism only; no target execution or observed README outcome is asserted.

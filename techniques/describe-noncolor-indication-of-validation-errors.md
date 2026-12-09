@@ -34,3 +34,7 @@
 **Result to check.** Verify the error can be understood without color.
 
 **Evidence.** [Primary research lead](https://www.w3.org/TR/WCAG22/). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
+
+**Source reconciliation (2026-12-08).** [1.4.1 and 3.3.1](https://www.w3.org/TR/2024/REC-WCAG22-20241212/#use-of-color). Color cannot be the only visual cue, and identified input errors require descriptive text. Reference supports the stated mechanism only; no target execution or observed README outcome is asserted.
+
+**Related technique.** [Give color-coded information a text label](give-color-coded-information-a-text-label.md). The linked general practice handles color-dependent meaning. This specialization adds error identification and corrective feedback; do not duplicate the same visual legend.

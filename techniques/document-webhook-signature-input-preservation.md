@@ -32,6 +32,8 @@
 
 **Limits.** Match the actual event provider and API contract. Use signed synthetic events and isolated handlers; verify authenticity and duplicate/order handling without publishing secrets or triggering real business actions. The example is illustrative, not an executed result.
 
-**Result to check.** Verify a signed test fixture and a modified fixture.
+**Result to check.** Use synthetic signed payload bytes, verify them successfully, then modify whitespace and confirm the signature check rejects the changed representation; never use production secrets.
 
 **Evidence.** [Primary research lead](https://docs.stripe.com/webhooks). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
+
+**Source reconciliation (2026-12-08).** [Don't manipulate the raw body request](https://docs.stripe.com/webhooks). The provider requires the original request body for signature verification. This is a live reference, not an immutable revision. Reference supports the stated mechanism only; no target execution or observed README outcome is asserted.

@@ -14,7 +14,7 @@ Pages: [1](handoff.md) · [2](handoff-2.md) · [3](handoff-3.md) · **4** · [5]
 - [Explain Cargo default-feature behavior](../techniques/explain-cargo-default-feature-behavior.md) · unverified · Name the default feature set and describe supported behavior when default features are disabled.
 - [Explain cascade layer ordering contract](../techniques/explain-cascade-layer-ordering-contract.md) · unverified · Publish intended layer ordering for extension authors.
 - [Explain changed request parameters with reused keys](../techniques/explain-changed-request-parameters-with-reused-keys.md) · unverified · State what happens when a reused key accompanies different parameters.
-- [Explain CLI argument file expansion](../techniques/explain-cli-argument-file-expansion.md) · unverified · Specify the configured prefix and argument file parsing rules.
+- [Explain CLI argument file expansion](../techniques/explain-cli-argument-file-expansion.md) · observed · Specify the configured prefix and argument file parsing rules.
 - [Explain consumer starting position for retained streams](../techniques/explain-consumer-starting-position-for-retained-streams.md) · unverified · State the selected starting position and replay implications.
 - [Explain CSV missing versus empty value representation](../techniques/explain-csv-missing-versus-empty-value-representation.md) · unverified · Document the project's explicit null and empty-string policy.
 - [Explain custom element connection callback recurrence](../techniques/explain-custom-element-connection-callback-recurrence.md) · unverified · Describe repeated setup and cleanup expectations.
@@ -76,7 +76,7 @@ Pages: [1](handoff.md) · [2](handoff-2.md) · [3](handoff-3.md) · **4** · [5]
 - [Explain where project decisions are made](../techniques/explain-where-project-decisions-are-made.md) · unverified · Link a project’s governance and identify who makes major decisions.
 - [Expose discovery metadata through the README](../techniques/expose-discovery-metadata-through-the-readme.md) · unverified · Use host-supported metadata for fields such as dataset language, license, tags, and file layout.
 - [Expose executed function revision in diagnostics](../techniques/expose-executed-function-revision-in-diagnostics.md) · unverified · Explain how to capture the executed version in logs or metadata.
-- [Expose lifecycle readiness boundary](../techniques/expose-lifecycle-readiness-boundary.md) · unverified · State which lifecycle stage establishes readiness.
+- [Expose lifecycle readiness boundary](../techniques/expose-lifecycle-readiness-boundary.md) · observed · State which lifecycle stage establishes readiness.
 - [Expose object version identifiers in recovery examples](../techniques/expose-object-version-identifiers-in-recovery-examples.md) · unverified · Show how to identify the exact version used in a recovery.
 - [Expose synchronous function error envelope](../techniques/expose-synchronous-function-error-envelope.md) · unverified · Document how function failures appear in returned metadata or payload.
 - [Generate repetitive README sections from their source](../techniques/generate-repetitive-readme-sections-from-their-source.md) · unverified · Generate sections such as configuration inputs or outputs from their authoritative definitions.
@@ -93,7 +93,7 @@ Pages: [1](handoff.md) · [2](handoff-2.md) · [3](handoff-3.md) · **4** · [5]
 - [Identify linked worktree location assumptions](../techniques/identify-linked-worktree-location-assumptions.md) · unverified · Document the actual Git-root discovery route instead of assuming a local .git directory is always a directory.
 - [Identify matrix independent job output ambiguity](../techniques/identify-matrix-independent-job-output-ambiguity.md) · unverified · Describe distinct output naming or per-job artifact strategy.
 - [Identify package command entry points](../techniques/identify-package-command-entry-points.md) · unverified · Name the installed command and its declared entry point; distinguish it from a source-only script.
-- [Identify remote and container user roles](../techniques/identify-remote-and-container-user-roles.md) · unverified · Describe each user setting and expected ownership.
+- [Identify remote and container user roles](../techniques/identify-remote-and-container-user-roles.md) · observed · Describe each user setting and expected ownership.
 - [Identify telemetry attribute redaction boundary](../techniques/identify-telemetry-attribute-redaction-boundary.md) · unverified · Name where redaction occurs and which other processing stages may see original values; use synthetic examples only.
 - [Identify the source of truth when repositories are mirrored](../techniques/identify-the-source-of-truth-when-repositories-are-mirrored.md) · unverified · Name the canonical repository and explain which revision identifiers to cite from a mirror.
 - [Identify timer target unit relationship](../techniques/identify-timer-target-unit-relationship.md) · unverified · Show the timer-to-service mapping and distinguish their roles.
@@ -105,7 +105,7 @@ Pages: [1](handoff.md) · [2](handoff-2.md) · [3](handoff-3.md) · **4** · [5]
 - [Link authoritative agent instructions](../techniques/agent-instruction-pointer.md) · observed · Point an agent to the repository’s applicable instructions from the README.
 - [Link changelog version comparison ranges](../techniques/link-changelog-version-comparison-ranges.md) · unverified · Link the comparison between appropriate release tags.
 - [Link the machine-readable interface contract](../techniques/link-the-machine-readable-interface-contract.md) · unverified · Point to the specification or schema for the interface addressed by the README and identify its version.
-- [List development container feature inputs](../techniques/list-development-container-feature-inputs.md) · unverified · Document enabled feature IDs, versions and options.
+- [List development container feature inputs](../techniques/list-development-container-feature-inputs.md) · observed · Document enabled feature IDs, versions and options.
 - [List workspace secret names without values](../techniques/list-workspace-secret-names-without-values.md) · unverified · Publish names, owners and intended access scopes only.
 - [Map addressable profile to content hosting environment](../techniques/map-addressable-profile-to-content-hosting-environment.md) · unverified · Identify profile, resolved paths and environment.
 

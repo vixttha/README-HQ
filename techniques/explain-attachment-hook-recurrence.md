@@ -11,7 +11,7 @@
     "expansion-v017"
   ],
   "aliases": [],
-  "evidence": "unverified",
+  "evidence": "observed",
   "status": "active",
   "use_when": "An editor reconnects repeatedly."
 }
@@ -32,3 +32,5 @@
 **Result to check.** Reconnect twice and inspect side effects.
 
 **Evidence.** [Primary research lead](https://github.com/devcontainers/spec/blob/main/docs/specs/devcontainerjson-reference.md). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
+
+**Source reconciliation (2026-12-08).** [postAttachCommand](https://github.com/devcontainers/spec/blob/c95ffeed1d059abfe9ffbe79762dc2fa4e7c2421/docs/specs/devcontainerjson-reference.md#L76). The specification documents the hook as recurring on attachment. Observed in pinned source documentation; reader outcome not executed.

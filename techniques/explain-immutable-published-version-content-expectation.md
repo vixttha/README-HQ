@@ -36,3 +36,5 @@
 **Evidence.** [Primary research lead](https://semver.org/). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
 
 **Source review (2026-12-08).** [Inspected reference](https://semver.org/spec/v2.0.0.html). SemVer 2.0.0 clause 3 specifies released-version immutability. No target execution is asserted.
+
+**Source reconciliation (2026-12-08).** [Clause 3](https://semver.org/spec/v2.0.0.html). Released version contents are immutable under SemVer; release a new version for changes. Reference supports the stated mechanism only; no target execution or observed README outcome is asserted.
