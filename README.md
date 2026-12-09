@@ -1,10 +1,22 @@
 # README Technique Library
 
-A field guide to reusable README techniques. Find a technique for a reader task, see where it was observed or verified, and compare combinations that solve a larger problem.
+A field guide to reusable README techniques. Find a technique for a reader task, see where it was observed or verified, and compare combinations that solve a larger problem, and select adaptable presets for different project types.
 
 ## v0.0.1 baseline
 
 The [frozen 144-technique map](https://github.com/vixttha/README-HQ/blob/059f5fb4d1c0c738736f9050a016dc8e46b46178/TECHNIQUE-MAP.md) defines the v0.0.1 roster. The [version manifest](versions/v0.0.1.json) lists those 144 stable IDs and the original commit. The records on this branch provide expanded learning material for the same roster. The map also shows later research candidates awaiting learning records.
+
+## Techniques, combinations and presets
+
+A technique is one practice; a combination is an ordered set of techniques serving a reader task; a preset is a reusable project strategy referencing techniques and combinations. Presets do not execute commands or change a target project. Keep only applicable steps and validate the actual README.
+
+```sh
+python tools/catalog.py search --kind preset
+python tools/catalog.py recommend cli --json
+python tools/catalog.py resolve preset-cli-toolkit --json
+```
+
+Selection is deterministic and tag-based, not an AI inference. Resolve expands the selected record in order, retaining the first occurrence of each technique. No nested presets or inactive dependencies are allowed.
 
 ## Find and learn a technique
 
@@ -29,7 +41,7 @@ Search matches word prefixes across titles, IDs, aliases, tags, summaries, and u
 
 ## Maintain the catalog
 
-Use the [research guide](RESEARCH.md) to gather evidence and the [record templates](TEMPLATES.md) to add or update an entry. Each technique or combination has one Markdown record. The generated indexes list it under every relevant reader task.
+Use the [research guide](RESEARCH.md) to gather evidence and the [record templates](TEMPLATES.md) to add or update an entry. Each technique, combination or preset has one Markdown record. The generated indexes list it under every relevant reader task.
 
 Commit the record files. GitHub Actions validates them and refreshes the browser indexes on this branch automatically. The record files are the source for search, and the generated index commit follows when the checks pass.
 

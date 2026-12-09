@@ -1,0 +1,6 @@
+{
+  "version": "v0.0.5",
+  "previous": "v0.0.4",
+  "status": "candidate",
+  "scope": "tag/task-based advisory preset selection and ordered JSON resolution; no AI inference"
+}

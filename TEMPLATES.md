@@ -66,3 +66,7 @@ From a combination record, link to a technique with `[Relative navigation](../te
 **Evidence.** [Catalog revision used, pinned sources for the whole route, observed result and scope, and CI run or retained receipt if available.]
 
 **Limits.** [What was unchecked and where the combination has yet to be tried.]
+
+## Preset record
+
+Use `presets/<id>.md` with the same metadata as a combination. Its ordered `steps` may refer to techniques or combinations, not other presets. Tag the project type (for example `cli`), describe applicability, adaptation and a concrete reader outcome, and report evidence honestly. Use `resolve <id>` to expand and deduplicate the ordered techniques.

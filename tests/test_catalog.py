@@ -151,6 +151,34 @@ class CatalogTests(unittest.TestCase):
                              for page in finder_pages), 250)
         self.assertEqual(self.search("wide")["total"], 250)
 
+    def test_large_combination_and_preset_resolution(self):
+        ids = [f"step-{i:02}" for i in range(57)]
+        for identity in ids:
+            self.record(identity, f"Technique {identity}")
+        self.record("large", "Large combination", "combinations", steps=ids)
+        self.record("preset-cli", "CLI strategy", "presets", steps=["large", ids[0]], tags=["cli"])
+        self.invoke("build")
+        self.invoke("check")
+        result = json.loads(self.invoke("resolve", "preset-cli", "--json").stdout)
+        self.assertEqual([r["id"] for r in result["techniques"]], ids)
+        self.assertEqual(self.search("--kind", "preset")["total"], 1)
+        selection = json.loads(self.invoke("recommend", "cli", "--json").stdout)
+        self.assertEqual([r["id"] for r in selection["results"]], ["preset-cli"])
+        self.assertEqual(json.loads(self.invoke("recommend", "other", "--json").stdout)["results"], [])
+        self.record("large", "Large combination", "combinations", steps=ids, status="retired")
+        self.assertIn("retired combination", self.invoke("check", expected=1).stderr)
+
+    def test_preset_cannot_reference_preset_or_missing_record(self):
+        self.record("one", "Technique one")
+        self.record("two", "Technique two")
+        self.record("preset-a", "Preset A", "presets", steps=["one", "two"])
+        self.record("preset-b", "Preset B", "presets", steps=["preset-a", "one"])
+        self.assertIn("missing technique or combination step", self.invoke("build", expected=1).stderr)
+        self.record("preset-b", "Preset B", "presets", steps=["one", "missing"])
+        self.assertIn("missing technique or combination step", self.invoke("build", expected=1).stderr)
+        self.record("preset-b", "Preset B", "presets", steps=["one", "one"])
+        self.assertIn("duplicate entries", self.invoke("build", expected=1).stderr)
+
 
 if __name__ == "__main__":
     unittest.main()
