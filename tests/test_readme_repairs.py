@@ -2311,7 +2311,7 @@ class EvidenceTests(unittest.TestCase):
                                     cwd=package, capture_output=True, text=True)
             self.assertEqual(result.returncode, 0, result.stderr)
             manifest = json.loads((package / "DISTRIBUTION.json").read_bytes())
-            self.assertEqual(manifest["status"], "REVIEW_ONLY_NOT_A_GRANT")
+            self.assertEqual(manifest["status"], "OWNER_APPROVED_EFFECTIVE_ON_AUTHORIZED_PUBLICATION")
             expected = {item["path"] for item in manifest["files"]} | {"DISTRIBUTION.json"}
             tracked = GitTree(ROOT).entries()
             self.assertEqual({name.removeprefix("distribution/") for name in tracked

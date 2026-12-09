@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "product_version": "v0.0.7",
-  "status": "REVIEW_ONLY_NOT_A_GRANT",
+  "status": "OWNER_APPROVED_EFFECTIVE_ON_AUTHORIZED_PUBLICATION",
   "prior_package_commit": "6bf35dc3ded31ff56ccb40f81181a05203aed8cc",
   "source_commit": "99301fbb685c8a933f9b52b7c28c6bb40d26c587",
   "files": [
@@ -265,6 +265,6 @@
   "review_candidate": {
     "revision": "v0.0.7.9",
     "prior_approved_package_commit": "31387b2f2d94b8eee121ed7366459d2494e40499",
-    "status": "pending exact-byte scope review; no publication authorized"
+    "status": "existing terms continued by owner direction; qualification and authorized publication pending"
   }
 }

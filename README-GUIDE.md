@@ -226,7 +226,7 @@ For private, internal, unknown or inaccessible targets, use an authorized offlin
 
 ## Install on a dedicated target branch
 
-The revised package is review-only pending exact-byte rights clearance and authorized publication. Prior approval identifies its own unchanged file blobs, not this revised package. Use authorized source trials until an official release is available.
+The revised package retains the existing PolyForm Strict 1.0.0 and supplemental installation and copy-in terms. They take effect for the qualified distribution upon authorized publication. Use authorized source trials until an official release is available.
 
 Use the reviewed full source SHA, not a moving branch tip. Before copying or publishing files, confirm that applicable reuse terms authorize the installation. A trial or review-only licensing draft grants no additional rights. Verify an official published release and its exact source tag and checksum before installation; until then, use a separate authorized source checkout for read-only audits.
 
@@ -274,13 +274,13 @@ Use the existing [archive format](distribution/templates/README.md#verify-frozen
 python tools/check_archive.py --repo TARGET_DOCS_ROOT --ref CANDIDATE_SHA --previous PRIOR_ACCEPTED_SHA
 ```
 
-Replace the placeholders with the authorized documentation repository and exact commits. The prior commit must be an ancestor of the candidate. This read-only check validates both indexes and frozen bytes, then detects removed records, changed accepted metadata, and changed Git objects including rehashed replacements. Adding new versions and recording a previously accepted version's publication are supported. It cannot authenticate actual owner acceptance, target facts or remote publication; inspect those independently. Without the prior pin it verifies only the selected archive's inventory and bytes. The revised review-only standalone package includes this comparison mode; prior approved package bytes remain at their historical revision.
+Replace the placeholders with the authorized documentation repository and exact commits. The prior commit must be an ancestor of the candidate. This read-only check validates both indexes and frozen bytes, then detects removed records, changed accepted metadata, and changed Git objects including rehashed replacements. Adding new versions and recording a previously accepted version's publication are supported. It cannot authenticate actual owner acceptance, target facts or remote publication; inspect those independently. Without the prior pin it verifies only the selected archive's inventory and bytes. The revised standalone package includes this comparison mode; prior approved package bytes remain at their historical revision.
 
 For a continuation handoff, retain the latest accepted archive commit, selected product revision, current working draft, outstanding evidence and publication status in existing project records. A new agent reads those records rather than reconstructing history from a moving branch or starting over.
 
 ## Inspect the publication gate
 
-The revised package remains review-only. The existing exact-scope license verifier must reject unapproved changed bytes. Do not interpret behavioral fixture passes as rights clearance or publication authority. Follow the [native publication procedure](docs/consolidation/PUBLICATION.md) only after substantive gaps and exact-scope rights are resolved.
+The package retains its existing license and supplemental permissions. The exact-scope verifier checks approved file identities; mechanical checks do not establish legal title or publication authority. Follow the [native publication procedure](docs/consolidation/PUBLICATION.md) after substantive acceptance and exact-revision qualification.
 
 ```bash
 python tools/check_publication_rules.py vixttha/README-HQ main \

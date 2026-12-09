@@ -1,6 +1,6 @@
 # README HQ v0.0.7 — standalone package
 
-**Review-only revised package: changed bytes have not received exact-scope clearance. Do not install or redistribute this candidate as a release.**
+**Development candidate: existing PolyForm Strict 1.0.0 and supplemental permissions take effect upon authorized publication. Do not install or redistribute this candidate as a release.**
 
 **Install only from an authorized [official release](https://github.com/vixttha/README-HQ/releases) after verifying its source tag and SHA-256 checksum. A source checkout does not establish publication.**
 

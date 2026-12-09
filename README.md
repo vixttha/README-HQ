@@ -12,7 +12,7 @@ Turn a repository into a navigable, evidence-linked project guide. README HQ hel
 
 **Current version** · [README HQ v0.0.6](versions/v0.0.6/README.md) (historical documentation archive only). The current development revision is v0.0.7.9; archive version and official package publication are independent.
 
-**Source baseline:** [v0.0.7 integrated commit](https://github.com/vixttha/README-HQ/tree/87f61d20778dd6acd7e5d3b135225d25872f8441) passed production qualification. The v0.0.7.9 candidate consolidates the Author, Learn, Verify and Preserve workflows. Revised package bytes are review-only pending exact-scope clearance; the intended package version and prior approved terms are unchanged. Check the official releases page for actual availability; a source commit or successful build alone does not establish publication.
+**Source baseline:** [v0.0.7 integrated commit](https://github.com/vixttha/README-HQ/tree/87f61d20778dd6acd7e5d3b135225d25872f8441) passed production qualification. The v0.0.7.9 candidate consolidates the Author, Learn, Verify and Preserve workflows. The revised package retains PolyForm Strict 1.0.0 and its existing supplemental permissions, effective only upon authorized publication. The intended package version and licensing boundaries are unchanged. Check the official releases page for actual availability; a source commit or successful build alone does not establish publication.
 
 ## Choose your starting point
 
@@ -126,7 +126,7 @@ Use the [construction and improvement guide](README-GUIDE.md#construct-or-improv
 
 The upstream repository contains source, historical archives and developer workspaces. Only [the standalone distribution](distribution/README.md) is intended as the installation payload.
 
-**Availability:** the revised development package is review-only. Use an actual authorized versioned ZIP and its matching SHA-256 file from the [official releases](https://github.com/vixttha/README-HQ/releases). Do not treat a source checkout, draft release or review-only package as authorization to install.
+**Availability:** the revised development package is not yet published. Use an actual authorized versioned ZIP and its matching SHA-256 file from the [official releases](https://github.com/vixttha/README-HQ/releases). Do not treat a source checkout, draft release or review-only package as authorization to install.
 
 1. Select an official release and record its exact source commit and tag. If no authorized release is available, use the source trial instead of installing.
 2. Verify the downloaded ZIP against its matching checksum before extraction. Compare its inventory with `distribution/DISTRIBUTION.json` at the release's exact source commit (see [v0.0.7 baseline inventory](https://github.com/vixttha/README-HQ/blob/87f61d20778dd6acd7e5d3b135225d25872f8441/distribution/DISTRIBUTION.json)).

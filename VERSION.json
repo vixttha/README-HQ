@@ -3,7 +3,7 @@
   "product": "README HQ",
   "canonical_archive_version": "v0.0.6",
   "development_version": "v0.0.7",
-  "release_status": "REVISED_PACKAGE_REVIEW_ONLY",
+  "release_status": "VERIFY_OFFICIAL_PUBLICATION_EXTERNALLY",
   "production_branch": "main",
   "production_sha": "31387b2f2d94b8eee121ed7366459d2494e40499",
   "release_candidate_branch": "development/v0.0.7.9",
@@ -68,7 +68,7 @@
         "status": "installed; 13 ideas and 12 features at reconciled checkpoint"
       }
     },
-    "package_scope": "Revised v0.0.7 distribution candidate; review only, prior exact-byte approval preserved at historical revision."
+    "package_scope": "Revised v0.0.7 candidate under existing PolyForm Strict and supplemental terms, effective on authorized publication."
   },
   "authoring_revision": {
     "scope": "Source-facing authoring intelligence: repository inspection, evidence states, reader/agent task selection and draft brief.",
@@ -146,9 +146,9 @@
       "FEAT-000007",
       "FEAT-000012"
     ],
-    "package_status": "REVIEW_ONLY_NOT_A_GRANT",
+    "package_status": "OWNER_APPROVED_EFFECTIVE_ON_AUTHORIZED_PUBLICATION",
     "prior_approved_distribution": "31387b2f2d94b8eee121ed7366459d2494e40499",
-    "limits": "Exact changed package bytes need owner rights clearance; official publication and live adopter readback remain open."
+    "limits": "Official publication and live adopter readback remain open."
   },
   "completion_revision": {
     "baseline": "c3c7e8a420c476100b92e7b6304c635fc6d37efe",
@@ -160,7 +160,7 @@
       "v0.0.7.8": "c3c7e8a420c476100b92e7b6304c635fc6d37efe"
     },
     "remaining": [
-      "Exact-scope rights clearance for changed package bytes; preserve prior approval as history",
+      "Rerun exact revised package native qualification after continuing existing license terms; retain original approval as history",
       "Fresh-agent and clean live adopter witnesses where required; do not infer from fixtures",
       "Substantive acceptance reconciliation and explicitly authorized publication with public asset readback"
     ],

@@ -59,7 +59,7 @@ Use the project’s actual name and approved visual identity. Do not invent a lo
 
 ## Install on a dedicated target branch
 
-This revised package is review-only until its changed bytes receive exact-scope clearance and authorized publication. Do not install or redistribute it as an approved release.
+The revised package retains the existing license and supplemental permissions, effective upon authorized publication. Do not install or redistribute a development candidate as an approved release.
 
 Use the reviewed full source SHA, not a moving branch tip. Before copying or publishing files, confirm that applicable reuse terms authorize the installation. A trial or review-only licensing draft grants no additional rights. Verify an official published release and its exact source tag and checksum before installation; until then, use a separate authorized source checkout for read-only audits.
 

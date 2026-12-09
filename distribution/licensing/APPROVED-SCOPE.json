@@ -13,17 +13,17 @@
     {
       "path": "AGENTS.md",
       "mode": "100644",
-      "blob": "5863eaea46cadf1266019f4e58a93e4b86a195ee"
+      "blob": "f8576e10d615b9a6ef65a5343b3acbff42d67da5"
     },
     {
       "path": "README-GUIDE.md",
       "mode": "100644",
-      "blob": "ff6a84e37a08f46c56d8484d49f8c2f09eac33d5"
+      "blob": "579dd0b858e1faa48a618b242ad8db6780656da9"
     },
     {
       "path": "README.md",
       "mode": "100644",
-      "blob": "a32cd5f7aec619b7caaf030f7e4a7c2e8f1b340f"
+      "blob": "71bd96f8e0a8c4dc9fb09081b1988c29b1d5d45c"
     },
     {
       "path": "examples/first_action_demo.py",
@@ -33,12 +33,12 @@
     {
       "path": "learning/README.md",
       "mode": "100644",
-      "blob": "025eb1f2a2de44aa8e832ba0e418454f3ea1d3e4"
+      "blob": "e839c72123f682fc988900c12587e68cd8996608"
     },
     {
       "path": "learning/intake.py",
       "mode": "100644",
-      "blob": "9a4947c08454ea84fa2ebb20ea783c4866c6c44b"
+      "blob": "4d27c99e5317434dbb5c979b064c8b96703f39b7"
     },
     {
       "path": "templates/README.md",
@@ -58,7 +58,7 @@
     {
       "path": "tools/check_archive.py",
       "mode": "100644",
-      "blob": "5cdfd6970b8ff54aa2b117059a4bafffc09b9a2e"
+      "blob": "a6f9eb7ac04872ef539b63ca21aca71ef7a5fc21"
     },
     {
       "path": "tools/check_readme_hq.py",
@@ -215,6 +215,43 @@
       {
         "path": "README.md",
         "blob": "0bf592a8148f08f55bd8f81dfe8cde1896268f7c"
+      }
+    ]
+  },
+  "development_revision": {
+    "decision": "Owner direction 2026-12-09: same PolyForm Strict approach as BNAI and other PolyForm Strict projects. Continue existing terms for revised eligible original expression only, no new permission boundaries or publication authorization.",
+    "prior_scope_commit": "e9e7f1e50d15de36a7eeb7f11b8c0a8dc7833e8e",
+    "prior_scope_blob": "1cbf6865d4466ebfe1e7efc48e49f6e03bf9e134",
+    "changes": [
+      {
+        "path": "AGENTS.md",
+        "prior_blob": "5863eaea46cadf1266019f4e58a93e4b86a195ee",
+        "blob": "f8576e10d615b9a6ef65a5343b3acbff42d67da5"
+      },
+      {
+        "path": "README-GUIDE.md",
+        "prior_blob": "ff6a84e37a08f46c56d8484d49f8c2f09eac33d5",
+        "blob": "579dd0b858e1faa48a618b242ad8db6780656da9"
+      },
+      {
+        "path": "README.md",
+        "prior_blob": "a32cd5f7aec619b7caaf030f7e4a7c2e8f1b340f",
+        "blob": "71bd96f8e0a8c4dc9fb09081b1988c29b1d5d45c"
+      },
+      {
+        "path": "learning/README.md",
+        "prior_blob": "025eb1f2a2de44aa8e832ba0e418454f3ea1d3e4",
+        "blob": "e839c72123f682fc988900c12587e68cd8996608"
+      },
+      {
+        "path": "learning/intake.py",
+        "prior_blob": "9a4947c08454ea84fa2ebb20ea783c4866c6c44b",
+        "blob": "4d27c99e5317434dbb5c979b064c8b96703f39b7"
+      },
+      {
+        "path": "tools/check_archive.py",
+        "prior_blob": "5cdfd6970b8ff54aa2b117059a4bafffc09b9a2e",
+        "blob": "a6f9eb7ac04872ef539b63ca21aca71ef7a5fc21"
       }
     ]
   }
