@@ -1,0 +1,197 @@
+{
+  "version": "v0.1.6",
+  "previous": "v0.1.5",
+  "status": "candidate",
+  "baseline_commit": "afffbae87d1f9c35bf49708fcefc0024b8e8b617",
+  "scope": "Documentation authoring, publication, distribution and licensing practices.",
+  "counts": {
+    "techniques": 730,
+    "combinations": 107,
+    "presets": 31,
+    "total": 868
+  },
+  "new_technique_ids": [
+    "preserve-inbound-section-links-when-renaming-headings",
+    "document-duplicate-heading-anchor-disambiguation",
+    "fence-literal-markdown-syntax-examples",
+    "escape-literal-table-delimiter-in-inline-content",
+    "separate-document-line-wrapping-from-intentional-rendered-breaks",
+    "document-renderer-specific-link-syntax-fallback",
+    "label-static-checklist-state-versus-live-tracking",
+    "use-footnotes-for-nonblocking-reference-detail",
+    "check-diagram-renderer-version-before-using-advanced-syntax",
+    "distinguish-inline-diagram-source-from-generated-image-artifact",
+    "document-api-reference-import-side-effects-during-docs-build",
+    "document-mocked-import-coverage-in-generated-api-reference",
+    "distinguish-generated-reference-signature-from-stable-public-signature",
+    "document-external-documentation-inventory-version",
+    "disambiguate-local-and-external-reference-targets",
+    "document-offline-cross-reference-inventory-dependency",
+    "distinguish-site-navigation-omission-from-file-absence",
+    "map-docs-edit-link-to-source-revision-and-path",
+    "document-strict-docs-build-warning-scope",
+    "document-documentation-plugin-ordering-dependency",
+    "document-unreleased-docs-source-versus-released-snapshot",
+    "document-version-specific-sidebar-snapshot",
+    "document-documentation-version-retirement-effects",
+    "document-default-documentation-redirect-selection",
+    "distinguish-hidden-documentation-version-from-inaccessible-version",
+    "document-source-ref-to-hosted-version-slug-mapping",
+    "document-hosted-documentation-builder-image-identity",
+    "document-hosted-docs-dependency-installation-inputs",
+    "document-hosted-documentation-job-override-scope",
+    "document-hosted-api-reference-target-selection",
+    "document-hosted-reference-feature-set",
+    "document-hosted-reference-build-failure-route",
+    "distinguish-maven-dependency-declaration-from-version-management",
+    "document-maven-bom-import-usage",
+    "document-dependency-scope-effects-on-runtime-classpath",
+    "document-dependency-mediation-conflict-route",
+    "document-optional-transitive-dependency-consumer-action",
+    "document-targeted-dependency-exclusion-scope",
+    "document-php-extension-prerequisites-as-platform-requirements",
+    "distinguish-simulated-composer-platform-from-actual-interpreter",
+    "document-php-cli-versus-web-process-extension-availability",
+    "distinguish-production-and-development-autoload-mappings",
+    "document-autoload-regeneration-after-mapping-change",
+    "document-authoritative-classmap-discovery-limitation",
+    "separate-portable-environment-specification-from-exact-platform-export",
+    "document-environment-activation-identity-in-examples",
+    "document-requested-environment-dependencies-versus-resolved-inventory",
+    "document-flake-output-selection-by-system-and-attribute",
+    "document-input-following-as-shared-dependency-identity",
+    "distinguish-development-shell-from-installed-artifact",
+    "document-flake-input-lock-revision-inspection",
+    "distinguish-android-app-bundle-from-directly-installable-apk",
+    "document-android-build-variant-to-artifact-relationship",
+    "document-android-install-update-compatibility-identity",
+    "document-merged-manifest-as-effective-permission-inventory",
+    "document-manifest-merge-contribution-provenance",
+    "document-build-time-manifest-placeholder-substitution",
+    "distinguish-android-upload-key-from-app-signing-key",
+    "document-debug-versus-release-signing-fingerprint",
+    "document-signing-configuration-secret-location-boundary",
+    "distinguish-packaged-application-from-platform-installer",
+    "document-packaging-target-architecture-per-installer",
+    "distinguish-development-desktop-runtime-from-packaged-launch",
+    "document-desktop-update-check-versus-installation-state",
+    "document-desktop-update-feed-target-identity",
+    "document-differential-update-fallback-expectation",
+    "document-webassembly-module-compilation-versus-instantiation",
+    "document-webassembly-host-import-requirements",
+    "document-streamed-webassembly-response-type-requirement",
+    "document-webassembly-export-to-host-call-mapping",
+    "distinguish-alternative-license-selection-from-cumulative-obligations",
+    "document-license-exception-binding-to-specific-license",
+    "document-custom-license-reference-resolution",
+    "document-compound-license-expression-grouping"
+  ],
+  "research_families": [
+    {
+      "tag": "markdown-authoring",
+      "source": "https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax",
+      "count": 8
+    },
+    {
+      "tag": "github-diagrams",
+      "source": "https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams",
+      "count": 2
+    },
+    {
+      "tag": "sphinx-autodoc",
+      "source": "https://www.sphinx-doc.org/en/master/usage/extensions/autodoc.html",
+      "count": 3
+    },
+    {
+      "tag": "sphinx-links",
+      "source": "https://www.sphinx-doc.org/en/master/usage/extensions/intersphinx.html",
+      "count": 3
+    },
+    {
+      "tag": "mkdocs-navigation",
+      "source": "https://www.mkdocs.org/user-guide/configuration/",
+      "count": 4
+    },
+    {
+      "tag": "docusaurus-versioning",
+      "source": "https://docusaurus.io/docs/versioning",
+      "count": 3
+    },
+    {
+      "tag": "readthedocs-versioning",
+      "source": "https://docs.readthedocs.com/platform/stable/versions.html",
+      "count": 3
+    },
+    {
+      "tag": "readthedocs-build",
+      "source": "https://docs.readthedocs.com/platform/stable/config-file/v2.html",
+      "count": 3
+    },
+    {
+      "tag": "rustdoc-hosting",
+      "source": "https://docs.rs/about/metadata",
+      "count": 3
+    },
+    {
+      "tag": "maven-dependencies",
+      "source": "https://maven.apache.org/guides/introduction/introduction-to-dependency-mechanism.html",
+      "count": 6
+    },
+    {
+      "tag": "composer-platform",
+      "source": "https://getcomposer.org/doc/articles/composer-platform-dependencies.md",
+      "count": 3
+    },
+    {
+      "tag": "composer-autoload",
+      "source": "https://getcomposer.org/doc/03-cli.md",
+      "count": 3
+    },
+    {
+      "tag": "conda-environments",
+      "source": "https://docs.conda.io/projects/conda/en/stable/commands/env/export.html",
+      "count": 3
+    },
+    {
+      "tag": "nix-flakes",
+      "source": "https://nix.dev/concepts/flakes.html",
+      "count": 4
+    },
+    {
+      "tag": "android-distribution",
+      "source": "https://developer.android.com/build/build-for-release",
+      "count": 3
+    },
+    {
+      "tag": "android-manifest",
+      "source": "https://developer.android.com/build/manage-manifests",
+      "count": 3
+    },
+    {
+      "tag": "android-signing",
+      "source": "https://developer.android.com/studio/publish/app-signing",
+      "count": 3
+    },
+    {
+      "tag": "electron-packaging",
+      "source": "https://www.electronjs.org/docs/latest/tutorial/tutorial-packaging",
+      "count": 3
+    },
+    {
+      "tag": "electron-updates",
+      "source": "https://www.electronjs.org/docs/latest/api/auto-updater",
+      "count": 3
+    },
+    {
+      "tag": "wasm-loading",
+      "source": "https://developer.mozilla.org/en-US/docs/WebAssembly/Guides/Loading_and_running",
+      "count": 4
+    },
+    {
+      "tag": "spdx-expressions",
+      "source": "https://github.com/spdx/spdx-spec/blob/develop/docs/annexes/spdx-license-expressions.md",
+      "count": 4
+    }
+  ],
+  "evidence": "Research-informed original proposals; target-specific effectiveness and complete semantic distinctness are unverified."
+}

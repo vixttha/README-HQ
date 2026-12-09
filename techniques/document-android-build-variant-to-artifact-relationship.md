@@ -1,0 +1,34 @@
+<!-- catalog
+{
+  "title": "Document Android build variant to artifact relationship",
+  "summary": "Map supported variant names to their intended environment and output location.",
+  "tasks": [
+    "quickstart"
+  ],
+  "tags": [
+    "android-distribution",
+    "research-expansion",
+    "expansion-v016"
+  ],
+  "aliases": [],
+  "evidence": "unverified",
+  "status": "active",
+  "use_when": "An application defines product flavors and build types."
+}
+-->
+
+# Document Android build variant to artifact relationship
+
+**Use when.** An application defines product flavors and build types.
+
+**Problem.** Readers install an artifact intended for another environment.
+
+**Practice.** Map supported variant names to their intended environment and output location.
+
+**Example (illustrative).** The labDebug artifact uses the lab backend while productionRelease uses production.
+
+**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+
+**Result to check.** Inspect the artifact variant and its non-secret configuration.
+
+**Evidence.** [Primary research lead](https://developer.android.com/build/build-for-release). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.

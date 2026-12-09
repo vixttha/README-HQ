@@ -1,0 +1,34 @@
+<!-- catalog
+{
+  "title": "Document license exception binding to specific license",
+  "summary": "Preserve grouping and explain which license the exception qualifies.",
+  "tasks": [
+    "handoff"
+  ],
+  "tags": [
+    "spdx-expressions",
+    "research-expansion",
+    "expansion-v016"
+  ],
+  "aliases": [],
+  "evidence": "unverified",
+  "status": "active",
+  "use_when": "An SPDX expression attaches an exception to a license."
+}
+-->
+
+# Document license exception binding to specific license
+
+**Use when.** An SPDX expression attaches an exception to a license.
+
+**Problem.** Readers assume the exception applies to every license or component listed.
+
+**Practice.** Preserve grouping and explain which license the exception qualifies.
+
+**Example (illustrative).** A WITH expression identifies the exception attached to its named base license.
+
+**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+
+**Result to check.** Inspect the exact expression and corresponding exception text.
+
+**Evidence.** [Primary research lead](https://github.com/spdx/spdx-spec/blob/develop/docs/annexes/spdx-license-expressions.md). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.

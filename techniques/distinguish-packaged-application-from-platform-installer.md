@@ -1,0 +1,34 @@
+<!-- catalog
+{
+  "title": "Distinguish packaged application from platform installer",
+  "summary": "Label runnable unpacked builds separately from platform-specific installers.",
+  "tasks": [
+    "handoff"
+  ],
+  "tags": [
+    "electron-packaging",
+    "research-expansion",
+    "expansion-v016"
+  ],
+  "aliases": [],
+  "evidence": "unverified",
+  "status": "active",
+  "use_when": "A desktop build produces an application directory and distributable installer."
+}
+-->
+
+# Distinguish packaged application from platform installer
+
+**Use when.** A desktop build produces an application directory and distributable installer.
+
+**Problem.** Readers download the unpackaged directory expecting installation integration.
+
+**Practice.** Label runnable unpacked builds separately from platform-specific installers.
+
+**Example (illustrative).** A test application directory is for development; the installer creates normal launch integration.
+
+**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+
+**Result to check.** Inspect artifact contents and exercise the supported install route.
+
+**Evidence.** [Primary research lead](https://www.electronjs.org/docs/latest/tutorial/tutorial-packaging). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.

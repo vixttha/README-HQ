@@ -962,3 +962,142 @@ Search titles and aliases before adding an entry. Reuse the existing record ID w
 
 - [Document notebook output trust boundary](techniques/document-notebook-output-trust-boundary.md) — Explain the trust distinction and provide a review-first path rather than blanket trust instructions.
 - [Separate notebook source review from execution authorization](techniques/separate-notebook-source-review-from-execution-authorization.md) — Tell users how to inspect cells and dependencies before running them in the intended environment.
+
+## v0.1.6 authoring, distribution and licensing research expansion
+
+### markdown authoring
+
+- [Preserve inbound section links when renaming headings](techniques/preserve-inbound-section-links-when-renaming-headings.md) — Identify relied-on fragments and retain an intentional compatible anchor when supported.
+- [Document duplicate heading anchor disambiguation](techniques/document-duplicate-heading-anchor-disambiguation.md) — Use distinctive headings or inspect the actual generated disambiguated fragment.
+- [Fence literal Markdown syntax examples](techniques/fence-literal-markdown-syntax-examples.md) — Choose a fence longer than any literal fence inside the example or use an appropriate alternate fence.
+- [Escape literal table delimiter in inline content](techniques/escape-literal-table-delimiter-in-inline-content.md) — Escape or replace the delimiter in a renderer-compatible way; move complex expressions out of the table.
+- [Separate document line wrapping from intentional rendered breaks](techniques/separate-document-line-wrapping-from-intentional-rendered-breaks.md) — Use paragraphs for separate ideas and intentional line-break syntax only where needed.
+- [Document renderer-specific link syntax fallback](techniques/document-renderer-specific-link-syntax-fallback.md) — Use portable explicit links for critical destinations or provide a verified fallback.
+- [Label static checklist state versus live tracking](techniques/label-static-checklist-state-versus-live-tracking.md) — Use the checklist for a defined snapshot or link the live issue that owns status.
+- [Use footnotes for nonblocking reference detail](techniques/use-footnotes-for-nonblocking-reference-detail.md) — Place nonessential supporting context in a linked note; retain critical conditions inline.
+
+### github diagrams
+
+- [Check diagram renderer version before using advanced syntax](techniques/check-diagram-renderer-version-before-using-advanced-syntax.md) — Test the actual host's supported renderer and simplify unsupported constructs.
+- [Distinguish inline diagram source from generated image artifact](techniques/distinguish-inline-diagram-source-from-generated-image-artifact.md) — Identify the authoritative diagram source and the route that regenerates the visual.
+
+### sphinx autodoc
+
+- [Document API reference import side effects during docs build](techniques/document-api-reference-import-side-effects-during-docs-build.md) — Identify import-time prerequisites and keep the safe documentation build route explicit.
+- [Document mocked import coverage in generated API reference](techniques/document-mocked-import-coverage-in-generated-api-reference.md) — Name mocked imports and distinguish documentation generation from integration testing.
+- [Distinguish generated reference signature from stable public signature](techniques/distinguish-generated-reference-signature-from-stable-public-signature.md) — Compare displayed signature with the public callable contract and explain any override.
+
+### sphinx links
+
+- [Document external documentation inventory version](techniques/document-external-documentation-inventory-version.md) — Pin or identify the intended external docs version used by the inventory.
+- [Disambiguate local and external reference targets](techniques/disambiguate-local-and-external-reference-targets.md) — Qualify the intended target and label the dependency when linking across projects.
+- [Document offline cross-reference inventory dependency](techniques/document-offline-cross-reference-inventory-dependency.md) — Name the dependency and any maintained local inventory route.
+
+### mkdocs navigation
+
+- [Distinguish site navigation omission from file absence](techniques/distinguish-site-navigation-omission-from-file-absence.md) — Explain whether pages outside the tree are built and identify how they are reached.
+- [Map docs edit link to source revision and path](techniques/map-docs-edit-link-to-source-revision-and-path.md) — Configure the intended source route and verify the edit destination for a representative page.
+- [Document strict docs build warning scope](techniques/document-strict-docs-build-warning-scope.md) — Show the strict build invocation and which warning families the project checks.
+- [Document documentation plugin ordering dependency](techniques/document-documentation-plugin-ordering-dependency.md) — Identify only order dependencies that affect the published result.
+
+### docusaurus versioning
+
+- [Document unreleased docs source versus released snapshot](techniques/document-unreleased-docs-source-versus-released-snapshot.md) — Map current development sources and version snapshots to their published routes.
+- [Document version-specific sidebar snapshot](techniques/document-version-specific-sidebar-snapshot.md) — Identify the sidebar configuration for each maintained release.
+- [Document documentation version retirement effects](techniques/document-documentation-version-retirement-effects.md) — State the archived access route and redirect plan for a removed version if supported.
+
+### readthedocs versioning
+
+- [Document default documentation redirect selection](techniques/document-default-documentation-redirect-selection.md) — State which version alias the root currently selects and offer explicit version links.
+- [Distinguish hidden documentation version from inaccessible version](techniques/distinguish-hidden-documentation-version-from-inaccessible-version.md) — Label navigation visibility separately from access restrictions.
+- [Document source ref to hosted version slug mapping](techniques/document-source-ref-to-hosted-version-slug-mapping.md) — Map the source ref to its published version slug.
+
+### readthedocs build
+
+- [Document hosted documentation builder image identity](techniques/document-hosted-documentation-builder-image-identity.md) — Link the host build configuration and name its intended base image.
+- [Document hosted docs dependency installation inputs](techniques/document-hosted-docs-dependency-installation-inputs.md) — Identify the exact docs requirements or environment file used by the host.
+- [Document hosted documentation job override scope](techniques/document-hosted-documentation-job-override-scope.md) — Name customized jobs and what built-in behavior they replace.
+
+### rustdoc hosting
+
+- [Document hosted API reference target selection](techniques/document-hosted-api-reference-target-selection.md) — Name the default documentation target and show how to choose another supported target.
+- [Document hosted reference feature set](techniques/document-hosted-reference-feature-set.md) — State the feature configuration used to produce the reference and connect examples to required features.
+- [Document hosted reference build failure route](techniques/document-hosted-reference-build-failure-route.md) — Link the hosted build status and a version-matched local generation alternative.
+
+### maven dependencies
+
+- [Distinguish Maven dependency declaration from version management](techniques/distinguish-maven-dependency-declaration-from-version-management.md) — Show the separate dependency declaration that activates a managed version.
+- [Document Maven BOM import usage](techniques/document-maven-bom-import-usage.md) — Provide the management import example and separate library dependencies.
+- [Document dependency scope effects on runtime classpath](techniques/document-dependency-scope-effects-on-runtime-classpath.md) — Name the relevant scope and which environment supplies a dependency.
+- [Document dependency mediation conflict route](techniques/document-dependency-mediation-conflict-route.md) — Show how to inspect the selected version and why an explicit management entry is needed when applicable.
+- [Document optional transitive dependency consumer action](techniques/document-optional-transitive-dependency-consumer-action.md) — Name the optional integration and the direct declaration required when using it.
+- [Document targeted dependency exclusion scope](techniques/document-targeted-dependency-exclusion-scope.md) — Show the exclusion on its specific parent dependency and inspect other paths separately.
+
+### composer platform
+
+- [Document PHP extension prerequisites as platform requirements](techniques/document-php-extension-prerequisites-as-platform-requirements.md) — List required extensions with the supported PHP version and the route for checking them.
+- [Distinguish simulated Composer platform from actual interpreter](techniques/distinguish-simulated-composer-platform-from-actual-interpreter.md) — Describe the modeled target and the separate real platform check.
+- [Document PHP CLI versus web process extension availability](techniques/document-php-cli-versus-web-process-extension-availability.md) — Give a safe verification route for each actual execution context.
+
+### composer autoload
+
+- [Distinguish production and development autoload mappings](techniques/distinguish-production-and-development-autoload-mappings.md) — Label which namespaces are available under normal and no-dev installs.
+- [Document autoload regeneration after mapping change](techniques/document-autoload-regeneration-after-mapping-change.md) — Show the maintained regeneration command and a small class-resolution check.
+- [Document authoritative classmap discovery limitation](techniques/document-authoritative-classmap-discovery-limitation.md) — State whether dynamic class discovery is supported and when classmap regeneration is required.
+
+### conda environments
+
+- [Separate portable environment specification from exact platform export](techniques/separate-portable-environment-specification-from-exact-platform-export.md) — Offer the portable environment description separately from a platform-bound explicit export.
+- [Document environment activation identity in examples](techniques/document-environment-activation-identity-in-examples.md) — Name the intended environment and include a small interpreter or package identity check.
+- [Document requested environment dependencies versus resolved inventory](techniques/document-requested-environment-dependencies-versus-resolved-inventory.md) — Label the maintained direct requirements separately from the solved inventory.
+
+### nix flakes
+
+- [Document flake output selection by system and attribute](techniques/document-flake-output-selection-by-system-and-attribute.md) — Name the supported system and exact output attribute for each entry point.
+- [Document input following as shared dependency identity](techniques/document-input-following-as-shared-dependency-identity.md) — Identify intentionally shared input relationships and where they are recorded.
+- [Distinguish development shell from installed artifact](techniques/distinguish-development-shell-from-installed-artifact.md) — Document separate environment entry and package build routes.
+- [Document flake input lock revision inspection](techniques/document-flake-input-lock-revision-inspection.md) — Link the lock and show how to inspect the exact input identity used for a build.
+
+### android distribution
+
+- [Distinguish Android app bundle from directly installable APK](techniques/distinguish-android-app-bundle-from-directly-installable-apk.md) — Label store upload artifacts and direct installation artifacts separately.
+- [Document Android build variant to artifact relationship](techniques/document-android-build-variant-to-artifact-relationship.md) — Map supported variant names to their intended environment and output location.
+- [Document Android install update compatibility identity](techniques/document-android-install-update-compatibility-identity.md) — State the application identity, signing expectations and whether a fresh test install is required.
+
+### android manifest
+
+- [Document merged manifest as effective permission inventory](techniques/document-merged-manifest-as-effective-permission-inventory.md) — Route readers to the merged manifest for the selected variant.
+- [Document manifest merge contribution provenance](techniques/document-manifest-merge-contribution-provenance.md) — Point to the merge report and identify the contributing source set or dependency.
+- [Document build-time manifest placeholder substitution](techniques/document-build-time-manifest-placeholder-substitution.md) — Document the effective non-secret value per variant and where it originates.
+
+### android signing
+
+- [Distinguish Android upload key from app signing key](techniques/distinguish-android-upload-key-from-app-signing-key.md) — Name the purpose of each key and which public fingerprint is needed for integration.
+- [Document debug versus release signing fingerprint](techniques/document-debug-versus-release-signing-fingerprint.md) — List the non-secret certificate fingerprint expected for each supported variant.
+- [Document signing configuration secret location boundary](techniques/document-signing-configuration-secret-location-boundary.md) — Explain which local or CI secret inputs the signing route expects without exposing credentials.
+
+### electron packaging
+
+- [Distinguish packaged application from platform installer](techniques/distinguish-packaged-application-from-platform-installer.md) — Label runnable unpacked builds separately from platform-specific installers.
+- [Document packaging target architecture per installer](techniques/document-packaging-target-architecture-per-installer.md) — Associate each installer with its actual target platform and architecture.
+- [Distinguish development desktop runtime from packaged launch](techniques/distinguish-development-desktop-runtime-from-packaged-launch.md) — State which services and assets are bundled versus development-only.
+
+### electron updates
+
+- [Document desktop update check versus installation state](techniques/document-desktop-update-check-versus-installation-state.md) — Show the distinct checking, downloaded and installed states as reported by the actual app.
+- [Document desktop update feed target identity](techniques/document-desktop-update-feed-target-identity.md) — Map the update source to the package type and intended release environment.
+- [Document differential update fallback expectation](techniques/document-differential-update-fallback-expectation.md) — State whether the selected updater supports incremental packages and how fallback is reported.
+
+### wasm loading
+
+- [Document WebAssembly module compilation versus instantiation](techniques/document-webassembly-module-compilation-versus-instantiation.md) — Separate module preparation from instantiation and identify the returned object used in the example.
+- [Document WebAssembly host import requirements](techniques/document-webassembly-host-import-requirements.md) — List the required import interface and point to the supported host adapter.
+- [Document streamed WebAssembly response type requirement](techniques/document-streamed-webassembly-response-type-requirement.md) — Describe the required response content type and any supported fallback route.
+- [Document WebAssembly export to host call mapping](techniques/document-webassembly-export-to-host-call-mapping.md) — List the intended exported function names and any adapter required by the binding.
+
+### spdx expressions
+
+- [Distinguish alternative license selection from cumulative obligations](techniques/distinguish-alternative-license-selection-from-cumulative-obligations.md) — Explain the expression's choice or combined-obligation semantics without changing its legal terms.
+- [Document license exception binding to specific license](techniques/document-license-exception-binding-to-specific-license.md) — Preserve grouping and explain which license the exception qualifies.
+- [Document custom license reference resolution](techniques/document-custom-license-reference-resolution.md) — Map the custom reference to its authoritative license text and applicable scope.
+- [Document compound license expression grouping](techniques/document-compound-license-expression-grouping.md) — Display the complete expression with intentional parentheses and link its authoritative metadata.
