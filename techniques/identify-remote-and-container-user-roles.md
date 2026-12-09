@@ -27,10 +27,12 @@
 
 **Example (illustrative).** The editor connects as vscode while the image defines a default user.
 
-**Limits.** Use the implementation and configuration of the supported development container host. Lifecycle hooks and rebuilds can have different ownership, recurrence and persistence; verify a fresh container without production credentials. The example is illustrative, not an executed result.
+**Limits.** Account names alone do not establish privileges or host UID mapping. Do not change permissions of real user files for a demonstration. The example and proposed check are not target execution evidence.
 
-**Result to check.** Inspect effective user and workspace ownership.
+**Result to check.** Run id in the tool terminal and a container-level process using the supported host interface; inspect ownership of a disposable bind-mounted file.
 
 **Evidence.** [Primary research lead](https://github.com/devcontainers/spec/blob/main/docs/specs/devcontainerjson-reference.md). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
 
-**Source reconciliation (2026-12-08).** [remoteUser and containerUser](https://github.com/devcontainers/spec/blob/c95ffeed1d059abfe9ffbe79762dc2fa4e7c2421/docs/specs/devcontainerjson-reference.md#L17-L18). The table distinguishes the user of supporting tools from the user of the container. Observed in pinned source documentation; reader outcome not executed.
+**Source reconciliation (2026-12-09).** [Inspected pinned source](https://github.com/devcontainers/spec/blob/c95ffeed1d059abfe9ffbe79762dc2fa4e7c2421/docs/specs/devcontainerjson-reference.md#L17-L19). remoteUser affects supporting tools and subprocesses; containerUser sets the container-wide user, with Linux UID/GID adjustment separately configurable. This supports the documented mechanism, not a target execution or reader outcome.
+
+**Related technique.** [describe workspace mount and working directory](describe-workspace-mount-and-working-directory.md). Identity and ownership, not filesystem path selection.

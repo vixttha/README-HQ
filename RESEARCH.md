@@ -722,3 +722,7 @@ On 2026-12-09 the owner approved PolyForm Strict 1.0.0 for the independent Techn
 #### Dataset-processing reconciliation (2026-12-09)
 
 Reviewed all ten dataset-processing records against [pinned Datasets documentation](https://github.com/huggingface/datasets/tree/47755a1fb06c03c385e97484f0cc32faeeb8a483/docs/source). Replaced broad streaming references with specific cache, batch cardinality, decoding, ordering, resume, fingerprint, shuffle, cache bypass and selection references; rewrote ten limits and ten proposed reader checks, and distinguished the related mechanisms. No evidence promotion, inventory, index or workflow change. Full source and semantic review remain incomplete.
+
+#### Development-container and SPDX family reconciliation (2026-12-09)
+
+Reviewed the bodies of eight devcontainer-lifecycle and four spdx-expressions techniques against inspected pinned source documentation. Refined all 12 limitations and proposed reader checks, distinguishing related mechanisms in the records. Source revisions: [Dev Containers](https://github.com/devcontainers/spec/blob/c95ffeed1d059abfe9ffbe79762dc2fa4e7c2421/docs/specs/devcontainerjson-reference.md), [SPDX grammar](https://github.com/spdx/spdx-spec/blob/bc6f1c0bb3cc5a84fc665df11819a1d3af51b42d/docs/annexes/spdx-license-expressions.md). No target execution or evidence promotion, no additional confirmed duplicate within these families, no inventory, index or workflow change. This is a bounded review, not exhaustive semantic or source clearance.

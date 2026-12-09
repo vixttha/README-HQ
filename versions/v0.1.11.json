@@ -1287,6 +1287,20 @@
         "evidence_promotions": 0,
         "source_commit": "47755a1fb06c03c385e97484f0cc32faeeb8a483",
         "scope": "All ten dataset-processing records; full source and semantic review remain incomplete."
+      },
+      "devcontainer_spdx_followup": {
+        "records_refined": 12,
+        "devcontainer_records": 8,
+        "spdx_records": 4,
+        "source_references_commit_pinned": 12,
+        "reader_checks_rewritten": 12,
+        "limits_rewritten": 12,
+        "evidence_promotions": 0,
+        "source_commits": {
+          "devcontainers/spec": "c95ffeed1d059abfe9ffbe79762dc2fa4e7c2421",
+          "spdx/spdx-spec": "bc6f1c0bb3cc5a84fc665df11819a1d3af51b42d"
+        },
+        "scope": "Bounded claim and semantic reconciliation across two families. Remaining full source and semantic review incomplete."
       }
     }
   }

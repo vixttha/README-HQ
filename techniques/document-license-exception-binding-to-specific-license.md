@@ -27,10 +27,12 @@
 
 **Example (illustrative).** A WITH expression identifies the exception attached to its named base license.
 
-**Limits.** Check the approved legal text and exact expression grammar. SPDX identifiers summarize terms; they do not grant rights, establish ownership or replace license review. The example is illustrative, not an executed result.
+**Limits.** Grammar cannot establish an exception's substantive applicability to a project's distribution; do not extend it to unrelated assets. The example and proposed check are not target execution evidence.
 
-**Result to check.** Inspect the exact expression and corresponding exception text.
+**Result to check.** Inspect the approved WITH expression, locate the base license and addition texts, and verify which operand the exception qualifies.
 
 **Evidence.** [Primary research lead](https://github.com/spdx/spdx-spec/blob/develop/docs/annexes/spdx-license-expressions.md). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
 
-**Source reconciliation (2026-12-08).** [WITH expression grammar (line 30)](https://github.com/spdx/spdx-spec/blob/bc6f1c0bb3cc5a84fc665df11819a1d3af51b42d/docs/annexes/spdx-license-expressions.md). The grammar attaches a license addition/exception to a simple expression, not arbitrary unrelated terms. Reference supports the stated mechanism only; no target execution or observed README outcome is asserted.
+**Source reconciliation (2026-12-09).** [Inspected pinned source](https://github.com/spdx/spdx-spec/blob/bc6f1c0bb3cc5a84fc665df11819a1d3af51b42d/docs/annexes/spdx-license-expressions.md). WITH attaches a listed exception or addition reference to a simple license expression, not an arbitrary compound expression. This supports the documented mechanism, not a target execution or reader outcome.
+
+**Related technique.** [document custom license reference resolution](document-custom-license-reference-resolution.md). Binding an exception/addition to a license, not resolving the underlying license text.
