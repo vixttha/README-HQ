@@ -26,10 +26,10 @@
 
 **Example (illustrative).** A diagnostic opens a fixture without requesting schema changes.
 
-**Limits.** Use a disposable copy with the actual engine and connection configuration. Do not treat opening a file or one integrity check as proof of schema, relationship or crash-durability correctness. The illustrative example is not an executed result.
+**Limits.** Read-only is not a general sandbox. URI options must be enabled by the driver; do not assert immutability unless the file really cannot change. Preserve WAL state and never remove sidecars to force access. The example is illustrative, not an executed result.
 
-**Result to check.** Open a disposable database in read-only mode, run a harmless read and confirm an attempted fixture write is rejected; inspect separately attached database mode.
+**Result to check.** Open an existing disposable file using the actual driver's read-only option (for URI-aware clients, `file:fixture.db?mode=ro`). Verify a read succeeds and a fixture write fails. Repeat for the documented WAL layout and inspect attached files separately.
 
-**Evidence.** [Primary research lead](https://www.sqlite.org/pragma.html). Proposed documentation adaptation, not an independently executed target check.
+**Evidence.** [SQLite URI mode and read-only WAL](https://sqlite.org/uri.html) — Explicit URI read-only mode controls the opened database; [WAL read-only access](https://sqlite.org/wal.html#read_only_databases) has additional sidecar-file or immutability conditions. Live reference reviewed; target execution and README adoption remain unverified.
 
 **Source reconciliation (2026-12-08).** [URI mode query parameter](https://www.sqlite.org/uri.html). Read-only mode is explicit and does not automatically carry forward to attached databases. Live reference. This establishes source context only; the target check has not been executed.

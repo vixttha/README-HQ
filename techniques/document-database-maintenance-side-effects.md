@@ -26,8 +26,8 @@
 
 **Example (illustrative).** A compaction operation changes the database's physical representation without a promised logical change.
 
-**Limits.** Use a disposable copy with the actual engine and connection configuration. Do not treat opening a file or one integrity check as proof of schema, relationship or crash-durability correctness. The illustrative example is not an executed result.
+**Limits.** Never compact the live database as a documentation check. Verify free space, transaction state and backup/recovery arrangements before maintenance. The example is illustrative, not an executed result.
 
-**Result to check.** Use a disposable copy and compare relevant logical data before and after.
+**Result to check.** On a disposable copy, record file size, required logical rows and stable identifiers; run the documented maintenance command outside an open transaction, then repeat the same queries and integrity check. Record any ROWID changes and maintenance failure.
 
-**Evidence.** [Primary research lead](https://www.sqlite.org/pragma.html). Proposed documentation adaptation, not an independently executed target check.
+**Evidence.** [SQLite VACUUM: description and operation](https://sqlite.org/lang_vacuum.html) — VACUUM rebuilds physical storage and may change ROWIDs for tables without an explicit integer primary key; it needs appropriate write access and spare space. Live reference reviewed; target execution and README adoption remain unverified.

@@ -28,8 +28,8 @@
 
 **Example (illustrative).** A model asset pointer is not a runnable model file.
 
-**Limits.** Inspect exact parent and dependency refs and authorized object access. Test initialization or fetch in an isolated checkout; do not advance a dependency pin when the reader only intends to materialize it. The illustrative example is not an executed result.
+**Limits.** A pointer is not the payload. Do not publish restricted assets, retrieve without authorization, or assume an ordinary Git object ID is the LFS payload digest. The example is illustrative, not an executed result.
 
-**Result to check.** Inspect the retrieved fixture and confirm expected object identity.
+**Result to check.** Read the committed pointer using `git show HEAD:path/to/asset`, then compare its SHA-256 and size with the retrieved file in the authorized checkout. Do not treat a nonempty pointer file as a usable asset.
 
-**Evidence.** [Primary research lead](https://git-scm.com/docs/gitsubmodules). Proposed documentation adaptation, not an independently executed target check.
+**Evidence.** [GitHub LFS pointer file format](https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-git-large-file-storage#pointer-file-format) — The pointer records a specification identifier, content digest and size; the actual payload is stored separately. Live reference reviewed; target execution and README adoption remain unverified.

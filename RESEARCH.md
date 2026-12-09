@@ -522,3 +522,17 @@ Ten more existing records received specific source notes and proposed checks for
 - [publish-automated-regression-search-exit-contract](techniques/publish-automated-regression-search-exit-contract.md)
 - [retain-regression-search-decision-log](techniques/retain-regression-search-decision-log.md)
 - [show-nonmutating-inspection-before-ref-recovery](techniques/show-nonmutating-inspection-before-ref-recovery.md)
+
+### v0.1.11 Git LFS and SQLite follow-up
+
+Nine existing records received claim-specific references, distinct limits and concrete proposed reader checks: four Git LFS records (separate payload retention, retrieval requirements, selective retrieval, pointer identity) and five SQLite records (maintenance, schema inspection, connection settings, read-only access, stored version identity). Seven previously broad-only records and two records with earlier source notes were refined. All references in this batch are live, not immutable. Source material was inspected; no target execution or evidence promotion is asserted. No IDs, metadata, ordering, licensing or catalog index changed.
+
+- [document-external-object-retention-limitations](techniques/document-external-object-retention-limitations.md)
+- [document-large-object-retrieval-requirements](techniques/document-large-object-retrieval-requirements.md)
+- [explain-partial-large-asset-checkout-applicability](techniques/explain-partial-large-asset-checkout-applicability.md)
+- [identify-git-lfs-pointer-versus-asset-bytes](techniques/identify-git-lfs-pointer-versus-asset-bytes.md)
+- [document-database-maintenance-side-effects](techniques/document-database-maintenance-side-effects.md)
+- [explain-database-schema-inspection-route](techniques/explain-database-schema-inspection-route.md)
+- [identify-database-connection-local-settings](techniques/identify-database-connection-local-settings.md)
+- [document-database-read-only-opening-behavior](techniques/document-database-read-only-opening-behavior.md)
+- [identify-the-actual-database-format-version](techniques/identify-the-actual-database-format-version.md)

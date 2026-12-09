@@ -28,8 +28,8 @@
 
 **Example (illustrative).** A source clone succeeds but a large asset still requires authorized retrieval.
 
-**Limits.** Inspect exact parent and dependency refs and authorized object access. Test initialization or fetch in an isolated checkout; do not advance a dependency pin when the reader only intends to materialize it. The illustrative example is not an executed result.
+**Limits.** Document client setup, network and authorized access independently. Do not fetch large assets without checking storage, bandwidth and cost limits. The example is illustrative, not an executed result.
 
-**Result to check.** Check the actual required object availability in a disposable checkout.
+**Result to check.** In an authorized disposable clone, record `git lfs version`, the selected revision and required paths. Use the documented retrieval route, then validate required file sizes and SHA-256 identities against the committed pointers before attempting the task.
 
-**Evidence.** [Primary research lead](https://git-scm.com/docs/gitsubmodules). Proposed documentation adaptation, not an independently executed target check.
+**Evidence.** [GitHub LFS installation and pointer storage](https://docs.github.com/en/repositories/working-with-files/managing-large-files/installing-git-large-file-storage) — The LFS client is a separate prerequisite; [pointer storage](https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-git-large-file-storage) and [host quotas](https://docs.github.com/en/billing/concepts/product-billing/git-lfs) affect whether a clone can materialize assets. Live reference reviewed; target execution and README adoption remain unverified.

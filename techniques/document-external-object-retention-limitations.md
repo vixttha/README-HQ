@@ -28,8 +28,8 @@
 
 **Example (illustrative).** A historical pointer remains while access to its actual payload must be checked.
 
-**Limits.** Inspect exact parent and dependency refs and authorized object access. Test initialization or fetch in an isolated checkout; do not advance a dependency pin when the reader only intends to materialize it. The illustrative example is not an executed result.
+**Limits.** Confirm retrieval rights and any cost limits first. Do not purge objects or rewrite history to investigate retention; record host-specific limitations separately. The example is illustrative, not an executed result.
 
-**Result to check.** Retrieve the exact authorized historical object or report it unavailable.
+**Result to check.** In an authorized disposable checkout at the historical commit, record the pointer's SHA-256 and size, attempt retrieval through the approved host, and compare the bytes with both fields. Record inaccessible objects as unavailable without changing history or deleting storage.
 
-**Evidence.** [Primary research lead](https://git-scm.com/docs/gitsubmodules). Proposed documentation adaptation, not an independently executed target check.
+**Evidence.** [GitHub LFS storage and billing](https://docs.github.com/en/repositories/working-with-files/managing-large-files/removing-files-from-git-large-file-storage) — The host manages object retention separately from Git history; [billing and access limits](https://docs.github.com/en/billing/concepts/product-billing/git-lfs) can also prevent retrieval. A retained pointer is not an availability guarantee. Live reference reviewed; target execution and README adoption remain unverified.
