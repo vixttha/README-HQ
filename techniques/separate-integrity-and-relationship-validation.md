@@ -26,10 +26,10 @@
 
 **Example (illustrative).** A fixture passes structural inspection but has a relationship violation detected by another check.
 
-**Limits.** Use a disposable copy with the actual engine and connection configuration. Do not treat opening a file or one integrity check as proof of schema, relationship or crash-durability correctness. The illustrative example is not an executed result.
+**Limits.** Use a deliberately prepared fixture, never disable constraints or insert invalid data in production. A clean structural and relationship report is still not a complete business-rule or durability check. The example is illustrative, not an executed result.
 
-**Result to check.** In a disposable fixture, inspect structural integrity and foreign-key violations independently; confirm the documented results and never modify a production database.
+**Result to check.** In a disposable fixture constructed with a known orphan relationship, run `PRAGMA main.integrity_check` and `PRAGMA main.foreign_key_check`. Confirm the structural result and relationship violation independently; test domain invariants with their own queries.
 
-**Evidence.** [Primary research lead](https://www.sqlite.org/pragma.html). Proposed documentation adaptation, not an independently executed target check.
+**Evidence.** [SQLite integrity_check and foreign_key_check](https://www.sqlite.org/pragma.html#pragma_integrity_check) — Structural checks do not detect foreign-key violations; [the dedicated relationship check](https://www.sqlite.org/pragma.html#pragma_foreign_key_check) reports those separately. Live reference reviewed; target execution and README adoption remain unverified.
 
 **Source reconciliation (2026-12-08).** [PRAGMA integrity_check and foreign_key_check](https://www.sqlite.org/pragma.html#pragma_integrity_check). Structural integrity checking does not report foreign-key violations; use the separate relationship check. Live reference. This establishes source context only; the target check has not been executed.

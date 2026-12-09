@@ -26,10 +26,10 @@
 
 **Example (illustrative).** A durability-sensitive fixture records its synchronization mode alongside journal mode.
 
-**Limits.** Use a disposable copy with the actual engine and connection configuration. Do not treat opening a file or one integrity check as proof of schema, relationship or crash-durability correctness. The illustrative example is not an executed result.
+**Limits.** Do not infer power-loss durability from an ordinary successful commit. Filesystem and VFS behavior also matter; avoid destructive crash simulations on real data. The example is illustrative, not an executed result.
 
-**Result to check.** Read back journal and synchronous settings on a disposable database; compare with the stated durability guarantee without deliberately disrupting live equipment.
+**Result to check.** On every relevant disposable connection, query `PRAGMA main.journal_mode` and `PRAGMA main.synchronous` and map the returned integer to the documented setting. Compare the pair against the project's stated crash model; report configuration inspection separately from actual crash testing.
 
-**Evidence.** [Primary research lead](https://www.sqlite.org/pragma.html). Proposed documentation adaptation, not an independently executed target check.
+**Evidence.** [SQLite synchronous modes](https://www.sqlite.org/pragma.html#pragma_synchronous) — The setting interacts with journal mode and failure type; FULL in WAL and FULL in rollback-journal mode do not necessarily offer identical power-loss durability. Live reference reviewed; target execution and README adoption remain unverified.
 
 **Source reconciliation (2026-12-08).** [PRAGMA synchronous](https://www.sqlite.org/pragma.html#pragma_synchronous). Durability depends on synchronous and journal settings plus failure conditions. A successful commit is not universal power-loss protection. Live reference. This establishes source context only; the target check has not been executed.

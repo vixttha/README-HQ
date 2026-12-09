@@ -26,10 +26,10 @@
 
 **Example (illustrative).** A fixture reports WAL mode only after querying its effective setting.
 
-**Limits.** Use a disposable copy with the actual engine and connection configuration. Do not treat opening a file or one integrity check as proof of schema, relationship or crash-durability correctness. The illustrative example is not an executed result.
+**Limits.** Do not change a production journal mode for a documentation demonstration. Use a closed fixture copy and document the relevant storage, concurrency and engine prerequisites. The example is illustrative, not an executed result.
 
-**Result to check.** Request the documented mode on a disposable database, read back the actual mode and repeat on a fresh connection.
+**Result to check.** Use a disposable file-backed database and record the result of `PRAGMA main.journal_mode=WAL`, then query `PRAGMA main.journal_mode` on the same connection and on a fresh connection. Record a declined change rather than reporting the requested mode as effective.
 
-**Evidence.** [Primary research lead](https://www.sqlite.org/pragma.html). Proposed documentation adaptation, not an independently executed target check.
+**Evidence.** [SQLite journal_mode](https://www.sqlite.org/pragma.html#pragma_journal_mode) — A mode request returns the resulting mode, and a change is restricted by database type and transaction state. Live reference reviewed; target execution and README adoption remain unverified.
 
 **Source reconciliation (2026-12-08).** [PRAGMA journal_mode](https://www.sqlite.org/pragma.html#pragma_journal_mode). The returned effective mode can differ from a requested setting; some modes are not supported in every context. Live reference. This establishes source context only; the target check has not been executed.

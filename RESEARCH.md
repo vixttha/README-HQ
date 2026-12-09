@@ -536,3 +536,13 @@ Nine existing records received claim-specific references, distinct limits and co
 - [identify-database-connection-local-settings](techniques/identify-database-connection-local-settings.md)
 - [document-database-read-only-opening-behavior](techniques/document-database-read-only-opening-behavior.md)
 - [identify-the-actual-database-format-version](techniques/identify-the-actual-database-format-version.md)
+
+### v0.1.11 SQLite family closure — documentation pass only
+
+Refined the remaining five SQLite records using their specific official manual sections. All ten SQLite records and all four Git LFS records now have mechanism-specific sources, limits and concrete proposed checks. Kept SQLite effective journal mode, durability, contention, attachment scope and structural versus relationship checks separate; none substitutes for another. All 14 remain unverified because the target documentation checks have not been executed. These are live sources, and this bounded documentation review does not close the library-wide research or semantic review.
+
+- [document-the-effective-database-journal-mode](techniques/document-the-effective-database-journal-mode.md)
+- [document-transaction-durability-configuration](techniques/document-transaction-durability-configuration.md)
+- [explain-database-lock-diagnostic-meaning](techniques/explain-database-lock-diagnostic-meaning.md)
+- [name-supported-database-attachment-scope](techniques/name-supported-database-attachment-scope.md)
+- [separate-integrity-and-relationship-validation](techniques/separate-integrity-and-relationship-validation.md)

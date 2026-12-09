@@ -1066,14 +1066,18 @@
       "scope": "Git mechanisms only; no exhaustive source or semantic closure."
     },
     "lfs_sqlite_followup": {
-      "technique_records_refined": 9,
+      "technique_records_refined": 14,
       "new_claim_specific_notes": 7,
-      "existing_notes_refined": 2,
-      "reader_checks_rewritten": 9,
-      "specific_limits_rewritten": 9,
-      "live_references": 9,
+      "existing_notes_refined": 7,
+      "reader_checks_rewritten": 14,
+      "specific_limits_rewritten": 14,
+      "live_references": 14,
       "evidence_promotions": 0,
-      "scope": "Git LFS and SQLite source mechanisms; target execution and exhaustive review incomplete."
+      "scope": "Git LFS and SQLite source mechanisms; target execution and exhaustive review incomplete.",
+      "family_coverage": {
+        "git_lfs": 4,
+        "sqlite": 10
+      }
     }
   }
 }
