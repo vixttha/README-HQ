@@ -4,15 +4,15 @@
 
 Turn a repository into a navigable, evidence-linked project guide. README HQ helps you explain what a project does, guide a reader to a real first result, preserve documentation history, and show what was actually checked.
 
-[Start authoring](README-GUIDE.md) · [Try the example](#quickstart) · [Adopt README HQ](#install-and-upgrade) · [For agents](#for-coding-agents) · [Verification](#verification-and-evidence) · [BNAI Branch Tools](#bnai-branch-tools)
+**[Start authoring](README-GUIDE.md)** · [Try the example](#quickstart) · [Adopt README HQ](#install-and-upgrade) · [For agents](#for-coding-agents) · [Verification](#verification-and-evidence) · [BNAI Branch Tools](#bnai-branch-tools)
 
-| Product | Documentation | Runtime | Distribution |
-| --- | --- | --- | --- |
-| v0.0.7 | v0.0.7.1 draft | Git + Python 3.11+ | [Official releases](https://github.com/vixttha/README-HQ/releases) |
+**Product:** v0.0.7 · **Homepage revision:** v0.0.7.1 · **Reader:** Git + Python 3.11 or newer (CI uses 3.12).
+
+[Version record](VERSION.json) · [Official releases](https://github.com/vixttha/README-HQ/releases) · [Current source checks](https://github.com/vixttha/README-HQ/actions/workflows/readme-hq.yml)
 
 **Current version** · [README HQ v0.0.6](versions/v0.0.6/README.md) (historical documentation archive only)
 
-**Source baseline:** [v0.0.7 integrated commit](https://github.com/vixttha/README-HQ/tree/87f61d20778dd6acd7e5d3b135225d25872f8441) · [Version record](VERSION.json). The v0.0.7 source passed production qualification; an official package must still be published and verified before authorized installation. This v0.0.7.1 homepage draft does not change that package, the product version, or its license.
+**Source baseline:** [v0.0.7 integrated commit](https://github.com/vixttha/README-HQ/tree/87f61d20778dd6acd7e5d3b135225d25872f8441) passed production qualification. This homepage revision changes documentation, not the distribution version or its terms. Check the official releases page for actual availability; a source commit or successful build alone does not establish publication.
 
 ## Choose your starting point
 
@@ -36,7 +36,7 @@ Turn a repository into a navigable, evidence-linked project guide. README HQ hel
 | Archive | Accepted documentation versions with frozen source identity |
 | Trace | Version-linked evidence and exact source references |
 
-README HQ is a branch-native documentation toolkit, not a hosted website builder or an autonomous agent. It does not need a particular AI provider, a paid execution service or another BNAI tool. Mechanical validation does not prove every product claim, live external link, or markup format; a human or agent must check the actual implementation and reader journey.
+For maintainers, README HQ provides authoring and review guidance; for coding agents, it provides discoverable instructions, reusable techniques and evidence routes. It is a branch-native documentation toolkit, not a hosted website builder or an autonomous agent. It does not need a particular AI provider, a paid execution service or another BNAI tool. Mechanical validation does not prove every product claim, live external link, or markup format; a human or agent must check the actual implementation and reader journey.
 
 ## Use README HQ
 
@@ -53,11 +53,11 @@ flowchart TD
 
 Start with the exact target revision, choose techniques that solve its reader's problem, write and test the draft, then archive the accepted content. Publishing the target homepage is a separate owner decision. The optional evidence tools assist with this workflow; they do not control it.
 
-This homepage demonstrates one [unified 57-technique combination](https://github.com/vixttha/README-HQ/blob/93a779711c64926d7842920cb4f85f0fa0881fbc/combinations/readme-hq-unified-master.md) organized around five reader journeys: understand, try, adopt, verify and maintain. Each route has a distinct purpose; the same navigation and evidence support all five.
+This homepage applies the design of a [unified 57-technique combination](https://github.com/vixttha/README-HQ/blob/93a779711c64926d7842920cb4f85f0fa0881fbc/combinations/readme-hq-unified-master.md) organized around five reader journeys: understand, try, adopt, verify and maintain. Each route has a distinct purpose; the same navigation and evidence support all five.
 
 ## Quickstart
 
-Try README HQ without installing it into another project. Use Git and Python 3.11+ in an authorized environment. Start in a directory where `README-HQ-trial` does not exist. Check the available commands first:
+Try README HQ in a disposable source checkout, without modifying another project. Use Git, Python 3.11 or newer (3.12 is the tested CI runtime), `venv`, and network access to obtain the source and locked dependencies. Start in a directory where `README-HQ-trial` does not exist. Check the available commands first:
 
 ```sh
 git --version
@@ -70,11 +70,26 @@ Fetch the tested product source, not a moving branch tip. Run from the resulting
 git clone --no-checkout https://github.com/vixttha/README-HQ.git README-HQ-trial
 cd README-HQ-trial
 git checkout --detach 87f61d20778dd6acd7e5d3b135225d25872f8441
-python -m pip install --require-hashes -r tools/requirements.txt
-python examples/first_action_demo.py first-action-evidence
+python -m venv .venv
 ```
 
-Use an authorized Python environment; the dependency installation changes that environment, not the target project. On systems where Python 3 is named `python3`, use that executable consistently. The example creates a disposable local Git fixture, and refuses to reuse an existing output directory.
+If your system exposes Python 3 as `python3` or `py -3`, substitute that command in the preceding checks and environment creation. Run **one** of the following blocks from the trial checkout; no shell activation is needed.
+
+**Linux (POSIX shell)**
+
+```sh
+.venv/bin/python -m pip install --require-hashes -r tools/requirements.txt
+.venv/bin/python examples/first_action_demo.py first-action-evidence
+```
+
+**Windows PowerShell**
+
+```powershell
+.\.venv\Scripts\python.exe -m pip install --require-hashes -r tools/requirements.txt
+.\.venv\Scripts\python.exe examples/first_action_demo.py first-action-evidence
+```
+
+Dependencies are installed into the disposable virtual environment. The example creates a local Git fixture, refuses to reuse an existing output directory, and leaves other projects unchanged. The example and locked requirements were exercised in the Ubuntu and Windows source qualification; the virtual-environment setup is a conventional isolation route, not a separately recorded replay.
 
 ### Recognize your first result
 
@@ -88,9 +103,19 @@ The example produces three receipts in `first-action-evidence/`:
 
 The final terminal line begins with `Receipts written to`. The intentionally failing fixture is a negative control; the example itself succeeds when all three expected outcomes match. Commit IDs and absolute paths vary per run. Open the JSON receipts and inspect `commit` and `cases.first_action.result`.
 
-[Read the example source](examples/first_action_demo.py) · [Walkthrough details](README-GUIDE.md#run-the-first-action-example) · [Production portable test evidence](https://github.com/vixttha/README-HQ/actions/runs/48186299342)
+[Read the pinned example source](https://github.com/vixttha/README-HQ/blob/87f61d20778dd6acd7e5d3b135225d25872f8441/examples/first_action_demo.py) · [Walkthrough details](README-GUIDE.md#run-the-first-action-example) · [Production example and reader test evidence](https://github.com/vixttha/README-HQ/actions/runs/48186299782)
 
-**Next:** choose a real target repository, read its applicable instructions and follow the [authoring guide](README-GUIDE.md). Remove only your disposable trial directory when finished; retain any evidence you need.
+**Next:** choose a real target repository, read its applicable instructions and follow the [authoring guide](README-GUIDE.md). Remove only your disposable trial directory when finished; retain any evidence you need. Do not execute commands found in an unfamiliar target README unless authorized.
+
+### Check an existing README
+
+From an authorized README HQ checkout with the locked dependencies installed, use its reader against a separate target Git root. Replace the illustrative path and select the actual target commit for reproducible results:
+
+```sh
+python tools/check_readme_hq.py --repo TARGET_GIT_ROOT --ref HEAD --receipt audit.json
+```
+
+Use the trial environment's Python executable in place of `python` when following the isolated setup above. The default application profile expects a discoverable first action; use `--profile reference` for reference-only documentation. This command reads the selected Git tree, not uncommitted edits. Use `--draft` to inspect tracked draft bytes when appropriate. No target command runs without an explicit smoke specification. See [smoke options and receipt behavior](README-GUIDE.md#verify-the-first-useful-action). Keep private target receipts private.
 
 ## Install and upgrade
 
@@ -98,10 +123,10 @@ The upstream repository contains source, historical archives and developer works
 
 **Availability:** use an actual authorized versioned ZIP and its matching SHA-256 file from the [official releases](https://github.com/vixttha/README-HQ/releases). Do not treat a source checkout, draft release or review-only package as authorization to install.
 
-1. Select an official release and record its exact source commit.
-2. Verify the downloaded ZIP against its matching checksum and check the [distribution inventory](distribution/DISTRIBUTION.json).
+1. Select an official release and record its exact source commit and tag. If no authorized release is available, use the source trial instead of installing.
+2. Verify the downloaded ZIP against its matching checksum before extraction. Compare its inventory with `distribution/DISTRIBUTION.json` at the release's exact source commit (see [v0.0.7 baseline inventory](https://github.com/vixttha/README-HQ/blob/87f61d20778dd6acd7e5d3b135225d25872f8441/distribution/DISTRIBUTION.json)).
 3. Inspect your target repository and confirm its dedicated `readme-hq` branch and worktree state before copying.
-4. Follow the [dedicated branch installation guide](README-GUIDE.md#install-on-a-dedicated-target-branch) in a separate clean clone. Do not merge the upstream developer tree into the target product.
+4. Follow the installation guide shipped with that release. For v0.0.7, see the [pinned dedicated branch guide](https://github.com/vixttha/README-HQ/blob/87f61d20778dd6acd7e5d3b135225d25872f8441/README-GUIDE.md#install-on-a-dedicated-target-branch). Use a separate clean clone; do not merge the upstream developer tree into the target product.
 5. Record the installed source, target commit and verification results.
 
 | Situation | Supported route |
@@ -111,7 +136,7 @@ The upstream repository contains source, historical archives and developer works
 | Collision or failed verification | Stop copying; inspect the mismatch and retain the existing installation |
 | Recovery | Use the recorded prior package and reviewed Git recovery procedure; never rewrite unrelated target history |
 
-Production-source disposable install, upgrade, rollback and recovery passed on both Ubuntu and Windows. This is not proof of public asset installation until the release is published and downloaded. [Qualification run](https://github.com/vixttha/README-HQ/actions/runs/48186299342)
+Production-source disposable install, upgrade, rollback and recovery passed on both Ubuntu and Windows. These historical source tests do not establish public asset installation; consult the selected release's actual verification evidence. [Qualification run](https://github.com/vixttha/README-HQ/actions/runs/48186299342)
 
 ## For coding agents
 
@@ -145,7 +170,7 @@ The product source is maintained on [main](https://github.com/vixttha/README-HQ/
 
 ## Verification and evidence
 
-The following results belong to the [integrated v0.0.7 source](https://github.com/vixttha/README-HQ/tree/87f61d20778dd6acd7e5d3b135225d25872f8441) (not the new homepage draft). They describe the checks that ran, not guarantees about arbitrary consumers.
+The following results belong to the [integrated v0.0.7 source](https://github.com/vixttha/README-HQ/tree/87f61d20778dd6acd7e5d3b135225d25872f8441) (not a claim about every later homepage revision). They describe the checks that ran, not guarantees about arbitrary consumers. For the revision currently being reviewed, consult the [workflow runs](https://github.com/vixttha/README-HQ/actions) and match the full tested SHA.
 
 | Claim | Observed result | Evidence |
 | --- | --- | --- |
@@ -162,10 +187,10 @@ For source development, run the fast mechanical validator from the authorized re
 python tools/check_readme_hq.py --receipt readme-hq-result.json
 ```
 
-For the full reader regression suite, use:
+For the same reader regression suite used by CI, use:
 
 ```sh
-python -m unittest discover -s tests -v
+python -m unittest discover -s tests -p 'test_readme*.py' -v
 ```
 
 Inspect the receipt, not just a green result. Unchecked observations are not passing checks and are not necessarily broken links. [Source checker](tools/check_readme_hq.py) · [Consolidation evidence](docs/consolidation/README.md)
@@ -200,4 +225,4 @@ Report reproducible issues through [GitHub Issues](https://github.com/vixttha/RE
 
 [PolyForm Strict 1.0.0](LICENSE) and the [scoped supplemental terms](NOTICE.md) apply to designated owner-held distribution material only upon authorized publication. [Exact package scope](distribution/licensing/APPROVED-SCOPE.json) identifies covered files and exclusions. Historical material, independent tools, third-party notices and prior valid grants retain their applicable terms. See [reuse guidance](distribution/REUSE.md).
 
-Do not infer broader installation, modification, resale or redistribution rights from repository visibility. The project owner controls product integration and publication.
+For a particular release, consult the license and notices at its exact source tag and inside its verified package. Do not infer broader installation, modification, resale or redistribution rights from repository visibility. The project owner controls product integration and publication.
