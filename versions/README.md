@@ -16,4 +16,4 @@ The original v0.0.1 roster remains frozen. Later records are development candida
 | [v0.1.0](v0.1.0.json) | Integrated reference library: frozen roster, standalone selection, learning and catalog validation ([PR #171](https://github.com/vixttha/README-HQ/pull/171)) |
 | [v0.1.1](v0.1.1.json) | Knowledge expansion: 166 techniques, 72 combinations, 19 presets; candidate |
 | [v0.1.2](v0.1.2.json) | Specialist expansion: 201 techniques, 107 combinations, 31 presets; candidate |
-| [v0.1.3](v0.1.3.json) | Research expansion: 301 techniques, 107 combinations, 31 presets; candidate |
+| [v0.1.3](v0.1.3.json) | Research expansion: 401 techniques, 107 combinations, 31 presets; candidate |

@@ -423,3 +423,133 @@ Search titles and aliases before adding an entry. Reuse the existing record ID w
 - [Explain skipped workflow job conditions](techniques/explain-skipped-workflow-job-conditions.md) — A workflow has conditional jobs that may not run.
 - [Document timeout applicability](techniques/document-timeout-applicability.md) — A workflow sets a time limit for a job or step.
 - [Document reusable workflow input contracts](techniques/document-reusable-workflow-input-contracts.md) — One workflow calls another with named inputs.
+
+## Documentation practices: embedded
+
+- [Name the exact embedded board target](techniques/name-the-exact-embedded-board-target.md) — Firmware examples require a particular board variant.
+- [Document hardware configuration overlays](techniques/document-hardware-configuration-overlays.md) — A firmware sample needs board-specific peripheral routing.
+- [Distinguish generated hardware configuration from source inputs](techniques/distinguish-generated-hardware-configuration-from-source-inputs.md) — A build emits resolved hardware descriptions.
+- [Document the expected serial console settings](techniques/document-the-expected-serial-console-settings.md) — A board reports results over a serial connection.
+- [Explain peripheral bus address selection](techniques/explain-peripheral-bus-address-selection.md) — A board uses peripherals with configurable bus addresses.
+- [Identify the required hardware wiring state](techniques/identify-the-required-hardware-wiring-state.md) — A firmware sample depends on a particular physical connection.
+- [Describe hardware absence diagnostics](techniques/describe-hardware-absence-diagnostics.md) — A sample may continue or fail when a peripheral is absent.
+- [Document the flashing target selection](techniques/document-the-flashing-target-selection.md) — A flashing tool can address more than one connected device.
+- [Distinguish simulator from physical board outcomes](techniques/distinguish-simulator-from-physical-board-outcomes.md) — A firmware sample supports simulation and real hardware.
+- [Describe hardware measurement calibration inputs](techniques/describe-hardware-measurement-calibration-inputs.md) — A peripheral reports values that depend on configuration or calibration.
+
+## Documentation practices: electronics
+
+- [Separate board power input from signal voltage](techniques/separate-board-power-input-from-signal-voltage.md) — A board accepts power at one voltage and signals at another.
+- [Map pin aliases to physical connectors](techniques/map-pin-aliases-to-physical-connectors.md) — Software pin names differ from physical header markings.
+- [Identify connector direction and orientation](techniques/identify-connector-direction-and-orientation.md) — A connector can be confused with a differently oriented view.
+- [Explain shared peripheral pin multiplexing](techniques/explain-shared-peripheral-pin-multiplexing.md) — A board shares pins among peripheral functions.
+- [Document power budget versus peripheral demand](techniques/document-power-budget-versus-peripheral-demand.md) — Attached modules draw power from a board supply.
+- [Identify supported power-source combinations](techniques/identify-supported-power-source-combinations.md) — A hardware project has several power input options.
+- [Document grounding and reference requirements](techniques/document-grounding-and-reference-requirements.md) — A peripheral connection depends on a shared reference or isolation.
+- [State hardware operating environment limits](techniques/state-hardware-operating-environment-limits.md) — A physical device has specified environmental limits.
+- [Distinguish component tolerance from nominal rating](techniques/distinguish-component-tolerance-from-nominal-rating.md) — A parts specification includes tolerance or variation.
+- [Document board test points and observation scope](techniques/document-board-test-points-and-observation-scope.md) — A hardware verification references a measurement location.
+
+## Documentation practices: blender-assets
+
+- [Distinguish linked and appended asset ownership](techniques/distinguish-linked-and-appended-asset-ownership.md) — A Blender project imports assets from another file.
+- [Explain packed versus external asset dependencies](techniques/explain-packed-versus-external-asset-dependencies.md) — A scene references external files that may be packed.
+- [Document asset library registration](techniques/document-asset-library-registration.md) — Reusable assets appear only in configured libraries.
+- [Document asset catalog identifiers](techniques/document-asset-catalog-identifiers.md) — A library organizes assets into categories.
+- [Describe asset preview generation](techniques/describe-asset-preview-generation.md) — An asset has a generated or custom preview.
+- [Identify linked asset update expectations](techniques/identify-linked-asset-update-expectations.md) — External asset changes may affect dependent scenes.
+- [Document asset library relocatability](techniques/document-asset-library-relocatability.md) — A scene's dependencies may use paths tied to one machine.
+- [Explain editable versus evaluated geometry delivery](techniques/explain-editable-versus-evaluated-geometry-delivery.md) — A project distributes both editable scene data and evaluated outputs.
+- [Name asset instantiation semantics](techniques/name-asset-instantiation-semantics.md) — A scene can use a reusable asset as an instance or local object.
+- [Describe dependency collection for handoff](techniques/describe-dependency-collection-for-handoff.md) — A scene must be shared with all required referenced files.
+
+## Documentation practices: game-export
+
+- [Match export templates to engine revision](techniques/match-export-templates-to-engine-revision.md) — A game build requires engine-specific export templates.
+- [Document export preset identity](techniques/document-export-preset-identity.md) — A game uses named export configurations.
+- [Distinguish debug and release export behavior](techniques/distinguish-debug-and-release-export-behavior.md) — A game can be exported in debug or release form.
+- [Separate game executable from resource pack](techniques/separate-game-executable-from-resource-pack.md) — A distribution includes executable and data artifacts.
+- [Document export resource selection](techniques/document-export-resource-selection.md) — An export includes only selected project resources.
+- [Explain export credential storage boundary](techniques/explain-export-credential-storage-boundary.md) — A platform export uses signing credentials or tokens.
+- [Document headless export applicability](techniques/document-headless-export-applicability.md) — A game engine supports an export without an editor window.
+- [Identify mod pack compatibility identity](techniques/identify-mod-pack-compatibility-identity.md) — A game accepts separate content packs or patches.
+- [Document content pack loading order](techniques/document-content-pack-loading-order.md) — A game loads multiple content packs.
+- [Separate exported game access from editor access](techniques/separate-exported-game-access-from-editor-access.md) — A reader may want to play rather than edit the project.
+
+## Documentation practices: sqlite
+
+- [Document the effective database journal mode](techniques/document-the-effective-database-journal-mode.md) — A database configuration requests a journal mode.
+- [Identify database connection-local settings](techniques/identify-database-connection-local-settings.md) — Some database settings apply per connection.
+- [Separate integrity and relationship validation](techniques/separate-integrity-and-relationship-validation.md) — A database integrity check does not cover every logical constraint.
+- [Document transaction durability configuration](techniques/document-transaction-durability-configuration.md) — Database durability depends on effective synchronization settings.
+- [Explain database schema inspection route](techniques/explain-database-schema-inspection-route.md) — Readers need to understand the actual stored schema.
+- [Identify the actual database format version](techniques/identify-the-actual-database-format-version.md) — An application's persisted format evolves independently of its source release.
+- [Document database read-only opening behavior](techniques/document-database-read-only-opening-behavior.md) — A tool opens an existing database for inspection.
+- [Document database maintenance side effects](techniques/document-database-maintenance-side-effects.md) — A maintenance command changes physical storage or statistics.
+- [Explain database lock diagnostic meaning](techniques/explain-database-lock-diagnostic-meaning.md) — A database operation encounters a lock or busy condition.
+- [Name supported database attachment scope](techniques/name-supported-database-attachment-scope.md) — An application queries more than one database file.
+
+## Documentation practices: postgresql
+
+- [Distinguish logical dump from physical backup](techniques/distinguish-logical-dump-from-physical-backup.md) — A database offers multiple backup methods.
+- [Document database-level versus cluster-level backup scope](techniques/document-database-level-versus-cluster-level-backup-scope.md) — A backup may omit global cluster objects.
+- [Identify backup tool version compatibility](techniques/identify-backup-tool-version-compatibility.md) — A database dump utility may have version-specific compatibility.
+- [Describe selected backup archive format](techniques/describe-selected-backup-archive-format.md) — A backup may be plain SQL or a format handled by a dedicated restore tool.
+- [Document selective restore boundaries](techniques/document-selective-restore-boundaries.md) — A restore can target particular objects instead of an entire database.
+- [Explain backup consistency scope](techniques/explain-backup-consistency-scope.md) — A backup is captured while other operations may occur.
+- [Document point-in-time recovery inputs](techniques/document-point-in-time-recovery-inputs.md) — A recovery process relies on a base backup and retained logs.
+- [Document backup restoration role requirements](techniques/document-backup-restoration-role-requirements.md) — A restore creates objects with ownership or privilege requirements.
+- [Explain restore destination version isolation](techniques/explain-restore-destination-version-isolation.md) — A backup is restored into a separate database environment.
+- [Distinguish replication from independent backup](techniques/distinguish-replication-from-independent-backup.md) — A database copies changes to another system.
+
+## Documentation practices: git-workspaces
+
+- [Explain shared Git metadata across worktrees](techniques/explain-shared-git-metadata-across-worktrees.md) — A repository uses several linked worktrees.
+- [Document branch checkout exclusivity](techniques/document-branch-checkout-exclusivity.md) — A branch may already be checked out in another worktree.
+- [Identify detached worktree purpose](techniques/identify-detached-worktree-purpose.md) — A worktree is used for inspection rather than ongoing development.
+- [Describe safe worktree removal boundaries](techniques/describe-safe-worktree-removal-boundaries.md) — A linked working directory needs cleanup.
+- [Document per-worktree configuration scope](techniques/document-per-worktree-configuration-scope.md) — A repository configures behavior differently in separate worktrees.
+- [Document sparse checkout path coverage](techniques/document-sparse-checkout-path-coverage.md) — A partial working tree deliberately excludes tracked paths.
+- [Distinguish sparse omission from missing tracked files](techniques/distinguish-sparse-omission-from-missing-tracked-files.md) — A tracked path is absent from a sparse working directory.
+- [Identify linked worktree location assumptions](techniques/identify-linked-worktree-location-assumptions.md) — A script expects a conventional repository directory layout.
+- [Explain locked worktree intent](techniques/explain-locked-worktree-intent.md) — A linked working directory may be temporarily unavailable.
+- [Document worktree-specific uncommitted state](techniques/document-worktree-specific-uncommitted-state.md) — Several working directories may each contain pending edits.
+
+## Documentation practices: git-dependencies
+
+- [Document pinned submodule commit identity](techniques/document-pinned-submodule-commit-identity.md) — A repository includes a submodule dependency.
+- [Explain recursive submodule initialization](techniques/explain-recursive-submodule-initialization.md) — A dependency contains further submodules.
+- [Distinguish submodule checkout from source modification](techniques/distinguish-submodule-checkout-from-source-modification.md) — A reader opens a submodule at a recorded revision.
+- [Document submodule URL resolution](techniques/document-submodule-url-resolution.md) — A submodule uses a relative or configured remote URL.
+- [Document missing submodule content symptom](techniques/document-missing-submodule-content-symptom.md) — A normal clone lacks initialized dependency files.
+- [Explain submodule update versus dependency upgrade](techniques/explain-submodule-update-versus-dependency-upgrade.md) — A command can initialize pinned content or intentionally change dependency selection.
+- [Identify Git LFS pointer versus asset bytes](techniques/identify-git-lfs-pointer-versus-asset-bytes.md) — A tracked large asset may be represented by a pointer file.
+- [Document large-object retrieval requirements](techniques/document-large-object-retrieval-requirements.md) — A checkout requires Git LFS or another object provider.
+- [Explain partial large-asset checkout applicability](techniques/explain-partial-large-asset-checkout-applicability.md) — A reader needs only a subset of large assets.
+- [Document external object retention limitations](techniques/document-external-object-retention-limitations.md) — A revision may reference externally stored large objects.
+
+## Documentation practices: docs-publication
+
+- [Distinguish documentation source and published site output](techniques/distinguish-documentation-source-and-published-site-output.md) — A repository builds a separate documentation website.
+- [Document the selected documentation publication source](techniques/document-the-selected-documentation-publication-source.md) — A host can publish from different branches or folders.
+- [Explain repository site base path](techniques/explain-repository-site-base-path.md) — A documentation website lives below a repository-specific URL prefix.
+- [Distinguish preview site from public documentation](techniques/distinguish-preview-site-from-public-documentation.md) — A change is available in a preview environment before publication.
+- [Identify static site generator processing boundary](techniques/identify-static-site-generator-processing-boundary.md) — A host transforms Markdown or other source files during publication.
+- [Document the documentation site entry file](techniques/document-the-documentation-site-entry-file.md) — A host selects among possible landing files.
+- [Explain documentation site custom domain identity](techniques/explain-documentation-site-custom-domain-identity.md) — A site has a custom domain separate from its repository URL.
+- [Document published documentation redirect expectations](techniques/document-published-documentation-redirect-expectations.md) — A documentation URL changes during reorganization.
+- [Separate source link fragments from site anchors](techniques/separate-source-link-fragments-from-site-anchors.md) — A site renderer can generate different heading identifiers.
+- [Document documentation deployment failure location](techniques/document-documentation-deployment-failure-location.md) — A site build fails independently of product runtime.
+
+## Documentation practices: repository-discovery
+
+- [Align repository short description with actual purpose](techniques/align-repository-short-description-with-actual-purpose.md) — A hosting service displays a description outside the README.
+- [Document the repository topic taxonomy](techniques/document-the-repository-topic-taxonomy.md) — A hosting service uses topics for discovery.
+- [Distinguish social preview from product branding assets](techniques/distinguish-social-preview-from-product-branding-assets.md) — A repository has a link-preview image separate from in-page assets.
+- [Document citation file discovery route](techniques/document-citation-file-discovery-route.md) — A host surfaces machine-readable citation metadata.
+- [Identify repository website metadata destination](techniques/identify-repository-website-metadata-destination.md) — A host displays a website link outside the README.
+- [Distinguish repository identity from owner profile](techniques/distinguish-repository-identity-from-owner-profile.md) — A project sits inside an organization or personal profile.
+- [Document archived repository discovery context](techniques/document-archived-repository-discovery-context.md) — A host marks a repository as archived.
+- [Document repository template designation](techniques/document-repository-template-designation.md) — A host offers a template creation route.
+- [Distinguish repository fork identity from upstream identity](techniques/distinguish-repository-fork-identity-from-upstream-identity.md) — A repository is a fork or derivative workspace.
+- [Document repository feature availability](techniques/document-repository-feature-availability.md) — A README routes users to host-specific repository features.
