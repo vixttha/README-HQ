@@ -75,7 +75,56 @@ These examples illustrate the decision process using existing frozen documents a
 
 For README HQ itself, compare the [earlier self-use workspace](https://github.com/vixttha/README-HQ/blob/ecee54aacb293d89a549a78aeac4c8af0053683e/README.md) with the [v0.0.7.2 homepage](https://github.com/vixttha/README-HQ/blob/2966dd7297ac203fa8187c8be8428c44ddb2a016/README.md). The earlier page has useful guide, audit and evidence routes but directs source trials to a historical repair branch. The consolidated page distinguishes the source trial from the intended package, names its pinned checkout and gives recognizable receipt outcomes. Prefer that explicit separation and preserve the agent route. This comparison is a document/source review, not a new comparative usability experiment.
 
-Once the brief is grounded, continue to the draft and verification steps below.
+Once the brief is grounded, select applicable practices and continue to the draft and verification steps below.
+
+## Select and apply documentation techniques
+
+Start with the reader task in the [authoring brief](#understand-the-repository-before-writing), not a preferred visual layout or a list of techniques to maximize. The independent [README Technique Library v0.1.11](https://github.com/vixttha/README-HQ/tree/792c4647fe7746206acf68627e82adaff1af7013) is an optional knowledge source. Use the smallest applicable selection. Keep its definitions and tooling in the library; author original target documentation under the applicable terms.
+
+| Selection | When it helps | Decision |
+| --- | --- | --- |
+| Technique | One specific gap, such as an unclear first result | Choose the individual practice when broader redesign is unnecessary. |
+| Combination | Several related gaps in one reader journey | Compare the ordered practices and retain only those that solve actual target problems. |
+| Preset | A new or substantially incomplete homepage with multiple reader journeys | Treat it as a starting strategy, not a mandatory template. Resolve it and omit irrelevant or unsupported practices. |
+
+### Discover and compare candidates
+
+For browser-only use, open the pinned [task index](https://github.com/vixttha/README-HQ/blob/792c4647fe7746206acf68627e82adaff1af7013/catalog/README.md) and [JSON index](https://github.com/vixttha/README-HQ/blob/792c4647fe7746206acf68627e82adaff1af7013/catalog/index.json). Search by reader task, project shape, title, alias or stable ID. Open the original record and its referenced active steps. For an authorized local library checkout, use Python 3.12 or newer from that checkout's root. Verify the checkout is the selected full commit before using its catalog:
+
+```sh
+git rev-parse HEAD
+python tools/catalog.py search --task quickstart --kind combination --json
+python tools/catalog.py recommend cli --task quickstart --json
+python tools/catalog.py resolve preset-cli-toolkit --json
+python tools/catalog.py resolve pinned-walkthrough-with-evidence --json
+```
+
+The example uses the CLI tag and quickstart reader task; substitute the actual task, tag and selected record. The first command must report the approved library SHA (for this example, `792c4647fe7746206acf68627e82adaff1af7013`). Search and recommendation are deterministic discovery, not a judgment of suitability. The resolver expands the ordered selection and removes repeated technique IDs; it does not execute the target. Read applicability, prerequisites, limits and evidence before deciding. If a historical ID resolves to an active replacement, record both IDs and the reason for using the replacement. Do not select an unresolved or retired record. If the library is unavailable, continue with target evidence and the standalone authoring guide without claiming a catalog selection.
+
+### Apply and retain the decision
+
+1. Compare the plausible candidates against the actual target task, evidence, existing content and constraints. Explain why each would help or would not help; use a single practice when that is enough.
+2. Resolve selected combinations or presets at the same library revision. Keep the first occurrence of each applicable technique, identify overlap with existing content and omit unsuitable steps with a short reason.
+3. Write or revise only the relevant target sections. Retain valid content, use the target's real commands and assets, link local supporting documents relatively, and use immutable links for claims about other revisions.
+4. Retain the target commit, library commit, selected ID or IDs, decision and rationale, changed section, expected reader result and actual verification status in the existing draft or audit. For a preset, retain its ID and the applicable resolved techniques. Do not require a new record file.
+5. Test the documented action at the relevant target revision with the existing reader and smoke workflow. Record discovery, execution and continuity/handoff independently; a successful unrelated command or a green catalog check cannot prove reader success. When verification is incomplete, describe the gap. Preserve private decisions locally.
+
+### Worked selection: README HQ's own source trial
+
+The target is the [integrated v0.0.7.3 homepage](https://github.com/vixttha/README-HQ/blob/d18b843a61b06087249102e355143142f8235cd7/README.md). Its existing quickstart has an isolated example, separate Linux/Windows commands and three expected receipt outcomes. The problem is helping a reader recognize the real outcome and reach matching evidence without rebuilding a working homepage.
+
+| Candidate at v0.1.11 | Decision and reason |
+| --- | --- |
+| [CLI toolkit preset](https://github.com/vixttha/README-HQ/blob/792c4647fe7746206acf68627e82adaff1af7013/presets/preset-cli-toolkit.md) | Decline wholesale application. Its 23 resolved practices include broader release and maintenance concerns already addressed or outside this targeted change. |
+| [CLI onboarding combination](https://github.com/vixttha/README-HQ/blob/792c4647fe7746206acf68627e82adaff1af7013/combinations/cli-onboarding.md) | Adapt selectively. Preserve working platform-specific commands and add an explicit recovery route when expected receipts are missing. |
+| [Pinned walkthrough with evidence](https://github.com/vixttha/README-HQ/blob/792c4647fe7746206acf68627e82adaff1af7013/combinations/pinned-walkthrough-with-evidence.md) | Adapt the evidence and outcome route. Its five-step scope matches a repeatable source trial; prior pilot evidence is not proof of a fresh README HQ reader journey. |
+| [Recognizable first result](https://github.com/vixttha/README-HQ/blob/792c4647fe7746206acf68627e82adaff1af7013/techniques/first-success-milestone.md) | Already present. Preserve the three distinct receipt outcomes rather than adding another success example. |
+
+The applied change is in the [homepage quickstart](README.md#recognize-your-first-result): keep the existing expected results and add an explicit recovery decision and evidence route. Verify that a reader can distinguish the expected negative control from a failed demo and locate the exact source check. The existing first-action example regression checks the receipt outcomes; the source review establishes the new documentation route, not a fresh human or independent agent usability witness.
+
+### Public learning intake compatibility
+
+Use the existing [learning intake](learning/README.md) only for applicable public evidence. Its current schema accepts one technique or a combination with 2–12 distinct active steps, not a preset or a larger combination as a direct finding. The released library can resolve both. Preserve the larger selection's ID, library revision, ordered resolved techniques and adaptation rationale in the existing target notes; submit only the supported individual techniques or eligible combinations when a public receipt is needed. Do not mislabel component receipts as direct verification of the original preset or larger combination. This is a documented compatibility boundary, not a reason to fork the library or weaken intake validation. Native broader intake support belongs to a later reviewed package change.
 
 ## Verify the first useful action
 
@@ -132,7 +181,7 @@ Replace APPROVED_SHA with the approved full SHA and EMPTY_DESTINATION with a new
 4. Use a distinct publication change to promote the accepted README to the homepage when authorized. Recheck relative paths in that destination. Record the resulting commit, public status, and CI evidence if run.
 5. Link to the frozen copy when answering a request for a specific version. Report a working draft, an accepted archive, and a published homepage with their observed statuses.
 
-Use [the audit workflow](audits/README.md) to examine an existing repository before drafting. Browse the [README Technique Library](https://github.com/vixttha/README-HQ/tree/README-Technique-Library) for techniques and combinations; record selected IDs, the exact library commit, owner rationale and target verification.
+Use [the audit workflow](audits/README.md) to examine an existing repository before drafting. Use the [technique selection and application workflow](#select-and-apply-documentation-techniques) when reusable knowledge is useful; record selected IDs, the exact library commit, rationale and target verification.
 
 A local smoke check with an expected file requires new or changed bytes by default. Use `expected.file_mode` to require `created` or `updated` specifically, or specify `exists` when existence alone is the intended result. Use `expected.file_sha256` for an exact expected digest.
 

@@ -6,13 +6,13 @@ Turn a repository into a navigable, evidence-linked project guide. README HQ hel
 
 **[Start authoring](README-GUIDE.md)** · [Try the example](#quickstart) · [Adopt README HQ](#install-and-upgrade) · [For agents](#for-coding-agents) · [Verification](#verification-and-evidence) · [BNAI Branch Tools](#bnai-branch-tools)
 
-**Development revision:** v0.0.7.3 · **Intended standalone package:** v0.0.7 · **Reader:** Git + Python 3.11 or newer (CI uses 3.12).
+**Development revision:** v0.0.7.4 · **Intended standalone package:** v0.0.7 · **Reader:** Git + Python 3.11 or newer (CI uses 3.12).
 
 [Version record](VERSION.json) · [Official releases](https://github.com/vixttha/README-HQ/releases) · [Current source checks](https://github.com/vixttha/README-HQ/actions/workflows/readme-hq.yml)
 
-**Current version** · [README HQ v0.0.6](versions/v0.0.6/README.md) (historical documentation archive only). The current development revision is v0.0.7.3; archive version and official package publication are independent.
+**Current version** · [README HQ v0.0.6](versions/v0.0.6/README.md) (historical documentation archive only). The current development revision is v0.0.7.4; archive version and official package publication are independent.
 
-**Source baseline:** [v0.0.7 integrated commit](https://github.com/vixttha/README-HQ/tree/87f61d20778dd6acd7e5d3b135225d25872f8441) passed production qualification. The v0.0.7.3 development revision improves source-facing authoring guidance on the v0.0.7.2 consolidation baseline; it does not change the distribution bytes, package version or terms. Check the official releases page for actual availability; a source commit or successful build alone does not establish publication.
+**Source baseline:** [v0.0.7 integrated commit](https://github.com/vixttha/README-HQ/tree/87f61d20778dd6acd7e5d3b135225d25872f8441) passed production qualification. The v0.0.7.4 development revision adds source-facing technique selection and application guidance on the integrated v0.0.7.3 baseline; it does not change the distribution bytes, package version or terms. Check the official releases page for actual availability; a source commit or successful build alone does not establish publication.
 
 ## Choose your starting point
 
@@ -50,7 +50,7 @@ flowchart TD
     G --> H["Owner-authorized homepage publication"]
 ```
 
-Start with the exact target revision and [an evidence-backed authoring brief](README-GUIDE.md#understand-the-repository-before-writing): identify the real product, reader and first useful result before selecting techniques. Write and test the draft, then archive the accepted content. Publishing the target homepage is a separate owner decision. The optional evidence tools assist with this workflow; they do not control it.
+Start with the exact target revision and [an evidence-backed authoring brief](README-GUIDE.md#understand-the-repository-before-writing): identify the real product, reader and first useful result before [selecting and applying techniques](README-GUIDE.md#select-and-apply-documentation-techniques). Write and test the draft, then archive the accepted content. Publishing the target homepage is a separate owner decision. The optional evidence tools assist with this workflow; they do not control it.
 
 The v0.0.7.1 homepage design applied a [unified 57-technique combination](https://github.com/vixttha/README-HQ/blob/93a779711c64926d7842920cb4f85f0fa0881fbc/combinations/readme-hq-unified-master.md) organized around five reader journeys: understand, try, adopt, verify and maintain. Each route has a distinct purpose; the same navigation and evidence support all five. That historical design pin is retained; new selections use the released library (1,000 retained techniques, 107 combinations, 31 presets).
 
@@ -101,6 +101,8 @@ The example produces three receipts in `first-action-evidence/`:
 | `url-unchecked.json` | `unchecked` — URL probe not executed |
 
 The final terminal line begins with `Receipts written to`. The intentionally failing fixture is a negative control; the example itself succeeds when all three expected outcomes match. Commit IDs and absolute paths vary per run. Open the JSON receipts and inspect `commit` and `cases.first_action.result`.
+
+If the demo exits unsuccessfully, a receipt is missing, or its outcome differs from the table, do not treat the trial as successful. Inspect the terminal error, the prerequisites and the generated receipt if present. Preserve the failed result and retry in a fresh output directory after correcting the cause. The expected `failing.json` receipt alone does not mean the demo failed. Compare the actual run to the pinned example and qualification evidence below.
 
 [Read the pinned example source](https://github.com/vixttha/README-HQ/blob/87f61d20778dd6acd7e5d3b135225d25872f8441/examples/first_action_demo.py) · [Walkthrough details](README-GUIDE.md#run-the-first-action-example) · [Production example and reader test evidence](https://github.com/vixttha/README-HQ/actions/runs/48186299782)
 
