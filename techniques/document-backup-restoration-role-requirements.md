@@ -28,6 +28,8 @@
 
 **Limits.** Check source and restore tool versions, backup type and required roles. Exercise restoration in a separate disposable destination; never infer that a live database is safe to overwrite. The illustrative example is not an executed result.
 
-**Result to check.** Test with an authorized temporary destination and inspect object ownership.
+**Result to check.** Restore a trusted synthetic dump into a disposable database using the documented roles; compare ownership and granted permissions with expected values.
 
 **Evidence.** [Primary research lead](https://www.postgresql.org/docs/current/backup.html). Proposed documentation adaptation, not an independently executed target check.
+
+**Source reconciliation (2026-12-08).** [PostgreSQL 18 SQL dump and restore](https://www.postgresql.org/docs/18/backup-dump.html). Dump and restore permissions differ; verify role ownership and grants rather than defaulting to elevated access. Edition-specific documentation; not an immutable commit. This establishes source context only; the target check has not been executed.

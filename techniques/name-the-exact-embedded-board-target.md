@@ -29,6 +29,8 @@
 
 **Limits.** Use the exact supported board revision, peripheral configuration and manufacturer limits. A simulator or successful build does not establish safe physical wiring or device behavior. The illustrative example is not an executed result.
 
-**Result to check.** Compare the target with the supported build configuration.
+**Result to check.** Confirm the configured board identifier and revision against the supported sample, then run a compile-only check before any authorized physical flash.
 
 **Evidence.** [Primary research lead](https://docs.zephyrproject.org/latest/samples/drivers/adc/adc_dt/README.html). Proposed documentation adaptation, not an independently executed target check.
+
+**Source reconciliation (2026-12-08).** [Board-specific ADC sample](https://github.com/zephyrproject-rtos/zephyr/blob/19bec87e35050ad2c81be43a6d89a5b5cdc332b1/samples/drivers/adc/adc_dt/README.rst#L12-L16). The sample states ADC channels and pins are board-specific; identify the exact target and consult manufacturer documentation. This establishes source context only; the target check has not been executed.

@@ -28,6 +28,8 @@
 
 **Limits.** Use synthetic events and the documented access role. Never expose production secrets or personal data; preserve event identity and time basis when comparing records. The illustrative example is not an executed result.
 
-**Result to check.** Simulate a benign destination failure and inspect the recorded outcome.
+**Result to check.** In a disposable environment, simulate an unavailable log sink and inspect the documented diagnostic, buffering or fallback behavior.
 
 **Evidence.** [Primary research lead](https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html). Proposed documentation adaptation, not an independently executed target check.
+
+**Source reconciliation (2026-12-08).** [Verification](https://github.com/OWASP/CheatSheetSeries/blob/560f4909c65fd272ee04b6c4e4b4c0c94e87f108/cheatsheets/Logging_Cheat_Sheet.md#L246-L258). The guide explicitly recommends testing logging failures; application success does not prove log delivery. This establishes source context only; the target check has not been executed.

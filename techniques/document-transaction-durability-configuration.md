@@ -28,6 +28,8 @@
 
 **Limits.** Use a disposable copy with the actual engine and connection configuration. Do not treat opening a file or one integrity check as proof of schema, relationship or crash-durability correctness. The illustrative example is not an executed result.
 
-**Result to check.** Inspect the effective settings and limit the claim to documented behavior.
+**Result to check.** Read back journal and synchronous settings on a disposable database; compare with the stated durability guarantee without deliberately disrupting live equipment.
 
 **Evidence.** [Primary research lead](https://www.sqlite.org/pragma.html). Proposed documentation adaptation, not an independently executed target check.
+
+**Source reconciliation (2026-12-08).** [PRAGMA synchronous](https://www.sqlite.org/pragma.html#pragma_synchronous). Durability depends on synchronous and journal settings plus failure conditions. A successful commit is not universal power-loss protection. Live reference. This establishes source context only; the target check has not been executed.

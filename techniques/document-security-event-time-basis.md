@@ -28,6 +28,8 @@
 
 **Limits.** Use synthetic events and the documented access role. Never expose production secrets or personal data; preserve event identity and time basis when comparing records. The illustrative example is not an executed result.
 
-**Result to check.** Compare generated event timestamps with the documented time representation.
+**Result to check.** Compare timestamp format and clock basis for synthetic events across two test components and note any measured skew.
 
 **Evidence.** [Primary research lead](https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html). Proposed documentation adaptation, not an independently executed target check.
+
+**Source reconciliation (2026-12-08).** [Clock synchronization](https://github.com/OWASP/CheatSheetSeries/blob/560f4909c65fd272ee04b6c4e4b4c0c94e87f108/cheatsheets/Logging_Cheat_Sheet.md#L238). The guide recommends clock synchronization; actual timestamp precision, zone and known skew remain implementation-specific. This establishes source context only; the target check has not been executed.

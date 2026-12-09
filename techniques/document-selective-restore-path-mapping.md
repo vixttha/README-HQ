@@ -28,6 +28,8 @@
 
 **Limits.** Use a disposable backup repository and separate restore destination for destructive or recovery tests. Snapshot existence does not prove application-level recoverability or authorized retention. The illustrative example is not an executed result.
 
-**Result to check.** Inspect the restored file tree against the expected path mapping.
+**Result to check.** Restore a selected synthetic subdirectory into a fresh temporary destination and inspect actual paths, including excluded files.
 
 **Evidence.** [Primary research lead](https://github.com/restic/restic/blob/master/doc/050_restore.rst). Proposed documentation adaptation, not an independently executed target check.
+
+**Source reconciliation (2026-12-08).** [Selective restoration](https://github.com/restic/restic/blob/57c046da833dc5e0f2215ade845ea54155c82b2c/doc/050_restore.rst#L44-L59). The guide demonstrates include/exclude filters and a separate restore target; path interpretation depends on snapshot context. This establishes source context only; the target check has not been executed.

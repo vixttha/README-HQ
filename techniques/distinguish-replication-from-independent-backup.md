@@ -28,6 +28,8 @@
 
 **Limits.** Check source and restore tool versions, backup type and required roles. Exercise restoration in a separate disposable destination; never infer that a live database is safe to overwrite. The illustrative example is not an executed result.
 
-**Result to check.** Inspect documented backup retention independently of replication status.
+**Result to check.** In an isolated fixture, compare a replicated change with an independently retained earlier restore point and confirm the expected historical state.
 
 **Evidence.** [Primary research lead](https://www.postgresql.org/docs/current/backup.html). Proposed documentation adaptation, not an independently executed target check.
+
+**Source reconciliation (2026-12-08).** [PostgreSQL 18 continuous archiving](https://www.postgresql.org/docs/18/continuous-archiving.html). Warm standby and retained point-in-time recovery are separate outcomes; a current replica alone is not a historical restore witness. Edition-specific documentation; not an immutable commit. This establishes source context only; the target check has not been executed.

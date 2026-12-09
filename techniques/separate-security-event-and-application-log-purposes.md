@@ -28,6 +28,8 @@
 
 **Limits.** Use synthetic events and the documented access role. Never expose production secrets or personal data; preserve event identity and time basis when comparing records. The illustrative example is not an executed result.
 
-**Result to check.** Generate synthetic events and inspect their intended streams.
+**Result to check.** Generate synthetic security and operational events; verify each reaches its stated stream with the intended access and retention boundaries.
 
 **Evidence.** [Primary research lead](https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html). Proposed documentation adaptation, not an independently executed target check.
+
+**Source reconciliation (2026-12-08).** [Purpose of logging](https://github.com/OWASP/CheatSheetSeries/blob/560f4909c65fd272ee04b6c4e4b4c0c94e87f108/cheatsheets/Logging_Cheat_Sheet.md#L39). Security logs and ordinary operational or audit streams may serve different purposes and require different controls. This establishes source context only; the target check has not been executed.

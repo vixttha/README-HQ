@@ -28,6 +28,8 @@
 
 **Limits.** Use synthetic events and the documented access role. Never expose production secrets or personal data; preserve event identity and time basis when comparing records. The illustrative example is not an executed result.
 
-**Result to check.** Inspect a synthetic automated action's recorded actor.
+**Result to check.** Generate synthetic human and service actions; confirm actor and subject fields are distinct where the application models both.
 
 **Evidence.** [Primary research lead](https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html). Proposed documentation adaptation, not an independently executed target check.
+
+**Source reconciliation (2026-12-08).** [Event attributes: actor](https://github.com/OWASP/CheatSheetSeries/blob/560f4909c65fd272ee04b6c4e4b4c0c94e87f108/cheatsheets/Logging_Cheat_Sheet.md#L153). Actor identity needs the actual representation and context; distinguish human, delegated and service actions where supported. This establishes source context only; the target check has not been executed.

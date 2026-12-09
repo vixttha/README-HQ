@@ -28,6 +28,8 @@
 
 **Limits.** Use the actual session implementation and an isolated test account. Do not publish live tokens, cookies or credentials, and do not infer server invalidation from a client-side change alone. The illustrative example is not an executed result.
 
-**Result to check.** Compare authenticated state in isolated origin contexts.
+**Result to check.** Use two controlled origins and a test account; inspect whether the credential is sent and whether each origin independently authorizes access.
 
 **Evidence.** [Primary research lead](https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html). Proposed documentation adaptation, not an independently executed target check.
+
+**Source reconciliation (2026-12-08).** [Domain and path attributes](https://github.com/OWASP/CheatSheetSeries/blob/560f4909c65fd272ee04b6c4e4b4c0c94e87f108/cheatsheets/Session_Management_Cheat_Sheet.md#L166). Cookie scope is not identical to origin isolation, and a shared domain does not establish shared authorization. This establishes source context only; the target check has not been executed.

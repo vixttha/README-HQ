@@ -281,3 +281,7 @@ Replaced the remaining 500 generic applicability/limitation paragraphs with doma
 ### Follow-up source reconciliation
 
 At the v0.1.11 maintenance checkpoint, added 81 claim-specific reference notes (56 commit-pinned or fixed-standard references and 25 live or editioned references), upgraded 20 records to observed when the pinned source itself demonstrates the documented practice, and rewrote 16 target checks. 10 general/specialist relationships now explicitly distinguish their scope. Source observations are not target execution results. All other evidence classifications remain unchanged. This is partial source coverage, not verification of all 799 research records or every source lead.
+
+### Operational evidence reconciliation
+
+Reviewed 48 higher-risk records and added claim-specific source notes (30 commit-pinned, 11 version-scoped and 7 live references). Rewrote 48 reader checks around disposable fixtures, actual observed boundaries, and nonproduction state. Corrected the snapshot-comparison lead to the versioned restic backup guide. Evidence classifications remain unchanged for this batch: inspecting a mechanism does not execute the reader outcome. The remaining source leads and individual semantic classifications are not declared complete.

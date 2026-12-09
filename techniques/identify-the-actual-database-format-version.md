@@ -28,6 +28,8 @@
 
 **Limits.** Use a disposable copy with the actual engine and connection configuration. Do not treat opening a file or one integrity check as proof of schema, relationship or crash-durability correctness. The illustrative example is not an executed result.
 
-**Result to check.** Inspect a fixture and compare both version identifiers.
+**Result to check.** Inspect the header and supported metadata of a disposable database; report file format, application schema marker and engine version separately.
 
 **Evidence.** [Primary research lead](https://www.sqlite.org/pragma.html). Proposed documentation adaptation, not an independently executed target check.
+
+**Source reconciliation (2026-12-08).** [Database header sections 1.3.3 and 1.3.10](https://www.sqlite.org/fileformat.html). File format version and schema format have distinct header fields, separate from the application user version. Live reference. This establishes source context only; the target check has not been executed.

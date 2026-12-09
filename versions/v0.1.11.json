@@ -1043,6 +1043,11 @@
     "followup_concrete_check_rewrites": 16,
     "followup_related_technique_distinctions": 10,
     "followup_search": "Exact original names outrank synonym expansions; compound queries recognize known synonyms; exact historical names surface active replacements.",
-    "followup_inventory": "Later declared versions validate their own counts while historical maintenance IDs remain present; latest replacement mapping must agree."
+    "followup_inventory": "Later declared versions validate their own counts while historical maintenance IDs remain present; latest replacement mapping must agree.",
+    "operational_source_notes": 48,
+    "operational_commit_pinned_references": 30,
+    "operational_edition_references": 11,
+    "operational_live_references": 7,
+    "operational_check_rewrites": 48
   }
 }
