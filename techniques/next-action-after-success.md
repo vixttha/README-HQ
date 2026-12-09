@@ -23,9 +23,13 @@
 
 **Reader task.** First result and recovery.
 
+**Problem.** After reaching the first result, a reader may lack a useful route to apply what they learned.
+
 **Practice.** Offer a natural second task once the first one works.
 
 **Example (illustrative).** After a successful local export, link to the guide for supplying a custom schema.
+
+**Limits.** Offer a relevant supported next task rather than adding unrelated prerequisites. Do not make the initial success contingent on optional expansion.
 
 **Result to check.** A reader knows the next task and reaches its first step from the result.
 

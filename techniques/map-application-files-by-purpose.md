@@ -23,9 +23,13 @@
 
 **Reader task.** First result and recovery.
 
+**Problem.** Readers may delete persistent data while attempting to clear caches or find configuration.
+
 **Practice.** List the locations for user data, configuration, runtime state, and cache on supported platforms. Identify overrides and distinguish files a reader needs to preserve from data the application can rebuild.
 
 **Example (illustrative).** List settings, database, and cache in separate rows with their paths and overrides.
+
+**Limits.** Document real platform-specific paths and ownership. Separate retained data from disposable state; do not advise deletion without checking the selected installation.
 
 **Result to check.** A user can find each file and identify which ones they need to preserve.
 
