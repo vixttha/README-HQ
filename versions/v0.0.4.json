@@ -1,0 +1,22 @@
+{
+  "version": "v0.0.4",
+  "previous": "v0.0.3",
+  "status": "candidate",
+  "scope": "preset records, validation and deterministic expansion",
+  "preset_ids": [
+    "preset-flagship",
+    "preset-minimalist",
+    "preset-cli-toolkit",
+    "preset-bnai-native",
+    "preset-game-showcase",
+    "preset-hardware-maker",
+    "preset-research-grade",
+    "preset-ai-model",
+    "preset-dataset-card",
+    "preset-api-reference",
+    "preset-template-adoption",
+    "preset-developer-first",
+    "preset-evidence-first",
+    "preset-full-stack"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "version": "v0.0.7",
+  "previous": "v0.0.6",
+  "status": "candidate",
+  "scope": "Three pinned cross-project adaptation examples; source inspection only, no live target execution"
+}

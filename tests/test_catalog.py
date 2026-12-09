@@ -151,6 +151,71 @@ class CatalogTests(unittest.TestCase):
                              for page in finder_pages), 250)
         self.assertEqual(self.search("wide")["total"], 250)
 
+    def test_large_combination_and_preset_resolution(self):
+        ids = [f"step-{i:02}" for i in range(57)]
+        for identity in ids:
+            self.record(identity, f"Technique {identity}")
+        self.record("large", "Large combination", "combinations", steps=ids)
+        self.record("preset-cli", "CLI strategy", "presets", steps=["large", ids[0]], tags=["cli"])
+        self.invoke("build")
+        self.invoke("check")
+        result = json.loads(self.invoke("resolve", "preset-cli", "--json").stdout)
+        self.assertEqual([r["id"] for r in result["techniques"]], ids)
+        self.assertEqual(self.search("--kind", "preset")["total"], 1)
+        selection = json.loads(self.invoke("recommend", "cli", "--json").stdout)
+        self.assertEqual([r["id"] for r in selection["results"]], ["preset-cli"])
+        self.assertEqual(json.loads(self.invoke("recommend", "other", "--json").stdout)["results"], [])
+        self.record("large", "Large combination", "combinations", steps=ids, status="retired")
+        self.assertIn("retired combination", self.invoke("check", expected=1).stderr)
+
+    def test_preset_cannot_reference_preset_or_missing_record(self):
+        self.record("one", "Technique one")
+        self.record("two", "Technique two")
+        self.record("preset-a", "Preset A", "presets", steps=["one", "two"])
+        self.record("preset-b", "Preset B", "presets", steps=["preset-a", "one"])
+        self.assertIn("missing technique or combination step", self.invoke("build", expected=1).stderr)
+        self.record("preset-b", "Preset B", "presets", steps=["one", "missing"])
+        self.assertIn("missing technique or combination step", self.invoke("build", expected=1).stderr)
+        self.record("preset-b", "Preset B", "presets", steps=["one", "one"])
+        self.assertIn("duplicate entries", self.invoke("build", expected=1).stderr)
+
+    def test_standalone_library_adoption(self):
+        source = SCRIPT.parent.parent
+        if not (source / "versions" / "v0.0.8.json").is_file():
+            self.skipTest("expanded source catalog not present")
+        for name in ("techniques", "combinations", "presets", "versions"):
+            shutil.copytree(source / name, self.root / name)
+        self.invoke("build")
+        self.invoke("check")
+        indexed = json.loads((self.root / "catalog" / "index.json").read_text(encoding="utf-8"))["records"]
+        by_id = {r["id"]: r for r in indexed}
+        baseline = json.loads((self.root / "versions" / "v0.0.1.json").read_text(encoding="utf-8"))
+        self.assertEqual(len(baseline["technique_ids"]), 144)
+        self.assertTrue(all(by_id[i]["kind"] == "technique" for i in baseline["technique_ids"]))
+        for version, field, kind in (("v0.0.2", "technique_ids", "technique"),
+                                     ("v0.0.3", "combination_ids", "combination"),
+                                     ("v0.0.4", "preset_ids", "preset")):
+            manifest = json.loads((self.root / "versions" / f"{version}.json").read_text(encoding="utf-8"))
+            self.assertEqual(len(manifest[field]), len(set(manifest[field])))
+            self.assertTrue(all(by_id[i]["kind"] == kind for i in manifest[field]))
+        for record in indexed:
+            if record["kind"] == "preset" and record["status"] == "active":
+                result = json.loads(self.invoke("resolve", record["id"], "--json").stdout)
+                ids = [r["id"] for r in result["techniques"]]
+                self.assertGreaterEqual(len(ids), 2)
+                self.assertEqual(len(ids), len(set(ids)))
+        resolved = json.loads(self.invoke("resolve", "readme-hq-unified-master", "--json").stdout)
+        self.assertEqual(len(resolved["techniques"]), 57)
+        for tag in ("cli", "game", "bnai"):
+            found = json.loads(self.invoke("recommend", tag, "--json").stdout)
+            self.assertTrue(found["results"])
+        for tag, identity in (("research", "preset-research-grade"), ("verification", "preset-evidence-first")):
+            found = json.loads(self.invoke("recommend", tag, "--task", "verification", "--json").stdout)
+            self.assertIn(identity, [r["id"] for r in found["results"]])
+        self.assertEqual(json.loads(self.invoke("recommend", "utility", "--task", "verification", "--json").stdout)["results"], [])
+        self.assertFalse((self.root / ".git").exists())
+        self.assertFalse((self.root / "distribution").exists())
+
 
 if __name__ == "__main__":
     unittest.main()

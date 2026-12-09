@@ -1,6 +1,6 @@
 # Record templates
 
-Save one record per lowercase, hyphenated ID as `techniques/<id>.md` or `combinations/<id>.md`. IDs, titles, and aliases must identify one record across both directories. Use tags for terms shared across records. Keep IDs stable when editing titles or adding evidence.
+Save one record per lowercase, hyphenated ID as `techniques/<id>.md`, `combinations/<id>.md` or `presets/<id>.md`. IDs, titles, and aliases must identify one record across all three directories. Use tags for terms shared across records. Keep IDs stable when editing titles or adding evidence.
 
 Start the file with the metadata comment below, then write the matching Markdown section. Set `tasks` to one or more IDs from the [task index](catalog/README.md). Use `observed`, `verified`, or `unverified` for evidence and `active` or `retired` for status.
 
@@ -66,3 +66,7 @@ From a combination record, link to a technique with `[Relative navigation](../te
 **Evidence.** [Catalog revision used, pinned sources for the whole route, observed result and scope, and CI run or retained receipt if available.]
 
 **Limits.** [What was unchecked and where the combination has yet to be tried.]
+
+## Preset record
+
+Use `presets/<id>.md` with the same metadata as a combination. Its ordered `steps` may refer to techniques or combinations, not other presets. Tag the project type (for example `cli`), describe applicability, adaptation and a concrete reader outcome, and report evidence honestly. Use `resolve <id>` to expand and deduplicate the ordered techniques.

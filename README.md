@@ -1,10 +1,28 @@
 # README Technique Library
 
-A field guide to reusable README techniques. Find a technique for a reader task, see where it was observed or verified, and compare combinations that solve a larger problem.
+A field guide to reusable README techniques. Find a technique for a reader task, see where it was observed or verified, compare combinations that solve a larger problem, and select adaptable presets for different project types.
+
+## Version and scope
+
+**Development candidate:** [v0.1.0](versions/v0.1.0.json) — 162 techniques, 15 combinations, 14 presets. [Version history](versions/README.md). This catalog is independently versioned from README HQ. Its knowledge records and search tools require no README HQ installation, AI provider, or other companion product.
+
+Use the [project examples](examples/README.md) to see how to select and adapt practices. The examples are source inspections, not claims of execution in those other projects.
 
 ## v0.0.1 baseline
 
-The [frozen 144-technique map](https://github.com/vixttha/README-HQ/blob/059f5fb4d1c0c738736f9050a016dc8e46b46178/TECHNIQUE-MAP.md) defines the v0.0.1 roster. The [version manifest](versions/v0.0.1.json) lists those 144 stable IDs and the original commit. The records on this branch provide expanded learning material for the same roster. The map also shows later research candidates awaiting learning records.
+The [frozen 144-technique map](https://github.com/vixttha/README-HQ/blob/059f5fb4d1c0c738736f9050a016dc8e46b46178/TECHNIQUE-MAP.md) defines the v0.0.1 roster. The [version manifest](versions/v0.0.1.json) lists those 144 stable IDs and the original commit. The original 144 stable IDs remain available alongside new practices. The map links every technique in the expanded roster.
+
+## Techniques, combinations and presets
+
+A technique is one practice; a combination is an ordered set of techniques serving a reader task; a preset is a reusable project strategy referencing techniques and combinations. Presets do not execute commands or change a target project. Keep only applicable steps and validate the actual README.
+
+```sh
+python tools/catalog.py search --kind preset
+python tools/catalog.py recommend cli --json
+python tools/catalog.py resolve preset-cli-toolkit --json
+```
+
+Selection is deterministic and tag-based, not an AI inference. Resolve expands the selected record in order, retaining the first occurrence of each technique. Active selections cannot depend on retired records, and presets cannot reference other presets.
 
 ## Find and learn a technique
 
@@ -14,8 +32,8 @@ The [frozen 144-technique map](https://github.com/vixttha/README-HQ/blob/059f5fb
 
 ## Browse or search
 
-- [Explore the full technique map](TECHNIQUE-MAP.md) for individual practices and later research candidates.
-- [Browse by reader task](catalog/README.md) to see techniques and ordered combinations. The JSON index distinguishes their `kind` values.
+- [Explore the full technique map](TECHNIQUE-MAP.md) for all 162 individual practices.
+- [Browse by reader task](catalog/README.md) to see techniques, ordered combinations and presets. The JSON index distinguishes their `kind` values.
 - [Find a title, alias, ID, or tag](catalog/search.md) using your browser’s Find command. Large lists show page links. [Retired records](catalog/retired.md) have their own finder.
 - Search a checkout with Python 3.12 or newer. Add `--json` for structured output.
 
@@ -27,13 +45,17 @@ python tools/catalog.py search --kind combination --tag quickstart --limit 25 --
 
 Search matches word prefixes across titles, IDs, aliases, tags, summaries, and use cases, without regard to case or accents. All query words must match. Exact titles, IDs, and aliases rank first. Filter by task, kind, tag, evidence, or status. Search defaults to active records, and `--status all` includes retired entries.
 
+## For coding agents
+
+Resolve the library branch or approved version to a full commit and read the record at that revision. Start with the target's actual project type and reader task. Use `recommend` for candidate presets, `search` for more focused practices and `resolve` for ordered unique technique IDs. Read the selected records' practice, applicability, limits and evidence before adapting them. A matching tag is not proof of suitability, and an illustrative example is not a verified result. Record the selected library revision and IDs with the target's own documentation evidence. The library is read-only guidance; it does not grant execution, write, merge or release authority over another project.
+
 ## Maintain the catalog
 
-Use the [research guide](RESEARCH.md) to gather evidence and the [record templates](TEMPLATES.md) to add or update an entry. Each technique or combination has one Markdown record. The generated indexes list it under every relevant reader task.
+Use the [research guide](RESEARCH.md) to gather evidence and the [record templates](TEMPLATES.md) to add or update an entry. Each technique, combination or preset has one Markdown record. The generated indexes list it under every relevant reader task.
 
-Commit the record files. GitHub Actions validates them and refreshes the browser indexes on this branch automatically. The record files are the source for search, and the generated index commit follows when the checks pass.
+Commit the record files. GitHub Actions validates them and refreshes the browser indexes on this branch automatically. The record files are the source for search, and the generated index commit follows a successful canonical-branch push. On a working branch or historical checkout, rebuild the index before relying on generated browser pages.
 
-For a local preview, run `python tools/catalog.py build`. Run `python tools/catalog.py check` to detect invalid metadata, duplicate IDs or search names, missing technique steps, and stale indexes.
+For a local preview, run `python tools/catalog.py build`. Run `python tools/catalog.py check` to detect invalid metadata, duplicate IDs or search names, missing or retired referenced records, and stale indexes.
 
 ## How to read the evidence
 
@@ -44,3 +66,7 @@ For a local preview, run `python tools/catalog.py build`. Run `python tools/cata
 | Unverified | The research or check is incomplete. The record says what is missing. |
 
 Use the scope and limitations in each record to judge whether it transfers to your project.
+
+## Use independently
+
+Browse the branch on GitHub or use an authorized checkout with Python 3.12 or newer. No third-party Python packages or README HQ runtime are needed for catalog search, resolution or validation. Pin a reviewed full commit for reproducible selection; run `python tools/catalog.py build` then `python tools/catalog.py check` in the checkout. The generated pages are derived from the record files. Search and resolution do not edit any target repo. Check applicable reuse terms before copying or redistributing library files; public visibility is not a blanket reuse grant. The library is a standalone reference catalog; no separate distribution package or new reuse grant is asserted. The README HQ product's scoped distribution terms do not automatically cover this branch. See the [version record](versions/v0.1.0.json) for the candidate scope.

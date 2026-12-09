@@ -1,0 +1,6 @@
+{
+  "version": "v0.0.8",
+  "previous": "v0.0.7",
+  "status": "candidate",
+  "scope": "Preserve 144 baseline IDs, validate 162 techniques, 15 combinations and 14 presets, reject invalid references; candidate pending native tests"
+}

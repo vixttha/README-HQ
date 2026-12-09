@@ -11,7 +11,7 @@ import unicodedata
 
 
 ROOT = Path(__file__).resolve().parent.parent
-DIRECTORIES = {"techniques": "technique", "combinations": "combination"}
+DIRECTORIES = {"techniques": "technique", "combinations": "combination", "presets": "preset"}
 TASKS = {
     "overview": "Understand what the project does",
     "demo": "See what it does in practice",
@@ -62,7 +62,7 @@ def read_record(path, kind):
     if not end or not body.startswith(MARKER) or not text.strip():
         raise ValueError("expected a catalog metadata comment followed by Markdown")
     data = json.loads(header, object_pairs_hook=unique_keys)
-    fields = FIELDS | ({"steps"} if kind == "combination" else set())
+    fields = FIELDS | ({"steps"} if kind in ("combination", "preset") else set())
     if not isinstance(data, dict) or data.keys() - {"use_when"} != fields:
         raise ValueError(f"expected metadata keys {', '.join(sorted(fields))}")
     for key, limit in (("title", 100), ("summary", 200), ("use_when", 200)):
@@ -82,16 +82,17 @@ def read_record(path, kind):
             raise ValueError(f"{key} must be a list of nonempty one-line strings")
         if len({normalize(item) for item in items}) != len(items):
             raise ValueError(f"{key} contains duplicate entries")
-        if len(items) > 12:
-            raise ValueError(f"{key} may contain at most 12 entries")
+        limit = 144 if key == "steps" else 12
+        if len(items) > limit:
+            raise ValueError(f"{key} may contain at most {limit} entries")
     if not data["tasks"] or any(task not in TASKS for task in data["tasks"]):
         raise ValueError("tasks must contain one or more documented task IDs")
     if any(not SLUG.fullmatch(tag) for tag in data["tags"]):
         raise ValueError("tags must be lowercase slugs")
     if data["evidence"] not in EVIDENCE or data["status"] not in STATUSES:
         raise ValueError("unknown evidence level or lifecycle status")
-    if kind == "combination" and (len(data["steps"]) < 2 or any(not SLUG.fullmatch(step) for step in data["steps"])):
-        raise ValueError("a combination needs at least two distinct technique IDs in order")
+    if kind in ("combination", "preset") and (len(data["steps"]) < 2 or any(not SLUG.fullmatch(step) for step in data["steps"])):
+        raise ValueError(f"a {kind} needs at least two distinct record IDs in order")
     return Record(path.stem, f"{path.parent.name}/{path.name}", kind, data)
 
 
@@ -124,10 +125,12 @@ def load_records(root):
     for record in records.values():
         for step in record.metadata.get("steps", []):
             target = records.get(step)
-            if not target or target.kind != "technique":
-                raise ValueError(f"{record.path}: missing technique step {step}")
+            allowed = ("technique",) if record.kind == "combination" else ("technique", "combination")
+            if not target or target.kind not in allowed:
+                label = "technique" if record.kind == "combination" else "technique or combination"
+                raise ValueError(f"{record.path}: missing {label} step {step}")
             if record.metadata["status"] == "active" and target.metadata["status"] == "retired":
-                raise ValueError(f"{record.path}: active combination uses retired technique {step}")
+                raise ValueError(f"{record.path}: active {record.kind} uses retired {target.kind} {step}")
     return sorted(records.values(), key=lambda record: (normalize(record.metadata["title"]), record.id))
 
 
@@ -153,6 +156,23 @@ def search(records, query, task, kind, tag, evidence, status):
             score = 1
         matches.append((score, record))
     return [record for _, record in sorted(matches, key=lambda match: -match[0])]
+
+
+def resolve(records, identity):
+    """Expand a selected record to ordered, distinct techniques without side effects."""
+    by_id = {record.id: record for record in records}
+    record = by_id.get(identity)
+    if not record or record.metadata["status"] != "active":
+        raise ValueError("unknown or retired record: " + identity)
+    result = {}
+    def visit(item):
+        if item.kind == "technique":
+            result.setdefault(item.id, item)
+        else:
+            for step in item.metadata["steps"]:
+                visit(by_id[step])
+    visit(record)
+    return list(result.values())
 
 
 def record_summary(record):
@@ -220,13 +240,13 @@ def finder(stem, title, records, empty):
 
 def task_body(records, by_id):
     lines = []
-    for kind, heading in (("technique", "Techniques"), ("combination", "Combinations")):
+    for kind, heading in (("technique", "Techniques"), ("combination", "Combinations"), ("preset", "Presets")):
         lines.append(f"## {heading}\n\n")
         section = [record for record in records if record.kind == kind]
         for record in section:
             data = record.metadata
             lines.append(f"- {link(record)} · {data['evidence']} · {markdown(data['summary'])}\n")
-            if record.kind == "combination":
+            if record.kind in ("combination", "preset"):
                 steps = " → ".join(link(by_id[step]) for step in data["steps"])
                 lines.append(f"  - Steps: {steps}\n")
         lines.append("\n" if section else "No active records on this page.\n\n")
@@ -243,7 +263,7 @@ def pages(records):
     for task, title in TASKS.items():
         items = [record for record in active if task in record.metadata["tasks"]]
         index.append(f"- [{title}]({task}.md) · \x60{task}\x60 · {len(items)}\n")
-        items.sort(key=lambda record: record.kind != "technique")
+        items.sort(key=lambda record: ("technique", "combination", "preset").index(record.kind))
         bodies = [task_body(items[start:start + TASK_PAGE_SIZE], by_id)
                   for start in range(0, len(items), TASK_PAGE_SIZE)] or [task_body([], by_id)]
         result.update(paged(task, title, bodies))
@@ -289,6 +309,13 @@ def main():
     commands = parser.add_subparsers(dest="command", required=True)
     commands.add_parser("build", help="regenerate browser indexes")
     commands.add_parser("check", help="validate records and detect stale indexes")
+    expand = commands.add_parser("resolve", help="expand a record into distinct ordered techniques")
+    expand.add_argument("id")
+    expand.add_argument("--json", action="store_true")
+    choose = commands.add_parser("recommend", help="find candidate presets by an explicit project tag and optional reader task")
+    choose.add_argument("tag")
+    choose.add_argument("--task", choices=TASKS)
+    choose.add_argument("--json", action="store_true")
     find = commands.add_parser("search", help="search titles, IDs, aliases, tags, summaries and use cases")
     find.add_argument("query", nargs="?", default="")
     find.add_argument("--task", choices=TASKS)
@@ -306,6 +333,24 @@ def main():
         parser.error("search query must contain at least one letter or number")
     try:
         records = load_records(ROOT)
+        if args.command == "resolve":
+            resolved = resolve(records, args.id)
+            if args.json:
+                print(json.dumps({"id": args.id, "techniques": [record_summary(r) for r in resolved]}))
+            else:
+                for r in resolved:
+                    print(f"{r.id} — {r.path}")
+            return 0
+        if args.command == "recommend":
+            matches = search(records, "", args.task, "preset", args.tag, None, "active")
+            if args.json:
+                print(json.dumps({"tag": args.tag, "results": [record_summary(r) for r in matches]}))
+            else:
+                for r in matches:
+                    print(f"{r.id} — {r.path}")
+                if not matches:
+                    print("No matching preset; search techniques or combinations instead.")
+            return 0
         if args.command != "search":
             check_baseline(ROOT, records)
             sync_pages(ROOT, pages(records), check=args.command == "check")
