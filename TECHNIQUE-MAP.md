@@ -1,6 +1,6 @@
 # README technique map
 
-This map groups individual techniques by the job they do for a reader or maintainer. Each linked technique has a learning record. Plain entries are later research candidates awaiting a learning record.
+This map groups individual techniques by the job they do for a reader or maintainer. Each linked technique has a learning record. The v0.1.0 candidate links all 162 technique records; source leads and illustrative examples are not execution evidence.
 
 A technique belongs wherever its behavior helps. This map gives each one a primary home for browsing. The searchable catalog can list a single record under more than one task.
 

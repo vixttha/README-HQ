@@ -13,4 +13,4 @@ The original v0.0.1 roster remains frozen. Later records are development candida
 | [v0.0.7](v0.0.7.json) | Three pinned source-inspection examples |
 | [v0.0.8](v0.0.8.json) | Catalog quality candidate |
 | [v0.0.9](v0.0.9.json) | Standalone catalog adoption witness candidate; distribution terms pending |
-| v0.1.0 | Planned: accepted mature library release after evidence supports it |
+| [v0.1.0](v0.1.0.json) | Consolidated reference-library candidate: frozen roster, standalone selection, learning and catalog validation; integration pending |
