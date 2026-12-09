@@ -24,9 +24,13 @@
 
 **Reader task.** Handoff and maintenance.
 
+**Problem.** A vulnerability report can expose sensitive details if readers follow an ordinary public issue route.
+
 **Practice.** Link the project’s supported private disclosure process when applicable.
 
 **Example (illustrative).** Link the supported confidential reporting instructions for suspected vulnerabilities.
+
+**Limits.** Use the project's actual private reporting channel where available. Do not publish exploit details or promise response deadlines without a stated policy.
 
 **Result to check.** The reporting route reaches the publisher’s published contact and explains what to include.
 

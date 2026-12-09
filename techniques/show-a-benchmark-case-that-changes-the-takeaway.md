@@ -24,9 +24,13 @@
 
 **Reader task.** Verification and trust.
 
+**Problem.** A favorable benchmark alone can obscure a workload where the same approach performs differently.
+
 **Practice.** Beside a favorable result, include a reproducible workload or flag change that reduces the advantage or changes performance. ripgrep shows performance cliffs and cases with many matches.
 
 **Example (illustrative).** Show both the sparse dataset and a dense dataset on which the speed advantage shrinks.
+
+**Limits.** Choose a meaningful alternative workload and comparable conditions. Report measured results and uncertainty rather than inventing a counterexample.
 
 **Result to check.** The second workload is reproducible and its result qualifies the headline claim.
 

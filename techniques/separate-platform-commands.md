@@ -24,9 +24,13 @@
 
 **Reader task.** Quickstart and adoption.
 
+**Problem.** Shell or operating-system differences can make a copied command fail or behave unexpectedly.
+
 **Practice.** Label POSIX and PowerShell paths where their commands differ.
 
 **Example (illustrative).** Show PowerShell and bash commands in separate blocks labeled by platform.
+
+**Limits.** Name the actual shell and platform for each supported variant. Avoid implying that changing syntax establishes full platform compatibility.
 
 **Result to check.** Each block works in its own shell from the same intended starting state.
 
