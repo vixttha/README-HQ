@@ -293,8 +293,33 @@ class CatalogTests(unittest.TestCase):
         self.assertTrue(all(by_id[i]["kind"] == "technique" and by_id[i]["status"] == "active"
                             and by_id[i]["evidence"] == "unverified" for i in new_ids))
         self.assertGreaterEqual(sum(r["kind"] == "technique" for r in records), 500)
-        self.assertEqual(self.search("--tag", "research-expansion", "--kind", "technique")["total"], 299)
-        for identity in new_ids:
+        # Keep v0.1.3's fixed roster while allowing manifest-declared extensions.
+        all_research_ids = set(new_ids)
+        previous = manifest
+        for path in sorted((source / "versions").glob("v0.1.*.json"),
+                           key=lambda p: int(p.stem.rsplit(".", 1)[1])):
+            if int(path.stem.rsplit(".", 1)[1]) <= 3:
+                continue
+            extension = json.loads(path.read_text(encoding="utf-8"))
+            self.assertEqual(extension["previous"], previous["version"])
+            added = extension["new_technique_ids"]
+            self.assertEqual(len(added), len(set(added)))
+            self.assertFalse(all_research_ids.intersection(added))
+            self.assertTrue(all(by_id[i]["kind"] == "technique" for i in added))
+            self.assertEqual(extension["counts"]["techniques"],
+                             previous["counts"]["techniques"] + len(added))
+            self.assertEqual(extension["counts"]["total"],
+                             sum(extension["counts"][k] for k in ("techniques", "combinations", "presets")))
+            all_research_ids.update(added)
+            previous = extension
+        tagged_ids = {r["id"] for r in records
+                      if r["kind"] == "technique" and "research-expansion" in r["tags"]}
+        self.assertEqual(tagged_ids, all_research_ids)
+        self.assertEqual(self.search("--tag", "research-expansion", "--kind", "technique")["total"],
+                         len(all_research_ids))
+        self.assertEqual(sum(r["kind"] == "technique" for r in records),
+                         previous["counts"]["techniques"])
+        for identity in all_research_ids:
             body = (self.root / by_id[identity]["path"]).read_text(encoding="utf-8")
             for heading in ("**Use when.**", "**Problem.**", "**Practice.**",
                             "**Example (illustrative).**", "**Limits.**", "**Result to check.**", "**Evidence.**"):
