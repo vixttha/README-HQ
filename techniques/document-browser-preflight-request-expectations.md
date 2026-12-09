@@ -8,7 +8,9 @@
   "tags": [
     "browser-cross-origin",
     "research-expansion",
-    "expansion-v015"
+    "expansion-v015",
+    "web-app",
+    "javascript"
   ],
   "aliases": [],
   "evidence": "unverified",

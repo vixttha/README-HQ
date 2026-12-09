@@ -3,12 +3,15 @@
   "title": "Distinguish browser origin policy failure from server rejection",
   "summary": "Show the browser diagnostic route and explain why a server-only test is insufficient.",
   "tasks": [
-    "first-result"
+    "first-result",
+    "verification"
   ],
   "tags": [
     "browser-cross-origin",
     "research-expansion",
-    "expansion-v015"
+    "expansion-v015",
+    "web-app",
+    "javascript"
   ],
   "aliases": [],
   "evidence": "unverified",

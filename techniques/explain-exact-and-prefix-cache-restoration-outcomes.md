@@ -3,12 +3,18 @@
   "title": "Explain exact and prefix cache restoration outcomes",
   "summary": "Label exact hit, fallback and miss separately.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "verification"
   ],
   "tags": [
     "actions-cache",
     "research-expansion",
-    "expansion-v0110"
+    "expansion-v0110",
+    "github-actions",
+    "ci-cd",
+    "continuous-integration",
+    "git",
+    "github"
   ],
   "aliases": [],
   "evidence": "unverified",

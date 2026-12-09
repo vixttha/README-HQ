@@ -3,7 +3,8 @@
   "title": "Explain polygon exterior and interior ring roles",
   "summary": "Describe ring ordering and closure expectations.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "quickstart"
   ],
   "tags": [
     "geojson-contract",

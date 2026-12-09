@@ -7,7 +7,8 @@
   ],
   "tags": [
     "embedded",
-    "research-expansion"
+    "research-expansion",
+    "hardware"
   ],
   "aliases": [],
   "evidence": "unverified",

@@ -3,12 +3,18 @@
   "title": "Explain dynamic matrix input producer contract",
   "summary": "Document producer output shape and consumer interpretation.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "verification"
   ],
   "tags": [
     "actions-matrix",
     "research-expansion",
-    "expansion-v0110"
+    "expansion-v0110",
+    "github-actions",
+    "ci-cd",
+    "continuous-integration",
+    "git",
+    "github"
   ],
   "aliases": [],
   "evidence": "unverified",

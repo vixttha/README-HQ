@@ -3,7 +3,8 @@
   "title": "Publish decimal rounding mode for output amounts",
   "summary": "Specify the project's rounding mode and output scale.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "quickstart"
   ],
   "tags": [
     "decimal-arithmetic",

@@ -3,12 +3,14 @@
   "title": "Distinguish packaged application from platform installer",
   "summary": "Label runnable unpacked builds separately from platform-specific installers.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "quickstart"
   ],
   "tags": [
     "electron-packaging",
     "research-expansion",
-    "expansion-v016"
+    "expansion-v016",
+    "application"
   ],
   "aliases": [],
   "evidence": "unverified",

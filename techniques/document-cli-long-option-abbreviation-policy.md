@@ -3,12 +3,14 @@
   "title": "Document CLI long option abbreviation policy",
   "summary": "State whether abbreviations are supported and prefer complete flags in examples.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "quickstart"
   ],
   "tags": [
     "python-argparse",
     "research-expansion",
-    "expansion-v0110"
+    "expansion-v0110",
+    "python"
   ],
   "aliases": [],
   "evidence": "unverified",

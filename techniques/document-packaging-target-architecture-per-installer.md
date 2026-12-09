@@ -3,12 +3,14 @@
   "title": "Document packaging target architecture per installer",
   "summary": "Associate each installer with its actual target platform and architecture.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "quickstart"
   ],
   "tags": [
     "electron-packaging",
     "research-expansion",
-    "expansion-v016"
+    "expansion-v016",
+    "application"
   ],
   "aliases": [],
   "evidence": "unverified",

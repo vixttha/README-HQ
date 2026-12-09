@@ -3,12 +3,14 @@
   "title": "Document desktop update check versus installation state",
   "summary": "Show the distinct checking, downloaded and installed states as reported by the actual app.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "quickstart"
   ],
   "tags": [
     "electron-updates",
     "research-expansion",
-    "expansion-v016"
+    "expansion-v016",
+    "application"
   ],
   "aliases": [],
   "evidence": "unverified",

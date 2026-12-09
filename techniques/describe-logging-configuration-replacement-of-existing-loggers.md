@@ -3,12 +3,14 @@
   "title": "Describe logging configuration replacement of existing loggers",
   "summary": "State the chosen existing-logger policy.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "verification"
   ],
   "tags": [
     "python-logging",
     "research-expansion",
-    "expansion-v0110"
+    "expansion-v0110",
+    "python"
   ],
   "aliases": [],
   "evidence": "unverified",

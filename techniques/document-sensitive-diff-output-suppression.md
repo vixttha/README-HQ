@@ -3,7 +3,8 @@
   "title": "Document sensitive diff output suppression",
   "summary": "Describe where the project suppresses diffs for sensitive tasks.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "verification"
   ],
   "tags": [
     "ansible-check",

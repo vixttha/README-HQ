@@ -3,12 +3,14 @@
   "title": "Publish idempotency retention boundary",
   "summary": "State the documented retention scope and avoid promising indefinite replay safety.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "verification"
   ],
   "tags": [
     "idempotent-api",
     "research-expansion",
-    "expansion-v019"
+    "expansion-v019",
+    "api"
   ],
   "aliases": [],
   "evidence": "unverified",
@@ -21,7 +23,7 @@
 
 **Use when.** A service retains operation keys for a limited period.
 
-**Problem.** Readers may misinterpret this behavior when its contract is not stated.
+**Problem.** Retrying after a provider discards a key may create a new operation rather than replay the prior result.
 
 **Practice.** State the documented retention scope and avoid promising indefinite replay safety.
 

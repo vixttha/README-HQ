@@ -3,12 +3,15 @@
   "title": "Describe event batch failure granularity",
   "summary": "Explain supported partial failure reporting and duplicate handling.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "verification"
   ],
   "tags": [
     "lambda-event-sources",
     "research-expansion",
-    "expansion-v017"
+    "expansion-v017",
+    "aws",
+    "cloud"
   ],
   "aliases": [],
   "evidence": "unverified",

@@ -3,7 +3,8 @@
   "title": "Distinguish CSV header names from field order",
   "summary": "State whether consumers use column names or positions.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "quickstart"
   ],
   "tags": [
     "csv-contract",

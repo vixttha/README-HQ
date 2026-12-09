@@ -3,12 +3,15 @@
   "title": "Distinguish local ref movement history from commit history",
   "summary": "Show where previous local ref values are recorded.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "verification"
   ],
   "tags": [
     "git-reflog",
     "research-expansion",
-    "expansion-v0110"
+    "expansion-v0110",
+    "git",
+    "github"
   ],
   "aliases": [],
   "evidence": "unverified",

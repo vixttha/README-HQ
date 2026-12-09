@@ -3,12 +3,17 @@
   "title": "Document custom validity clearing behavior",
   "summary": "Explain when the application removes stale custom validity.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "quickstart",
+    "verification",
+    "first-result"
   ],
   "tags": [
     "html-validation",
     "research-expansion",
-    "expansion-v019"
+    "expansion-v019",
+    "web-app",
+    "javascript"
   ],
   "aliases": [],
   "evidence": "unverified",
@@ -21,7 +26,7 @@
 
 **Use when.** A form adds custom error messages.
 
-**Problem.** Readers may misinterpret this behavior when its contract is not stated.
+**Problem.** A corrected field may remain invalid if the previous custom validity message is not cleared.
 
 **Practice.** Explain when the application removes stale custom validity.
 

@@ -1,6 +1,6 @@
 # README technique map
 
-This map groups individual techniques by the job they do for a reader or maintainer. Each linked technique has a learning record. This map links the catalog's technique records; source leads and illustrative examples are not execution evidence.
+This map groups individual techniques by the job they do for a reader or maintainer. Each linked technique has a learning record. This map links every historical and active technique record; retired duplicates are labeled. Source leads and illustrative examples are not execution evidence.
 
 A technique belongs wherever its behavior helps. This map gives each one a primary home for browsing. The searchable catalog can list a single record under more than one task.
 
@@ -1475,7 +1475,7 @@ Search titles and aliases before adding an entry. Reuse the existing record ID w
 
 ### semver
 
-- [Document public compatibility surface before applying semantic versioning](techniques/document-public-compatibility-surface-before-applying-semantic-versioning.md) — Define its public API or contract before explaining increments.
+- [Document public compatibility surface before applying semantic versioning](techniques/document-public-compatibility-surface-before-applying-semantic-versioning.md) — Define its public API or contract before explaining increments. **Retired duplicate; use `declare-public-interface-boundary`.**
 - [Explain premajor stability convention](techniques/explain-premajor-stability-convention.md) — State actual compatibility expectations during initial development.
 - [Distinguish prerelease precedence from build metadata](techniques/distinguish-prerelease-precedence-from-build-metadata.md) — Explain which identifiers affect version precedence.
 - [Document deprecation before incompatible removal policy](techniques/document-deprecation-before-incompatible-removal-policy.md) — Record the deprecation release and planned replacement under project policy.
@@ -1500,9 +1500,9 @@ Search titles and aliases before adding an entry. Reuse the existing record ID w
 ### python argparse
 
 - [Document CLI long option abbreviation policy](techniques/document-cli-long-option-abbreviation-policy.md) — State whether abbreviations are supported and prefer complete flags in examples.
-- [Explain mutually exclusive command option groups](techniques/explain-mutually-exclusive-command-option-groups.md) — List mutually exclusive flags and required selection if applicable.
+- [Explain mutually exclusive command option groups](techniques/explain-mutually-exclusive-command-option-groups.md) — List mutually exclusive flags and required selection if applicable. **Retired duplicate; use `explain-mutually-exclusive-command-options`.**
 - [Document repeatable CLI option accumulation](techniques/document-repeatable-cli-option-accumulation.md) — Explain accumulation versus replacement behavior.
-- [Distinguish subcommand option ownership](techniques/distinguish-subcommand-option-ownership.md) — Show where each option belongs in the invocation.
+- [Distinguish subcommand option ownership](techniques/distinguish-subcommand-option-ownership.md) — Show where each option belongs in the invocation. **Retired duplicate; use `document-option-scope-before-and-after-a-subcommand`.**
 - [Explain CLI argument file expansion](techniques/explain-cli-argument-file-expansion.md) — Specify the configured prefix and argument file parsing rules.
 
 ### python logging

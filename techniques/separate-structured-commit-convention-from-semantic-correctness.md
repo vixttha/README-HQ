@@ -3,12 +3,14 @@
   "title": "Separate structured commit convention from semantic correctness",
   "summary": "Require the actual change to justify the declared type.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "navigation"
   ],
   "tags": [
     "conventional-commits",
     "research-expansion",
-    "expansion-v0110"
+    "expansion-v0110",
+    "release-management"
   ],
   "aliases": [],
   "evidence": "unverified",

@@ -7,7 +7,9 @@
   ],
   "tags": [
     "git-dependencies",
-    "research-expansion"
+    "research-expansion",
+    "git",
+    "github"
   ],
   "aliases": [],
   "evidence": "unverified",

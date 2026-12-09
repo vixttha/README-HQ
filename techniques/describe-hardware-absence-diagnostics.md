@@ -3,11 +3,13 @@
   "title": "Describe hardware absence diagnostics",
   "summary": "Identify the expected missing-device diagnostic and distinguish optional from required devices.",
   "tasks": [
-    "quickstart"
+    "quickstart",
+    "verification"
   ],
   "tags": [
     "embedded",
-    "research-expansion"
+    "research-expansion",
+    "hardware"
   ],
   "aliases": [],
   "evidence": "unverified",

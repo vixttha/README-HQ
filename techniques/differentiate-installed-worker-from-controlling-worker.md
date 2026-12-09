@@ -3,12 +3,16 @@
   "title": "Differentiate installed worker from controlling worker",
   "summary": "Explain the transition required before its behavior becomes observable.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "quickstart",
+    "first-result"
   ],
   "tags": [
     "service-worker",
     "research-expansion",
-    "expansion-v019"
+    "expansion-v019",
+    "web-app",
+    "javascript"
   ],
   "aliases": [],
   "evidence": "unverified",
@@ -21,7 +25,7 @@
 
 **Use when.** A worker has been registered but may not control the current page.
 
-**Problem.** Readers may misinterpret this behavior when its contract is not stated.
+**Problem.** A newly installed worker may not intercept the current page, making an offline test appear to fail.
 
 **Practice.** Explain the transition required before its behavior becomes observable.
 

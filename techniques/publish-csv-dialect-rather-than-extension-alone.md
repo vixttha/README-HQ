@@ -3,7 +3,8 @@
   "title": "Publish CSV dialect rather than extension alone",
   "summary": "Specify delimiter, quote convention and relevant escaping.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "quickstart"
   ],
   "tags": [
     "csv-contract",

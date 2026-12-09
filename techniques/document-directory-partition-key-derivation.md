@@ -8,7 +8,9 @@
   "tags": [
     "parquet-datasets",
     "research-expansion",
-    "expansion-v015"
+    "expansion-v015",
+    "data",
+    "research"
   ],
   "aliases": [],
   "evidence": "unverified",

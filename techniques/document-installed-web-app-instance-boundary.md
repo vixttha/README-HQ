@@ -3,7 +3,8 @@
   "title": "Document installed web app instance boundaries",
   "summary": "Name the browser/profile/origin context used by the app and explain when another installation will not share state.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "quickstart"
   ],
   "tags": [
     "pwa"

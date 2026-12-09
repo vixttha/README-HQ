@@ -7,7 +7,12 @@
   ],
   "tags": [
     "workflow-ci",
-    "research-expansion"
+    "research-expansion",
+    "github-actions",
+    "ci-cd",
+    "continuous-integration",
+    "git",
+    "github"
   ],
   "aliases": [],
   "evidence": "unverified",

@@ -8,7 +8,9 @@
   "tags": [
     "compose-networking",
     "research-expansion",
-    "expansion-v014"
+    "expansion-v014",
+    "docker",
+    "container"
   ],
   "aliases": [],
   "evidence": "unverified",

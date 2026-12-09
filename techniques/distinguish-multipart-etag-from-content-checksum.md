@@ -3,12 +3,15 @@
   "title": "Distinguish multipart ETag from content checksum",
   "summary": "Identify the supported checksum mechanism and avoid universal ETag assumptions.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "verification"
   ],
   "tags": [
     "s3-multipart",
     "research-expansion",
-    "expansion-v017"
+    "expansion-v017",
+    "aws",
+    "cloud"
   ],
   "aliases": [],
   "evidence": "unverified",

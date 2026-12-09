@@ -8,7 +8,11 @@
   "tags": [
     "npm-distribution",
     "research-expansion",
-    "expansion-v014"
+    "expansion-v014",
+    "node-js",
+    "javascript",
+    "npm",
+    "cli"
   ],
   "aliases": [],
   "evidence": "unverified",

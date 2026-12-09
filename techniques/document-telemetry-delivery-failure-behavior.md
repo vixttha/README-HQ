@@ -3,7 +3,8 @@
   "title": "Document telemetry delivery failure behavior",
   "summary": "Describe actual buffering, dropping or diagnostic behavior without asserting universal delivery.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "verification"
   ],
   "tags": [
     "telemetry",

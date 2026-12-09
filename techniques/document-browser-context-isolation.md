@@ -7,7 +7,9 @@
   ],
   "tags": [
     "browser-testing",
-    "research-expansion"
+    "research-expansion",
+    "web-app",
+    "javascript"
   ],
   "aliases": [],
   "evidence": "unverified",

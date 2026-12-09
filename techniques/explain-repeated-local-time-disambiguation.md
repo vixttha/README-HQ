@@ -3,12 +3,14 @@
   "title": "Explain repeated local time disambiguation",
   "summary": "Document how ambiguous local timestamps select an occurrence.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "quickstart"
   ],
   "tags": [
     "python-zoneinfo",
     "research-expansion",
-    "expansion-v0110"
+    "expansion-v0110",
+    "python"
   ],
   "aliases": [],
   "evidence": "unverified",

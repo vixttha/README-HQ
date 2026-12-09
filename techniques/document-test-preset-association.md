@@ -3,7 +3,8 @@
   "title": "Document test preset association",
   "summary": "Pair the test preset with the matching configure preset and required build step.",
   "tasks": [
-    "quickstart"
+    "quickstart",
+    "verification"
   ],
   "tags": [
     "cmake-build",

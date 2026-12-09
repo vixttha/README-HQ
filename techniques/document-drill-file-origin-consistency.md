@@ -8,7 +8,8 @@
   "tags": [
     "kicad-fabrication",
     "research-expansion",
-    "expansion-v017"
+    "expansion-v017",
+    "hardware"
   ],
   "aliases": [],
   "evidence": "unverified",

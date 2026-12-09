@@ -3,12 +3,14 @@
   "title": "Distinguish logger level from handler threshold",
   "summary": "Describe both filtering boundaries.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "verification"
   ],
   "tags": [
     "python-logging",
     "research-expansion",
-    "expansion-v0110"
+    "expansion-v0110",
+    "python"
   ],
   "aliases": [],
   "evidence": "unverified",

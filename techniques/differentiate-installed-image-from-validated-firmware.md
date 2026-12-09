@@ -3,12 +3,14 @@
   "title": "Differentiate installed image from validated firmware",
   "summary": "Describe the validation milestone before declaring the update successful.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "quickstart"
   ],
   "tags": [
     "esp-ota",
     "research-expansion",
-    "expansion-v017"
+    "expansion-v017",
+    "hardware"
   ],
   "aliases": [],
   "evidence": "unverified",

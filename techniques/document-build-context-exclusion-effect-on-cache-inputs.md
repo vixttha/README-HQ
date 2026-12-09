@@ -3,12 +3,16 @@
   "title": "Document build context exclusion effect on cache inputs",
   "summary": "List relevant ignored paths and explain their relation to build input scope.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "quickstart",
+    "verification"
   ],
   "tags": [
     "docker-build-cache",
     "research-expansion",
-    "expansion-v019"
+    "expansion-v019",
+    "docker",
+    "container"
   ],
   "aliases": [],
   "evidence": "unverified",
@@ -21,7 +25,7 @@
 
 **Use when.** A container build excludes unused workspace files.
 
-**Problem.** Readers may misinterpret this behavior when its contract is not stated.
+**Problem.** Generated files in a build context can waste transfer and invalidate reusable layers.
 
 **Practice.** List relevant ignored paths and explain their relation to build input scope.
 
@@ -32,3 +36,5 @@
 **Result to check.** Modify an excluded file and inspect the build context.
 
 **Evidence.** [Primary research lead](https://docs.docker.com/build/cache/optimize/). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
+
+**Source review (2026-12-08).** [Inspected reference](https://docs.docker.com/build/cache/optimize/). Docker recommends small build contexts to avoid unnecessary invalidation. Live reference. No target execution is asserted.

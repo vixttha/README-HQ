@@ -3,7 +3,9 @@
   "title": "Explain persistent timer missed activation behavior",
   "summary": "Document persistence setting and supported catch-up behavior.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "verification",
+    "quickstart"
   ],
   "tags": [
     "systemd-timer",

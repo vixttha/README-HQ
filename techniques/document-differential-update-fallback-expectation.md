@@ -8,7 +8,8 @@
   "tags": [
     "electron-updates",
     "research-expansion",
-    "expansion-v016"
+    "expansion-v016",
+    "application"
   ],
   "aliases": [],
   "evidence": "unverified",

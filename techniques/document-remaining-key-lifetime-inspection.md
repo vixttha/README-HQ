@@ -3,7 +3,8 @@
   "title": "Document remaining key lifetime inspection",
   "summary": "Show how to inspect the remaining lifetime of a disposable key.",
   "tasks": [
-    "first-result"
+    "first-result",
+    "verification"
   ],
   "tags": [
     "redis-expiration",

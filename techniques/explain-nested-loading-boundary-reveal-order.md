@@ -3,12 +3,17 @@
   "title": "Explain nested loading boundary reveal order",
   "summary": "Document which content can appear while another region remains pending.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "quickstart",
+    "verification",
+    "first-result"
   ],
   "tags": [
     "react-suspense",
     "research-expansion",
-    "expansion-v019"
+    "expansion-v019",
+    "web-app",
+    "javascript"
   ],
   "aliases": [],
   "evidence": "unverified",
@@ -21,7 +26,7 @@
 
 **Use when.** An interface has independent asynchronous regions.
 
-**Problem.** Readers may misinterpret this behavior when its contract is not stated.
+**Problem.** A reader may wait for the whole interface even though an independent section is ready.
 
 **Practice.** Document which content can appear while another region remains pending.
 

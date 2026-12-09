@@ -3,7 +3,8 @@
   "title": "Document antimeridian crossing representation",
   "summary": "Describe supported splitting and representation conventions.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "quickstart"
   ],
   "tags": [
     "geojson-contract",

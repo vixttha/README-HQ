@@ -3,12 +3,14 @@
   "title": "Explain base interpreter inheritance boundary",
   "summary": "Identify the base interpreter version and required host installation.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "quickstart"
   ],
   "tags": [
     "python-venv",
     "research-expansion",
-    "expansion-v0110"
+    "expansion-v0110",
+    "python"
   ],
   "aliases": [],
   "evidence": "unverified",

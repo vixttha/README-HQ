@@ -8,7 +8,9 @@
   "tags": [
     "kubernetes-policy",
     "research-expansion",
-    "expansion-v014"
+    "expansion-v014",
+    "kubernetes",
+    "k8s"
   ],
   "aliases": [],
   "evidence": "unverified",

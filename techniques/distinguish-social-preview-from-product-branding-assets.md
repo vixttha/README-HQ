@@ -3,7 +3,8 @@
   "title": "Distinguish social preview from product branding assets",
   "summary": "Identify the actual authorized preview image and avoid using invented logos or unsupported product claims.",
   "tasks": [
-    "navigation"
+    "navigation",
+    "demo"
   ],
   "tags": [
     "repository-discovery",

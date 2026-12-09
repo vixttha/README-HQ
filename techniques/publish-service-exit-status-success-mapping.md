@@ -3,7 +3,8 @@
   "title": "Publish service exit status success mapping",
   "summary": "Document configured success statuses and application meanings.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "verification"
   ],
   "tags": [
     "systemd-service",

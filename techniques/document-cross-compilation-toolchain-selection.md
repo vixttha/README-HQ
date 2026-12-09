@@ -3,7 +3,8 @@
   "title": "Document cross compilation toolchain selection",
   "summary": "Link the target toolchain file and show how it is selected on initial configuration.",
   "tasks": [
-    "verification"
+    "verification",
+    "quickstart"
   ],
   "tags": [
     "cmake-cross",

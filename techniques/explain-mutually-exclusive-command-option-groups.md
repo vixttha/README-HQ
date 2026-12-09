@@ -3,21 +3,26 @@
   "title": "Explain mutually exclusive command option groups",
   "summary": "List mutually exclusive flags and required selection if applicable.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "quickstart"
   ],
   "tags": [
     "python-argparse",
     "research-expansion",
-    "expansion-v0110"
+    "expansion-v0110",
+    "python"
   ],
   "aliases": [],
   "evidence": "unverified",
-  "status": "active",
-  "use_when": "A CLI exposes incompatible choices."
+  "status": "retired",
+  "use_when": "A CLI exposes incompatible choices.",
+  "replacement": "explain-mutually-exclusive-command-options"
 }
 -->
 
 # Explain mutually exclusive command option groups
+
+**Retired duplicate.** Use the [canonical technique](explain-mutually-exclusive-command-options.md). This record retains its historical ID and evidence.
 
 **Use when.** A CLI exposes incompatible choices.
 

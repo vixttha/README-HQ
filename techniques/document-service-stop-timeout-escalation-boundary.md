@@ -3,7 +3,8 @@
   "title": "Document service stop timeout escalation boundary",
   "summary": "Describe configured stop deadline and application shutdown obligations.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "verification"
   ],
   "tags": [
     "systemd-service",

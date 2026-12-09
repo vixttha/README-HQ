@@ -3,12 +3,17 @@
   "title": "Document form value step alignment",
   "summary": "Show the allowed increment and applicable reference value.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "quickstart",
+    "verification",
+    "first-result"
   ],
   "tags": [
     "html-validation",
     "research-expansion",
-    "expansion-v019"
+    "expansion-v019",
+    "web-app",
+    "javascript"
   ],
   "aliases": [],
   "evidence": "unverified",
@@ -21,7 +26,7 @@
 
 **Use when.** An input constrains numeric increments.
 
-**Problem.** Readers may misinterpret this behavior when its contract is not stated.
+**Problem.** A value between minimum and maximum can fail validation when it does not align with the required step.
 
 **Practice.** Show the allowed increment and applicable reference value.
 

@@ -3,12 +3,15 @@
   "title": "Document source order tie resolution",
   "summary": "Explain when later declarations win.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "quickstart"
   ],
   "tags": [
     "css-cascade",
     "research-expansion",
-    "expansion-v019"
+    "expansion-v019",
+    "web-app",
+    "javascript"
   ],
   "aliases": [],
   "evidence": "unverified",
@@ -21,7 +24,7 @@
 
 **Use when.** Equally ranked style rules target the same element.
 
-**Problem.** Readers may misinterpret this behavior when its contract is not stated.
+**Problem.** Otherwise equally ranked rules can produce different styles after an import-order change.
 
 **Practice.** Explain when later declarations win.
 

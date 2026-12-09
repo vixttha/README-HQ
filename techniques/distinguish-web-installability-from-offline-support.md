@@ -3,7 +3,8 @@
   "title": "Distinguish web installability from offline support",
   "summary": "State install requirements and offline capability separately instead of equating a home screen icon with full offline behavior.",
   "tasks": [
-    "overview"
+    "overview",
+    "quickstart"
   ],
   "tags": [
     "pwa"

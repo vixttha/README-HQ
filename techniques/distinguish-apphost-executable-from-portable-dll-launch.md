@@ -8,7 +8,9 @@
   "tags": [
     "dotnet-deployment",
     "research-expansion",
-    "expansion-v014"
+    "expansion-v014",
+    "dotnet",
+    "csharp"
   ],
   "aliases": [],
   "evidence": "unverified",

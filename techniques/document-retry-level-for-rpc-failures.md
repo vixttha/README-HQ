@@ -3,12 +3,14 @@
   "title": "Document retry level for RPC failures",
   "summary": "Map representative statuses to call retry, workflow restart or explicit repair as appropriate.",
   "tasks": [
-    "first-result"
+    "first-result",
+    "verification"
   ],
   "tags": [
     "grpc-contracts",
     "research-expansion",
-    "expansion-v015"
+    "expansion-v015",
+    "api"
   ],
   "aliases": [],
   "evidence": "unverified",

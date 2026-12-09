@@ -3,7 +3,8 @@
   "title": "Distinguish process startup from service readiness declaration",
   "summary": "Document the service type and intended readiness signal.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "verification"
   ],
   "tags": [
     "systemd-service",

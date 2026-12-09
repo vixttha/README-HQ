@@ -3,12 +3,17 @@
   "title": "Distinguish request success from transaction completion",
   "summary": "Describe the event that establishes successful transaction completion.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "quickstart",
+    "verification",
+    "first-result"
   ],
   "tags": [
     "indexeddb",
     "research-expansion",
-    "expansion-v019"
+    "expansion-v019",
+    "web-app",
+    "javascript"
   ],
   "aliases": [],
   "evidence": "unverified",
@@ -21,7 +26,7 @@
 
 **Use when.** A client issues writes inside a database transaction.
 
-**Problem.** Readers may misinterpret this behavior when its contract is not stated.
+**Problem.** A successful request can be followed by a transaction abort; the UI may announce a save that did not commit.
 
 **Practice.** Describe the event that establishes successful transaction completion.
 
@@ -32,3 +37,5 @@
 **Result to check.** Observe request and completion events in order.
 
 **Evidence.** [Primary research lead](https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API/Using_IndexedDB). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
+
+**Source review (2026-12-08).** [Inspected reference](https://developer.mozilla.org/en-US/docs/Web/API/IDBTransaction/complete_event). MDN distinguishes commit from individual requests. Completion is not a universal guarantee of physical disk durability. No target execution is asserted.

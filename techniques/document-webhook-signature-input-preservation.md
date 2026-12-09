@@ -3,12 +3,15 @@
   "title": "Document webhook signature input preservation",
   "summary": "Explain which original request representation the verification routine needs.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "verification",
+    "first-result"
   ],
   "tags": [
     "webhooks",
     "research-expansion",
-    "expansion-v019"
+    "expansion-v019",
+    "api"
   ],
   "aliases": [],
   "evidence": "unverified",
@@ -21,7 +24,7 @@
 
 **Use when.** A webhook authenticates the incoming payload.
 
-**Problem.** Readers may misinterpret this behavior when its contract is not stated.
+**Problem.** Parsing and reserializing a request can alter signed bytes and reject a valid notification.
 
 **Practice.** Explain which original request representation the verification routine needs.
 

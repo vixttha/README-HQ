@@ -3,12 +3,15 @@
   "title": "Distinguish reused resolution from accepted staged content",
   "summary": "Document review of working-tree and index state before committing.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "verification"
   ],
   "tags": [
     "git-rerere",
     "research-expansion",
-    "expansion-v0110"
+    "expansion-v0110",
+    "git",
+    "github"
   ],
   "aliases": [],
   "evidence": "unverified",

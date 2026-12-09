@@ -3,12 +3,17 @@
   "title": "Explain intentionally divergent client render phase",
   "summary": "Describe the initial shared rendering and subsequent client-only update.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "quickstart",
+    "verification",
+    "first-result"
   ],
   "tags": [
     "react-hydration",
     "research-expansion",
-    "expansion-v019"
+    "expansion-v019",
+    "web-app",
+    "javascript"
   ],
   "aliases": [],
   "evidence": "unverified",
@@ -21,7 +26,7 @@
 
 **Use when.** A feature depends on browser-only state.
 
-**Problem.** Readers may misinterpret this behavior when its contract is not stated.
+**Problem.** Reading browser-only state on the initial server render can yield markup the client cannot hydrate consistently.
 
 **Practice.** Describe the initial shared rendering and subsequent client-only update.
 

@@ -3,7 +3,8 @@
   "title": "Document decimal exception trap policy",
   "summary": "Identify relevant traps and error handling.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "quickstart"
   ],
   "tags": [
     "decimal-arithmetic",

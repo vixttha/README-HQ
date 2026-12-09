@@ -3,12 +3,15 @@
   "title": "Explain notebook rendering without kernel execution",
   "summary": "Label saved rendering separately from execution evidence.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "navigation"
   ],
   "tags": [
     "github-rendering",
     "research-expansion",
-    "expansion-v0110"
+    "expansion-v0110",
+    "git",
+    "github"
   ],
   "aliases": [],
   "evidence": "unverified",

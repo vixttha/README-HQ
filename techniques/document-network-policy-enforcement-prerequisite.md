@@ -3,12 +3,15 @@
   "title": "Document network policy enforcement prerequisite",
   "summary": "Name the supported enforcing network plugin or environment and a negative connectivity test.",
   "tasks": [
-    "verification"
+    "verification",
+    "quickstart"
   ],
   "tags": [
     "kubernetes-policy",
     "research-expansion",
-    "expansion-v014"
+    "expansion-v014",
+    "kubernetes",
+    "k8s"
   ],
   "aliases": [],
   "evidence": "unverified",

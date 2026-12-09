@@ -3,12 +3,16 @@
   "title": "Publish release asset naming selection rules",
   "summary": "Map artifact naming fields to platform and architecture.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "navigation"
   ],
   "tags": [
     "github-releases",
     "research-expansion",
-    "expansion-v0110"
+    "expansion-v0110",
+    "git",
+    "github",
+    "release-management"
   ],
   "aliases": [],
   "evidence": "unverified",

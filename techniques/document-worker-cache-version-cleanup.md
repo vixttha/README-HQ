@@ -3,12 +3,16 @@
   "title": "Document worker cache version cleanup",
   "summary": "Explain when obsolete caches are retired and what data is unaffected.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "quickstart",
+    "first-result"
   ],
   "tags": [
     "service-worker",
     "research-expansion",
-    "expansion-v019"
+    "expansion-v019",
+    "web-app",
+    "javascript"
   ],
   "aliases": [],
   "evidence": "unverified",
@@ -21,7 +25,7 @@
 
 **Use when.** An offline application creates versioned caches.
 
-**Problem.** Readers may misinterpret this behavior when its contract is not stated.
+**Problem.** Old caches may consume storage or serve incompatible assets if update cleanup is unclear.
 
 **Practice.** Explain when obsolete caches are retired and what data is unaffected.
 

@@ -3,12 +3,16 @@
   "title": "Document release tag target identity",
   "summary": "Record the tag and resolved source commit.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "navigation"
   ],
   "tags": [
     "github-releases",
     "research-expansion",
-    "expansion-v0110"
+    "expansion-v0110",
+    "git",
+    "github",
+    "release-management"
   ],
   "aliases": [],
   "evidence": "unverified",

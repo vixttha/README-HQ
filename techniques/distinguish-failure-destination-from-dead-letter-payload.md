@@ -3,12 +3,15 @@
   "title": "Distinguish failure destination from dead letter payload",
   "summary": "Describe which destination is configured and its record envelope.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "verification"
   ],
   "tags": [
     "lambda-async",
     "research-expansion",
-    "expansion-v017"
+    "expansion-v017",
+    "aws",
+    "cloud"
   ],
   "aliases": [],
   "evidence": "unverified",

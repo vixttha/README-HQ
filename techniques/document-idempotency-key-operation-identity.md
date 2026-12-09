@@ -3,12 +3,14 @@
   "title": "Document idempotency key operation identity",
   "summary": "Explain how one logical operation retains one key.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "verification"
   ],
   "tags": [
     "idempotent-api",
     "research-expansion",
-    "expansion-v019"
+    "expansion-v019",
+    "api"
   ],
   "aliases": [],
   "evidence": "unverified",
@@ -21,7 +23,7 @@
 
 **Use when.** An API supports retried state-changing requests.
 
-**Problem.** Readers may misinterpret this behavior when its contract is not stated.
+**Problem.** A fresh key on every retry can duplicate operations after a lost response.
 
 **Practice.** Explain how one logical operation retains one key.
 

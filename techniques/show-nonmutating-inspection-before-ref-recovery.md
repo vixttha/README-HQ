@@ -3,12 +3,15 @@
   "title": "Show nonmutating inspection before ref recovery",
   "summary": "Show inspection of the recovered commit and creation of a separate recovery branch if needed.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "verification"
   ],
   "tags": [
     "git-reflog",
     "research-expansion",
-    "expansion-v0110"
+    "expansion-v0110",
+    "git",
+    "github"
   ],
   "aliases": [],
   "evidence": "unverified",

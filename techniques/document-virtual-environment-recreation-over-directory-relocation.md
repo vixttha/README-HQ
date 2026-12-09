@@ -3,12 +3,14 @@
   "title": "Document virtual environment recreation over directory relocation",
   "summary": "Explain recreation from dependency declarations rather than promising portability.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "quickstart"
   ],
   "tags": [
     "python-venv",
     "research-expansion",
-    "expansion-v0110"
+    "expansion-v0110",
+    "python"
   ],
   "aliases": [],
   "evidence": "unverified",

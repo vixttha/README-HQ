@@ -3,12 +3,15 @@
   "title": "Document stylesheet origin precedence assumptions",
   "summary": "Explain which origin and importance govern intended overrides.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "quickstart"
   ],
   "tags": [
     "css-cascade",
     "research-expansion",
-    "expansion-v019"
+    "expansion-v019",
+    "web-app",
+    "javascript"
   ],
   "aliases": [],
   "evidence": "unverified",
@@ -21,7 +24,7 @@
 
 **Use when.** A theme competes with browser and user styles.
 
-**Problem.** Readers may misinterpret this behavior when its contract is not stated.
+**Problem.** A theme override can lose because origin or importance outranks its specificity.
 
 **Practice.** Explain which origin and importance govern intended overrides.
 

@@ -8,7 +8,12 @@
   "tags": [
     "oidc-deployment",
     "research-expansion",
-    "expansion-v014"
+    "expansion-v014",
+    "github-actions",
+    "ci-cd",
+    "continuous-integration",
+    "git",
+    "github"
   ],
   "aliases": [],
   "evidence": "unverified",

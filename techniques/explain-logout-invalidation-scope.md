@@ -3,7 +3,8 @@
   "title": "Explain logout invalidation scope",
   "summary": "Describe which session or tokens are invalidated and which other sessions remain active.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "verification"
   ],
   "tags": [
     "session-security",

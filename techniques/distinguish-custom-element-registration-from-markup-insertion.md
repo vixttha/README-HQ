@@ -3,12 +3,15 @@
   "title": "Distinguish custom element registration from markup insertion",
   "summary": "Describe when inserted markup gains its custom behavior.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "quickstart"
   ],
   "tags": [
     "custom-elements",
     "research-expansion",
-    "expansion-v019"
+    "expansion-v019",
+    "web-app",
+    "javascript"
   ],
   "aliases": [],
   "evidence": "unverified",
@@ -21,7 +24,7 @@
 
 **Use when.** A web component is defined asynchronously.
 
-**Problem.** Readers may misinterpret this behavior when its contract is not stated.
+**Problem.** A tag may exist before registration, so calling its custom methods too early can fail.
 
 **Practice.** Describe when inserted markup gains its custom behavior.
 

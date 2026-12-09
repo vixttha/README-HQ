@@ -3,7 +3,8 @@
   "title": "Identify timer target unit relationship",
   "summary": "Show the timer-to-service mapping and distinguish their roles.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "verification"
   ],
   "tags": [
     "systemd-timer",

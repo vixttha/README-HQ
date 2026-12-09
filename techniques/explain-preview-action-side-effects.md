@@ -3,7 +3,8 @@
   "title": "Explain preview action side effects",
   "summary": "Distinguish preview invocation from final action and describe safe preview behavior.",
   "tasks": [
-    "quickstart"
+    "quickstart",
+    "demo"
   ],
   "tags": [
     "shell-integration",

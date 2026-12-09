@@ -3,11 +3,13 @@
   "title": "Avoid a visual-only legend",
   "summary": "State the meaning of the markers in adjacent text and refer to entities by name.",
   "tasks": [
-    "verification"
+    "verification",
+    "demo"
   ],
   "tags": [
     "accessibility",
-    "research-expansion"
+    "research-expansion",
+    "a11y"
   ],
   "aliases": [],
   "evidence": "unverified",

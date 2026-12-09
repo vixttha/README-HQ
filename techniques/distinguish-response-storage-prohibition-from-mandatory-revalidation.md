@@ -3,12 +3,14 @@
   "title": "Distinguish response storage prohibition from mandatory revalidation",
   "summary": "Explain whether the documented response may be stored and when it must be validated.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "verification"
   ],
   "tags": [
     "http-caching",
     "research-expansion",
-    "expansion-v015"
+    "expansion-v015",
+    "api"
   ],
   "aliases": [],
   "evidence": "unverified",

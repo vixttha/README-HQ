@@ -3,7 +3,8 @@
   "title": "Document decimal construction from textual amounts",
   "summary": "Show the supported input representation for exact decimal values.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "quickstart"
   ],
   "tags": [
     "decimal-arithmetic",

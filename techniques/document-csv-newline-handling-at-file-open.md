@@ -3,7 +3,8 @@
   "title": "Document CSV newline handling at file open",
   "summary": "State the appropriate newline opening mode for the supported parser.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "quickstart"
   ],
   "tags": [
     "csv-contract",

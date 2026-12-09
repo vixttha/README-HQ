@@ -3,7 +3,8 @@
   "title": "Distinguish GeoJSON feature from geometry object",
   "summary": "Show the required top-level object and nested geometry.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "quickstart"
   ],
   "tags": [
     "geojson-contract",

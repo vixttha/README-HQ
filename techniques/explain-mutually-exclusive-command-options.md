@@ -31,3 +31,5 @@
 **Result to check.** A reader selects a supported combination and recognizes the conflict error.
 
 **Evidence.** [Primary research lead](https://developers.google.com/style/code-syntax). Original adaptation proposal; the cited guide or repository informs the practice, not an independent target execution witness.
+
+**Source review (2026-12-08).** [Inspected reference](https://docs.python.org/3.12/library/argparse.html#mutual-exclusion). Python 3.12 argparse mutual-exclusion guidance supports the parser behavior; version-scoped, not an immutable source. No target execution is asserted.

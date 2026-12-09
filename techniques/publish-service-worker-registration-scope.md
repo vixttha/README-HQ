@@ -3,12 +3,16 @@
   "title": "Publish service worker registration scope",
   "summary": "List registration scope and intended controlled pages.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "quickstart",
+    "first-result"
   ],
   "tags": [
     "service-worker",
     "research-expansion",
-    "expansion-v019"
+    "expansion-v019",
+    "web-app",
+    "javascript"
   ],
   "aliases": [],
   "evidence": "unverified",
@@ -21,7 +25,7 @@
 
 **Use when.** A browser worker controls only selected routes.
 
-**Problem.** Readers may misinterpret this behavior when its contract is not stated.
+**Problem.** Pages outside a worker's registered scope may not support the documented offline feature.
 
 **Practice.** List registration scope and intended controlled pages.
 

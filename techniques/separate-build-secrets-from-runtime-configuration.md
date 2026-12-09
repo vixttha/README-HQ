@@ -6,7 +6,9 @@
     "handoff"
   ],
   "tags": [
-    "containers"
+    "containers",
+    "docker",
+    "container"
   ],
   "aliases": [],
   "evidence": "unverified",

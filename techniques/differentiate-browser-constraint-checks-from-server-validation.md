@@ -3,12 +3,17 @@
   "title": "Differentiate browser constraint checks from server validation",
   "summary": "Explain why server-side acceptance remains a separate contract.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "quickstart",
+    "verification",
+    "first-result"
   ],
   "tags": [
     "html-validation",
     "research-expansion",
-    "expansion-v019"
+    "expansion-v019",
+    "web-app",
+    "javascript"
   ],
   "aliases": [],
   "evidence": "unverified",
@@ -21,7 +26,7 @@
 
 **Use when.** A form uses built-in HTML validation.
 
-**Problem.** Readers may misinterpret this behavior when its contract is not stated.
+**Problem.** Direct API callers can bypass browser form checks and submit invalid data.
 
 **Practice.** Explain why server-side acceptance remains a separate contract.
 

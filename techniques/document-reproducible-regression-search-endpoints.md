@@ -3,12 +3,15 @@
   "title": "Document reproducible regression search endpoints",
   "summary": "Record a demonstrably working and failing revision and the exact predicate.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "verification"
   ],
   "tags": [
     "git-bisect",
     "research-expansion",
-    "expansion-v0110"
+    "expansion-v0110",
+    "git",
+    "github"
   ],
   "aliases": [],
   "evidence": "unverified",

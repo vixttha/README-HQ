@@ -3,11 +3,13 @@
   "title": "Document documentation deployment failure location",
   "summary": "Link the actual documentation build evidence and identify where readers can find its current status.",
   "tasks": [
-    "navigation"
+    "navigation",
+    "verification"
   ],
   "tags": [
     "docs-publication",
-    "research-expansion"
+    "research-expansion",
+    "documentation"
   ],
   "aliases": [],
   "evidence": "unverified",

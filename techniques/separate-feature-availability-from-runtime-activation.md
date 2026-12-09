@@ -3,7 +3,8 @@
   "title": "Separate feature availability from runtime activation",
   "summary": "Describe compile-time inclusion and the separate runtime condition for using the feature.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "quickstart"
   ],
   "tags": [
     "rust-packaging",

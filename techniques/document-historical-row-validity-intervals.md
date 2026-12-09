@@ -8,7 +8,9 @@
   "tags": [
     "dbt-history",
     "research-expansion",
-    "expansion-v018"
+    "expansion-v018",
+    "data",
+    "research"
   ],
   "aliases": [],
   "evidence": "unverified",

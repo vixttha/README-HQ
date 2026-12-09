@@ -3,7 +3,8 @@
   "title": "Document GeoJSON coordinate axis order",
   "summary": "State the prescribed axis order and use a recognizable sample point.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "quickstart"
   ],
   "tags": [
     "geojson-contract",

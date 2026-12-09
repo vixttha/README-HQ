@@ -3,12 +3,18 @@
   "title": "Publish cache eviction tolerance",
   "summary": "Document a complete cold-build path and cache as optimization.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "verification"
   ],
   "tags": [
     "actions-cache",
     "research-expansion",
-    "expansion-v0110"
+    "expansion-v0110",
+    "github-actions",
+    "ci-cd",
+    "continuous-integration",
+    "git",
+    "github"
   ],
   "aliases": [],
   "evidence": "unverified",

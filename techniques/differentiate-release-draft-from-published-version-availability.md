@@ -3,12 +3,16 @@
   "title": "Differentiate release draft from published version availability",
   "summary": "Label preparation and publication as separate states.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "navigation"
   ],
   "tags": [
     "github-releases",
     "research-expansion",
-    "expansion-v0110"
+    "expansion-v0110",
+    "git",
+    "github",
+    "release-management"
   ],
   "aliases": [],
   "evidence": "unverified",

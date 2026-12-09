@@ -3,12 +3,14 @@
   "title": "Document commit type to release automation mapping",
   "summary": "State actual configured type-to-release behavior.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "navigation"
   ],
   "tags": [
     "conventional-commits",
     "research-expansion",
-    "expansion-v0110"
+    "expansion-v0110",
+    "release-management"
   ],
   "aliases": [],
   "evidence": "unverified",

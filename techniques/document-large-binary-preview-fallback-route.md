@@ -3,12 +3,16 @@
   "title": "Document large binary preview fallback route",
   "summary": "Offer an authorized download and appropriate viewer route.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "navigation",
+    "demo"
   ],
   "tags": [
     "github-rendering",
     "research-expansion",
-    "expansion-v0110"
+    "expansion-v0110",
+    "git",
+    "github"
   ],
   "aliases": [],
   "evidence": "unverified",

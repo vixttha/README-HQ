@@ -3,12 +3,14 @@
   "title": "Document production settings validation invocation",
   "summary": "Give the deployment check with the actual settings selection and explain its scope.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "verification"
   ],
   "tags": [
     "django-production",
     "research-expansion",
-    "expansion-v014"
+    "expansion-v014",
+    "python"
   ],
   "aliases": [],
   "evidence": "unverified",

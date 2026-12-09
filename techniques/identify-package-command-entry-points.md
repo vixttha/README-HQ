@@ -7,7 +7,8 @@
   ],
   "tags": [
     "python-packaging",
-    "research-expansion"
+    "research-expansion",
+    "python"
   ],
   "aliases": [],
   "evidence": "unverified",

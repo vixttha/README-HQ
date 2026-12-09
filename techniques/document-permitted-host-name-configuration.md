@@ -8,7 +8,8 @@
   "tags": [
     "django-production",
     "research-expansion",
-    "expansion-v014"
+    "expansion-v014",
+    "python"
   ],
   "aliases": [],
   "evidence": "unverified",

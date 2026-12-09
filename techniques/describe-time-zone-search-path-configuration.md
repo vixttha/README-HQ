@@ -3,12 +3,14 @@
   "title": "Describe time zone search path configuration",
   "summary": "Document intended data search path when customized.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "quickstart"
   ],
   "tags": [
     "python-zoneinfo",
     "research-expansion",
-    "expansion-v0110"
+    "expansion-v0110",
+    "python"
   ],
   "aliases": [],
   "evidence": "unverified",

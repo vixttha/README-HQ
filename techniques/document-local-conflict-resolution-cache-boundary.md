@@ -3,12 +3,15 @@
   "title": "Document local conflict resolution cache boundary",
   "summary": "State where reuse knowledge exists and its portability limits.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "verification"
   ],
   "tags": [
     "git-rerere",
     "research-expansion",
-    "expansion-v0110"
+    "expansion-v0110",
+    "git",
+    "github"
   ],
   "aliases": [],
   "evidence": "unverified",

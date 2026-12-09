@@ -3,12 +3,14 @@
   "title": "Distinguish breaking change footer from ordinary description",
   "summary": "Show accepted breaking-change markers and migration detail.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "navigation"
   ],
   "tags": [
     "conventional-commits",
     "research-expansion",
-    "expansion-v0110"
+    "expansion-v0110",
+    "release-management"
   ],
   "aliases": [],
   "evidence": "unverified",

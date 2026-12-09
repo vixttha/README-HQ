@@ -3,12 +3,14 @@
   "title": "Categorize user facing change intent",
   "summary": "Group changes by meaningful user impact such as fixes and removals.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "navigation"
   ],
   "tags": [
     "changelog",
     "research-expansion",
-    "expansion-v0110"
+    "expansion-v0110",
+    "release-management"
   ],
   "aliases": [],
   "evidence": "unverified",

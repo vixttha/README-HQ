@@ -3,12 +3,17 @@
   "title": "Identify hydration recoverable error observation",
   "summary": "Publish the diagnostic route without implying recovery proves correctness.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "quickstart",
+    "verification",
+    "first-result"
   ],
   "tags": [
     "react-hydration",
     "research-expansion",
-    "expansion-v019"
+    "expansion-v019",
+    "web-app",
+    "javascript"
   ],
   "aliases": [],
   "evidence": "unverified",
@@ -21,7 +26,7 @@
 
 **Use when.** The client can recover from some initial rendering errors.
 
-**Problem.** Readers may misinterpret this behavior when its contract is not stated.
+**Problem.** A recovered rendering error can hide a production mismatch without an obvious visual failure.
 
 **Practice.** Publish the diagnostic route without implying recovery proves correctness.
 
@@ -32,3 +37,5 @@
 **Result to check.** Run the rendering fixture and inspect recorded errors.
 
 **Evidence.** [Primary research lead](https://react.dev/reference/react-dom/client/hydrateRoot). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
+
+**Source review (2026-12-08).** [Inspected reference](https://react.dev/reference/react-dom/client/hydrateRoot). React documents onRecoverableError; this supports diagnostics, not a fixture outcome. No target execution is asserted.

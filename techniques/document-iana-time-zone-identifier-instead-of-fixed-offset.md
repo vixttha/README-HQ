@@ -3,12 +3,14 @@
   "title": "Document IANA time zone identifier instead of fixed offset",
   "summary": "Use the supported regional zone identifier and explain its purpose.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "quickstart"
   ],
   "tags": [
     "python-zoneinfo",
     "research-expansion",
-    "expansion-v0110"
+    "expansion-v0110",
+    "python"
   ],
   "aliases": [],
   "evidence": "unverified",

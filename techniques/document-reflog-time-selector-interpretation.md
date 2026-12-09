@@ -3,12 +3,15 @@
   "title": "Document reflog time selector interpretation",
   "summary": "Resolve the chosen entry to an exact commit before citing it.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "verification"
   ],
   "tags": [
     "git-reflog",
     "research-expansion",
-    "expansion-v0110"
+    "expansion-v0110",
+    "git",
+    "github"
   ],
   "aliases": [],
   "evidence": "unverified",

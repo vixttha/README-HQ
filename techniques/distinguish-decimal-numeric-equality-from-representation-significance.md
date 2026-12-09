@@ -3,7 +3,8 @@
   "title": "Distinguish decimal numeric equality from representation significance",
   "summary": "Explain where significant scale matters in the application.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "quickstart"
   ],
   "tags": [
     "decimal-arithmetic",

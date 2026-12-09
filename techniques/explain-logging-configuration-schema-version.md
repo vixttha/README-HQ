@@ -3,12 +3,14 @@
   "title": "Explain logging configuration schema version",
   "summary": "Identify the supported schema version and validation route.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "verification"
   ],
   "tags": [
     "python-logging",
     "research-expansion",
-    "expansion-v0110"
+    "expansion-v0110",
+    "python"
   ],
   "aliases": [],
   "evidence": "unverified",

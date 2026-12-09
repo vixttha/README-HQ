@@ -3,7 +3,8 @@
   "title": "Explain service restart policy versus manual stop",
   "summary": "State which exit conditions invoke restart and distinguish administrative stop.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "verification"
   ],
   "tags": [
     "systemd-service",

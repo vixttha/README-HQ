@@ -8,7 +8,8 @@
   "tags": [
     "godot-import",
     "research-expansion",
-    "expansion-v017"
+    "expansion-v017",
+    "application"
   ],
   "aliases": [],
   "evidence": "unverified",

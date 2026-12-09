@@ -3,12 +3,14 @@
   "title": "Document virtual environment executable layout across platforms",
   "summary": "Show platform-specific executable locations.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "quickstart"
   ],
   "tags": [
     "python-venv",
     "research-expansion",
-    "expansion-v0110"
+    "expansion-v0110",
+    "python"
   ],
   "aliases": [],
   "evidence": "unverified",

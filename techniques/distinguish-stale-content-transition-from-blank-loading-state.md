@@ -3,12 +3,17 @@
   "title": "Distinguish stale content transition from blank loading state",
   "summary": "Explain how users recognize that displayed results are being refreshed.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "quickstart",
+    "verification",
+    "first-result"
   ],
   "tags": [
     "react-suspense",
     "research-expansion",
-    "expansion-v019"
+    "expansion-v019",
+    "web-app",
+    "javascript"
   ],
   "aliases": [],
   "evidence": "unverified",
@@ -21,7 +26,7 @@
 
 **Use when.** A UI preserves existing content during updates.
 
-**Problem.** Readers may misinterpret this behavior when its contract is not stated.
+**Problem.** Retained results can be mistaken for the new query's results while a transition is pending.
 
 **Practice.** Explain how users recognize that displayed results are being refreshed.
 

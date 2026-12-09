@@ -7,7 +7,8 @@
   ],
   "tags": [
     "docs-publication",
-    "research-expansion"
+    "research-expansion",
+    "documentation"
   ],
   "aliases": [],
   "evidence": "unverified",

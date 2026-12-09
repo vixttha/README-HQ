@@ -3,7 +3,8 @@
   "title": "Explain CSV missing versus empty value representation",
   "summary": "Document the project's explicit null and empty-string policy.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "quickstart"
   ],
   "tags": [
     "csv-contract",

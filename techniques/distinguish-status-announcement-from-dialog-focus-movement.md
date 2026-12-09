@@ -8,7 +8,9 @@
   "tags": [
     "wcag-status",
     "research-expansion",
-    "expansion-v018"
+    "expansion-v018",
+    "accessibility",
+    "a11y"
   ],
   "aliases": [],
   "evidence": "unverified",

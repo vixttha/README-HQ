@@ -3,7 +3,8 @@
   "title": "Distinguish host initialization from container setup",
   "summary": "Label each hook with its execution host and prerequisites.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "quickstart"
   ],
   "tags": [
     "devcontainer-lifecycle",

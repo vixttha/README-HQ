@@ -3,12 +3,15 @@
   "title": "Expose executed function revision in diagnostics",
   "summary": "Explain how to capture the executed version in logs or metadata.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "verification"
   ],
   "tags": [
     "lambda-alias",
     "research-expansion",
-    "expansion-v017"
+    "expansion-v017",
+    "aws",
+    "cloud"
   ],
   "aliases": [],
   "evidence": "unverified",

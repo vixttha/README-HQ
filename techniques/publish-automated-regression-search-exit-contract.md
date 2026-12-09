@@ -3,12 +3,15 @@
   "title": "Publish automated regression search exit contract",
   "summary": "State how the script distinguishes pass, fail and skip.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "verification"
   ],
   "tags": [
     "git-bisect",
     "research-expansion",
-    "expansion-v0110"
+    "expansion-v0110",
+    "git",
+    "github"
   ],
   "aliases": [],
   "evidence": "unverified",

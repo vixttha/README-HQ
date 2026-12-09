@@ -3,7 +3,8 @@
   "title": "Document test setup failure scope",
   "summary": "Describe how the failure is reported and distinguish it from a tested assertion failure.",
   "tasks": [
-    "verification"
+    "verification",
+    "quickstart"
   ],
   "tags": [
     "test-design",

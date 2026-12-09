@@ -3,12 +3,14 @@
   "title": "Publish time zone database dependency",
   "summary": "Identify the supported zone database source or fallback dependency.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "quickstart"
   ],
   "tags": [
     "python-zoneinfo",
     "research-expansion",
-    "expansion-v0110"
+    "expansion-v0110",
+    "python"
   ],
   "aliases": [],
   "evidence": "unverified",

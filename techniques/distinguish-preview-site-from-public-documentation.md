@@ -3,11 +3,13 @@
   "title": "Distinguish preview site from public documentation",
   "summary": "Label preview and production destinations and the source revision each represents.",
   "tasks": [
-    "navigation"
+    "navigation",
+    "demo"
   ],
   "tags": [
     "docs-publication",
-    "research-expansion"
+    "research-expansion",
+    "documentation"
   ],
   "aliases": [],
   "evidence": "unverified",

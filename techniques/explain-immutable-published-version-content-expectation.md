@@ -3,12 +3,14 @@
   "title": "Explain immutable published version content expectation",
   "summary": "Describe corrected-release practice rather than changing existing version contents.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "navigation"
   ],
   "tags": [
     "semver",
     "research-expansion",
-    "expansion-v0110"
+    "expansion-v0110",
+    "release-management"
   ],
   "aliases": [],
   "evidence": "unverified",
@@ -32,3 +34,5 @@
 **Result to check.** Compare release identifiers and artifact checksums.
 
 **Evidence.** [Primary research lead](https://semver.org/). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
+
+**Source review (2026-12-08).** [Inspected reference](https://semver.org/spec/v2.0.0.html). SemVer 2.0.0 clause 3 specifies released-version immutability. No target execution is asserted.

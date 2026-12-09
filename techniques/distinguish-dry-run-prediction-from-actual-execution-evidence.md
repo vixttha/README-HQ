@@ -3,7 +3,8 @@
   "title": "Distinguish dry run prediction from actual execution evidence",
   "summary": "Label simulation output separately from applied-state evidence.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "verification"
   ],
   "tags": [
     "ansible-check",

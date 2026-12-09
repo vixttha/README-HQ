@@ -3,12 +3,15 @@
   "title": "Describe untestable regression search revisions",
   "summary": "Explain how to record an untestable revision rather than invent a result.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "verification"
   ],
   "tags": [
     "git-bisect",
     "research-expansion",
-    "expansion-v0110"
+    "expansion-v0110",
+    "git",
+    "github"
   ],
   "aliases": [],
   "evidence": "unverified",

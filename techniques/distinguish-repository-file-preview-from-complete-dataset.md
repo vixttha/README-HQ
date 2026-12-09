@@ -3,12 +3,16 @@
   "title": "Distinguish repository file preview from complete dataset",
   "summary": "State preview limitations and provide a full-data inspection route.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "navigation",
+    "demo"
   ],
   "tags": [
     "github-rendering",
     "research-expansion",
-    "expansion-v0110"
+    "expansion-v0110",
+    "git",
+    "github"
   ],
   "aliases": [],
   "evidence": "unverified",

@@ -3,7 +3,8 @@
   "title": "Describe asset preview generation",
   "summary": "Explain when the preview is generated, what it represents and how to recognize a missing preview.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "demo"
   ],
   "tags": [
     "blender-assets",

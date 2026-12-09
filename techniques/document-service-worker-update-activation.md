@@ -3,7 +3,8 @@
   "title": "Document service worker update activation",
   "summary": "Explain the supported path for recognizing and activating a new version; avoid indiscriminate cache deletion.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "quickstart"
   ],
   "tags": [
     "pwa"

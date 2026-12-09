@@ -3,7 +3,8 @@
   "title": "Distinguish a no-match result from a search failure",
   "summary": "Document separate outcome meanings and stable stderr or status behavior where available.",
   "tasks": [
-    "first-result"
+    "first-result",
+    "verification"
   ],
   "tags": [
     "cli-search",

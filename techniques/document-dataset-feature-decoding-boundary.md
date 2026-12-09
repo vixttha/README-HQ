@@ -7,7 +7,9 @@
   ],
   "tags": [
     "dataset-processing",
-    "research-expansion"
+    "research-expansion",
+    "data",
+    "research"
   ],
   "aliases": [],
   "evidence": "unverified",

@@ -3,7 +3,8 @@
   "title": "Document wrapper distribution integrity reference",
   "summary": "Point to the wrapper properties and checksum when configured.",
   "tasks": [
-    "quickstart"
+    "quickstart",
+    "verification"
   ],
   "tags": [
     "gradle-build",

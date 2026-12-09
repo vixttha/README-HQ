@@ -3,12 +3,14 @@
   "title": "Use unambiguous changelog date format",
   "summary": "Use a clearly specified date format for release entries.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "navigation"
   ],
   "tags": [
     "changelog",
     "research-expansion",
-    "expansion-v0110"
+    "expansion-v0110",
+    "release-management"
   ],
   "aliases": [],
   "evidence": "unverified",

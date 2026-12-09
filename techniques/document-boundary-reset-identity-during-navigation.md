@@ -3,12 +3,17 @@
   "title": "Document boundary reset identity during navigation",
   "summary": "Describe when navigation resets the boundary to new content identity.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "quickstart",
+    "verification",
+    "first-result"
   ],
   "tags": [
     "react-suspense",
     "research-expansion",
-    "expansion-v019"
+    "expansion-v019",
+    "web-app",
+    "javascript"
   ],
   "aliases": [],
   "evidence": "unverified",
@@ -21,7 +26,7 @@
 
 **Use when.** A loading boundary is reused across routes.
 
-**Problem.** Readers may misinterpret this behavior when its contract is not stated.
+**Problem.** Reusing a boundary across unrelated records can leave old content visible during navigation.
 
 **Practice.** Describe when navigation resets the boundary to new content identity.
 

@@ -3,12 +3,15 @@
   "title": "Explain webhook arrival order uncertainty",
   "summary": "State ordering assumptions and supported reconciliation strategy.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "verification",
+    "first-result"
   ],
   "tags": [
     "webhooks",
     "research-expansion",
-    "expansion-v019"
+    "expansion-v019",
+    "api"
   ],
   "aliases": [],
   "evidence": "unverified",
@@ -21,7 +24,7 @@
 
 **Use when.** Notifications may arrive out of sequence.
 
-**Problem.** Readers may misinterpret this behavior when its contract is not stated.
+**Problem.** Applying notifications in arrival order can replace newer state with an older event.
 
 **Practice.** State ordering assumptions and supported reconciliation strategy.
 

@@ -3,7 +3,8 @@
   "title": "Publish CSV quoting behavior for embedded special characters",
   "summary": "Provide a small quoted fixture and the supported parsing route.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "quickstart"
   ],
   "tags": [
     "csv-contract",

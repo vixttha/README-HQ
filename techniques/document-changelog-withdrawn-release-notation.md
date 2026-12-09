@@ -3,12 +3,14 @@
   "title": "Document changelog withdrawn release notation",
   "summary": "Preserve the entry and clearly mark its withdrawn state.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "navigation"
   ],
   "tags": [
     "changelog",
     "research-expansion",
-    "expansion-v0110"
+    "expansion-v0110",
+    "release-management"
   ],
   "aliases": [],
   "evidence": "unverified",

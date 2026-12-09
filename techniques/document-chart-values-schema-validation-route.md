@@ -3,7 +3,8 @@
   "title": "Document chart values schema validation route",
   "summary": "Link the schema and show a harmless local values validation route.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "verification"
   ],
   "tags": [
     "helm-charts",

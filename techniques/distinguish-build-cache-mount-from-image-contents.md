@@ -3,12 +3,16 @@
   "title": "Distinguish build cache mount from image contents",
   "summary": "Explain that cache contents are not automatically runtime artifacts.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "quickstart",
+    "verification"
   ],
   "tags": [
     "docker-build-cache",
     "research-expansion",
-    "expansion-v019"
+    "expansion-v019",
+    "docker",
+    "container"
   ],
   "aliases": [],
   "evidence": "unverified",
@@ -21,7 +25,7 @@
 
 **Use when.** A build uses a persistent package-manager cache.
 
-**Problem.** Readers may misinterpret this behavior when its contract is not stated.
+**Problem.** A build can succeed with cache-mounted files that are absent from the shipped image.
 
 **Practice.** Explain that cache contents are not automatically runtime artifacts.
 
@@ -32,3 +36,5 @@
 **Result to check.** Inspect the resulting image independently of the build cache.
 
 **Evidence.** [Primary research lead](https://docs.docker.com/build/cache/optimize/). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
+
+**Source review (2026-12-08).** [Inspected reference](https://docs.docker.com/reference/dockerfile/). Dockerfile cache-mount reference supports build-time cache scope. Live reference. No target execution is asserted.

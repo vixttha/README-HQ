@@ -3,12 +3,15 @@
   "title": "Explain rich document diff versus raw source diff",
   "summary": "State which view establishes source changes and which helps visual review.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "navigation"
   ],
   "tags": [
     "github-rendering",
     "research-expansion",
-    "expansion-v0110"
+    "expansion-v0110",
+    "git",
+    "github"
   ],
   "aliases": [],
   "evidence": "unverified",

@@ -3,12 +3,16 @@
   "title": "Separate offline fallback route from cached successful response",
   "summary": "Describe which route is shown when requested content is unavailable.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "quickstart",
+    "first-result"
   ],
   "tags": [
     "service-worker",
     "research-expansion",
-    "expansion-v019"
+    "expansion-v019",
+    "web-app",
+    "javascript"
   ],
   "aliases": [],
   "evidence": "unverified",
@@ -21,7 +25,7 @@
 
 **Use when.** A fetch strategy may return a dedicated offline page.
 
-**Problem.** Readers may misinterpret this behavior when its contract is not stated.
+**Problem.** A fallback page may be mistaken for successful retrieval of the requested resource.
 
 **Practice.** Describe which route is shown when requested content is unavailable.
 

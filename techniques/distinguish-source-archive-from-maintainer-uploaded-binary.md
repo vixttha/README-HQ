@@ -3,12 +3,16 @@
   "title": "Distinguish source archive from maintainer uploaded binary",
   "summary": "Label each download by artifact kind.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "navigation"
   ],
   "tags": [
     "github-releases",
     "research-expansion",
-    "expansion-v0110"
+    "expansion-v0110",
+    "git",
+    "github",
+    "release-management"
   ],
   "aliases": [],
   "evidence": "unverified",

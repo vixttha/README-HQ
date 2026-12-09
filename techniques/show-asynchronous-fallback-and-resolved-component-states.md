@@ -3,12 +3,17 @@
   "title": "Show asynchronous fallback and resolved component states",
   "summary": "Illustrate both pending and completed user-visible states.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "quickstart",
+    "verification",
+    "first-result"
   ],
   "tags": [
     "react-suspense",
     "research-expansion",
-    "expansion-v019"
+    "expansion-v019",
+    "web-app",
+    "javascript"
   ],
   "aliases": [],
   "evidence": "unverified",
@@ -21,7 +26,7 @@
 
 **Use when.** A component uses a loading boundary.
 
-**Problem.** Readers may misinterpret this behavior when its contract is not stated.
+**Problem.** A screenshot of the loaded state cannot help distinguish expected loading from a stalled request.
 
 **Practice.** Illustrate both pending and completed user-visible states.
 

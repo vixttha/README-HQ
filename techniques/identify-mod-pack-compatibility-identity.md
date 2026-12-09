@@ -7,7 +7,8 @@
   ],
   "tags": [
     "game-export",
-    "research-expansion"
+    "research-expansion",
+    "application"
   ],
   "aliases": [],
   "evidence": "unverified",

@@ -3,7 +3,8 @@
   "title": "Describe dry run module coverage limitations",
   "summary": "List relevant module support and skipped prediction boundaries.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "verification"
   ],
   "tags": [
     "ansible-check",

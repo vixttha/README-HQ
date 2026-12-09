@@ -3,12 +3,16 @@
   "title": "Specify service worker secure context prerequisite",
   "summary": "Explain the permitted development and deployment origins.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "quickstart",
+    "first-result"
   ],
   "tags": [
     "service-worker",
     "research-expansion",
-    "expansion-v019"
+    "expansion-v019",
+    "web-app",
+    "javascript"
   ],
   "aliases": [],
   "evidence": "unverified",
@@ -21,7 +25,7 @@
 
 **Use when.** A browser feature requires a supported secure context.
 
-**Problem.** Readers may misinterpret this behavior when its contract is not stated.
+**Problem.** An unsupported insecure origin may not expose service worker registration.
 
 **Practice.** Explain the permitted development and deployment origins.
 

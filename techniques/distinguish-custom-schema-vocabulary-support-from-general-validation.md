@@ -3,7 +3,8 @@
   "title": "Distinguish custom schema vocabulary support from general validation",
   "summary": "Identify the extension and validator that implements it.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "verification"
   ],
   "tags": [
     "schema-dialect",

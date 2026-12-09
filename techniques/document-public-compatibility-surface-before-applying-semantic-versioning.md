@@ -3,21 +3,26 @@
   "title": "Document public compatibility surface before applying semantic versioning",
   "summary": "Define its public API or contract before explaining increments.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "navigation"
   ],
   "tags": [
     "semver",
     "research-expansion",
-    "expansion-v0110"
+    "expansion-v0110",
+    "release-management"
   ],
   "aliases": [],
   "evidence": "unverified",
-  "status": "active",
-  "use_when": "A project adopts semantic versioning."
+  "status": "retired",
+  "use_when": "A project adopts semantic versioning.",
+  "replacement": "declare-public-interface-boundary"
 }
 -->
 
 # Document public compatibility surface before applying semantic versioning
+
+**Retired duplicate.** Use the [canonical technique](declare-public-interface-boundary.md). This record retains its historical ID and evidence.
 
 **Use when.** A project adopts semantic versioning.
 

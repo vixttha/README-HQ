@@ -3,12 +3,15 @@
   "title": "Describe regression search restoration procedure",
   "summary": "Document the normal reset of the search session and protect uncommitted work.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "verification"
   ],
   "tags": [
     "git-bisect",
     "research-expansion",
-    "expansion-v0110"
+    "expansion-v0110",
+    "git",
+    "github"
   ],
   "aliases": [],
   "evidence": "unverified",

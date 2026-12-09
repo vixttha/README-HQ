@@ -3,12 +3,14 @@
   "title": "Link changelog version comparison ranges",
   "summary": "Link the comparison between appropriate release tags.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "navigation"
   ],
   "tags": [
     "changelog",
     "research-expansion",
-    "expansion-v0110"
+    "expansion-v0110",
+    "release-management"
   ],
   "aliases": [],
   "evidence": "unverified",

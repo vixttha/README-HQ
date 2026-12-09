@@ -3,12 +3,18 @@
   "title": "Distinguish matrix parallel limit from total job count",
   "summary": "Document total planned jobs separately from concurrency.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "verification"
   ],
   "tags": [
     "actions-matrix",
     "research-expansion",
-    "expansion-v0110"
+    "expansion-v0110",
+    "github-actions",
+    "ci-cd",
+    "continuous-integration",
+    "git",
+    "github"
   ],
   "aliases": [],
   "evidence": "unverified",

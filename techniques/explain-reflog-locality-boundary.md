@@ -3,12 +3,15 @@
   "title": "Explain reflog locality boundary",
   "summary": "State that local reference history is not a shared remote backup.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "verification"
   ],
   "tags": [
     "git-reflog",
     "research-expansion",
-    "expansion-v0110"
+    "expansion-v0110",
+    "git",
+    "github"
   ],
   "aliases": [],
   "evidence": "unverified",

@@ -3,12 +3,15 @@
   "title": "Separate webhook event receipt from downstream work completion",
   "summary": "Document acknowledgment and durable processing as separate milestones.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "verification",
+    "first-result"
   ],
   "tags": [
     "webhooks",
     "research-expansion",
-    "expansion-v019"
+    "expansion-v019",
+    "api"
   ],
   "aliases": [],
   "evidence": "unverified",
@@ -21,7 +24,7 @@
 
 **Use when.** A service receives asynchronous notifications.
 
-**Problem.** Readers may misinterpret this behavior when its contract is not stated.
+**Problem.** An acknowledged event can remain unprocessed, making a producer report business completion too early.
 
 **Practice.** Document acknowledgment and durable processing as separate milestones.
 

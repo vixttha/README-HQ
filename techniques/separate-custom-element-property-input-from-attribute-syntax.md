@@ -3,12 +3,15 @@
   "title": "Separate custom element property input from attribute syntax",
   "summary": "Show which inputs can be serialized in HTML and which require code.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "quickstart"
   ],
   "tags": [
     "custom-elements",
     "research-expansion",
-    "expansion-v019"
+    "expansion-v019",
+    "web-app",
+    "javascript"
   ],
   "aliases": [],
   "evidence": "unverified",
@@ -21,7 +24,7 @@
 
 **Use when.** A component supports structured JavaScript properties.
 
-**Problem.** Readers may misinterpret this behavior when its contract is not stated.
+**Problem.** Serializing a structured property into an HTML attribute can change its type or lose fields.
 
 **Practice.** Show which inputs can be serialized in HTML and which require code.
 

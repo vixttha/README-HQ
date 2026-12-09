@@ -3,7 +3,8 @@
   "title": "Explain GeoJSON bounding box dimension ordering",
   "summary": "Show the coordinate-axis sequence and dimension count.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "quickstart"
   ],
   "tags": [
     "geojson-contract",

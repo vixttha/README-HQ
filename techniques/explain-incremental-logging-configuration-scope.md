@@ -3,12 +3,14 @@
   "title": "Explain incremental logging configuration scope",
   "summary": "Document the settings that can change in that mode.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "verification"
   ],
   "tags": [
     "python-logging",
     "research-expansion",
-    "expansion-v0110"
+    "expansion-v0110",
+    "python"
   ],
   "aliases": [],
   "evidence": "unverified",

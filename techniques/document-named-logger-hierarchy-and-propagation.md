@@ -3,12 +3,14 @@
   "title": "Document named logger hierarchy and propagation",
   "summary": "Explain logger names and propagation settings.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "verification"
   ],
   "tags": [
     "python-logging",
     "research-expansion",
-    "expansion-v0110"
+    "expansion-v0110",
+    "python"
   ],
   "aliases": [],
   "evidence": "unverified",

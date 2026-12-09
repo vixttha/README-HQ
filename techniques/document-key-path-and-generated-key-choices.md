@@ -3,12 +3,17 @@
   "title": "Document key path and generated key choices",
   "summary": "Explain inline keys, out-of-line keys or generated keys as applicable.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "quickstart",
+    "verification",
+    "first-result"
   ],
   "tags": [
     "indexeddb",
     "research-expansion",
-    "expansion-v019"
+    "expansion-v019",
+    "web-app",
+    "javascript"
   ],
   "aliases": [],
   "evidence": "unverified",
@@ -21,7 +26,7 @@
 
 **Use when.** A browser store assigns record identifiers.
 
-**Problem.** Readers may misinterpret this behavior when its contract is not stated.
+**Problem.** A writer may supply a key incompatible with the object store definition and fail the write.
 
 **Practice.** Explain inline keys, out-of-line keys or generated keys as applicable.
 

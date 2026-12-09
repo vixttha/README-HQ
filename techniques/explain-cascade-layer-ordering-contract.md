@@ -3,12 +3,15 @@
   "title": "Explain cascade layer ordering contract",
   "summary": "Publish intended layer ordering for extension authors.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "quickstart"
   ],
   "tags": [
     "css-cascade",
     "research-expansion",
-    "expansion-v019"
+    "expansion-v019",
+    "web-app",
+    "javascript"
   ],
   "aliases": [],
   "evidence": "unverified",
@@ -21,7 +24,7 @@
 
 **Use when.** Styles use named cascade layers.
 
-**Problem.** Readers may misinterpret this behavior when its contract is not stated.
+**Problem.** Extension styles can be placed in a layer that cannot override the intended defaults.
 
 **Practice.** Publish intended layer ordering for extension authors.
 

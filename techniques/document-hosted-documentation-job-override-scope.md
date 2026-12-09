@@ -8,7 +8,8 @@
   "tags": [
     "readthedocs-build",
     "research-expansion",
-    "expansion-v016"
+    "expansion-v016",
+    "documentation"
   ],
   "aliases": [],
   "evidence": "unverified",

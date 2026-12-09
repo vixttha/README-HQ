@@ -3,21 +3,26 @@
   "title": "Distinguish subcommand option ownership",
   "summary": "Show where each option belongs in the invocation.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "quickstart"
   ],
   "tags": [
     "python-argparse",
     "research-expansion",
-    "expansion-v0110"
+    "expansion-v0110",
+    "python"
   ],
   "aliases": [],
   "evidence": "unverified",
-  "status": "active",
-  "use_when": "A CLI exposes global and subcommand-specific arguments."
+  "status": "retired",
+  "use_when": "A CLI exposes global and subcommand-specific arguments.",
+  "replacement": "document-option-scope-before-and-after-a-subcommand"
 }
 -->
 
 # Distinguish subcommand option ownership
+
+**Retired duplicate.** Use the [canonical technique](document-option-scope-before-and-after-a-subcommand.md). This record retains its historical ID and evidence.
 
 **Use when.** A CLI exposes global and subcommand-specific arguments.
 

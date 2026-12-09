@@ -4,7 +4,7 @@ A field guide to reusable README techniques. Find a technique for a reader task,
 
 ## Version and scope
 
-**Development candidate:** [v0.1.10](versions/v0.1.10.json) — 1000 techniques, 107 combinations, 31 presets. [Version history](versions/README.md). This catalog is independently versioned from README HQ. Its knowledge records and search tools require no README HQ installation, AI provider, or other companion product.
+**Development candidate:** [v0.1.11](versions/v0.1.11.json) — 1,000 retained technique IDs (997 active, 3 retired), 107 combinations, 31 presets. [Version history](versions/README.md). This catalog is independently versioned from README HQ. Its knowledge records and search tools require no README HQ installation, AI provider, or other companion product.
 
 Use the [project examples](examples/README.md) to see how to select and adapt practices. The examples are source inspections, not claims of execution in those other projects.
 
@@ -22,7 +22,7 @@ python tools/catalog.py recommend cli --json
 python tools/catalog.py resolve preset-cli-toolkit --json
 ```
 
-Selection is deterministic and tag-based, not an AI inference. Resolve expands the selected record in order, retaining the first occurrence of each technique. Active selections cannot depend on retired records, and presets cannot reference other presets.
+Selection is deterministic and tag-based, not an AI inference. Resolve expands the selected record in order, retaining the first occurrence of each technique. A retired record with an explicit active replacement can be resolved by its historical ID. Active selections cannot depend on retired records, and presets cannot reference other presets.
 
 ## Portfolio intelligence design family
 
@@ -58,6 +58,8 @@ The [v0.1.9 candidate](versions/v0.1.9.json) adds 42 further practices for brows
 
 The [v0.1.10 candidate](versions/v0.1.10.json) adds 97 further practices for repository operations, release semantics, runtime configuration and data exchange, reaching 1,000 individual technique records. Search by `--tag expansion-v0110`. Source leads and illustrative examples do not establish target execution or full semantic uniqueness.
 
+The [v0.1.11 maintenance candidate](versions/v0.1.11.json) freezes record growth, reconciles three duplicate identities, improves task and technology discovery, and adds replacement resolution. Source and semantic review remain incomplete; do not interpret the record count as verified distinct practices.
+
 ## Find and learn a technique
 
 1. Start with a reader task or use-case phrase. Use the [JSON index](catalog/index.json), [task pages](catalog/README.md), or offline search below. The JSON index lists titles, IDs, aliases, tags, use cases, evidence status, and paths relative to this branch’s root.
@@ -77,7 +79,7 @@ python tools/catalog.py search "backup restore test" --kind technique --limit 5 
 python tools/catalog.py search --kind combination --tag quickstart --limit 25 --offset 25 --json
 ```
 
-Search matches word prefixes across titles, IDs, aliases, tags, summaries, and use cases, without regard to case or accents. All query words must match. Exact titles, IDs, and aliases rank first. Filter by task, kind, tag, evidence, or status. Search defaults to active records, and `--status all` includes retired entries.
+Search matches word prefixes (one- and two-character terms require exact words, and common whole-query synonyms are normalized) across titles, IDs, aliases, tags, summaries, and use cases, without regard to case or accents. All query words must match. Exact titles, IDs, and aliases rank first; equally relevant results prefer stronger evidence. Filter by task, kind, tag, evidence, or status. Search defaults to active records, and `--status all` includes retired entries.
 
 ## For coding agents
 
@@ -103,4 +105,4 @@ Use the scope and limitations in each record to judge whether it transfers to yo
 
 ## Use independently
 
-Browse the branch on GitHub or use an authorized checkout with Python 3.12 or newer. No third-party Python packages or README HQ runtime are needed for catalog search, resolution or validation. Pin a reviewed full commit for reproducible selection; run `python tools/catalog.py build` then `python tools/catalog.py check` in the checkout. The generated pages are derived from the record files. Search and resolution do not edit any target repo. Check applicable reuse terms before copying or redistributing library files; public visibility is not a blanket reuse grant. The library is a standalone reference catalog; no separate distribution package or new reuse grant is asserted. The README HQ product's scoped distribution terms do not automatically cover this branch. See the [version record](versions/v0.1.10.json) for the candidate scope.
+Browse the branch on GitHub or use an authorized checkout with Python 3.12 or newer. No third-party Python packages or README HQ runtime are needed for catalog search, resolution or validation. Pin a reviewed full commit for reproducible selection; run `python tools/catalog.py build` then `python tools/catalog.py check` in the checkout. The generated pages are derived from the record files. Search and resolution do not edit any target repo. Check applicable reuse terms before copying or redistributing library files; public visibility is not a blanket reuse grant. The library is a standalone reference catalog; no separate distribution package or new reuse grant is asserted. The README HQ product's scoped distribution terms do not automatically cover this branch. See the [version record](versions/v0.1.11.json) for the candidate scope.

@@ -3,7 +3,8 @@
   "title": "Document oneshot service active state meaning",
   "summary": "Explain the unit's configured active-state behavior after exit.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "verification"
   ],
   "tags": [
     "systemd-service",

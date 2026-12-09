@@ -3,12 +3,17 @@
   "title": "Document browser database upgrade transaction boundary",
   "summary": "Explain when structural migrations can execute.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "quickstart",
+    "verification",
+    "first-result"
   ],
   "tags": [
     "indexeddb",
     "research-expansion",
-    "expansion-v019"
+    "expansion-v019",
+    "web-app",
+    "javascript"
   ],
   "aliases": [],
   "evidence": "unverified",
@@ -21,7 +26,7 @@
 
 **Use when.** A client changes object stores or indexes.
 
-**Problem.** Readers may misinterpret this behavior when its contract is not stated.
+**Problem.** Creating or removing an object store outside an upgrade transaction fails.
 
 **Practice.** Explain when structural migrations can execute.
 
@@ -32,3 +37,5 @@
 **Result to check.** Open a previous fixture version and inspect migrated stores.
 
 **Evidence.** [Primary research lead](https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API/Using_IndexedDB). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
+
+**Source review (2026-12-08).** [Inspected reference](https://www.w3.org/TR/2026/WD-IndexedDB-3-20261030/). Dated IndexedDB 3.0 Working Draft, section 2.7.3, describes upgrade transactions. Working draft status and browser support matter. No target execution is asserted.

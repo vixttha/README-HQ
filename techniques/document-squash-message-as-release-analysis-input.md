@@ -3,12 +3,14 @@
   "title": "Document squash message as release analysis input",
   "summary": "Identify which resulting commit message the automation consumes.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "navigation"
   ],
   "tags": [
     "conventional-commits",
     "research-expansion",
-    "expansion-v0110"
+    "expansion-v0110",
+    "release-management"
   ],
   "aliases": [],
   "evidence": "unverified",

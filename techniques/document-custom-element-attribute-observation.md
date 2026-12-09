@@ -3,12 +3,15 @@
   "title": "Document custom element attribute observation",
   "summary": "List observed attributes separately from internal state.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "quickstart"
   ],
   "tags": [
     "custom-elements",
     "research-expansion",
-    "expansion-v019"
+    "expansion-v019",
+    "web-app",
+    "javascript"
   ],
   "aliases": [],
   "evidence": "unverified",
@@ -21,7 +24,7 @@
 
 **Use when.** A component reacts to selected attribute changes.
 
-**Problem.** Readers may misinterpret this behavior when its contract is not stated.
+**Problem.** Changing an unobserved attribute may not update the component as a consumer expects.
 
 **Practice.** List observed attributes separately from internal state.
 

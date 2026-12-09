@@ -3,12 +3,18 @@
   "title": "Identify matrix independent job output ambiguity",
   "summary": "Describe distinct output naming or per-job artifact strategy.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "verification"
   ],
   "tags": [
     "actions-matrix",
     "research-expansion",
-    "expansion-v0110"
+    "expansion-v0110",
+    "github-actions",
+    "ci-cd",
+    "continuous-integration",
+    "git",
+    "github"
   ],
   "aliases": [],
   "evidence": "unverified",

@@ -3,12 +3,15 @@
   "title": "Describe webhook delivery attempt versus event identity",
   "summary": "Document which identity associates repeated deliveries with one event.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "verification",
+    "first-result"
   ],
   "tags": [
     "webhooks",
     "research-expansion",
-    "expansion-v019"
+    "expansion-v019",
+    "api"
   ],
   "aliases": [],
   "evidence": "unverified",
@@ -21,7 +24,7 @@
 
 **Use when.** A notification can be retried.
 
-**Problem.** Readers may misinterpret this behavior when its contract is not stated.
+**Problem.** Counting every delivery as a new event can repeat a state-changing action after a retry.
 
 **Practice.** Document which identity associates repeated deliveries with one event.
 

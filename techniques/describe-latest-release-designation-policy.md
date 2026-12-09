@@ -3,12 +3,17 @@
   "title": "Describe latest release designation policy",
   "summary": "Explain the host's latest designation and project recommendation.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "navigation",
+    "verification"
   ],
   "tags": [
     "github-releases",
     "research-expansion",
-    "expansion-v0110"
+    "expansion-v0110",
+    "git",
+    "github",
+    "release-management"
   ],
   "aliases": [],
   "evidence": "unverified",

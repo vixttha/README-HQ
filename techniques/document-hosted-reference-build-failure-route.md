@@ -3,7 +3,8 @@
   "title": "Document hosted reference build failure route",
   "summary": "Link the hosted build status and a version-matched local generation alternative.",
   "tasks": [
-    "navigation"
+    "navigation",
+    "verification"
   ],
   "tags": [
     "rustdoc-hosting",

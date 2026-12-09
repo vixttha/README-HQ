@@ -3,12 +3,14 @@
   "title": "Explain optional commit scope semantics",
   "summary": "Describe project-specific scope vocabulary and its purpose.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "navigation"
   ],
   "tags": [
     "conventional-commits",
     "research-expansion",
-    "expansion-v0110"
+    "expansion-v0110",
+    "release-management"
   ],
   "aliases": [],
   "evidence": "unverified",

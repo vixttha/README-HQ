@@ -8,7 +8,9 @@
   "tags": [
     "s3-signed-access",
     "research-expansion",
-    "expansion-v017"
+    "expansion-v017",
+    "aws",
+    "cloud"
   ],
   "aliases": [],
   "evidence": "unverified",

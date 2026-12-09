@@ -3,12 +3,15 @@
   "title": "Describe incorrect remembered resolution recovery",
   "summary": "Document the supported route for discarding that remembered resolution and resolving afresh.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "verification"
   ],
   "tags": [
     "git-rerere",
     "research-expansion",
-    "expansion-v0110"
+    "expansion-v0110",
+    "git",
+    "github"
   ],
   "aliases": [],
   "evidence": "unverified",

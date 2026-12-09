@@ -3,12 +3,15 @@
   "title": "Retain regression search decision log",
   "summary": "Preserve the search decisions alongside the result.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "verification"
   ],
   "tags": [
     "git-bisect",
     "research-expansion",
-    "expansion-v0110"
+    "expansion-v0110",
+    "git",
+    "github"
   ],
   "aliases": [],
   "evidence": "unverified",

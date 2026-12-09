@@ -3,12 +3,14 @@
   "title": "Document repeatable CLI option accumulation",
   "summary": "Explain accumulation versus replacement behavior.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "quickstart"
   ],
   "tags": [
     "python-argparse",
     "research-expansion",
-    "expansion-v0110"
+    "expansion-v0110",
+    "python"
   ],
   "aliases": [],
   "evidence": "unverified",

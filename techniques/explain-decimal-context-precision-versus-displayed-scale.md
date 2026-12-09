@@ -3,7 +3,8 @@
   "title": "Explain decimal context precision versus displayed scale",
   "summary": "State calculation context and final display quantization separately.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "quickstart"
   ],
   "tags": [
     "decimal-arithmetic",

@@ -3,12 +3,17 @@
   "title": "Explain programmatic submission validation boundary",
   "summary": "Specify whether the chosen submission path invokes constraint validation.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "quickstart",
+    "verification",
+    "first-result"
   ],
   "tags": [
     "html-validation",
     "research-expansion",
-    "expansion-v019"
+    "expansion-v019",
+    "web-app",
+    "javascript"
   ],
   "aliases": [],
   "evidence": "unverified",
@@ -21,7 +26,7 @@
 
 **Use when.** Code submits a form through different browser APIs.
 
-**Problem.** Readers may misinterpret this behavior when its contract is not stated.
+**Problem.** A programmatic submission path can bypass normal constraint validation.
 
 **Practice.** Specify whether the chosen submission path invokes constraint validation.
 

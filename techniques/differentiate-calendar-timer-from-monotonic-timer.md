@@ -3,7 +3,8 @@
   "title": "Differentiate calendar timer from monotonic timer",
   "summary": "State which timer mechanism governs the schedule.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "verification"
   ],
   "tags": [
     "systemd-timer",

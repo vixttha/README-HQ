@@ -3,12 +3,14 @@
   "title": "Distinguish development desktop runtime from packaged launch",
   "summary": "State which services and assets are bundled versus development-only.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "quickstart"
   ],
   "tags": [
     "electron-packaging",
     "research-expansion",
-    "expansion-v016"
+    "expansion-v016",
+    "application"
   ],
   "aliases": [],
   "evidence": "unverified",

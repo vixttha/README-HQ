@@ -3,11 +3,14 @@
   "title": "Distinguish browser setup project and reader journey",
   "summary": "Identify setup-only outcomes and the actual end-user task tested afterward.",
   "tasks": [
-    "verification"
+    "verification",
+    "quickstart"
   ],
   "tags": [
     "browser-testing",
-    "research-expansion"
+    "research-expansion",
+    "web-app",
+    "javascript"
   ],
   "aliases": [],
   "evidence": "unverified",

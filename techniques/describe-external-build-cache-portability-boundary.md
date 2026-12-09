@@ -3,12 +3,16 @@
   "title": "Describe external build cache portability boundary",
   "summary": "Identify cache source, compatibility and fallback when unavailable.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "quickstart",
+    "verification"
   ],
   "tags": [
     "docker-build-cache",
     "research-expansion",
-    "expansion-v019"
+    "expansion-v019",
+    "docker",
+    "container"
   ],
   "aliases": [],
   "evidence": "unverified",
@@ -21,7 +25,7 @@
 
 **Use when.** CI imports or exports build caches.
 
-**Problem.** Readers may misinterpret this behavior when its contract is not stated.
+**Problem.** A cold runner cannot restore a cache built with an incompatible backend; relying on the cache as an input can break a clean build.
 
 **Practice.** Identify cache source, compatibility and fallback when unavailable.
 
@@ -32,3 +36,5 @@
 **Result to check.** Build once with the cache and once without it.
 
 **Evidence.** [Primary research lead](https://docs.docker.com/build/cache/optimize/). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
+
+**Source review (2026-12-08).** [Inspected reference](https://docs.docker.com/build/cache/backends/). Docker's cache backend guide describes supported backends and prerequisites. Live reference. No target execution is asserted.

@@ -8,7 +8,8 @@
   "tags": [
     "graphql-mutations",
     "research-expansion",
-    "expansion-v015"
+    "expansion-v015",
+    "api"
   ],
   "aliases": [],
   "evidence": "unverified",

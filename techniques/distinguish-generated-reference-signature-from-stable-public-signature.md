@@ -8,7 +8,8 @@
   "tags": [
     "sphinx-autodoc",
     "research-expansion",
-    "expansion-v016"
+    "expansion-v016",
+    "documentation"
   ],
   "aliases": [],
   "evidence": "unverified",

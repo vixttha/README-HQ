@@ -3,12 +3,15 @@
   "title": "Differentiate selector specificity from earlier cascade decisions",
   "summary": "Describe layer or origin decisions before specificity.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "quickstart"
   ],
   "tags": [
     "css-cascade",
     "research-expansion",
-    "expansion-v019"
+    "expansion-v019",
+    "web-app",
+    "javascript"
   ],
   "aliases": [],
   "evidence": "unverified",
@@ -21,7 +24,7 @@
 
 **Use when.** A CSS override loses despite a more specific selector.
 
-**Problem.** Readers may misinterpret this behavior when its contract is not stated.
+**Problem.** Increasing specificity cannot fix an override that loses at an earlier cascade stage.
 
 **Practice.** Describe layer or origin decisions before specificity.
 

@@ -3,7 +3,8 @@
   "title": "Document cross build staging versus runtime install paths",
   "summary": "Label host staging and target runtime destinations separately.",
   "tasks": [
-    "verification"
+    "verification",
+    "quickstart"
   ],
   "tags": [
     "cmake-cross",

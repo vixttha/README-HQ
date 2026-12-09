@@ -3,12 +3,15 @@
   "title": "Describe reflog expiration limitations",
   "summary": "Document applicable retention settings and avoid guarantees.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "verification"
   ],
   "tags": [
     "git-reflog",
     "research-expansion",
-    "expansion-v0110"
+    "expansion-v0110",
+    "git",
+    "github"
   ],
   "aliases": [],
   "evidence": "unverified",

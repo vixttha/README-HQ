@@ -3,7 +3,8 @@
   "title": "Document randomized timer delay",
   "summary": "Explain the configured randomized delay range.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "verification"
   ],
   "tags": [
     "systemd-timer",

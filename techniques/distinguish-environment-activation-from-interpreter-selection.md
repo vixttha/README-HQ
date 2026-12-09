@@ -3,12 +3,14 @@
   "title": "Distinguish environment activation from interpreter selection",
   "summary": "Show direct environment interpreter invocation as a supported alternative.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "quickstart"
   ],
   "tags": [
     "python-venv",
     "research-expansion",
-    "expansion-v0110"
+    "expansion-v0110",
+    "python"
   ],
   "aliases": [],
   "evidence": "unverified",

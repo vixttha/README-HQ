@@ -3,7 +3,8 @@
   "title": "Document session revocation evidence",
   "summary": "Explain what observable result confirms revocation rather than relying solely on a control label.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "verification"
   ],
   "tags": [
     "session-security",

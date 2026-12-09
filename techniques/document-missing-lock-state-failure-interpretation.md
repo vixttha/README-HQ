@@ -3,7 +3,8 @@
   "title": "Document missing lock state failure interpretation",
   "summary": "Explain where valid lock state belongs and how maintainers repair it.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "verification"
   ],
   "tags": [
     "gradle-dependencies",

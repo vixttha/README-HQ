@@ -3,7 +3,8 @@
   "title": "Describe timer accuracy window",
   "summary": "State the accuracy setting and timing expectations.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "verification"
   ],
   "tags": [
     "systemd-timer",

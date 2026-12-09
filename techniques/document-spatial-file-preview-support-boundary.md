@@ -3,12 +3,16 @@
   "title": "Document spatial file preview support boundary",
   "summary": "Identify the supported preview format and an external inspection route.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "navigation",
+    "demo"
   ],
   "tags": [
     "github-rendering",
     "research-expansion",
-    "expansion-v0110"
+    "expansion-v0110",
+    "git",
+    "github"
   ],
   "aliases": [],
   "evidence": "unverified",

@@ -3,12 +3,14 @@
   "title": "Separate unreleased changes from published changelog entries",
   "summary": "Keep pending changes in an explicitly unreleased section.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "navigation"
   ],
   "tags": [
     "changelog",
     "research-expansion",
-    "expansion-v0110"
+    "expansion-v0110",
+    "release-management"
   ],
   "aliases": [],
   "evidence": "unverified",

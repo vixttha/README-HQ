@@ -3,12 +3,16 @@
   "title": "Document dependency layer ordering for build caching",
   "summary": "Explain which changes invalidate dependency installation.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "quickstart",
+    "verification"
   ],
   "tags": [
     "docker-build-cache",
     "research-expansion",
-    "expansion-v019"
+    "expansion-v019",
+    "docker",
+    "container"
   ],
   "aliases": [],
   "evidence": "unverified",
@@ -21,7 +25,7 @@
 
 **Use when.** A container build restores dependencies before copying sources.
 
-**Problem.** Readers may misinterpret this behavior when its contract is not stated.
+**Problem.** Copying changing sources before dependency installation can invalidate dependency layers on routine edits.
 
 **Practice.** Explain which changes invalidate dependency installation.
 
@@ -32,3 +36,5 @@
 **Result to check.** Change a source file and inspect cache reuse.
 
 **Evidence.** [Primary research lead](https://docs.docker.com/build/cache/optimize/). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
+
+**Source review (2026-12-08).** [Inspected reference](https://docs.docker.com/build/cache/optimize/). Docker describes ordering stable dependency inputs ahead of changing sources. Live reference. No target execution is asserted.

@@ -3,11 +3,14 @@
   "title": "Explain dataset cache invalidation conditions",
   "summary": "Name the supported invalidation or regeneration route and avoid indiscriminately deleting unrelated cache data.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "verification"
   ],
   "tags": [
     "dataset-processing",
-    "research-expansion"
+    "research-expansion",
+    "data",
+    "research"
   ],
   "aliases": [],
   "evidence": "unverified",

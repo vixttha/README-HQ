@@ -3,7 +3,8 @@
   "title": "Document dead letter reason inspection",
   "summary": "Show how to inspect the broker-provided reason metadata and its limits.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "verification"
   ],
   "tags": [
     "rabbitmq-dead-letter",

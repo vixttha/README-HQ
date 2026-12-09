@@ -3,7 +3,8 @@
   "title": "Distinguish backup repository integrity from restored application readiness",
   "summary": "Explain that repository integrity and actual application-level restoration are different outcomes.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "verification"
   ],
   "tags": [
     "backup-systems",

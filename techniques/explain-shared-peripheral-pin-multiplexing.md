@@ -7,7 +7,8 @@
   ],
   "tags": [
     "electronics",
-    "research-expansion"
+    "research-expansion",
+    "hardware"
   ],
   "aliases": [],
   "evidence": "unverified",

@@ -3,12 +3,14 @@
   "title": "Explain changed request parameters with reused keys",
   "summary": "State what happens when a reused key accompanies different parameters.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "verification"
   ],
   "tags": [
     "idempotent-api",
     "research-expansion",
-    "expansion-v019"
+    "expansion-v019",
+    "api"
   ],
   "aliases": [],
   "evidence": "unverified",
@@ -21,7 +23,7 @@
 
 **Use when.** An API compares retries to prior requests.
 
-**Problem.** Readers may misinterpret this behavior when its contract is not stated.
+**Problem.** Reusing an operation key for a different payload may be rejected or confused with the earlier operation.
 
 **Practice.** State what happens when a reused key accompanies different parameters.
 

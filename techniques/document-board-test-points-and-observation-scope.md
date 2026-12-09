@@ -3,11 +3,13 @@
   "title": "Document board test points and observation scope",
   "summary": "Name the documented test point and measurement meaning using the exact schematic, without asking readers to probe unknown circuitry.",
   "tasks": [
-    "overview"
+    "overview",
+    "verification"
   ],
   "tags": [
     "electronics",
-    "research-expansion"
+    "research-expansion",
+    "hardware"
   ],
   "aliases": [],
   "evidence": "unverified",

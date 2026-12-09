@@ -3,12 +3,14 @@
   "title": "Document hosted docs dependency installation inputs",
   "summary": "Identify the exact docs requirements or environment file used by the host.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "quickstart"
   ],
   "tags": [
     "readthedocs-build",
     "research-expansion",
-    "expansion-v016"
+    "expansion-v016",
+    "documentation"
   ],
   "aliases": [],
   "evidence": "unverified",

@@ -3,7 +3,8 @@
   "title": "Document feature test matrix boundaries",
   "summary": "Name configurations actually tested and separate unsupported or untested combinations.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "verification"
   ],
   "tags": [
     "rust-packaging",

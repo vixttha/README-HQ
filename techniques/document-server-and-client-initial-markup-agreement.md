@@ -3,12 +3,17 @@
   "title": "Document server and client initial markup agreement",
   "summary": "Identify the inputs that must agree at initial render.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "quickstart",
+    "verification",
+    "first-result"
   ],
   "tags": [
     "react-hydration",
     "research-expansion",
-    "expansion-v019"
+    "expansion-v019",
+    "web-app",
+    "javascript"
   ],
   "aliases": [],
   "evidence": "unverified",
@@ -21,7 +26,7 @@
 
 **Use when.** A hydrated application uses data on both sides.
 
-**Problem.** Readers may misinterpret this behavior when its contract is not stated.
+**Problem.** Different initial data on server and client can trigger hydration mismatches.
 
 **Practice.** Identify the inputs that must agree at initial render.
 
@@ -32,3 +37,5 @@
 **Result to check.** Check for hydration mismatch diagnostics.
 
 **Evidence.** [Primary research lead](https://react.dev/reference/react-dom/client/hydrateRoot). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
+
+**Source review (2026-12-08).** [Inspected reference](https://react.dev/reference/react-dom/client/hydrateRoot). React hydration caveats require matching initial markup. Live reference. No target execution is asserted.

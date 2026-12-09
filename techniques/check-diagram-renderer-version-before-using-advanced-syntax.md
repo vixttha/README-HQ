@@ -8,7 +8,9 @@
   "tags": [
     "github-diagrams",
     "research-expansion",
-    "expansion-v016"
+    "expansion-v016",
+    "git",
+    "github"
   ],
   "aliases": [],
   "evidence": "unverified",

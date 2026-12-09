@@ -3,12 +3,14 @@
   "title": "Explain CLI argument file expansion",
   "summary": "Specify the configured prefix and argument file parsing rules.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "quickstart"
   ],
   "tags": [
     "python-argparse",
     "research-expansion",
-    "expansion-v0110"
+    "expansion-v0110",
+    "python"
   ],
   "aliases": [],
   "evidence": "unverified",

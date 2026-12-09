@@ -3,12 +3,15 @@
   "title": "Explain custom element connection callback recurrence",
   "summary": "Describe repeated setup and cleanup expectations.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "quickstart"
   ],
   "tags": [
     "custom-elements",
     "research-expansion",
-    "expansion-v019"
+    "expansion-v019",
+    "web-app",
+    "javascript"
   ],
   "aliases": [],
   "evidence": "unverified",
@@ -21,7 +24,7 @@
 
 **Use when.** A component can be detached and reattached.
 
-**Problem.** Readers may misinterpret this behavior when its contract is not stated.
+**Problem.** Reattaching a component can register duplicate listeners when callbacks are treated as one-time initialization.
 
 **Practice.** Describe repeated setup and cleanup expectations.
 

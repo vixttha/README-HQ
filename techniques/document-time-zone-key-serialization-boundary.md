@@ -3,12 +3,14 @@
   "title": "Document time zone key serialization boundary",
   "summary": "Explain whether the representation stores a key rather than frozen rules.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "quickstart"
   ],
   "tags": [
     "python-zoneinfo",
     "research-expansion",
-    "expansion-v0110"
+    "expansion-v0110",
+    "python"
   ],
   "aliases": [],
   "evidence": "unverified",

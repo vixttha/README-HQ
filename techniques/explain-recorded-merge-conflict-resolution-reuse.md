@@ -3,12 +3,15 @@
   "title": "Explain recorded merge conflict resolution reuse",
   "summary": "Describe optional reuse of recorded resolutions and review requirements.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "verification"
   ],
   "tags": [
     "git-rerere",
     "research-expansion",
-    "expansion-v0110"
+    "expansion-v0110",
+    "git",
+    "github"
   ],
   "aliases": [],
   "evidence": "unverified",

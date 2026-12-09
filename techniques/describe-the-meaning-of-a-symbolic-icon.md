@@ -7,7 +7,8 @@
   ],
   "tags": [
     "accessibility",
-    "research-expansion"
+    "research-expansion",
+    "a11y"
   ],
   "aliases": [],
   "evidence": "unverified",

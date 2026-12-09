@@ -3,12 +3,15 @@
   "title": "Publish webhook subscription event selection",
   "summary": "List required notifications and unsupported types.",
   "tasks": [
-    "handoff"
+    "handoff",
+    "verification",
+    "first-result"
   ],
   "tags": [
     "webhooks",
     "research-expansion",
-    "expansion-v019"
+    "expansion-v019",
+    "api"
   ],
   "aliases": [],
   "evidence": "unverified",
@@ -21,7 +24,7 @@
 
 **Use when.** An endpoint subscribes to selected event types.
 
-**Problem.** Readers may misinterpret this behavior when its contract is not stated.
+**Problem.** A missing subscription can silently omit a notification needed by the integration.
 
 **Practice.** List required notifications and unsupported types.
 

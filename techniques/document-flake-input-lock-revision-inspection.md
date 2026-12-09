@@ -3,7 +3,8 @@
   "title": "Document flake input lock revision inspection",
   "summary": "Link the lock and show how to inspect the exact input identity used for a build.",
   "tasks": [
-    "quickstart"
+    "quickstart",
+    "verification"
   ],
   "tags": [
     "nix-flakes",
