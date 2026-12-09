@@ -1,0 +1,23 @@
+{
+  "version": "v0.0.3",
+  "previous": "v0.0.2",
+  "status": "candidate",
+  "scope": "six previously designed combinations and eight specialized combinations; preserve original combination",
+  "combination_ids": [
+    "pinned-walkthrough-with-evidence",
+    "readme-hq-orientation",
+    "readme-hq-first-result",
+    "readme-hq-adoption",
+    "readme-hq-evidence",
+    "readme-hq-continuity",
+    "readme-hq-unified-master",
+    "cli-onboarding",
+    "game-first-play",
+    "hardware-build-path",
+    "research-reproduction-path",
+    "model-selection-path",
+    "dataset-reuse-path",
+    "api-client-path",
+    "release-maintenance-path"
+  ]
+}

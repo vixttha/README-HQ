@@ -82,8 +82,9 @@ def read_record(path, kind):
             raise ValueError(f"{key} must be a list of nonempty one-line strings")
         if len({normalize(item) for item in items}) != len(items):
             raise ValueError(f"{key} contains duplicate entries")
-        if len(items) > 12:
-            raise ValueError(f"{key} may contain at most 12 entries")
+        limit = 144 if key == "steps" else 12
+        if len(items) > limit:
+            raise ValueError(f"{key} may contain at most {limit} entries")
     if not data["tasks"] or any(task not in TASKS for task in data["tasks"]):
         raise ValueError("tasks must contain one or more documented task IDs")
     if any(not SLUG.fullmatch(tag) for tag in data["tags"]):
