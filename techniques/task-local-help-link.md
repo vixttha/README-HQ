@@ -24,9 +24,13 @@
 
 **Reader task.** Navigation and accessibility.
 
+**Problem.** When a reader gets stuck at a particular step, a generic support link may not lead to the relevant explanation.
+
 **Practice.** Put the relevant support path beside a high-friction step.
 
 **Example (illustrative).** Beside token provisioning, link directly to resetting expired tokens.
+
+**Limits.** Link the specific maintained help section and keep the main action readable. Do not duplicate an entire troubleshooting guide at every step.
 
 **Result to check.** A reader stuck at the step can find the matching remedy in one hop.
 

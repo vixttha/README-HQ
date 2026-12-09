@@ -24,9 +24,13 @@
 
 **Reader task.** Navigation and accessibility.
 
+**Problem.** A translated document may describe an older interface even when the original has been updated.
+
 **Practice.** Link a translated README to its original and record which revision or release it follows. This lets maintainers identify what needs updating and readers find the source text when needed. Kubernetes documents its upstream-first translation workflow.
 
 **Example (illustrative).** The French guide links to the English revision it translates.
+
+**Limits.** Identify the source revision and translation status. Distinguish untranslated or stale sections and avoid claiming parity without review.
 
 **Result to check.** A maintainer can compare that revision with current source text and find stale translation areas.
 

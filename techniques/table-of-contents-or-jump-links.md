@@ -23,9 +23,13 @@
 
 **Reader task.** Navigation and accessibility.
 
+**Problem.** Readers navigating a long document may struggle to locate a task without scanning unrelated sections.
+
 **Practice.** Expose major sections when the page is long enough to need them.
 
 **Example (illustrative).** Link Install, Verify, and Troubleshoot at the top of a long README.
+
+**Limits.** Keep entries aligned with the actual headings and verify rendered anchors. A short document may not need a separate table of contents.
 
 **Result to check.** Every jump link lands on its matching rendered heading.
 

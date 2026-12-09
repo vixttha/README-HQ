@@ -24,9 +24,13 @@
 
 **Reader task.** Demos and visuals.
 
+**Problem.** A visual may be unreadable when its foreground and background colors interact poorly with a different theme.
+
 **Practice.** Check readability against light and dark backgrounds and provide variants when needed.
 
 **Example (illustrative).** Offer light and dark product diagrams with the same labels and an accessible fallback.
+
+**Limits.** Inspect actual rendered light and dark themes; use supported variants or a neutral background. Preserve a textual alternative rather than relying on theme detection.
 
 **Result to check.** Open the rendered README in both themes and check contrast and fallback text.
 

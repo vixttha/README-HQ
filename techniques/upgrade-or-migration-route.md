@@ -23,9 +23,13 @@
 
 **Reader task.** Quickstart and adoption.
 
+**Problem.** A user with existing data may follow fresh-install instructions that omit migration prerequisites or state preservation.
+
 **Practice.** Name the starting version, intended destination, and relevant migration guide.
 
 **Example (illustrative).** Upgrade from the last supported version, run the migration, then check the project can open an existing file.
+
+**Limits.** Name source and target versions, required intermediate steps and backup policy. Verify migration on a disposable copy; do not promise rollback unless supported.
 
 **Result to check.** A test copy of old state reaches the new release and passes the documented check.
 
