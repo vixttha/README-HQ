@@ -12,6 +12,64 @@
   },
   "records": [
     {
+      "id": "readme-hq-adoption",
+      "path": "combinations/readme-hq-adoption.md",
+      "kind": "combination",
+      "title": "Adopt without disturbing the host project",
+      "summary": "Find the official package and terms, verify the bytes and preserve existing target history; do not install while publication is pending.",
+      "tasks": [
+        "quickstart"
+      ],
+      "tags": [
+        "readme-hq",
+        "documentation-design"
+      ],
+      "aliases": [
+        "readme-hq-adoption design"
+      ],
+      "evidence": "unverified",
+      "status": "active",
+      "steps": [
+        "distinguish-source-from-the-shipped-product",
+        "installation-methods",
+        "copy-in-or-template-adoption-path",
+        "describe-what-the-installer-changes",
+        "artifact-verification-instructions",
+        "preview-changes-before-applying-them",
+        "safe-configuration-example",
+        "upgrade-or-migration-route",
+        "save-or-persistence-checkpoint",
+        "clean-consumer-adoption-test",
+        "license-and-reuse-link"
+      ]
+    },
+    {
+      "id": "preset-ai-model",
+      "path": "presets/preset-ai-model.md",
+      "kind": "preset",
+      "title": "AI model homepage",
+      "summary": "A model repository with defined weights, runtime and evaluation scope.",
+      "tasks": [
+        "overview",
+        "quickstart",
+        "verification",
+        "handoff"
+      ],
+      "tags": [
+        "ai-ml"
+      ],
+      "aliases": [],
+      "evidence": "unverified",
+      "status": "active",
+      "steps": [
+        "project-purpose-statement",
+        "model-selection-path",
+        "minimal-working-example",
+        "license-and-reuse-link"
+      ],
+      "use_when": "A model repository with defined weights, runtime and evaluation scope."
+    },
+    {
       "id": "alternatives-and-tradeoffs",
       "path": "techniques/alternatives-and-tradeoffs.md",
       "kind": "technique",
@@ -69,6 +127,58 @@
       "use_when": "A useful screenshot has important controls or results that could be missed."
     },
     {
+      "id": "api-client-path",
+      "path": "combinations/api-client-path.md",
+      "kind": "combination",
+      "title": "API client first request",
+      "summary": "Use a documented sandbox and recognize the first response.",
+      "tasks": [
+        "quickstart"
+      ],
+      "tags": [
+        "api"
+      ],
+      "aliases": [],
+      "evidence": "unverified",
+      "status": "active",
+      "steps": [
+        "prerequisites-next-to-the-task",
+        "safe-configuration-example",
+        "give-service-examples-a-sandbox-route",
+        "offer-an-importable-api-request-collection",
+        "give-a-readiness-check-before-the-first-request",
+        "expected-output-contract"
+      ]
+    },
+    {
+      "id": "preset-api-reference",
+      "path": "presets/preset-api-reference.md",
+      "kind": "preset",
+      "title": "API integration homepage",
+      "summary": "An API with a documented endpoint and safe first request.",
+      "tasks": [
+        "overview",
+        "quickstart",
+        "first-result",
+        "navigation",
+        "handoff"
+      ],
+      "tags": [
+        "api"
+      ],
+      "aliases": [],
+      "evidence": "unverified",
+      "status": "active",
+      "steps": [
+        "project-purpose-statement",
+        "api-client-path",
+        "link-the-machine-readable-interface-contract",
+        "declare-public-interface-boundary",
+        "support-and-issue-route"
+      ],
+      "use_when": "An API with a documented endpoint and safe first request."
+    },
+    {
       "id": "architecture-or-flow-diagram",
       "path": "techniques/architecture-or-flow-diagram.md",
       "kind": "technique",
@@ -83,7 +193,7 @@
       "aliases": [
         "system diagram"
       ],
-      "evidence": "unverified",
+      "evidence": "observed",
       "status": "active",
       "use_when": "A system or workflow is hard to follow from prose alone."
     },
@@ -185,6 +295,50 @@
       "use_when": "A performance number would be misleading without its workload or conditions."
     },
     {
+      "id": "preset-bnai-native",
+      "path": "presets/preset-bnai-native.md",
+      "kind": "preset",
+      "title": "BNAI-native toolkit homepage",
+      "summary": "A branch-native product with real independently maintained workspaces.",
+      "tasks": [
+        "overview",
+        "demo",
+        "quickstart",
+        "first-result",
+        "navigation",
+        "verification",
+        "handoff"
+      ],
+      "tags": [
+        "bnai"
+      ],
+      "aliases": [],
+      "evidence": "unverified",
+      "status": "active",
+      "steps": [
+        "readme-hq-unified-master",
+        "agent-instruction-pointer"
+      ],
+      "use_when": "A branch-native product with real independently maintained workspaces."
+    },
+    {
+      "id": "break-down-evaluation-by-meaningful-groups",
+      "path": "techniques/break-down-evaluation-by-meaningful-groups.md",
+      "kind": "technique",
+      "title": "Break down evaluation results by meaningful groups",
+      "summary": "Report consistent metrics and sample coverage for relevant slices without asserting untested groups.",
+      "tasks": [
+        "verification"
+      ],
+      "tags": [
+        "ai-ml"
+      ],
+      "aliases": [],
+      "evidence": "unverified",
+      "status": "active",
+      "use_when": "Aggregate model results hide relevant variation across groups."
+    },
+    {
       "id": "capabilities-at-a-glance",
       "path": "techniques/capabilities-at-a-glance.md",
       "kind": "technique",
@@ -281,6 +435,23 @@
       "use_when": "Researchers need a maintained source for attributing a release."
     },
     {
+      "id": "cite-exact-subset-of-changing-data",
+      "path": "techniques/cite-exact-subset-of-changing-data.md",
+      "kind": "technique",
+      "title": "Cite the exact subset of changing data",
+      "summary": "Record exact selection, data version or timestamp and persistent identifier when available.",
+      "tasks": [
+        "verification"
+      ],
+      "tags": [
+        "datasets"
+      ],
+      "aliases": [],
+      "evidence": "unverified",
+      "status": "active",
+      "use_when": "A result uses a query against a changing source."
+    },
+    {
       "id": "clean-consumer-adoption-test",
       "path": "techniques/clean-consumer-adoption-test.md",
       "kind": "technique",
@@ -338,6 +509,57 @@
       "evidence": "unverified",
       "status": "active",
       "use_when": "The README has several sections or deeply nested material."
+    },
+    {
+      "id": "cli-onboarding",
+      "path": "combinations/cli-onboarding.md",
+      "kind": "combination",
+      "title": "CLI first-run path",
+      "summary": "Run a first command and recognize its output.",
+      "tasks": [
+        "quickstart"
+      ],
+      "tags": [
+        "cli"
+      ],
+      "aliases": [],
+      "evidence": "unverified",
+      "status": "active",
+      "steps": [
+        "prerequisites-next-to-the-task",
+        "copyable-quickstart",
+        "separate-platform-commands",
+        "first-success-milestone",
+        "recovery-beside-the-failed-step"
+      ]
+    },
+    {
+      "id": "preset-cli-toolkit",
+      "path": "presets/preset-cli-toolkit.md",
+      "kind": "preset",
+      "title": "CLI toolkit homepage",
+      "summary": "A command-line tool with platform-specific entry points.",
+      "tasks": [
+        "overview",
+        "quickstart",
+        "first-result",
+        "navigation",
+        "handoff"
+      ],
+      "tags": [
+        "cli"
+      ],
+      "aliases": [],
+      "evidence": "unverified",
+      "status": "active",
+      "steps": [
+        "readme-hq-orientation",
+        "cli-onboarding",
+        "release-maintenance-path",
+        "support-and-issue-route",
+        "license-and-reuse-link"
+      ],
+      "use_when": "A command-line tool with platform-specific entry points."
     },
     {
       "id": "combined-commit-proof",
@@ -436,6 +658,71 @@
       "use_when": "Adopters need to copy a small set of files into an existing checkout."
     },
     {
+      "id": "preset-dataset-card",
+      "path": "presets/preset-dataset-card.md",
+      "kind": "preset",
+      "title": "Dataset documentation homepage",
+      "summary": "A dataset with documented collection and access boundaries.",
+      "tasks": [
+        "overview",
+        "quickstart",
+        "handoff"
+      ],
+      "tags": [
+        "datasets"
+      ],
+      "aliases": [],
+      "evidence": "unverified",
+      "status": "active",
+      "steps": [
+        "dataset-reuse-path",
+        "explain-how-to-obtain-restricted-inputs",
+        "provide-shareable-substitute-for-restricted-data",
+        "license-and-reuse-link"
+      ],
+      "use_when": "A dataset with documented collection and access boundaries."
+    },
+    {
+      "id": "dataset-reuse-path",
+      "path": "combinations/dataset-reuse-path.md",
+      "kind": "combination",
+      "title": "Dataset reuse path",
+      "summary": "Identify dataset meaning, partitions, annotations and lineage.",
+      "tasks": [
+        "handoff"
+      ],
+      "tags": [
+        "datasets"
+      ],
+      "aliases": [],
+      "evidence": "unverified",
+      "status": "active",
+      "steps": [
+        "state-what-the-dataset-represents",
+        "include-a-data-dictionary-for-shared-datasets",
+        "explain-dataset-split-construction",
+        "explain-dataset-label-assignment",
+        "trace-source-data-to-published-files"
+      ]
+    },
+    {
+      "id": "declare-public-interface-boundary",
+      "path": "techniques/declare-public-interface-boundary.md",
+      "kind": "technique",
+      "title": "Declare the public interface boundary",
+      "summary": "Identify which APIs carry compatibility commitments and which are internal.",
+      "tasks": [
+        "handoff"
+      ],
+      "tags": [
+        "compatibility"
+      ],
+      "aliases": [],
+      "evidence": "unverified",
+      "status": "active",
+      "use_when": "A project versions public interfaces but also exposes internal implementation details."
+    },
+    {
       "id": "describe-what-the-installer-changes",
       "path": "techniques/describe-what-the-installer-changes.md",
       "kind": "technique",
@@ -495,6 +782,34 @@
       "use_when": "Development setup differs from ordinary installation or use."
     },
     {
+      "id": "preset-developer-first",
+      "path": "presets/preset-developer-first.md",
+      "kind": "preset",
+      "title": "Developer-first library homepage",
+      "summary": "A developer library or SDK with an executable first example.",
+      "tasks": [
+        "overview",
+        "quickstart",
+        "first-result",
+        "navigation",
+        "handoff"
+      ],
+      "tags": [
+        "library"
+      ],
+      "aliases": [],
+      "evidence": "unverified",
+      "status": "active",
+      "steps": [
+        "project-purpose-statement",
+        "cli-onboarding",
+        "declare-public-interface-boundary",
+        "developer-entry-point",
+        "contribution-route"
+      ],
+      "use_when": "A developer library or SDK with an executable first example."
+    },
+    {
       "id": "diagnostic-decision-guide",
       "path": "techniques/diagnostic-decision-guide.md",
       "kind": "technique",
@@ -512,6 +827,23 @@
       "evidence": "unverified",
       "status": "active",
       "use_when": "Similar errors require different checks or remedies."
+    },
+    {
+      "id": "disclose-training-evaluation-overlap-checks",
+      "path": "techniques/disclose-training-evaluation-overlap-checks.md",
+      "kind": "technique",
+      "title": "Disclose checks for training and evaluation overlap",
+      "summary": "Describe sources checked, overlap method, match disposition and inaccessible sources.",
+      "tasks": [
+        "verification"
+      ],
+      "tags": [
+        "ai-ml"
+      ],
+      "aliases": [],
+      "evidence": "unverified",
+      "status": "active",
+      "use_when": "Model evaluation may overlap with training or tuning data."
     },
     {
       "id": "disclose-telemetry-defaults-and-controls",
@@ -651,6 +983,33 @@
       "use_when": "Proposed, frozen, and published README versions coexist."
     },
     {
+      "id": "preset-evidence-first",
+      "path": "presets/preset-evidence-first.md",
+      "kind": "preset",
+      "title": "Evidence-first homepage",
+      "summary": "A verification-oriented tool that can link claims to reproducible tests.",
+      "tasks": [
+        "overview",
+        "quickstart",
+        "first-result",
+        "verification",
+        "handoff"
+      ],
+      "tags": [
+        "verification"
+      ],
+      "aliases": [],
+      "evidence": "unverified",
+      "status": "active",
+      "steps": [
+        "readme-hq-orientation",
+        "readme-hq-evidence",
+        "readme-hq-first-result",
+        "license-and-reuse-link"
+      ],
+      "use_when": "A verification-oriented tool that can link claims to reproducible tests."
+    },
+    {
       "id": "exact-revision-walkthrough",
       "path": "techniques/exact-revision-walkthrough.md",
       "kind": "technique",
@@ -690,7 +1049,7 @@
       "aliases": [
         "expected command output"
       ],
-      "evidence": "unverified",
+      "evidence": "observed",
       "status": "active",
       "use_when": "A command or API produces output readers or scripts need to recognize."
     },
@@ -714,6 +1073,40 @@
       "use_when": "Defaults filter, hide, or transform the output a reader expects to see."
     },
     {
+      "id": "explain-dataset-label-assignment",
+      "path": "techniques/explain-dataset-label-assignment.md",
+      "kind": "technique",
+      "title": "Explain how dataset labels were assigned",
+      "summary": "Document label definitions, annotation instructions and disagreement resolution.",
+      "tasks": [
+        "handoff"
+      ],
+      "tags": [
+        "datasets"
+      ],
+      "aliases": [],
+      "evidence": "unverified",
+      "status": "active",
+      "use_when": "Dataset labels depend on annotation decisions."
+    },
+    {
+      "id": "explain-dataset-split-construction",
+      "path": "techniques/explain-dataset-split-construction.md",
+      "kind": "technique",
+      "title": "Explain how dataset splits were made",
+      "summary": "Name partition purpose, size, selection rule and grouping unit that cannot cross splits.",
+      "tasks": [
+        "handoff"
+      ],
+      "tags": [
+        "datasets"
+      ],
+      "aliases": [],
+      "evidence": "unverified",
+      "status": "active",
+      "use_when": "A dataset provides partitions for different tasks."
+    },
+    {
       "id": "explain-how-to-choose-an-update-channel",
       "path": "techniques/explain-how-to-choose-an-update-channel.md",
       "kind": "technique",
@@ -731,6 +1124,40 @@
       "evidence": "unverified",
       "status": "active",
       "use_when": "The project publishes parallel release channels with different update expectations."
+    },
+    {
+      "id": "explain-how-to-obtain-restricted-inputs",
+      "path": "techniques/explain-how-to-obtain-restricted-inputs.md",
+      "kind": "technique",
+      "title": "Explain how to obtain restricted inputs",
+      "summary": "List the legitimate access route, eligibility, agreement and affected steps; never expose restricted data.",
+      "tasks": [
+        "quickstart"
+      ],
+      "tags": [
+        "datasets"
+      ],
+      "aliases": [],
+      "evidence": "unverified",
+      "status": "active",
+      "use_when": "A reproduction requires inputs not freely redistributable."
+    },
+    {
+      "id": "explain-measurement-uncertainty",
+      "path": "techniques/explain-measurement-uncertainty.md",
+      "kind": "technique",
+      "title": "Explain uncertainty in published measurements",
+      "summary": "Identify affected fields, units, uncertainty meaning and estimation method.",
+      "tasks": [
+        "handoff"
+      ],
+      "tags": [
+        "research"
+      ],
+      "aliases": [],
+      "evidence": "unverified",
+      "status": "active",
+      "use_when": "Published observations include measurement error or uncertainty."
     },
     {
       "id": "explain-what-happens-when-a-step-is-repeated",
@@ -828,6 +1255,113 @@
       "evidence": "unverified",
       "status": "active",
       "use_when": "The setup creates a file or page the reader can inspect directly."
+    },
+    {
+      "id": "preset-flagship",
+      "path": "presets/preset-flagship.md",
+      "kind": "preset",
+      "title": "Flagship product homepage",
+      "summary": "A mature toolkit with substantial documented capabilities and separate reader goals.",
+      "tasks": [
+        "overview",
+        "demo",
+        "quickstart",
+        "first-result",
+        "navigation",
+        "verification",
+        "handoff"
+      ],
+      "tags": [
+        "flagship"
+      ],
+      "aliases": [],
+      "evidence": "unverified",
+      "status": "active",
+      "steps": [
+        "readme-hq-orientation",
+        "readme-hq-first-result",
+        "readme-hq-adoption",
+        "readme-hq-evidence",
+        "readme-hq-continuity"
+      ],
+      "use_when": "A mature toolkit with substantial documented capabilities and separate reader goals."
+    },
+    {
+      "id": "preset-full-stack",
+      "path": "presets/preset-full-stack.md",
+      "kind": "preset",
+      "title": "Full-stack app homepage",
+      "summary": "A web application with local services and a clear first-use route.",
+      "tasks": [
+        "overview",
+        "quickstart",
+        "first-result",
+        "handoff"
+      ],
+      "tags": [
+        "web-app"
+      ],
+      "aliases": [],
+      "evidence": "unverified",
+      "status": "active",
+      "steps": [
+        "readme-hq-orientation",
+        "api-client-path",
+        "list-the-local-service-urls-by-purpose",
+        "first-success-milestone",
+        "safe-configuration-example"
+      ],
+      "use_when": "A web application with local services and a clear first-use route."
+    },
+    {
+      "id": "game-first-play",
+      "path": "combinations/game-first-play.md",
+      "kind": "combination",
+      "title": "Game first-play path",
+      "summary": "Reach a playable milestone and understand save persistence.",
+      "tasks": [
+        "quickstart"
+      ],
+      "tags": [
+        "game"
+      ],
+      "aliases": [],
+      "evidence": "unverified",
+      "status": "active",
+      "steps": [
+        "one-prominent-first-action",
+        "provide-a-starter-control-map",
+        "first-success-milestone",
+        "save-or-persistence-checkpoint"
+      ]
+    },
+    {
+      "id": "preset-game-showcase",
+      "path": "presets/preset-game-showcase.md",
+      "kind": "preset",
+      "title": "Game showcase homepage",
+      "summary": "A playable game with real screenshots and an entry path.",
+      "tasks": [
+        "overview",
+        "demo",
+        "quickstart",
+        "first-result",
+        "navigation"
+      ],
+      "tags": [
+        "game"
+      ],
+      "aliases": [],
+      "evidence": "unverified",
+      "status": "active",
+      "steps": [
+        "project-purpose-statement",
+        "screenshot-or-result-preview",
+        "game-first-play",
+        "known-limitations-and-workarounds",
+        "support-and-issue-route"
+      ],
+      "use_when": "A playable game with real screenshots and an entry path."
     },
     {
       "id": "generate-repetitive-readme-sections-from-their-source",
@@ -1017,6 +1551,55 @@
       ]
     },
     {
+      "id": "hardware-build-path",
+      "path": "combinations/hardware-build-path.md",
+      "kind": "combination",
+      "title": "Hardware assembly path",
+      "summary": "Select matching parts, design and firmware before testing hardware.",
+      "tasks": [
+        "quickstart"
+      ],
+      "tags": [
+        "hardware"
+      ],
+      "aliases": [],
+      "evidence": "unverified",
+      "status": "active",
+      "steps": [
+        "link-a-parts-list-for-the-hardware-revision",
+        "route-readers-to-editable-designs-and-manufacturing-exports",
+        "match-firmware-to-the-physical-hardware-revision",
+        "first-success-milestone"
+      ]
+    },
+    {
+      "id": "preset-hardware-maker",
+      "path": "presets/preset-hardware-maker.md",
+      "kind": "preset",
+      "title": "Hardware maker homepage",
+      "summary": "A documented physical build with matching design and firmware.",
+      "tasks": [
+        "overview",
+        "demo",
+        "quickstart",
+        "first-result",
+        "handoff"
+      ],
+      "tags": [
+        "hardware"
+      ],
+      "aliases": [],
+      "evidence": "unverified",
+      "status": "active",
+      "steps": [
+        "project-purpose-statement",
+        "hardware-build-path",
+        "architecture-or-flow-diagram",
+        "license-and-reuse-link"
+      ],
+      "use_when": "A documented physical build with matching design and firmware."
+    },
+    {
       "id": "human-guide-for-a-structured-inventory",
       "path": "techniques/human-guide-for-a-structured-inventory.md",
       "kind": "technique",
@@ -1108,7 +1691,7 @@
       "aliases": [
         "separate version numbering"
       ],
-      "evidence": "unverified",
+      "evidence": "observed",
       "status": "active",
       "use_when": "A product, template, dataset, or docs set ships on its own release cadence."
     },
@@ -1192,6 +1775,23 @@
       "evidence": "observed",
       "status": "active",
       "use_when": "A compatibility claim depends on a particular platform, version, or path through the workflow."
+    },
+    {
+      "id": "label-comparable-benchmark-results",
+      "path": "techniques/label-comparable-benchmark-results.md",
+      "kind": "technique",
+      "title": "Label which benchmark results can be compared",
+      "summary": "Group measurements by rule set, baseline, workload and quality target.",
+      "tasks": [
+        "verification"
+      ],
+      "tags": [
+        "research"
+      ],
+      "aliases": [],
+      "evidence": "unverified",
+      "status": "active",
+      "use_when": "Benchmark results use different eligibility or evaluation rules."
     },
     {
       "id": "language-routing",
@@ -1412,6 +2012,38 @@
       "use_when": "A low-friction hosted example can show a useful first result."
     },
     {
+      "id": "readme-hq-evidence",
+      "path": "combinations/readme-hq-evidence.md",
+      "kind": "combination",
+      "title": "Make every important claim traceable",
+      "summary": "Follow a capability claim to an exact run or receipt, distinguishing historical evidence from new work.",
+      "tasks": [
+        "verification"
+      ],
+      "tags": [
+        "readme-hq",
+        "documentation-design"
+      ],
+      "aliases": [
+        "readme-hq-evidence design"
+      ],
+      "evidence": "unverified",
+      "status": "active",
+      "steps": [
+        "claim-scope-labels",
+        "declared-versus-observed-evidence",
+        "exact-revision-walkthrough",
+        "map-each-claim-to-the-check-that-can-reproduce-it",
+        "combined-commit-proof",
+        "permanent-proof-links",
+        "snapshot-source-identity",
+        "lightweight-link-verification",
+        "human-guide-for-a-structured-inventory",
+        "document-the-scripting-interface",
+        "offer-a-smoke-test-and-a-full-reproduction-separately"
+      ]
+    },
+    {
       "id": "map-application-files-by-purpose",
       "path": "techniques/map-application-files-by-purpose.md",
       "kind": "technique",
@@ -1470,6 +2102,23 @@
       "use_when": "Firmware files look interchangeable and hardware compatibility differs."
     },
     {
+      "id": "match-model-variants-to-files-and-runtime",
+      "path": "techniques/match-model-variants-to-files-and-runtime.md",
+      "kind": "technique",
+      "title": "Match model variants to their files and runtime",
+      "summary": "List model variant, exact file, precision, base lineage and compatible runtime in one table.",
+      "tasks": [
+        "overview"
+      ],
+      "tags": [
+        "ai-ml"
+      ],
+      "aliases": [],
+      "evidence": "unverified",
+      "status": "active",
+      "use_when": "A model family ships multiple weights or runtimes."
+    },
+    {
       "id": "minimal-working-example",
       "path": "techniques/minimal-working-example.md",
       "kind": "technique",
@@ -1488,6 +2137,86 @@
       "evidence": "unverified",
       "status": "active",
       "use_when": "A small standalone example can prove the core behavior."
+    },
+    {
+      "id": "preset-minimalist",
+      "path": "presets/preset-minimalist.md",
+      "kind": "preset",
+      "title": "Minimalist utility homepage",
+      "summary": "A small utility with a single useful action.",
+      "tasks": [
+        "overview",
+        "quickstart",
+        "first-result"
+      ],
+      "tags": [
+        "utility"
+      ],
+      "aliases": [],
+      "evidence": "unverified",
+      "status": "active",
+      "steps": [
+        "project-purpose-statement",
+        "copyable-quickstart",
+        "first-success-milestone",
+        "license-and-reuse-link"
+      ],
+      "use_when": "A small utility with a single useful action."
+    },
+    {
+      "id": "model-selection-path",
+      "path": "combinations/model-selection-path.md",
+      "kind": "combination",
+      "title": "Model selection path",
+      "summary": "Select compatible model files and interpret scoped results.",
+      "tasks": [
+        "overview"
+      ],
+      "tags": [
+        "ai-ml"
+      ],
+      "aliases": [],
+      "evidence": "unverified",
+      "status": "active",
+      "steps": [
+        "match-model-variants-to-files-and-runtime",
+        "scope-boundaries",
+        "disclose-training-evaluation-overlap-checks",
+        "break-down-evaluation-by-meaningful-groups"
+      ]
+    },
+    {
+      "id": "readme-hq-continuity",
+      "path": "combinations/readme-hq-continuity.md",
+      "kind": "combination",
+      "title": "Navigate an independent branch ecosystem",
+      "summary": "Find the right branch, version, instructions and help without inferring permissions or mandatory dependencies.",
+      "tasks": [
+        "handoff"
+      ],
+      "tags": [
+        "readme-hq",
+        "documentation-design"
+      ],
+      "aliases": [
+        "readme-hq-continuity design"
+      ],
+      "evidence": "unverified",
+      "status": "active",
+      "steps": [
+        "agent-instruction-pointer",
+        "architecture-or-flow-diagram",
+        "text-equivalent-for-a-chart-or-diagram",
+        "independent-version-lines",
+        "changelog-and-version-navigation",
+        "draft-archive-and-publication-stages",
+        "relative-navigation",
+        "section-deep-links",
+        "progressive-disclosure",
+        "support-and-issue-route",
+        "separate-diagnostic-capture-from-sharing",
+        "explain-where-project-decisions-are-made"
+      ]
     },
     {
       "id": "next-action-after-success",
@@ -1583,9 +2312,41 @@
       "aliases": [
         "primary starting action"
       ],
-      "evidence": "unverified",
+      "evidence": "observed",
       "status": "active",
       "use_when": "Several links compete for a new reader’s attention."
+    },
+    {
+      "id": "readme-hq-orientation",
+      "path": "combinations/readme-hq-orientation.md",
+      "kind": "combination",
+      "title": "Orient humans and agents without friction",
+      "summary": "Identify the product, its limits and the right first route without installing anything.",
+      "tasks": [
+        "overview"
+      ],
+      "tags": [
+        "readme-hq",
+        "documentation-design"
+      ],
+      "aliases": [
+        "readme-hq-orientation design"
+      ],
+      "evidence": "unverified",
+      "status": "active",
+      "steps": [
+        "project-purpose-statement",
+        "value-proposition",
+        "audience-and-use-cases",
+        "project-status-and-maturity",
+        "capabilities-at-a-glance",
+        "scope-boundaries",
+        "one-prominent-first-action",
+        "role-based-entry-points",
+        "table-of-contents-or-jump-links",
+        "clear-heading-hierarchy",
+        "descriptive-link-labels"
+      ]
     },
     {
       "id": "pair-the-install-name-with-the-name-used-in-code",
@@ -1629,6 +2390,23 @@
       "evidence": "verified",
       "status": "active",
       "use_when": "A public claim needs evidence that can be traced back to the exact run and revision."
+    },
+    {
+      "id": "pin-container-image-and-platform",
+      "path": "techniques/pin-container-image-and-platform.md",
+      "kind": "technique",
+      "title": "Pin a container image and platform",
+      "summary": "Identify the immutable image digest and platform used by an example.",
+      "tasks": [
+        "quickstart"
+      ],
+      "tags": [
+        "containers"
+      ],
+      "aliases": [],
+      "evidence": "unverified",
+      "status": "active",
+      "use_when": "A container tag may resolve to different image bytes or architectures."
     },
     {
       "id": "prerequisite-or-installation-check",
@@ -1730,6 +2508,23 @@
       "use_when": "Preview, experimental, stable, or archived status changes adoption decisions."
     },
     {
+      "id": "provide-shareable-substitute-for-restricted-data",
+      "path": "techniques/provide-shareable-substitute-for-restricted-data.md",
+      "kind": "technique",
+      "title": "Provide a shareable substitute for restricted data",
+      "summary": "Provide a structurally compatible synthetic fixture and label checks it cannot establish.",
+      "tasks": [
+        "quickstart"
+      ],
+      "tags": [
+        "datasets"
+      ],
+      "aliases": [],
+      "evidence": "unverified",
+      "status": "active",
+      "use_when": "Real inputs cannot be redistributed but a fixture is possible."
+    },
+    {
       "id": "provide-a-starter-control-map",
       "path": "techniques/provide-a-starter-control-map.md",
       "kind": "technique",
@@ -1748,6 +2543,23 @@
       "evidence": "unverified",
       "status": "active",
       "use_when": "A game or interactive demo needs input mappings before the first action."
+    },
+    {
+      "id": "verify-saved-results-without-full-rerun",
+      "path": "techniques/verify-saved-results-without-full-rerun.md",
+      "kind": "technique",
+      "title": "Provide a way to verify saved results without rerunning everything",
+      "summary": "Link saved outputs, checksums, producing commands and the smaller checks possible from those outputs.",
+      "tasks": [
+        "verification"
+      ],
+      "tags": [
+        "research"
+      ],
+      "aliases": [],
+      "evidence": "unverified",
+      "status": "active",
+      "use_when": "Full reproduction is costly or requires unavailable compute."
     },
     {
       "id": "publication-path-verification",
@@ -1807,6 +2619,39 @@
       "evidence": "unverified",
       "status": "active",
       "use_when": "A tutorial reader should practice a skill before seeing an answer."
+    },
+    {
+      "id": "readme-hq-first-result",
+      "path": "combinations/readme-hq-first-result.md",
+      "kind": "combination",
+      "title": "Reach a reproducible first result",
+      "summary": "Run the disposable demo at a reviewed revision and inspect the expected passed, failed and unchecked receipts.",
+      "tasks": [
+        "quickstart"
+      ],
+      "tags": [
+        "readme-hq",
+        "documentation-design"
+      ],
+      "aliases": [
+        "readme-hq-first-result design"
+      ],
+      "evidence": "unverified",
+      "status": "active",
+      "steps": [
+        "prerequisites-next-to-the-task",
+        "prerequisite-or-installation-check",
+        "starting-directory-and-checkout",
+        "copyable-quickstart",
+        "offer-an-isolated-trial-command",
+        "minimal-working-example",
+        "sample-fixture-or-starter-input",
+        "first-success-milestone",
+        "expected-output-contract",
+        "first-successful-result-link",
+        "next-action-after-success",
+        "cleanup-or-reset-instructions"
+      ]
     },
     {
       "id": "recognize-contribution-types-beyond-code",
@@ -1888,6 +2733,71 @@
       "evidence": "unverified",
       "status": "active",
       "use_when": "Wide tables, screenshots, or code blocks may be hard to use on narrow screens."
+    },
+    {
+      "id": "report-repeated-measurement-variation",
+      "path": "techniques/report-repeated-measurement-variation.md",
+      "kind": "technique",
+      "title": "Report how much repeated measurements vary",
+      "summary": "Report sample count, statistic, uncertainty measure and varied factors.",
+      "tasks": [
+        "verification"
+      ],
+      "tags": [
+        "research"
+      ],
+      "aliases": [],
+      "evidence": "unverified",
+      "status": "active",
+      "use_when": "Repeated runs produce different measured values."
+    },
+    {
+      "id": "preset-research-grade",
+      "path": "presets/preset-research-grade.md",
+      "kind": "preset",
+      "title": "Research-grade homepage",
+      "summary": "A research artifact with measurable outcomes and reproducible inputs.",
+      "tasks": [
+        "overview",
+        "verification",
+        "handoff"
+      ],
+      "tags": [
+        "research"
+      ],
+      "aliases": [],
+      "evidence": "unverified",
+      "status": "active",
+      "steps": [
+        "project-purpose-statement",
+        "research-reproduction-path",
+        "cite-exact-subset-of-changing-data",
+        "citation-instructions",
+        "explain-measurement-uncertainty"
+      ],
+      "use_when": "A research artifact with measurable outcomes and reproducible inputs."
+    },
+    {
+      "id": "research-reproduction-path",
+      "path": "combinations/research-reproduction-path.md",
+      "kind": "combination",
+      "title": "Research reproduction path",
+      "summary": "Separate reproducing results from checking retained outputs.",
+      "tasks": [
+        "verification"
+      ],
+      "tags": [
+        "research"
+      ],
+      "aliases": [],
+      "evidence": "unverified",
+      "status": "active",
+      "steps": [
+        "state-how-close-a-rerun-must-get",
+        "report-repeated-measurement-variation",
+        "verify-saved-results-without-full-rerun",
+        "map-each-claim-to-the-check-that-can-reproduce-it"
+      ]
     },
     {
       "id": "reuse-a-readme-as-the-package-listing",
@@ -2325,6 +3235,23 @@
       "use_when": "Several published exports come from the same editable asset."
     },
     {
+      "id": "trace-source-data-to-published-files",
+      "path": "techniques/trace-source-data-to-published-files.md",
+      "kind": "technique",
+      "title": "Show how source data becomes published files",
+      "summary": "Map each output to inputs, processing script and relevant filtering or aggregation.",
+      "tasks": [
+        "handoff"
+      ],
+      "tags": [
+        "datasets"
+      ],
+      "aliases": [],
+      "evidence": "unverified",
+      "status": "active",
+      "use_when": "Published files are derived from multiple source inputs."
+    },
+    {
       "id": "show-how-to-activate-an-installed-extension",
       "path": "techniques/show-how-to-activate-an-installed-extension.md",
       "kind": "technique",
@@ -2502,6 +3429,40 @@
       "use_when": "A step depends on the checkout, subdirectory, or package root."
     },
     {
+      "id": "state-how-close-a-rerun-must-get",
+      "path": "techniques/state-how-close-a-rerun-must-get.md",
+      "kind": "technique",
+      "title": "State how close a rerun must get",
+      "summary": "Specify metric, comparison rule, tolerance and exact invariants before running.",
+      "tasks": [
+        "verification"
+      ],
+      "tags": [
+        "research"
+      ],
+      "aliases": [],
+      "evidence": "unverified",
+      "status": "active",
+      "use_when": "Numerical or stochastic output may differ between valid runs."
+    },
+    {
+      "id": "state-supported-release-lifetimes",
+      "path": "techniques/state-supported-release-lifetimes.md",
+      "kind": "technique",
+      "title": "State supported release lifetimes",
+      "summary": "Show which release series receive fixes and when support ends.",
+      "tasks": [
+        "overview"
+      ],
+      "tags": [
+        "maintenance"
+      ],
+      "aliases": [],
+      "evidence": "unverified",
+      "status": "active",
+      "use_when": "Multiple released versions have different support windows."
+    },
+    {
       "id": "project-purpose-statement",
       "path": "techniques/project-purpose-statement.md",
       "kind": "technique",
@@ -2540,6 +3501,23 @@
       "evidence": "unverified",
       "status": "active",
       "use_when": "A subscriber needs to handle duplicates, ordering changes, or retries."
+    },
+    {
+      "id": "state-what-the-dataset-represents",
+      "path": "techniques/state-what-the-dataset-represents.md",
+      "kind": "technique",
+      "title": "State what the dataset represents",
+      "summary": "Name observation unit, collection window, coverage, exclusions and release identity; separate sample from population.",
+      "tasks": [
+        "overview"
+      ],
+      "tags": [
+        "datasets"
+      ],
+      "aliases": [],
+      "evidence": "unverified",
+      "status": "active",
+      "use_when": "A dataset is reused outside its original collection context."
     },
     {
       "id": "state-which-saved-data-a-release-can-open",
@@ -2600,6 +3578,29 @@
       "use_when": "User questions, bugs, and other requests have different destinations."
     },
     {
+      "id": "release-maintenance-path",
+      "path": "combinations/release-maintenance-path.md",
+      "kind": "combination",
+      "title": "Supported release maintenance",
+      "summary": "Find supported versions and the correct migration path.",
+      "tasks": [
+        "handoff"
+      ],
+      "tags": [
+        "maintenance"
+      ],
+      "aliases": [],
+      "evidence": "unverified",
+      "status": "active",
+      "steps": [
+        "state-supported-release-lifetimes",
+        "declare-public-interface-boundary",
+        "upgrade-or-migration-route",
+        "give-readers-an-upgrade-preflight",
+        "give-a-deprecation-notice-a-replacement-and-timeline"
+      ]
+    },
+    {
       "id": "table-of-contents-or-jump-links",
       "path": "techniques/table-of-contents-or-jump-links.md",
       "kind": "technique",
@@ -2637,6 +3638,31 @@
       "evidence": "unverified",
       "status": "active",
       "use_when": "Someone at a specific step needs a narrow reference or recovery path."
+    },
+    {
+      "id": "preset-template-adoption",
+      "path": "presets/preset-template-adoption.md",
+      "kind": "preset",
+      "title": "Template adoption homepage",
+      "summary": "A reusable template with authorized copying and upgrade instructions.",
+      "tasks": [
+        "overview",
+        "quickstart",
+        "verification",
+        "handoff"
+      ],
+      "tags": [
+        "template"
+      ],
+      "aliases": [],
+      "evidence": "unverified",
+      "status": "active",
+      "steps": [
+        "readme-hq-orientation",
+        "readme-hq-adoption",
+        "readme-hq-evidence"
+      ],
+      "use_when": "A reusable template with authorized copying and upgrade instructions."
     },
     {
       "id": "text-equivalent-for-a-chart-or-diagram",
@@ -2737,6 +3763,89 @@
       "evidence": "unverified",
       "status": "active",
       "use_when": "An example can break when code, flags, or fixtures change."
+    },
+    {
+      "id": "readme-hq-unified-master",
+      "path": "combinations/readme-hq-unified-master.md",
+      "kind": "combination",
+      "title": "Unified reader journey for a branch-native toolkit",
+      "summary": "Orient, demonstrate, adopt, verify and maintain a toolkit through five complementary reader journeys.",
+      "tasks": [
+        "overview",
+        "quickstart",
+        "first-result",
+        "navigation",
+        "verification",
+        "handoff"
+      ],
+      "tags": [
+        "readme-hq",
+        "documentation-design"
+      ],
+      "aliases": [
+        "readme-hq unified master combination"
+      ],
+      "evidence": "unverified",
+      "status": "active",
+      "steps": [
+        "project-purpose-statement",
+        "value-proposition",
+        "audience-and-use-cases",
+        "project-status-and-maturity",
+        "capabilities-at-a-glance",
+        "scope-boundaries",
+        "one-prominent-first-action",
+        "role-based-entry-points",
+        "table-of-contents-or-jump-links",
+        "clear-heading-hierarchy",
+        "descriptive-link-labels",
+        "prerequisites-next-to-the-task",
+        "prerequisite-or-installation-check",
+        "starting-directory-and-checkout",
+        "copyable-quickstart",
+        "offer-an-isolated-trial-command",
+        "minimal-working-example",
+        "sample-fixture-or-starter-input",
+        "first-success-milestone",
+        "expected-output-contract",
+        "first-successful-result-link",
+        "next-action-after-success",
+        "cleanup-or-reset-instructions",
+        "distinguish-source-from-the-shipped-product",
+        "installation-methods",
+        "copy-in-or-template-adoption-path",
+        "describe-what-the-installer-changes",
+        "artifact-verification-instructions",
+        "preview-changes-before-applying-them",
+        "safe-configuration-example",
+        "upgrade-or-migration-route",
+        "save-or-persistence-checkpoint",
+        "clean-consumer-adoption-test",
+        "license-and-reuse-link",
+        "claim-scope-labels",
+        "declared-versus-observed-evidence",
+        "exact-revision-walkthrough",
+        "map-each-claim-to-the-check-that-can-reproduce-it",
+        "combined-commit-proof",
+        "permanent-proof-links",
+        "snapshot-source-identity",
+        "lightweight-link-verification",
+        "human-guide-for-a-structured-inventory",
+        "document-the-scripting-interface",
+        "offer-a-smoke-test-and-a-full-reproduction-separately",
+        "agent-instruction-pointer",
+        "architecture-or-flow-diagram",
+        "text-equivalent-for-a-chart-or-diagram",
+        "independent-version-lines",
+        "changelog-and-version-navigation",
+        "draft-archive-and-publication-stages",
+        "relative-navigation",
+        "section-deep-links",
+        "progressive-disclosure",
+        "support-and-issue-route",
+        "separate-diagnostic-capture-from-sharing",
+        "explain-where-project-decisions-are-made"
+      ]
     },
     {
       "id": "upgrade-or-migration-route",

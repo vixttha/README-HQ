@@ -8,7 +8,7 @@
 
 - [Animated micro-demo](../techniques/animated-micro-demo.md) · unverified · Show a short interaction sequence that needs no narration.
 - [Annotated screenshot](../techniques/annotated-screenshot.md) · unverified · Identify the controls or evidence a reader needs to notice.
-- [Architecture or flow diagram](../techniques/architecture-or-flow-diagram.md) · unverified · Show component relationships or the order of steps.
+- [Architecture or flow diagram](../techniques/architecture-or-flow-diagram.md) · observed · Show component relationships or the order of steps.
 - [Asset caption and provenance](../techniques/asset-caption-and-provenance.md) · unverified · Name what a visual shows and identify its source or build where relevant.
 - [Captioned video walkthrough](../techniques/captioned-video-walkthrough.md) · unverified · Demonstrate a longer workflow with captions or a transcript.
 - [Link both a notebook preview and a runnable notebook](../techniques/link-both-a-notebook-preview-and-a-runnable-notebook.md) · unverified · Label the link for inspecting saved results and the link for launching the notebook at the corresponding revision.
@@ -24,3 +24,14 @@
 ## Combinations
 
 No active records on this page.
+
+## Presets
+
+- [BNAI-native toolkit homepage](../presets/preset-bnai-native.md) · unverified · A branch-native product with real independently maintained workspaces.
+  - Steps: [Unified reader journey for a branch-native toolkit](../combinations/readme-hq-unified-master.md) → [Link authoritative agent instructions](../techniques/agent-instruction-pointer.md)
+- [Flagship product homepage](../presets/preset-flagship.md) · unverified · A mature toolkit with substantial documented capabilities and separate reader goals.
+  - Steps: [Orient humans and agents without friction](../combinations/readme-hq-orientation.md) → [Reach a reproducible first result](../combinations/readme-hq-first-result.md) → [Adopt without disturbing the host project](../combinations/readme-hq-adoption.md) → [Make every important claim traceable](../combinations/readme-hq-evidence.md) → [Navigate an independent branch ecosystem](../combinations/readme-hq-continuity.md)
+- [Game showcase homepage](../presets/preset-game-showcase.md) · unverified · A playable game with real screenshots and an entry path.
+  - Steps: [State the project’s purpose](../techniques/project-purpose-statement.md) → [Screenshot or result preview](../techniques/screenshot-or-result-preview.md) → [Game first-play path](../combinations/game-first-play.md) → [Known limitations and workarounds](../techniques/known-limitations-and-workarounds.md) → [Support and issue route](../techniques/support-and-issue-route.md)
+- [Hardware maker homepage](../presets/preset-hardware-maker.md) · unverified · A documented physical build with matching design and firmware.
+  - Steps: [State the project’s purpose](../techniques/project-purpose-statement.md) → [Hardware assembly path](../combinations/hardware-build-path.md) → [Architecture or flow diagram](../techniques/architecture-or-flow-diagram.md) → [License and reuse link](../techniques/license-and-reuse-link.md)
