@@ -1,0 +1,34 @@
+<!-- catalog
+{
+  "title": "Separate custom element property input from attribute syntax",
+  "summary": "Show which inputs can be serialized in HTML and which require code.",
+  "tasks": [
+    "handoff"
+  ],
+  "tags": [
+    "custom-elements",
+    "research-expansion",
+    "expansion-v019"
+  ],
+  "aliases": [],
+  "evidence": "unverified",
+  "status": "active",
+  "use_when": "A component supports structured JavaScript properties."
+}
+-->
+
+# Separate custom element property input from attribute syntax
+
+**Use when.** A component supports structured JavaScript properties.
+
+**Problem.** Readers may misinterpret this behavior when its contract is not stated.
+
+**Practice.** Show which inputs can be serialized in HTML and which require code.
+
+**Example (illustrative).** A settings object is assigned through a property.
+
+**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+
+**Result to check.** Compare attribute and property examples.
+
+**Evidence.** [Primary research lead](https://developer.mozilla.org/en-US/docs/Web/API/Web_Components/Using_custom_elements). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.

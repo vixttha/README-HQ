@@ -1,0 +1,34 @@
+<!-- catalog
+{
+  "title": "Document idempotency key operation identity",
+  "summary": "Explain how one logical operation retains one key.",
+  "tasks": [
+    "handoff"
+  ],
+  "tags": [
+    "idempotent-api",
+    "research-expansion",
+    "expansion-v019"
+  ],
+  "aliases": [],
+  "evidence": "unverified",
+  "status": "active",
+  "use_when": "An API supports retried state-changing requests."
+}
+-->
+
+# Document idempotency key operation identity
+
+**Use when.** An API supports retried state-changing requests.
+
+**Problem.** Readers may misinterpret this behavior when its contract is not stated.
+
+**Practice.** Explain how one logical operation retains one key.
+
+**Example (illustrative).** A network retry reuses its original operation key.
+
+**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+
+**Result to check.** Retry a sandbox operation and inspect the resource count.
+
+**Evidence.** [Primary research lead](https://docs.stripe.com/api/idempotent_requests). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.

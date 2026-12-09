@@ -1341,3 +1341,77 @@ Search titles and aliases before adding an entry. Reuse the existing record ID w
 
 - [Publish JSON Schema dialect identifier](techniques/publish-json-schema-dialect-identifier.md) — State the dialect and compatible validator configuration.
 - [Distinguish custom schema vocabulary support from general validation](techniques/distinguish-custom-schema-vocabulary-support-from-general-validation.md) — Identify the extension and validator that implements it.
+
+## v0.1.9 browser and integration research expansion
+
+### react hydration
+
+- [Distinguish server HTML availability from client hydration](techniques/distinguish-server-html-availability-from-client-hydration.md) — Explain when static content becomes interactive and the expected readiness signal.
+- [Document server and client initial markup agreement](techniques/document-server-and-client-initial-markup-agreement.md) — Identify the inputs that must agree at initial render.
+- [Explain intentionally divergent client render phase](techniques/explain-intentionally-divergent-client-render-phase.md) — Describe the initial shared rendering and subsequent client-only update.
+- [Identify hydration recoverable error observation](techniques/identify-hydration-recoverable-error-observation.md) — Publish the diagnostic route without implying recovery proves correctness.
+- [Document unique identifier prefix across roots](techniques/document-unique-identifier-prefix-across-roots.md) — Specify how generated IDs remain consistent and distinct across roots.
+
+### react suspense
+
+- [Show asynchronous fallback and resolved component states](techniques/show-asynchronous-fallback-and-resolved-component-states.md) — Illustrate both pending and completed user-visible states.
+- [Explain nested loading boundary reveal order](techniques/explain-nested-loading-boundary-reveal-order.md) — Document which content can appear while another region remains pending.
+- [Distinguish stale content transition from blank loading state](techniques/distinguish-stale-content-transition-from-blank-loading-state.md) — Explain how users recognize that displayed results are being refreshed.
+- [Document boundary reset identity during navigation](techniques/document-boundary-reset-identity-during-navigation.md) — Describe when navigation resets the boundary to new content identity.
+
+### service worker
+
+- [Publish service worker registration scope](techniques/publish-service-worker-registration-scope.md) — List registration scope and intended controlled pages.
+- [Differentiate installed worker from controlling worker](techniques/differentiate-installed-worker-from-controlling-worker.md) — Explain the transition required before its behavior becomes observable.
+- [Document worker cache version cleanup](techniques/document-worker-cache-version-cleanup.md) — Explain when obsolete caches are retired and what data is unaffected.
+- [Separate offline fallback route from cached successful response](techniques/separate-offline-fallback-route-from-cached-successful-response.md) — Describe which route is shown when requested content is unavailable.
+- [Specify service worker secure context prerequisite](techniques/specify-service-worker-secure-context-prerequisite.md) — Explain the permitted development and deployment origins.
+
+### html validation
+
+- [Differentiate browser constraint checks from server validation](techniques/differentiate-browser-constraint-checks-from-server-validation.md) — Explain why server-side acceptance remains a separate contract.
+- [Document custom validity clearing behavior](techniques/document-custom-validity-clearing-behavior.md) — Explain when the application removes stale custom validity.
+- [Explain programmatic submission validation boundary](techniques/explain-programmatic-submission-validation-boundary.md) — Specify whether the chosen submission path invokes constraint validation.
+- [Document form value step alignment](techniques/document-form-value-step-alignment.md) — Show the allowed increment and applicable reference value.
+
+### custom elements
+
+- [Distinguish custom element registration from markup insertion](techniques/distinguish-custom-element-registration-from-markup-insertion.md) — Describe when inserted markup gains its custom behavior.
+- [Document custom element attribute observation](techniques/document-custom-element-attribute-observation.md) — List observed attributes separately from internal state.
+- [Explain custom element connection callback recurrence](techniques/explain-custom-element-connection-callback-recurrence.md) — Describe repeated setup and cleanup expectations.
+- [Separate custom element property input from attribute syntax](techniques/separate-custom-element-property-input-from-attribute-syntax.md) — Show which inputs can be serialized in HTML and which require code.
+
+### css cascade
+
+- [Document stylesheet origin precedence assumptions](techniques/document-stylesheet-origin-precedence-assumptions.md) — Explain which origin and importance govern intended overrides.
+- [Explain cascade layer ordering contract](techniques/explain-cascade-layer-ordering-contract.md) — Publish intended layer ordering for extension authors.
+- [Differentiate selector specificity from earlier cascade decisions](techniques/differentiate-selector-specificity-from-earlier-cascade-decisions.md) — Describe layer or origin decisions before specificity.
+- [Document source order tie resolution](techniques/document-source-order-tie-resolution.md) — Explain when later declarations win.
+
+### indexeddb
+
+- [Document browser database upgrade transaction boundary](techniques/document-browser-database-upgrade-transaction-boundary.md) — Explain when structural migrations can execute.
+- [Explain blocked browser database upgrade recovery](techniques/explain-blocked-browser-database-upgrade-recovery.md) — Describe why a new version can wait and how supported clients release connections.
+- [Distinguish request success from transaction completion](techniques/distinguish-request-success-from-transaction-completion.md) — Describe the event that establishes successful transaction completion.
+- [Document key path and generated key choices](techniques/document-key-path-and-generated-key-choices.md) — Explain inline keys, out-of-line keys or generated keys as applicable.
+
+### webhooks
+
+- [Separate webhook event receipt from downstream work completion](techniques/separate-webhook-event-receipt-from-downstream-work-completion.md) — Document acknowledgment and durable processing as separate milestones.
+- [Document webhook signature input preservation](techniques/document-webhook-signature-input-preservation.md) — Explain which original request representation the verification routine needs.
+- [Explain webhook arrival order uncertainty](techniques/explain-webhook-arrival-order-uncertainty.md) — State ordering assumptions and supported reconciliation strategy.
+- [Describe webhook delivery attempt versus event identity](techniques/describe-webhook-delivery-attempt-versus-event-identity.md) — Document which identity associates repeated deliveries with one event.
+- [Publish webhook subscription event selection](techniques/publish-webhook-subscription-event-selection.md) — List required notifications and unsupported types.
+
+### idempotent api
+
+- [Document idempotency key operation identity](techniques/document-idempotency-key-operation-identity.md) — Explain how one logical operation retains one key.
+- [Explain changed request parameters with reused keys](techniques/explain-changed-request-parameters-with-reused-keys.md) — State what happens when a reused key accompanies different parameters.
+- [Publish idempotency retention boundary](techniques/publish-idempotency-retention-boundary.md) — State the documented retention scope and avoid promising indefinite replay safety.
+
+### docker build cache
+
+- [Document dependency layer ordering for build caching](techniques/document-dependency-layer-ordering-for-build-caching.md) — Explain which changes invalidate dependency installation.
+- [Distinguish build cache mount from image contents](techniques/distinguish-build-cache-mount-from-image-contents.md) — Explain that cache contents are not automatically runtime artifacts.
+- [Describe external build cache portability boundary](techniques/describe-external-build-cache-portability-boundary.md) — Identify cache source, compatibility and fallback when unavailable.
+- [Document build context exclusion effect on cache inputs](techniques/document-build-context-exclusion-effect-on-cache-inputs.md) — List relevant ignored paths and explain their relation to build input scope.

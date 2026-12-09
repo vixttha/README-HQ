@@ -1,0 +1,34 @@
+<!-- catalog
+{
+  "title": "Separate offline fallback route from cached successful response",
+  "summary": "Describe which route is shown when requested content is unavailable.",
+  "tasks": [
+    "handoff"
+  ],
+  "tags": [
+    "service-worker",
+    "research-expansion",
+    "expansion-v019"
+  ],
+  "aliases": [],
+  "evidence": "unverified",
+  "status": "active",
+  "use_when": "A fetch strategy may return a dedicated offline page."
+}
+-->
+
+# Separate offline fallback route from cached successful response
+
+**Use when.** A fetch strategy may return a dedicated offline page.
+
+**Problem.** Readers may misinterpret this behavior when its contract is not stated.
+
+**Practice.** Describe which route is shown when requested content is unavailable.
+
+**Example (illustrative).** An uncached article opens the offline fallback.
+
+**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+
+**Result to check.** Disable networking and request cached and uncached fixtures.
+
+**Evidence.** [Primary research lead](https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API/Using_Service_Workers). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.

@@ -1,0 +1,34 @@
+<!-- catalog
+{
+  "title": "Distinguish request success from transaction completion",
+  "summary": "Describe the event that establishes successful transaction completion.",
+  "tasks": [
+    "handoff"
+  ],
+  "tags": [
+    "indexeddb",
+    "research-expansion",
+    "expansion-v019"
+  ],
+  "aliases": [],
+  "evidence": "unverified",
+  "status": "active",
+  "use_when": "A client issues writes inside a database transaction."
+}
+-->
+
+# Distinguish request success from transaction completion
+
+**Use when.** A client issues writes inside a database transaction.
+
+**Problem.** Readers may misinterpret this behavior when its contract is not stated.
+
+**Practice.** Describe the event that establishes successful transaction completion.
+
+**Example (illustrative).** A write request succeeds before the transaction settles.
+
+**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+
+**Result to check.** Observe request and completion events in order.
+
+**Evidence.** [Primary research lead](https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API/Using_IndexedDB). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
