@@ -27,7 +27,7 @@
 
 **Example (illustrative).** A development solver targets the production PHP version while CI checks actual extension availability.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Inspect both the modeled dependency platform and the actual runtime context. A successful dependency solve does not prove installed extensions or interpreter compatibility in the deployed process. The example is illustrative, not an executed result.
 
 **Result to check.** Compare the modeled platform and the real runtime requirements.
 

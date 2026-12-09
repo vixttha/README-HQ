@@ -29,7 +29,7 @@
 
 **Example (illustrative).** A planned enhancement is not listed under the last release.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use the actual project's release policy and tag history. A static changelog is neither an inventory of published assets nor proof that an unreleased change is available. The example is illustrative, not an executed result.
 
 **Result to check.** Compare release notes with the unreleased section.
 

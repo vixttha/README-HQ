@@ -27,7 +27,7 @@
 
 **Example (illustrative).** Restart the workspace after adding a test secret.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use secret names and scope only, never values. Check availability in an authorized test codespace; secret changes and lifecycle timing vary, and Actions secrets are a separate store. The example is illustrative, not an executed result.
 
 **Result to check.** Verify presence in the intended new session.
 

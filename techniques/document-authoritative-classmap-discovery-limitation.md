@@ -27,7 +27,7 @@
 
 **Example (illustrative).** A plugin added after deployment requires the documented build step if applicable.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Match Composer configuration and the deployed install mode. Authoritative classmaps and development-only mappings can change available classes; test from a clean consumer installation. The example is illustrative, not an executed result.
 
 **Result to check.** Exercise a disposable class addition using the supported route.
 

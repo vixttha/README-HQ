@@ -33,7 +33,7 @@
 
 **Example (illustrative).** One operating system does not support a specified runtime.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Inspect the generated job list and each actual result. Matrix declarations, parallel limits and aggregate status do not prove every intended combination ran. The example is illustrative, not an executed result.
 
 **Result to check.** Inspect the generated job list and exclusions.
 

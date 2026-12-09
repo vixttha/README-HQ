@@ -28,7 +28,7 @@
 
 **Example (illustrative).** A test expired message carries a different recorded reason from a rejected one.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use an isolated exchange/queue and synthetic messages. Routing, expiration and rejection reasons depend on configuration; dead-letter arrival is not proof of completed recovery. The example is illustrative, not an executed result.
 
 **Result to check.** Create both fixtures and compare their recorded reasons.
 

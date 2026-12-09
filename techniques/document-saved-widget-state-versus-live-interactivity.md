@@ -28,7 +28,7 @@
 
 **Example (illustrative).** A static plot preview is available while a live kernel supports recomputation.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use a fresh supported kernel, stated working directory and authorized fixtures. Saved outputs or widget state do not establish fresh execution, live interactivity or absence of cell errors. The example is illustrative, not an executed result.
 
 **Result to check.** Open the exported view and the running notebook and compare available interactions.
 

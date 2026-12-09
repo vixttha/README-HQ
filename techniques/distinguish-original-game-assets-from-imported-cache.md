@@ -28,7 +28,7 @@
 
 **Example (illustrative).** Edit the source texture rather than the generated cache.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use the matching Godot release, source asset and target import settings. Imported cache files are generated; an editor preview does not prove target export behavior. The example is illustrative, not an executed result.
 
 **Result to check.** Reimport a sample asset and confirm the result.
 

@@ -29,7 +29,7 @@
 
 **Example (illustrative).** Tab to a bottom action beneath a sticky footer.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Test the actual keyboard sequence, zoom level and viewport with fixed overlays. One screenshot does not establish that focus is visible throughout the supported interaction. The example is illustrative, not an executed result.
 
 **Result to check.** Verify the focused control remains visible.
 

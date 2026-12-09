@@ -28,7 +28,7 @@
 
 **Example (illustrative).** A notify-type fixture reports readiness after initialization.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use the actual unit type and manager configuration in a disposable environment. Active status, process state, application readiness and successful exit are distinct; avoid stopping production units for examples. The example is illustrative, not an executed result.
 
 **Result to check.** Observe the service state and application readiness.
 

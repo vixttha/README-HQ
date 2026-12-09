@@ -29,7 +29,7 @@
 
 **Example (illustrative).** A diagnostic session needs both metrics and debug profiles.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use the actual Compose version, profile configuration and test project. Targeting one optional service is not necessarily equivalent to activating its full profile; inspect the running set. The example is illustrative, not an executed result.
 
 **Result to check.** List the active services and verify the documented diagnostic route.
 

@@ -29,7 +29,7 @@
 
 **Example (illustrative).** Read with alternate Dask chunking without rewriting the file.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Match the dataset revision, backend, group, encoding, calendar and chunking assumptions. Decoded values and on-disk representation can differ; do not overwrite a scientific source fixture to prove decoding. The example is illustrative, not an executed result.
 
 **Result to check.** Inspect stored metadata and array chunks.
 

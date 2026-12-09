@@ -29,7 +29,7 @@
 
 **Example (illustrative).** Run dotnet Example.dll for the portable form and the native launcher for its platform.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Match target framework, runtime identifier, operating system and publish mode. Self-contained, framework-dependent, trimmed and native AOT artifacts have different prerequisites and supported behavior. The example is illustrative, not an executed result.
 
 **Result to check.** Execute each documented entry point on its supported platform.
 

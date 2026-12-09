@@ -28,7 +28,7 @@
 
 **Example (illustrative).** A controlled invalid operation triggers the configured exception.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Match the project's precision, rounding and input representation. Decimal arithmetic is not by itself an accounting or financial correctness guarantee; test positive, negative and boundary values. The example is illustrative, not an executed result.
 
 **Result to check.** Run the fixture and inspect exception or flag.
 

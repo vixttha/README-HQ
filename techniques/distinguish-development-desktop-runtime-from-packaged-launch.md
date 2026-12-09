@@ -29,7 +29,7 @@
 
 **Example (illustrative).** The development command starts a local asset server; the packaged fixture loads bundled assets.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use the supported Electron release, OS, architecture and packaging tool. A development-server run does not establish that packaged resources, installation integration or signing work. The example is illustrative, not an executed result.
 
 **Result to check.** Launch the packaged app without the development server.
 

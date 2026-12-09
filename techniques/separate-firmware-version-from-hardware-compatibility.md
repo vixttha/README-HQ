@@ -28,7 +28,7 @@
 
 **Example (illustrative).** The test image targets one board revision.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use the actual board, partition table and firmware configuration. Check rollback capability and interruption behavior in simulation or on designated equipment; never flash an unrelated live device. The example is illustrative, not an executed result.
 
 **Result to check.** Compare artifact metadata with supported configuration.
 

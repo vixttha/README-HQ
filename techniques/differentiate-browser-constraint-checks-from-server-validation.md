@@ -32,7 +32,7 @@
 
 **Example (illustrative).** A required field blocks ordinary form submission but the API validates independently.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Test the actual browser and API separately. Browser constraint validation is a usability mechanism, not a security boundary; server validation must be enforced independently. The example is illustrative, not an executed result.
 
 **Result to check.** Test both the browser and the test endpoint.
 

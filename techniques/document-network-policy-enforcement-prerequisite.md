@@ -30,7 +30,7 @@
 
 **Example (illustrative).** A test client outside the allowed group cannot reach the protected service.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use a disposable cluster or namespace with a network plugin that enforces the policy. Manifest acceptance is not proof of effective isolation; test both allowed and denied paths. The example is illustrative, not an executed result.
 
 **Result to check.** Run both permitted and denied connections in a disposable cluster.
 

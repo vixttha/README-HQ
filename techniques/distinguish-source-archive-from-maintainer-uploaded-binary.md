@@ -31,7 +31,7 @@
 
 **Example (illustrative).** A zip of sources is separate from a platform executable.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use the actual release, tag, target revision and asset metadata. Drafts, prereleases, latest designation and downloadable artifacts are separate facts; do not publish during validation. The example is illustrative, not an executed result.
 
 **Result to check.** Inspect asset names and file contents.
 

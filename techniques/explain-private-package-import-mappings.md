@@ -31,7 +31,7 @@
 
 **Example (illustrative).** Inside the package, #config resolves to the local configuration module.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use the supported Node release and actual package export/import configuration. Internal aliases and entry-point conditions differ from public import guarantees; test a packed consumer install. The example is illustrative, not an executed result.
 
 **Result to check.** Resolve the alias inside the package and confirm the external example does not depend on it.
 

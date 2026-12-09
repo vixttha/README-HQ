@@ -28,7 +28,7 @@
 
 **Example (illustrative).** The first 16 bytes are labeled with their start, end and total size.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use a controlled resource with known content and validators. Range support is optional; a successful partial response must be checked for actual returned range and resource version. The example is illustrative, not an executed result.
 
 **Result to check.** Compare returned range metadata with the downloaded fixture bytes.
 

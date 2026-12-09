@@ -29,7 +29,7 @@
 
 **Example (illustrative).** The diagram source is maintained in a text file and exported to SVG for registry use.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Check the exact renderer and supported diagram syntax on the destination host. Retain the editable source where applicable; a rendered picture cannot verify that a diagram's architectural claims are true. The example is illustrative, not an executed result.
 
 **Result to check.** Regenerate the exported image and compare it with the committed artifact.
 

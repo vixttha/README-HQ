@@ -28,7 +28,7 @@
 
 **Example (illustrative).** A query requesting name and id shows only those requested fields.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use the actual schema and a disposable endpoint. Match selection shape, variable types, aliases and fragment applicability; sample fields do not imply access to every schema field. The example is illustrative, not an executed result.
 
 **Result to check.** Execute the query and compare returned keys with the example.
 

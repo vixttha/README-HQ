@@ -27,7 +27,7 @@
 
 **Example (illustrative).** A newly added project namespace requires regenerating the autoloader.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Match Composer configuration and the deployed install mode. Authoritative classmaps and development-only mappings can change available classes; test from a clean consumer installation. The example is illustrative, not an executed result.
 
 **Result to check.** Run regeneration and resolve a fixture class.
 

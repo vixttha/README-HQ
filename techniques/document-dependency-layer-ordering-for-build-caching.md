@@ -31,7 +31,7 @@
 
 **Example (illustrative).** The dependency manifest is copied before ordinary application files.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Match the builder, platform, cache backend and build inputs. Cache reuse is an optimization, not a required runtime dependency; a clean build must succeed without an external cache. The example is illustrative, not an executed result.
 
 **Result to check.** Change a source file and inspect cache reuse.
 

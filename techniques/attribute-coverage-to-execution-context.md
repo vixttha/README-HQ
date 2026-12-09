@@ -28,7 +28,7 @@
 
 **Example (illustrative).** Unit and integration runs have distinct contexts.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use the coverage tool and context configuration that actually recorded the data. Merging reports can preserve or lose attribution depending on collection and combine settings; inspect the context-bearing data rather than inferring test ownership from a line percentage. The example is illustrative, not an executed result.
 
 **Result to check.** Filter reports by context and compare executed lines.
 

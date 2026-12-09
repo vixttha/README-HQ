@@ -29,7 +29,7 @@
 
 **Example (illustrative).** A reflective extension is supported only in the untrimmed artifact.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Match target framework, runtime identifier, operating system and publish mode. Self-contained, framework-dependent, trimmed and native AOT artifacts have different prerequisites and supported behavior. The example is illustrative, not an executed result.
 
 **Result to check.** Run the extension check for each advertised artifact.
 

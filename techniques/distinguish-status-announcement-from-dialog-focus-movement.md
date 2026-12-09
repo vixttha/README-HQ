@@ -29,7 +29,7 @@
 
 **Example (illustrative).** A save status is announced while focus stays on its button.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Test supported assistive technology and actual focus behavior. A visual status message or accessible-name inspection alone does not prove that an announcement is delivered. The example is illustrative, not an executed result.
 
 **Result to check.** Verify focus and announcement independently.
 

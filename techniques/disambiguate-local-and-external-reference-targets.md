@@ -28,7 +28,7 @@
 
 **Example (illustrative).** A local Client type is distinguished from the dependency's Client type.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Match the Sphinx extension and dependency reference versions. Check generated targets and offline inventory availability; an external link resolving today does not prove compatibility with another release. The example is illustrative, not an executed result.
 
 **Result to check.** Inspect both generated links and their destination definitions.
 

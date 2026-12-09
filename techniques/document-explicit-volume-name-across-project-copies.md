@@ -29,7 +29,7 @@
 
 **Example (illustrative).** A fixed shared-fixtures volume is intentionally common to two test projects.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use disposable volumes and distinct test project names. Bind mounts, external volumes and named volumes have different ownership; do not delete shared or live data during teardown. The example is illustrative, not an executed result.
 
 **Result to check.** Inspect the two stack definitions and actual volume names.
 

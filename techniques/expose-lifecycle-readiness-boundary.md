@@ -27,7 +27,7 @@
 
 **Example (illustrative).** Wait for dependency setup before running tests.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use the implementation and configuration of the supported development container host. Lifecycle hooks and rebuilds can have different ownership, recurrence and persistence; verify a fresh container without production credentials. The example is illustrative, not an executed result.
 
 **Result to check.** Open a fresh environment and run the documented check.
 

@@ -28,7 +28,7 @@
 
 **Example (illustrative).** A response has a 300-second lifetime and an age of 90 seconds.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Match the response directives, cache type and variation rules. Freshness is not proof of a recent origin update; do not use live personalized responses as cache-sharing fixtures. The example is illustrative, not an executed result.
 
 **Result to check.** Inspect the age and directives on a controlled repeated request.
 

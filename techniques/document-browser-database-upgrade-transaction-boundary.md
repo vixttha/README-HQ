@@ -32,7 +32,7 @@
 
 **Example (illustrative).** A new index is created during the version upgrade.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use a supported browser and disposable origin/database. Request success, transaction commit and disk durability are distinct; test schema upgrades without touching real user data. The example is illustrative, not an executed result.
 
 **Result to check.** Open a previous fixture version and inspect migrated stores.
 

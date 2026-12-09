@@ -29,7 +29,7 @@
 
 **Example (illustrative).** A customer model exposes latest rows while a snapshot tracks changes.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Match the adapter, snapshot strategy, unique key and incremental configuration. Use disposable warehouse fixtures; history preservation and full-rebuild equivalence depend on the actual implementation. The example is illustrative, not an executed result.
 
 **Result to check.** Update a fixture and query both outputs.
 

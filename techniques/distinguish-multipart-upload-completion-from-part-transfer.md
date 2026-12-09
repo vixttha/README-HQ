@@ -29,7 +29,7 @@
 
 **Example (illustrative).** Complete the test upload using its part manifest.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use a disposable bucket and non-sensitive data. Complete-upload state, part ordering and checksum semantics depend on the selected operation; do not treat every multipart ETag as a content hash. The example is illustrative, not an executed result.
 
 **Result to check.** Read the completed object and validate size.
 

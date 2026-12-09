@@ -30,7 +30,7 @@
 
 **Example (illustrative).** One invalid fixture record is reported separately.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Match the event source mapping type and enabled configuration. Polling, batch failure, offsets and retry semantics vary by source; do not replay or pause a production stream merely to test documentation. The example is illustrative, not an executed result.
 
 **Result to check.** Verify outcomes for a mixed test batch.
 

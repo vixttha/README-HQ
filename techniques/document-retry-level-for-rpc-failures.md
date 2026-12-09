@@ -29,7 +29,7 @@
 
 **Example (illustrative).** A stale transaction restarts the documented transaction sequence.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Match the actual language binding, RPC method and error-detail format. Transport reachability is not operation success; use a harmless failing request to confirm status and recovery scope. The example is illustrative, not an executed result.
 
 **Result to check.** Trigger a safe fixture error and follow its specified recovery route.
 

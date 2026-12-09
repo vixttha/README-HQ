@@ -28,7 +28,7 @@
 
 **Example (illustrative).** The lab variant uses its own application ID and does not replace the production app.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use the actual application ID, variant, signing identity and supported installation route. An app bundle, test APK and store-distributed installation are not interchangeable. The example is illustrative, not an executed result.
 
 **Result to check.** Install the supported test variant and inspect its application identity.
 

@@ -27,7 +27,7 @@
 
 **Example (illustrative).** The example host calls the exported calculate function through its instance.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Match the module, host imports, browser/runtime and response media type. Compilation or file presence does not establish successful instantiation or supported exports. The example is illustrative, not an executed result.
 
 **Result to check.** Inspect exports and run the documented fixture invocation.
 

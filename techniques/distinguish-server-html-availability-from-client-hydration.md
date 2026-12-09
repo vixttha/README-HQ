@@ -32,7 +32,7 @@
 
 **Example (illustrative).** A page title appears before its button is wired.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Match the supported React release and actual server/client inputs. A visible server-rendered page is not proof of hydration or interaction; check recoverable errors and user-visible behavior. The example is illustrative, not an executed result.
 
 **Result to check.** Test a control after hydration completes.
 

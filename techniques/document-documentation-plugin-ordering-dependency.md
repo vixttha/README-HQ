@@ -28,7 +28,7 @@
 
 **Example (illustrative).** A reference generator runs before the plugin consuming its generated pages.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use the actual site configuration, plugins and renderer. A page missing from navigation may still exist; a local preview is not proof of correct public routes or edit destinations. The example is illustrative, not an executed result.
 
 **Result to check.** Build the fixture and inspect the expected generated page.
 

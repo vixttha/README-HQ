@@ -29,7 +29,7 @@
 
 **Example (illustrative).** A test DAG starts with catchup disabled.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use the actual timetable, time zone, DAG and run configuration. A successful DAG-run status is not necessarily a success for every task or output; test catchup and backfill only on a bounded fixture. The example is illustrative, not an executed result.
 
 **Result to check.** Compare generated run intervals against configuration.
 

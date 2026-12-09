@@ -28,7 +28,7 @@
 
 **Example (illustrative).** A replay blob is accompanied by the failing input and version.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Keep a minimized readable failing input whenever possible. Replay blobs and the example database depend on framework and test settings; cache presence is not durable regression coverage. The example is illustrative, not an executed result.
 
 **Result to check.** Replay using the recorded environment.
 

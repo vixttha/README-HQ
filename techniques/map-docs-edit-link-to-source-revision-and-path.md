@@ -28,7 +28,7 @@
 
 **Example (illustrative).** A versioned guide points to the maintained source for that version.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use the actual site configuration, plugins and renderer. A page missing from navigation may still exist; a local preview is not proof of correct public routes or edit destinations. The example is illustrative, not an executed result.
 
 **Result to check.** Follow the generated edit link without editing and inspect its branch and file.
 

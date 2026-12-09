@@ -28,7 +28,7 @@
 
 **Example (illustrative).** The test backend registers the lab debug certificate separately.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Document public certificate fingerprints and secret input names only. Test with approved disposable signing material; upload keys and installed-app signing keys serve different purposes. The example is illustrative, not an executed result.
 
 **Result to check.** Inspect the signing report and match the integration configuration.
 

@@ -29,7 +29,7 @@
 
 **Example (illustrative).** A client may stop waiting while the function finishes.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use the actual invocation type and a disposable function. API acceptance, function execution and downstream effect are separate; timeouts do not establish cancellation or rollback. The example is illustrative, not an executed result.
 
 **Result to check.** Observe a bounded test invocation with different deadlines.
 

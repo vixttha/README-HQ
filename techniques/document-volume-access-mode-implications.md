@@ -29,7 +29,7 @@
 
 **Example (illustrative).** A single-writer deployment documents how its storage is attached.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use a disposable namespace and test storage class. Claim binding, access modes and reclaim behavior depend on the provisioner and cluster; never test deletion against live data. The example is illustrative, not an executed result.
 
 **Result to check.** Inspect the bound claim and verify the supported placement.
 

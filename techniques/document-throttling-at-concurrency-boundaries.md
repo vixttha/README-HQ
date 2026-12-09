@@ -29,7 +29,7 @@
 
 **Example (illustrative).** A load fixture encounters a documented concurrency limit.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use the applicable regional/account quota and function configuration. Reservation, provisioning and throttling have different effects; avoid load tests against live systems or assuming cold-start elimination. The example is illustrative, not an executed result.
 
 **Result to check.** Observe bounded test metrics without stressing production.
 

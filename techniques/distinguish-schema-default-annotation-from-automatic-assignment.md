@@ -27,7 +27,7 @@
 
 **Example (illustrative).** An omitted label remains omitted during plain validation.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Annotations such as defaults, examples and read-only labels are not automatic mutation or authorization rules. Verify the actual application's behavior separately from schema validation. The example is illustrative, not an executed result.
 
 **Result to check.** Compare validated input with application output.
 

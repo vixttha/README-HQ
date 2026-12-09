@@ -29,7 +29,7 @@
 
 **Example (illustrative).** The browser asks whether a custom header is permitted before issuing the test request.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use a real browser at the documented origin with a harmless test endpoint. A successful terminal request does not establish browser access, and CORS is not a substitute for server authorization. The example is illustrative, not an executed result.
 
 **Result to check.** Inspect the preflight and actual request in browser developer tools.
 

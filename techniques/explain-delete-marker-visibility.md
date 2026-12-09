@@ -29,7 +29,7 @@
 
 **Example (illustrative).** A deleted test key has an earlier version.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use a disposable versioned bucket and exact object version IDs. Delete markers, lifecycle rules and retained versions have separate effects; do not remove live objects or assume suspension erases history. The example is illustrative, not an executed result.
 
 **Result to check.** List versions without changing data.
 

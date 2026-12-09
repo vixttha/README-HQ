@@ -28,7 +28,7 @@
 
 **Example (illustrative).** After a duplicate-key fixture fails, roll back before retrying a corrected record.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use a disposable database and actual ORM version/session configuration. Flush, commit, expiration and detachment are distinct; never infer durable persistence from an assigned identifier. The example is illustrative, not an executed result.
 
 **Result to check.** Trigger the harmless fixture failure and verify the next transaction succeeds.
 

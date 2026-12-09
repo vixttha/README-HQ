@@ -28,7 +28,7 @@
 
 **Example (illustrative).** A release-specific sidebar is updated only for the affected version.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Check source and published version routes together. Version snapshots and sidebars may be independent; archive or redirect old URLs before removing public access where intended. The example is illustrative, not an executed result.
 
 **Result to check.** Build the site and compare menus for current and historical versions.
 

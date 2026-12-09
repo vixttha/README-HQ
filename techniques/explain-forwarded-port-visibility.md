@@ -27,7 +27,7 @@
 
 **Example (illustrative).** Keep a preview server private.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use private forwarded ports and authorized test callbacks. Container listening addresses differ from browser-facing URLs; do not make a service public merely to verify a preview. The example is illustrative, not an executed result.
 
 **Result to check.** Check port visibility in the workspace UI.
 

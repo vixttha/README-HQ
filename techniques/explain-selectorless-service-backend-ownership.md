@@ -29,7 +29,7 @@
 
 **Example (illustrative).** An external database service uses separately maintained EndpointSlices.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use a disposable cluster/namespace and verify connectivity from the stated origin. Service existence, selected endpoints and external reachability are separate outcomes. The example is illustrative, not an executed result.
 
 **Result to check.** Inspect the configured endpoints and their ownership.
 

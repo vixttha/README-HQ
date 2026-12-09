@@ -27,7 +27,7 @@
 
 **Example (illustrative).** A grouped OR choice is kept distinct from an additional AND obligation.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Check the approved legal text and exact expression grammar. SPDX identifiers summarize terms; they do not grant rights, establish ownership or replace license review. The example is illustrative, not an executed result.
 
 **Result to check.** Compare the README expression character-for-character with the approved source.
 

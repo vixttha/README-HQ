@@ -29,7 +29,7 @@
 
 **Example (illustrative).** The app-data claim points to a separately named volume.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use a disposable namespace and test storage class. Claim binding, access modes and reclaim behavior depend on the provisioner and cluster; never test deletion against live data. The example is illustrative, not an executed result.
 
 **Result to check.** Read the claim binding and match it to the backing resource.
 

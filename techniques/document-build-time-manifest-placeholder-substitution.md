@@ -28,7 +28,7 @@
 
 **Example (illustrative).** A deep-link host placeholder resolves to the lab domain for the lab variant.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Inspect the merged manifest for the exact build variant. Source manifests alone do not establish effective permissions, resolved placeholders or merged attribute provenance. The example is illustrative, not an executed result.
 
 **Result to check.** Inspect the selected variant's merged manifest.
 

@@ -28,7 +28,7 @@
 
 **Example (illustrative).** A domain-specific constraint requires a custom vocabulary.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Name the supported schema dialect and validator extension set. A generic validator can accept a schema while failing to enforce custom semantics; use a fixture that isolates the extension. The example is illustrative, not an executed result.
 
 **Result to check.** Verify a fixture that fails only that constraint.
 

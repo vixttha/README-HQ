@@ -28,7 +28,7 @@
 
 **Example (illustrative).** A test update falls back to a complete package when a delta is unavailable.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use a disposable installation and approved test update feed. Downloaded updates are not installed versions; incremental update support and fallback depend on the updater and artifact format. The example is illustrative, not an executed result.
 
 **Result to check.** Exercise the supported fallback route and verify installed version.
 

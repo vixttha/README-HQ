@@ -28,7 +28,7 @@
 
 **Example (illustrative).** A feature carries geometry and properties.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use RFC 7946 semantics and the actual geometry type. Coordinate order, ring structure, bounding boxes and antimeridian handling require representative fixtures; visual preview alone is insufficient. The example is illustrative, not an executed result.
 
 **Result to check.** Validate both accepted and rejected fixture shapes.
 

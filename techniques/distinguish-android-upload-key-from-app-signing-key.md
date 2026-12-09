@@ -28,7 +28,7 @@
 
 **Example (illustrative).** A service integration uses the installed app signing certificate rather than the upload certificate.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Document public certificate fingerprints and secret input names only. Test with approved disposable signing material; upload keys and installed-app signing keys serve different purposes. The example is illustrative, not an executed result.
 
 **Result to check.** Compare the approved public fingerprint with distribution metadata.
 

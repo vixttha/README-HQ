@@ -27,7 +27,7 @@
 
 **Example (illustrative).** An imported management entry controls a version but the consumer still declares the library.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use the actual Maven version, effective POM and resolved tree. Management, scope, mediation and exclusions do not imply that a dependency is present on every classpath. The example is illustrative, not an executed result.
 
 **Result to check.** Inspect the effective dependency tree.
 

@@ -29,7 +29,7 @@
 
 **Example (illustrative).** The environment was created with the supported Python version.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use the documented base Python version and platform. A virtual environment is generally recreated from declared dependencies; activation is optional when invoking its interpreter directly and paths may not be portable. The example is illustrative, not an executed result.
 
 **Result to check.** Compare base and environment interpreter metadata.
 

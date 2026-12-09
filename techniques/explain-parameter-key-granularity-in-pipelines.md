@@ -29,7 +29,7 @@
 
 **Example (illustrative).** Training tracks learning rate but not a plotting label.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Match the actual stage, lock, dependency and output settings. A declared pipeline is not execution evidence; use a small authorized fixture and avoid deleting unrelated cached data. The example is illustrative, not an executed result.
 
 **Result to check.** Change both kinds of keys and inspect stage status.
 

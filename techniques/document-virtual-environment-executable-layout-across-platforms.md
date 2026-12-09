@@ -29,7 +29,7 @@
 
 **Example (illustrative).** The environment uses bin on POSIX and Scripts on Windows.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use the documented base Python version and platform. A virtual environment is generally recreated from declared dependencies; activation is optional when invoking its interpreter directly and paths may not be portable. The example is illustrative, not an executed result.
 
 **Result to check.** Invoke the correct interpreter on each supported platform.
 

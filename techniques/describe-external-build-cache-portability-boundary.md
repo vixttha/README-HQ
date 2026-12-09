@@ -31,7 +31,7 @@
 
 **Example (illustrative).** A fresh runner imports the designated shared cache.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Match the builder, platform, cache backend and build inputs. Cache reuse is an optimization, not a required runtime dependency; a clean build must succeed without an external cache. The example is illustrative, not an executed result.
 
 **Result to check.** Build once with the cache and once without it.
 

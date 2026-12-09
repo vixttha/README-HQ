@@ -27,7 +27,7 @@
 
 **Example (illustrative).** A release identifies the database subchart version independently.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use the actual chart version, application version and Helm release. Linting/rendering is not cluster execution; use a disposable namespace for deployment and do not expose values containing secrets. The example is illustrative, not an executed result.
 
 **Result to check.** Inspect packaged dependencies and compare the declared revision.
 

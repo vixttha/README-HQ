@@ -27,7 +27,7 @@
 
 **Example (illustrative).** A configuration-cache hit skips configuration but compilation may still execute.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use the actual Gradle release and enabled cache modes. Configuration-cache reuse does not establish task-output reuse; test the relevant input change and report the distinct outcomes. The example is illustrative, not an executed result.
 
 **Result to check.** Inspect distinct configuration and task outcome messages.
 

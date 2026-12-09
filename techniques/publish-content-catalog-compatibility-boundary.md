@@ -28,7 +28,7 @@
 
 **Example (illustrative).** A catalog is paired with its originating test player.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use the actual Unity and Addressables package versions and matching player/content profiles. A local editor run does not prove remote catalog compatibility or packaged offline availability. The example is illustrative, not an executed result.
 
 **Result to check.** Verify loading using the documented pair.
 

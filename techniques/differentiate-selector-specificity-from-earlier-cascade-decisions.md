@@ -30,7 +30,7 @@
 
 **Example (illustrative).** An override in an earlier layer loses to a later applicable rule.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Check the actual stylesheet origin, importance, layer, specificity and source order in the target browser. A more specific selector does not necessarily win an earlier cascade decision. The example is illustrative, not an executed result.
 
 **Result to check.** Inspect the winning declaration in browser tools.
 

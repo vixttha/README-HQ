@@ -28,7 +28,7 @@
 
 **Example (illustrative).** A rollback-capable fixture retains a valid prior image.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use the actual board, partition table and firmware configuration. Check rollback capability and interruption behavior in simulation or on designated equipment; never flash an unrelated live device. The example is illustrative, not an executed result.
 
 **Result to check.** Review configuration and approved test evidence.
 

@@ -27,7 +27,7 @@
 
 **Example (illustrative).** A volatile-only policy considers keys with expiration rather than all stored keys.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use an isolated Redis instance with the documented memory policy. Expiration and eviction differ, and cache behavior is not a durable-storage guarantee; avoid stressing production capacity. The example is illustrative, not an executed result.
 
 **Result to check.** Inspect the policy and exercise an isolated fixture.
 

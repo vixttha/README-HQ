@@ -28,7 +28,7 @@
 
 **Example (illustrative).** A decision never reaches its alternate return.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use the same source revision and coverage configuration. Branch coverage, statement coverage and exclusion justification are different; coverage does not establish correctness or exhaustiveness. The example is illustrative, not an executed result.
 
 **Result to check.** Create a fixture that traverses the missing edge.
 

@@ -27,7 +27,7 @@
 
 **Example (illustrative).** A temporary test port is passed for one run; the inventory remains unchanged.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Inspect the effective nonsecret variables for an isolated host. Precedence depends on scope and invocation; command-line overrides are not automatically durable configuration. The example is illustrative, not an executed result.
 
 **Result to check.** Compare the effective test value and the unchanged inventory file.
 

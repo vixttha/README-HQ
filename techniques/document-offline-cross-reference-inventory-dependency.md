@@ -28,7 +28,7 @@
 
 **Example (illustrative).** An offline fixture uses a previously staged inventory for the supported dependency.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Match the Sphinx extension and dependency reference versions. Check generated targets and offline inventory availability; an external link resolving today does not prove compatibility with another release. The example is illustrative, not an executed result.
 
 **Result to check.** Build under the stated network conditions and inspect unresolved-reference warnings.
 

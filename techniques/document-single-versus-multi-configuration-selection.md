@@ -27,7 +27,7 @@
 
 **Example (illustrative).** For a multi-config generator, select Release during the build.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use the actual CMake release, generator and preset configuration. Single- and multi-configuration generators differ; preserve source and use separate build directories for conflicting configurations. The example is illustrative, not an executed result.
 
 **Result to check.** Inspect the resulting configuration and artifact path.
 

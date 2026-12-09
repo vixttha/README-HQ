@@ -30,7 +30,7 @@
 
 **Example (illustrative).** A bisect log records the known states and chosen midpoints.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use a disposable checkout, known good and bad revisions and a deterministic bounded predicate. Distinguish untestable revisions from failures and restore the starting checkout after recording the result. The example is illustrative, not an executed result.
 
 **Result to check.** Replay the recorded decisions in a disposable clone.
 

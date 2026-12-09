@@ -27,7 +27,7 @@
 
 **Example (illustrative).** Gradle starts with JDK 21 while the application is compiled for Java 17.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use the checked-in wrapper and actual Java/toolchain requirements. Wrapper bootstrap can require a distribution download; successful startup does not establish target Java compatibility. The example is illustrative, not an executed result.
 
 **Result to check.** Run the wrapper version check and inspect the produced target compatibility.
 

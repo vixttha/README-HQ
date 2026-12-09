@@ -27,7 +27,7 @@
 
 **Example (illustrative).** The release task is documented as uncached until its plugin supports the feature.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use the actual Gradle release and enabled cache modes. Configuration-cache reuse does not establish task-output reuse; test the relevant input change and report the distinct outcomes. The example is illustrative, not an executed result.
 
 **Result to check.** Run the supported route and inspect the cache report for the excluded task.
 

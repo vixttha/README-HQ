@@ -29,7 +29,7 @@
 
 **Example (illustrative).** The example explicitly requests a fast test class.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use a disposable namespace and test storage class. Claim binding, access modes and reclaim behavior depend on the provisioner and cluster; never test deletion against live data. The example is illustrative, not an executed result.
 
 **Result to check.** Inspect the class selected for a new disposable claim.
 

@@ -27,7 +27,7 @@
 
 **Example (illustrative).** The isolated dual-mode fixture documents the startup source selected by its server version.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use a disposable instance with known persistence settings and controlled restart. Acknowledgement is not a universal guarantee of disk durability; backup and recovery must be checked separately. The example is illustrative, not an executed result.
 
 **Result to check.** Restart the fixture and inspect restored data and startup diagnostics.
 

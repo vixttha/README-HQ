@@ -29,7 +29,7 @@
 
 **Example (illustrative).** A stored integer represents a date through a logical annotation.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Match the Parquet reader, file schema and selected row groups or fields. Reading a projection or group is a scoped inspection, not evidence of complete dataset validity. The example is illustrative, not an executed result.
 
 **Result to check.** Inspect schema metadata and confirm the decoded fixture value.
 

@@ -29,7 +29,7 @@
 
 **Example (illustrative).** A workflow diagram uses constructs verified in the repository's rendered view.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Check the exact renderer and supported diagram syntax on the destination host. Retain the editable source where applicable; a rendered picture cannot verify that a diagram's architectural claims are true. The example is illustrative, not an executed result.
 
 **Result to check.** Open the committed diagram in the target host and confirm rendering.
 

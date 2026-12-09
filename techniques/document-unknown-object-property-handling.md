@@ -27,7 +27,7 @@
 
 **Example (illustrative).** An extra debug key is rejected by a closed object schema.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Name the schema dialect and validator used by the project. Object constraints apply to instances, not automatically to application defaults, database writes or authorization; test valid and invalid synthetic objects. The example is illustrative, not an executed result.
 
 **Result to check.** Validate a fixture containing an unknown key.
 

@@ -28,7 +28,7 @@
 
 **Example (illustrative).** A docs build targets a particular supported Ubuntu image.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Inspect the hosted build configuration and logs for the intended version. Local preview dependencies and hosted job overrides may differ; do not expose credentials in build diagnostics. The example is illustrative, not an executed result.
 
 **Result to check.** Inspect the hosted build log for its selected image.
 

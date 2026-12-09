@@ -28,7 +28,7 @@
 
 **Example (illustrative).** A test package queries a dedicated staging feed.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use a disposable installation and approved test update feed. Downloaded updates are not installed versions; incremental update support and fallback depend on the updater and artifact format. The example is illustrative, not an executed result.
 
 **Result to check.** Inspect non-secret updater configuration in the packaged fixture.
 

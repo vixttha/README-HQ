@@ -29,7 +29,7 @@
 
 **Example (illustrative).** Stored integers decode into fractional observations.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Match the dataset revision, backend, group, encoding, calendar and chunking assumptions. Decoded values and on-disk representation can differ; do not overwrite a scientific source fixture to prove decoding. The example is illustrative, not an executed result.
 
 **Result to check.** Read the same variable with and without decoding.
 

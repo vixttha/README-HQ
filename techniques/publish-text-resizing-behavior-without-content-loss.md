@@ -29,7 +29,7 @@
 
 **Example (illustrative).** Increase text size on a settings page.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Check the applicable WCAG criterion and the supported interaction modes with real keyboard or assistive-technology tests. An isolated example does not establish full accessibility conformance. The example is illustrative, not an executed result.
 
 **Result to check.** Verify labels and actions remain available.
 

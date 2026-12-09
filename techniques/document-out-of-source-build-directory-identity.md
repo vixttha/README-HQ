@@ -27,7 +27,7 @@
 
 **Example (illustrative).** Use build/linux-debug and build/linux-release separately.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use the actual CMake release, generator and preset configuration. Single- and multi-configuration generators differ; preserve source and use separate build directories for conflicting configurations. The example is illustrative, not an executed result.
 
 **Result to check.** Verify generated files are confined to the selected directory.
 

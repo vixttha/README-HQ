@@ -29,7 +29,7 @@
 
 **Example (illustrative).** A module logger forwards records to a shared root handler.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use the project's real logging configuration and handler topology. Effective output depends on logger levels, handler levels, propagation and existing loggers; avoid exposing secrets in sample logs. The example is illustrative, not an executed result.
 
 **Result to check.** Emit a test event and inspect delivery count.
 

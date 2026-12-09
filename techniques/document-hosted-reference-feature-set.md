@@ -27,7 +27,7 @@
 
 **Example (illustrative).** An optional integration appears in the hosted all-features reference.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Match crate version, target and features used by the hosted documentation. A generated reference can expose APIs unavailable under default consumer features; compile the actual example. The example is illustrative, not an executed result.
 
 **Result to check.** Inspect build metadata and compile the documented example with its feature set.
 

@@ -28,7 +28,7 @@
 
 **Example (illustrative).** A test rename selects the updated name and ID.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use disposable objects and inspect the actual server's transaction guarantees. Serial mutation execution does not imply all-or-nothing rollback or that a submitted request achieved the intended state. The example is illustrative, not an executed result.
 
 **Result to check.** Run the mutation against a disposable object and read it back.
 

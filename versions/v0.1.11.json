@@ -1033,6 +1033,8 @@
     "canonical_guidance_reconciled": 3,
     "active_metadata_pairs_screened": 496506,
     "lexical_candidates_remaining": 4,
-    "lexical_candidates_disposition": "Reviewed as distinct mechanisms; lexical screening does not establish exhaustive semantic clearance."
+    "lexical_candidates_disposition": "Reviewed as distinct mechanisms; lexical screening does not establish exhaustive semantic clearance.",
+    "additional_family_limit_rewrites": 500,
+    "additional_limit_families": 126
   }
 }

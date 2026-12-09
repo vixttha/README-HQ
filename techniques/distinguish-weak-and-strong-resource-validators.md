@@ -28,7 +28,7 @@
 
 **Example (illustrative).** A weak tag is used for read validation, not as evidence of exact download bytes.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Match representation identity and the supported HTTP precondition semantics. Weak validators do not establish byte equality; use disposable resources and avoid overwriting live concurrent changes. The example is illustrative, not an executed result.
 
 **Result to check.** Inspect the actual validator and confirm the documented comparison.
 

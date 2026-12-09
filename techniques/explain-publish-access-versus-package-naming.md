@@ -31,7 +31,7 @@
 
 **Example (illustrative).** The @example/tool package is public despite its organization scope.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Inspect the actual packed archive, package metadata and clean consumer install. Repository files, public registry visibility, dependency relationships and lifecycle execution are separate facts. The example is illustrative, not an executed result.
 
 **Result to check.** Check registry access using an unauthenticated client if public distribution is intended.
 

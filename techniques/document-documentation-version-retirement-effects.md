@@ -28,7 +28,7 @@
 
 **Example (illustrative).** An obsolete guide is retained at a historical source revision after its site version is withdrawn.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Check source and published version routes together. Version snapshots and sidebars may be independent; archive or redirect old URLs before removing public access where intended. The example is illustrative, not an executed result.
 
 **Result to check.** Follow representative old links and inspect the documented archival route.
 

@@ -28,7 +28,7 @@
 
 **Example (illustrative).** Intermediate results retain more precision than the displayed total.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Match the project's precision, rounding and input representation. Decimal arithmetic is not by itself an accounting or financial correctness guarantee; test positive, negative and boundary values. The example is illustrative, not an executed result.
 
 **Result to check.** Compare intermediate and final fixture values.
 

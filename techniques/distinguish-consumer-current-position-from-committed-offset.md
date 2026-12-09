@@ -27,7 +27,7 @@
 
 **Example (illustrative).** A fixture consumer processes a record but has not yet committed its next position.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use an isolated consumer group and test topic. Current position, committed offset and retained records are distinct; do not replay production traffic or change production offsets. The example is illustrative, not an executed result.
 
 **Result to check.** Inspect position and committed offset before and after commit.
 

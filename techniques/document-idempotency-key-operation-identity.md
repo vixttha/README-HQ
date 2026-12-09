@@ -29,7 +29,7 @@
 
 **Example (illustrative).** A network retry reuses its original operation key.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use a provider-supported sandbox and harmless operation. Key scope, parameter matching and retention are implementation-specific; do not promise indefinite replay safety. The example is illustrative, not an executed result.
 
 **Result to check.** Retry a sandbox operation and inspect the resource count.
 

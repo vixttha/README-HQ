@@ -28,7 +28,7 @@
 
 **Example (illustrative).** A reviewer inspects file access and dependencies before executing a sample notebook.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Review unfamiliar notebook source and dependencies before executing it. A trusted output or static preview is not authorization to run arbitrary code; use an isolated environment. The example is illustrative, not an executed result.
 
 **Result to check.** Confirm the review route can be followed without running cells.
 

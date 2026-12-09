@@ -27,7 +27,7 @@
 
 **Example (illustrative).** A Dockerfile change requires a rebuild.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use the implementation and configuration of the supported development container host. Lifecycle hooks and rebuilds can have different ownership, recurrence and persistence; verify a fresh container without production credentials. The example is illustrative, not an executed result.
 
 **Result to check.** Modify the example setting and confirm the new environment.
 

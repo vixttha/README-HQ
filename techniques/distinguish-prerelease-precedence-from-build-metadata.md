@@ -29,7 +29,7 @@
 
 **Example (illustrative).** A release candidate sorts before its final version.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Apply Semantic Versioning only where adopted and identify the precise public contract. Pre-1.0 releases and project-specific commitments differ; do not infer that version labels alone prove compatibility. The example is illustrative, not an executed result.
 
 **Result to check.** Compare versions using the intended parser.
 

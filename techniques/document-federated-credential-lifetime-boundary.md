@@ -32,7 +32,7 @@
 
 **Example (illustrative).** A later deployment job authenticates independently rather than storing a prior token.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use a test workload and provider trust policy. Token issuance, subject/audience matching and cloud permissions are separate; never expose live tokens or broaden production access to demonstrate behavior. The example is illustrative, not an executed result.
 
 **Result to check.** Verify the documented authentication occurs in each authorized job.
 

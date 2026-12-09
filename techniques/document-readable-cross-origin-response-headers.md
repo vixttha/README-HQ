@@ -29,7 +29,7 @@
 
 **Example (illustrative).** The client can read a documented custom result identifier when it is exposed.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use a real browser at the documented origin with a harmless test endpoint. A successful terminal request does not establish browser access, and CORS is not a substitute for server authorization. The example is illustrative, not an executed result.
 
 **Result to check.** Read the header through the supported browser client.
 

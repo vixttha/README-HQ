@@ -33,7 +33,7 @@
 
 **Example (illustrative).** A feature branch can use an eligible default-branch cache.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Match the workflow event, cache scope, paths and compatibility rules. A cache hit is not a proof of exact dependency resolution; a cold run must remain supported. The example is illustrative, not an executed result.
 
 **Result to check.** Observe a test run's restore result.
 

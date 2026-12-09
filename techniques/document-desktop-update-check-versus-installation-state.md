@@ -29,7 +29,7 @@
 
 **Example (illustrative).** The fixture remains on its old version until the documented restart step.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use a disposable installation and approved test update feed. Downloaded updates are not installed versions; incremental update support and fallback depend on the updater and artifact format. The example is illustrative, not an executed result.
 
 **Result to check.** Observe an update in a disposable installation and inspect the running version before and after restart.
 

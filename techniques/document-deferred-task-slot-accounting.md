@@ -29,7 +29,7 @@
 
 **Example (illustrative).** A waiting sensor may release capacity under configured policy.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use the configured pool, slot accounting and actual task states. Deferred task accounting and weighted slots can vary; idle workers do not guarantee capacity in a constrained pool. The example is illustrative, not an executed result.
 
 **Result to check.** Inspect pool settings and deferred task state.
 

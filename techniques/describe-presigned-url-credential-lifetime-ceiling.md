@@ -29,7 +29,7 @@
 
 **Example (illustrative).** A URL signed by a temporary session stops working when credentials expire.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use an isolated bucket and synthetic objects. A presigned URL is a capability; redact it and never publish live credentials. Its actual validity depends on signing credentials, policy and operation. The example is illustrative, not an executed result.
 
 **Result to check.** Verify test expiry with non-sensitive content.
 

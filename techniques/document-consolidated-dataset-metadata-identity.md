@@ -29,7 +29,7 @@
 
 **Example (illustrative).** A metadata file describes schema and row group locations across the fixture dataset.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use the exact dataset root, partition scheme and reader configuration. Summary metadata and path-derived fields do not replace underlying data files or establish full coverage. The example is illustrative, not an executed result.
 
 **Result to check.** Inspect metadata and confirm the underlying files remain necessary.
 

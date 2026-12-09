@@ -28,7 +28,7 @@
 
 **Example (illustrative).** Generated files record their compiler release beside the runtime dependency.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Match the schema syntax, edition and language binding. Test serialized fixtures across supported versions; binary compatibility and JSON round trips can differ, and field numbers must not be casually reused. The example is illustrative, not an executed result.
 
 **Result to check.** Regenerate a fixture and run the supported runtime round-trip.
 

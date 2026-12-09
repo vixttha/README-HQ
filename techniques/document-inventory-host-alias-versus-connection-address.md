@@ -27,7 +27,7 @@
 
 **Example (illustrative).** Inventory name app-test refers to an address provided in local configuration.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use a disposable inventory and inspect selected hosts before execution. Dynamic discovery and source merging may require authorized credentials; do not contact unintended production hosts. The example is illustrative, not an executed result.
 
 **Result to check.** Inspect the effective inventory without contacting production hosts.
 

@@ -29,7 +29,7 @@
 
 **Example (illustrative).** A parser scope identifies that subsystem.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Inspect the repository's configured parser, squash policy and release automation. A structured message does not prove semantic correctness or automatically trigger publication. The example is illustrative, not an executed result.
 
 **Result to check.** Check sample messages against repository conventions.
 

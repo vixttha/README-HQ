@@ -28,7 +28,7 @@
 
 **Example (illustrative).** A catalog client retains its ETag and sends If-None-Match on the next fetch.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Match representation identity and the supported HTTP precondition semantics. Weak validators do not establish byte equality; use disposable resources and avoid overwriting live concurrent changes. The example is illustrative, not an executed result.
 
 **Result to check.** Perform two unchanged reads and inspect the conditional response.
 

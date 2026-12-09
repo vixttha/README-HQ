@@ -27,7 +27,7 @@
 
 **Example (illustrative).** The CLI and web process report their supported PHP versions and required extensions separately.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Inspect both the modeled dependency platform and the actual runtime context. A successful dependency solve does not prove installed extensions or interpreter compatibility in the deployed process. The example is illustrative, not an executed result.
 
 **Result to check.** Inspect a controlled runtime check in both contexts.
 

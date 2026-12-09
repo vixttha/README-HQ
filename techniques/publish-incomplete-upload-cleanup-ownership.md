@@ -29,7 +29,7 @@
 
 **Example (illustrative).** A lifecycle rule handles abandoned test uploads.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use a disposable bucket and non-sensitive data. Complete-upload state, part ordering and checksum semantics depend on the selected operation; do not treat every multipart ETag as a content hash. The example is illustrative, not an executed result.
 
 **Result to check.** Inspect incomplete upload inventory and rule.
 

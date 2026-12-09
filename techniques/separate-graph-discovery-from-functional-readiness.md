@@ -28,7 +28,7 @@
 
 **Example (illustrative).** A simulator node appears before loading its scene.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use the ROS distribution, namespace and graph configuration actually supported. Graph discovery is not physical readiness; use simulation or approved equipment and do not actuate hardware merely to demonstrate discovery. The example is illustrative, not an executed result.
 
 **Result to check.** Observe the graph and readiness output separately.
 

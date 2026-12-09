@@ -29,7 +29,7 @@
 
 **Example (illustrative).** Repeat the keyboard journey at a narrow viewport.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Test the actual keyboard sequence, zoom level and viewport with fixed overlays. One screenshot does not establish that focus is visible throughout the supported interaction. The example is illustrative, not an executed result.
 
 **Result to check.** Inspect focused controls throughout the journey.
 

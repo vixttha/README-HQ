@@ -31,7 +31,7 @@
 
 **Example (illustrative).** A GeoJSON sample is opened in the host viewer.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Check the actual host renderer and supported file type. A static preview is not execution, validation of all bytes or proof that every data row is shown. The example is illustrative, not an executed result.
 
 **Result to check.** Compare the preview with a GIS inspection.
 

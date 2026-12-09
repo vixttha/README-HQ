@@ -27,7 +27,7 @@
 
 **Example (illustrative).** A dependency upgrade regenerates lock state in the same change.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Inspect lock coverage and resolved configurations for the actual build. Refresh locks only during an intentional dependency change; ordinary builds should not silently change the dependency contract. The example is illustrative, not an executed result.
 
 **Result to check.** Check that an ordinary build does not modify the lockfile.
 

@@ -27,7 +27,7 @@
 
 **Example (illustrative).** An update that preserves the timeout uses the documented option.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use disposable keys and the actual server release. TTL sentinel results and replacement behavior depend on the operation; expiration cannot be used as a substitute for durable retention. The example is illustrative, not an executed result.
 
 **Result to check.** Write and update a fixture key, then inspect its remaining lifetime.
 

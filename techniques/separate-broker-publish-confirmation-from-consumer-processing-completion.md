@@ -27,7 +27,7 @@
 
 **Example (illustrative).** A test publisher receives confirmation while the worker later emits a result.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use an isolated queue/channel and harmless messages. Publisher confirms, routing returns, consumer acknowledgements and completed business work are distinct; do not assume exactly-once processing. The example is illustrative, not an executed result.
 
 **Result to check.** Observe both stages for a fixture message.
 

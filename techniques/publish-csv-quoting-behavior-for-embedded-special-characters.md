@@ -28,7 +28,7 @@
 
 **Example (illustrative).** A description contains a quoted phrase and a comma.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Match the real parser, encoding, delimiter, quoting and missing-value convention. Test a fixture with embedded delimiters/newlines and avoid assuming a universal typed null representation. The example is illustrative, not an executed result.
 
 **Result to check.** Parse the expected field values.
 

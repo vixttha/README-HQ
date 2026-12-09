@@ -28,7 +28,7 @@
 
 **Example (illustrative).** Run the debug test preset after building debug artifacts.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use the actual CMake release, generator and preset configuration. Single- and multi-configuration generators differ; preserve source and use separate build directories for conflicting configurations. The example is illustrative, not an executed result.
 
 **Result to check.** Verify CTest reports the expected build and tests.
 

@@ -28,7 +28,7 @@
 
 **Example (illustrative).** CI restores a cache while a unit test preserves the known input.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Keep a minimized readable failing input whenever possible. Replay blobs and the example database depend on framework and test settings; cache presence is not durable regression coverage. The example is illustrative, not an executed result.
 
 **Result to check.** Run from a fresh checkout without the cache.
 

@@ -27,7 +27,7 @@
 
 **Example (illustrative).** A fixture documents the time-based sync policy rather than claiming zero loss.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use a disposable instance with known persistence settings and controlled restart. Acknowledgement is not a universal guarantee of disk durability; backup and recovery must be checked separately. The example is illustrative, not an executed result.
 
 **Result to check.** Inspect the actual setting and label durability claims with their scope.
 

@@ -28,7 +28,7 @@
 
 **Example (illustrative).** User attachments are served as data through the configured media service.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use the intended settings module and isolated test deployment. Development mail, host validation and static/media routes are not production evidence; never expose live credentials or user uploads. The example is illustrative, not an executed result.
 
 **Result to check.** Inspect the serving configuration and validate a harmless sample upload.
 

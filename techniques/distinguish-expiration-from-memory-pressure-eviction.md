@@ -27,7 +27,7 @@
 
 **Example (illustrative).** A disposable key may disappear early when the configured cache exceeds its memory budget.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use an isolated Redis instance with the documented memory policy. Expiration and eviction differ, and cache behavior is not a durable-storage guarantee; avoid stressing production capacity. The example is illustrative, not an executed result.
 
 **Result to check.** Inspect the configured policy and controlled test metrics.
 

@@ -28,7 +28,7 @@
 
 **Example (illustrative).** A maintenance branch has a short hosted version route.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Check the actual hosted version settings and public route. Hidden, unpublished and private are distinct; do not expose a private preview or assume a branch name equals its URL slug. The example is illustrative, not an executed result.
 
 **Result to check.** Inspect the actual version URL and matching source identity.
 

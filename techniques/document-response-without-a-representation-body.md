@@ -28,7 +28,7 @@
 
 **Example (illustrative).** On an unchanged conditional read the client reuses its saved catalog.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Match representation identity and the supported HTTP precondition semantics. Weak validators do not establish byte equality; use disposable resources and avoid overwriting live concurrent changes. The example is illustrative, not an executed result.
 
 **Result to check.** Execute the conditional read and confirm the client preserves its prior result.
 

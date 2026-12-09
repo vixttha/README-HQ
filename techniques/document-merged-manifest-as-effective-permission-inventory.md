@@ -28,7 +28,7 @@
 
 **Example (illustrative).** A debug-only permission appears in the effective debug manifest but not release.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Inspect the merged manifest for the exact build variant. Source manifests alone do not establish effective permissions, resolved placeholders or merged attribute provenance. The example is illustrative, not an executed result.
 
 **Result to check.** Inspect merged manifests for the documented variants.
 

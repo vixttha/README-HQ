@@ -28,7 +28,7 @@
 
 **Example (illustrative).** A decorated function's reference shows its supported named arguments.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use a clean documentation environment and approved configuration. Generated signatures and mocked imports are not runtime integration evidence; avoid importing modules with production side effects. The example is illustrative, not an executed result.
 
 **Result to check.** Inspect the generated page and run the documented call.
 

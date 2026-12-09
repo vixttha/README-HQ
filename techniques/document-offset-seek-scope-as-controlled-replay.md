@@ -27,7 +27,7 @@
 
 **Example (illustrative).** The replay consumer seeks within one partition without modifying the production group.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use an isolated consumer group and test topic. Current position, committed offset and retained records are distinct; do not replay production traffic or change production offsets. The example is illustrative, not an executed result.
 
 **Result to check.** Inspect the isolated group's position and committed offset.
 

@@ -27,7 +27,7 @@
 
 **Example (illustrative).** A regional map uses its appropriate projected zone.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use the dataset's declared coordinate reference system, extent and appropriate transformation operation. Do not relabel coordinates as a substitute for reprojection, or infer distance accuracy from visual alignment. The example is illustrative, not an executed result.
 
 **Result to check.** Inspect sample extent against CRS area of use.
 

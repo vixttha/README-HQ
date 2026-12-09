@@ -29,7 +29,7 @@
 
 **Example (illustrative).** An argument list file supplies test options.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Check the actual parser and Python version. Flag abbreviation, exclusivity and argument-file syntax can be configured; do not generalize the example to every CLI library. The example is illustrative, not an executed result.
 
 **Result to check.** Compare parsed values with the direct invocation.
 

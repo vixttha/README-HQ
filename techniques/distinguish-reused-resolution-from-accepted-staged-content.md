@@ -30,7 +30,7 @@
 
 **Example (illustrative).** A fixture conflict receives a remembered resolution.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Recorded resolutions are local unless explicitly transferred and reviewed. Inspect the resulting diff and staged state; a reused resolution may no longer fit changed context. The example is illustrative, not an executed result.
 
 **Result to check.** Inspect the diff and staging state.
 

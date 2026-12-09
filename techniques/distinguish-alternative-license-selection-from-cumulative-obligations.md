@@ -27,7 +27,7 @@
 
 **Example (illustrative).** A dual-license expression using OR identifies an alternative choice.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Check the approved legal text and exact expression grammar. SPDX identifiers summarize terms; they do not grant rights, establish ownership or replace license review. The example is illustrative, not an executed result.
 
 **Result to check.** Compare the published expression with the actual authoritative license texts.
 

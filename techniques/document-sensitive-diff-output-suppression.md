@@ -28,7 +28,7 @@
 
 **Example (illustrative).** A credential template disables content diffs.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Check mode and diff support vary by module, task and configuration. Use a disposable inventory; dry-run output cannot prove applied changes, and sensitive values must not appear in diffs. The example is illustrative, not an executed result.
 
 **Result to check.** Run a redacted fixture and inspect logs for sensitive data.
 

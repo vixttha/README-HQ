@@ -29,7 +29,7 @@
 
 **Example (illustrative).** The host uses localhost:8080; the web container reaches api:8080.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Check actual service names, networks and port bindings from the relevant connection origin. A reachable host port does not prove container-to-container reachability; avoid exposing a live service. The example is illustrative, not an executed result.
 
 **Result to check.** Test connectivity from both named locations.
 

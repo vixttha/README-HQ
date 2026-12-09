@@ -28,7 +28,7 @@
 
 **Example (illustrative).** The final activity attribute comes from a variant-specific manifest.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Inspect the merged manifest for the exact build variant. Source manifests alone do not establish effective permissions, resolved placeholders or merged attribute provenance. The example is illustrative, not an executed result.
 
 **Result to check.** Inspect the merge report for the fixture attribute.
 

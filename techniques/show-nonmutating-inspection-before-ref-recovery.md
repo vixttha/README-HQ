@@ -30,7 +30,7 @@
 
 **Example (illustrative).** Inspect the old tree in a disposable clone.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Reflogs are repository-local and subject to expiration. Inspect objects without changing references first, and use an isolated recovery branch when needed; do not promise remote recovery of a missing local reflog. The example is illustrative, not an executed result.
 
 **Result to check.** Confirm content without rewriting an existing branch.
 

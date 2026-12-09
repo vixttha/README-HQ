@@ -32,7 +32,7 @@
 
 **Example (illustrative).** JSON output and plain output cannot be selected together.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Check the actual parser and Python version. Flag abbreviation, exclusivity and argument-file syntax can be configured; do not generalize the example to every CLI library. The example is illustrative, not an executed result.
 
 **Result to check.** Run a conflicting fixture and inspect the error.
 

@@ -27,7 +27,7 @@
 
 **Example (illustrative).** A LicenseRef-Example maps to the repository's custom license document.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Check the approved legal text and exact expression grammar. SPDX identifiers summarize terms; they do not grant rights, establish ownership or replace license review. The example is illustrative, not an executed result.
 
 **Result to check.** Follow the reference and compare it with the package metadata.
 

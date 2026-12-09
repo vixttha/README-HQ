@@ -30,7 +30,7 @@
 
 **Example (illustrative).** A widget upgrades after its module defines the tag.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use the actual component registration and supported browser. Attributes and properties may differ in type and timing; inspect lifecycle behavior on a disposable element rather than assuming framework equivalence. The example is illustrative, not an executed result.
 
 **Result to check.** Inspect the element before and after definition.
 

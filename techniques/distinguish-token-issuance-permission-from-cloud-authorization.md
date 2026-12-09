@@ -32,7 +32,7 @@
 
 **Example (illustrative).** A job obtains an identity token but the test cloud role controls access.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use a test workload and provider trust policy. Token issuance, subject/audience matching and cloud permissions are separate; never expose live tokens or broaden production access to demonstrate behavior. The example is illustrative, not an executed result.
 
 **Result to check.** Verify a permitted test operation and a denied operation outside the role.
 

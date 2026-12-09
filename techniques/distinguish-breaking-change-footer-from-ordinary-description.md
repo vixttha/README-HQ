@@ -29,7 +29,7 @@
 
 **Example (illustrative).** A commit records a breaking footer and replacement command.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Inspect the repository's configured parser, squash policy and release automation. A structured message does not prove semantic correctness or automatically trigger publication. The example is illustrative, not an executed result.
 
 **Result to check.** Parse the example using project tooling.
 

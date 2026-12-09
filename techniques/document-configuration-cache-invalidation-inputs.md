@@ -27,7 +27,7 @@
 
 **Example (illustrative).** Changing a build property may invalidate cached configuration.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use the actual Gradle release and enabled cache modes. Configuration-cache reuse does not establish task-output reuse; test the relevant input change and report the distinct outcomes. The example is illustrative, not an executed result.
 
 **Result to check.** Change a documented non-secret input and inspect the next build outcome.
 

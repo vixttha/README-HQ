@@ -28,7 +28,7 @@
 
 **Example (illustrative).** One disposable mutation succeeds before a later mutation returns an error.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use disposable objects and inspect the actual server's transaction guarantees. Serial mutation execution does not imply all-or-nothing rollback or that a submitted request achieved the intended state. The example is illustrative, not an executed result.
 
 **Result to check.** Run a two-field fixture and inspect final persisted state.
 

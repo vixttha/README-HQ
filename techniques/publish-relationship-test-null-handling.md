@@ -29,7 +29,7 @@
 
 **Example (illustrative).** A nullable foreign key uses an additional not-null test only when required.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use the actual adapter and configured severity thresholds. A test's violating rows, warnings and failures must be interpreted separately; test null and boundary cases where applicable. The example is illustrative, not an executed result.
 
 **Result to check.** Test null and orphaned references separately.
 

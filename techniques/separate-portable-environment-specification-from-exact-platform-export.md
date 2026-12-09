@@ -27,7 +27,7 @@
 
 **Example (illustrative).** The project provides a cross-platform environment file and a Linux-specific exact export.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use the actual platform and solver/export format. Portable direct dependencies and exact platform-specific resolved inventories serve different reproducibility purposes. The example is illustrative, not an executed result.
 
 **Result to check.** Create environments on the claimed platforms and inspect resolved packages.
 

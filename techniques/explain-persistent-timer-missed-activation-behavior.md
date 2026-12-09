@@ -29,7 +29,7 @@
 
 **Example (illustrative).** A persistent daily timer triggers after the machine returns.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use the target systemd version and exact timer configuration. Calendar time, monotonic time, accuracy and delay are distinct; use a disposable unit and inspect actual activation rather than assuming exact scheduling. The example is illustrative, not an executed result.
 
 **Result to check.** Test a disposable missed activation.
 

@@ -28,7 +28,7 @@
 
 **Example (illustrative).** A four-backtick outer fence contains a three-backtick sample.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Render on each intended Markdown host. Anchor IDs, extension syntax, table escaping and line breaks vary by renderer; preserve essential text and links in a portable form. The example is illustrative, not an executed result.
 
 **Result to check.** Render the README and copy the full literal sample.
 

@@ -28,7 +28,7 @@
 
 **Example (illustrative).** A test cache key expires after its configured short lifetime.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use disposable keys and the actual server release. TTL sentinel results and replacement behavior depend on the operation; expiration cannot be used as a substitute for durable retention. The example is illustrative, not an executed result.
 
 **Result to check.** Check the reported lifetime and eventual absence.
 

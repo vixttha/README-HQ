@@ -29,7 +29,7 @@
 
 **Example (illustrative).** The docs builder installs a dedicated docs requirements file.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Inspect the hosted build configuration and logs for the intended version. Local preview dependencies and hosted job overrides may differ; do not expose credentials in build diagnostics. The example is illustrative, not an executed result.
 
 **Result to check.** Inspect the build configuration and verify installed docs dependencies.
 

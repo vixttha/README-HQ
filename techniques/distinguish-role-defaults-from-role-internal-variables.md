@@ -27,7 +27,7 @@
 
 **Example (illustrative).** A service port is a role default while an internal path is implementation detail.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Inspect the effective nonsecret variables for an isolated host. Precedence depends on scope and invocation; command-line overrides are not automatically durable configuration. The example is illustrative, not an executed result.
 
 **Result to check.** Override the documented input in a fixture and inspect the rendered result.
 

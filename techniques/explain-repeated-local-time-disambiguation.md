@@ -29,7 +29,7 @@
 
 **Example (illustrative).** A repeated hour has two distinct UTC instants.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use the intended IANA database and version where known. Local civil time can be ambiguous or nonexistent; validate conversions with relevant dates and do not substitute a fixed offset for regional rules. The example is illustrative, not an executed result.
 
 **Result to check.** Convert both fixture occurrences to UTC.
 

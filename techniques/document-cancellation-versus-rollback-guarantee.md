@@ -28,7 +28,7 @@
 
 **Example (illustrative).** A cancelled processing request stops future work but does not imply deletion of an earlier stored result.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use bounded calls to a disposable service. Deadline expiration and cancellation do not imply rollback; inspect any retained effects and applicable propagation support. The example is illustrative, not an executed result.
 
 **Result to check.** Cancel a harmless test operation and inspect its documented final state.
 

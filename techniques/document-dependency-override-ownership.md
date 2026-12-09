@@ -31,7 +31,7 @@
 
 **Example (illustrative).** The application root temporarily pins a corrected transitive version.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Inspect the actual packed archive, package metadata and clean consumer install. Repository files, public registry visibility, dependency relationships and lifecycle execution are separate facts. The example is illustrative, not an executed result.
 
 **Result to check.** Inspect the resolved dependency tree after installing.
 

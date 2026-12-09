@@ -28,7 +28,7 @@
 
 **Example (illustrative).** The distribution URL and SHA-256 are reviewed together during an upgrade.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use the checked-in wrapper and actual Java/toolchain requirements. Wrapper bootstrap can require a distribution download; successful startup does not establish target Java compatibility. The example is illustrative, not an executed result.
 
 **Result to check.** Compare the configured distribution and its published digest.
 

@@ -27,7 +27,7 @@
 
 **Example (illustrative).** Test fixtures use an autoload-dev namespace not shipped in the production route.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Match Composer configuration and the deployed install mode. Authoritative classmaps and development-only mappings can change available classes; test from a clean consumer installation. The example is illustrative, not an executed result.
 
 **Result to check.** Build both modes and check the intended class loading.
 

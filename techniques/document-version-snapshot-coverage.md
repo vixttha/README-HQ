@@ -29,7 +29,7 @@
 
 **Example (illustrative).** External database data is not frozen by publishing a function.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use exact published version identities and inspect external dependencies separately. Publishing a version does not freeze data stores or other resources outside the function configuration. The example is illustrative, not an executed result.
 
 **Result to check.** Compare deployed version configuration with external dependency settings.
 

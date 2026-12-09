@@ -30,7 +30,7 @@
 
 **Example (illustrative).** A test endpoint accepts an event before a worker processes it.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Match the actual event provider and API contract. Use signed synthetic events and isolated handlers; verify authenticity and duplicate/order handling without publishing secrets or triggering real business actions. The example is illustrative, not an executed result.
 
 **Result to check.** Trace the event to the final processing record.
 

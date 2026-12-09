@@ -28,7 +28,7 @@
 
 **Example (illustrative).** Stage files under a local package directory for a target /usr installation.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Name both host and target toolchains, architectures and execution environments. Host compilation success cannot substitute for target execution; avoid deploying to real devices without authorization. The example is illustrative, not an executed result.
 
 **Result to check.** Inspect the staged tree and intended deployment paths.
 

@@ -31,7 +31,7 @@
 
 **Example (illustrative).** A worker controls the app subdirectory rather than the whole site.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use a supported secure context and browser profile. Registration, activation, control and cache lifetime are distinct; exercise a disposable origin and preserve user data when testing updates. The example is illustrative, not an executed result.
 
 **Result to check.** Inspect registration scope in browser tools.
 

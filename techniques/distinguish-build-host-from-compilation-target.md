@@ -27,7 +27,7 @@
 
 **Example (illustrative).** An x64 Linux host builds an ARM target; execution occurs on an ARM test device.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Name both host and target toolchains, architectures and execution environments. Host compilation success cannot substitute for target execution; avoid deploying to real devices without authorization. The example is illustrative, not an executed result.
 
 **Result to check.** Inspect the artifact architecture and separate the host and target test results.
 

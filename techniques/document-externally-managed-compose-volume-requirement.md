@@ -29,7 +29,7 @@
 
 **Example (illustrative).** The backup-reader stack mounts a volume created by the database stack.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use disposable volumes and distinct test project names. Bind mounts, external volumes and named volumes have different ownership; do not delete shared or live data during teardown. The example is illustrative, not an executed result.
 
 **Result to check.** Start a disposable stack with the expected volume and inspect the mount.
 

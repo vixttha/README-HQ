@@ -27,7 +27,7 @@
 
 **Example (illustrative).** An isolated no-eviction fixture rejects a new write at its controlled limit.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use an isolated Redis instance with the documented memory policy. Expiration and eviction differ, and cache behavior is not a durable-storage guarantee; avoid stressing production capacity. The example is illustrative, not an executed result.
 
 **Result to check.** Observe the documented failure without affecting live data.
 

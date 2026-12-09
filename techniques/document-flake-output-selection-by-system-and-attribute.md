@@ -27,7 +27,7 @@
 
 **Example (illustrative).** A Linux user selects the documented default package while another platform uses its supported output.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use the supported Nix release, enabled features, system and exact lock revision. A development shell and built package prove different outcomes; do not update shared lock state during inspection. The example is illustrative, not an executed result.
 
 **Result to check.** Inspect flake outputs and build the stated fixture.
 

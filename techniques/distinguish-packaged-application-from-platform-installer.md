@@ -29,7 +29,7 @@
 
 **Example (illustrative).** A test application directory is for development; the installer creates normal launch integration.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use the supported Electron release, OS, architecture and packaging tool. A development-server run does not establish that packaged resources, installation integration or signing work. The example is illustrative, not an executed result.
 
 **Result to check.** Inspect artifact contents and exercise the supported install route.
 

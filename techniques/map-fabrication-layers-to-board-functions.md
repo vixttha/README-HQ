@@ -28,7 +28,7 @@
 
 **Example (illustrative).** Identify top copper, solder mask and outline files.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use the actual board revision, KiCad release and fabricator requirements. Inspect generated outputs and design rules; a render or sample stackup is not manufacturing approval. The example is illustrative, not an executed result.
 
 **Result to check.** Inspect the generated layers in a viewer.
 

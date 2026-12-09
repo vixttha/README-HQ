@@ -275,3 +275,5 @@ The historical roster remains at 1,000 IDs, including 3 retired duplicates. All 
 ### Follow-up quality and similarity review
 
 Replaced 199 repetitive problem statements with record-specific failure descriptions, and replaced their generic limits with domain-specific applicability and safety boundaries. The three canonical replacement records incorporate the specialist guidance. A token-weighted metadata screen compared all 496,506 unordered pairs of the 997 active techniques; four pairs exceeded the chosen lexical thresholds and were reviewed as distinct (Nix output selection versus environment/artifact distinction; scientific scaling versus missing-value encoding; asset registration versus relocation; repository feature availability versus offline capability). The screen is not a semantic proof and can miss paraphrases or parent-child overlap. Broader evidence verification remains open.
+
+Replaced the remaining 500 generic applicability/limitation paragraphs with domain-specific boundaries across 126 subject families. These remain authored guidance, not independent execution evidence or proof of every source's applicability.

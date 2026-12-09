@@ -28,7 +28,7 @@
 
 **Example (illustrative).** The release bundle is for store submission; a test APK is for direct device installation.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use the actual application ID, variant, signing identity and supported installation route. An app bundle, test APK and store-distributed installation are not interchangeable. The example is illustrative, not an executed result.
 
 **Result to check.** Inspect the artifact types and exercise the supported test installation.
 

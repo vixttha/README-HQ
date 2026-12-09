@@ -27,7 +27,7 @@
 
 **Example (illustrative).** Codespace credentials are separate from Actions credentials.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use secret names and scope only, never values. Check availability in an authorized test codespace; secret changes and lifecycle timing vary, and Actions secrets are a separate store. The example is illustrative, not an executed result.
 
 **Result to check.** Check that each workflow references its documented store.
 

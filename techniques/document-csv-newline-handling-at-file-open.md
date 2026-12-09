@@ -28,7 +28,7 @@
 
 **Example (illustrative).** A quoted description contains a line break.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Match the real parser, encoding, delimiter, quoting and missing-value convention. Test a fixture with embedded delimiters/newlines and avoid assuming a universal typed null representation. The example is illustrative, not an executed result.
 
 **Result to check.** Round-trip the fixture without changing its value.
 

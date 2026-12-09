@@ -30,7 +30,7 @@
 
 **Example (illustrative).** An update event can arrive before an earlier creation event.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Match the actual event provider and API contract. Use signed synthetic events and isolated handlers; verify authenticity and duplicate/order handling without publishing secrets or triggering real business actions. The example is illustrative, not an executed result.
 
 **Result to check.** Deliver test events in alternate order.
 

@@ -28,7 +28,7 @@
 
 **Example (illustrative).** An unfamiliar notebook is reviewed before any active content is enabled.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Review unfamiliar notebook source and dependencies before executing it. A trusted output or static preview is not authorization to run arbitrary code; use an isolated environment. The example is illustrative, not an executed result.
 
 **Result to check.** Open a harmless unsigned fixture and inspect the trust indicator.
 

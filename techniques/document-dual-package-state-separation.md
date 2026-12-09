@@ -31,7 +31,7 @@
 
 **Example (illustrative).** Use one module format consistently if the implementations maintain separate caches.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use the supported Node release and actual package export/import configuration. Internal aliases and entry-point conditions differ from public import guarantees; test a packed consumer install. The example is illustrative, not an executed result.
 
 **Result to check.** Load both entry points in one process and compare documented state behavior.
 

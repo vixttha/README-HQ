@@ -29,7 +29,7 @@
 
 **Example (illustrative).** The base stack omits a debug dashboard enabled by the debug profile.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use the actual Compose version, profile configuration and test project. Targeting one optional service is not necessarily equivalent to activating its full profile; inspect the running set. The example is illustrative, not an executed result.
 
 **Result to check.** Compare running services before and after activating the profile.
 

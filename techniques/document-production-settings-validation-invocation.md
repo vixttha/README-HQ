@@ -29,7 +29,7 @@
 
 **Example (illustrative).** Run manage.py check --deploy with the production settings module.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use the intended settings module and isolated test deployment. Development mail, host validation and static/media routes are not production evidence; never expose live credentials or user uploads. The example is illustrative, not an executed result.
 
 **Result to check.** Verify the check reports the intended settings environment.
 

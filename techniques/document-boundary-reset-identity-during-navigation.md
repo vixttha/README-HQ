@@ -32,7 +32,7 @@
 
 **Example (illustrative).** Changing a record route resets its details boundary.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use a controlled asynchronous fixture and the actual supported React version. Loading, stale-content transition and boundary reset behavior depend on how components and data are integrated. The example is illustrative, not an executed result.
 
 **Result to check.** Navigate between two delayed fixtures.
 

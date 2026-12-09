@@ -29,7 +29,7 @@
 
 **Example (illustrative).** A source checkout is bind-mounted while database data uses a named volume.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use disposable volumes and distinct test project names. Bind mounts, external volumes and named volumes have different ownership; do not delete shared or live data during teardown. The example is illustrative, not an executed result.
 
 **Result to check.** Inspect actual mount types and locations in a disposable stack.
 

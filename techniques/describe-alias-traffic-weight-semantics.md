@@ -29,7 +29,7 @@
 
 **Example (illustrative).** A small traffic weight routes some invocations to the candidate.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use a nonproduction function and qualified version or alias. Weighted routing is not a per-request guarantee, and changing routing does not undo side effects or migrate stored data. The example is illustrative, not an executed result.
 
 **Result to check.** Inspect routing settings and observe a test sample.
 

@@ -27,7 +27,7 @@
 
 **Example (illustrative).** A shared base inventory is loaded before a lab-specific overlay.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use a disposable inventory and inspect selected hosts before execution. Dynamic discovery and source merging may require authorized credentials; do not contact unintended production hosts. The example is illustrative, not an executed result.
 
 **Result to check.** Inspect the effective non-secret variables for a test host.
 

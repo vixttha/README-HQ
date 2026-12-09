@@ -28,7 +28,7 @@
 
 **Example (illustrative).** A test download asks for bytes 0 through 15.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use a controlled resource with known content and validators. Range support is optional; a successful partial response must be checked for actual returned range and resource version. The example is illustrative, not an executed result.
 
 **Result to check.** Inspect response status and the returned byte count.
 

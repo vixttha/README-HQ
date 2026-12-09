@@ -30,7 +30,7 @@
 
 **Example (illustrative).** A failure destination includes invocation outcome context.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** These distinctions apply to configured asynchronous invocation behavior, not every event source or synchronous request. Use synthetic events and a test destination; retention, retries and destination delivery must be checked independently. The example is illustrative, not an executed result.
 
 **Result to check.** Inspect a deliberately failed test event.
 

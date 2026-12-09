@@ -27,7 +27,7 @@
 
 **Example (illustrative).** An identifier must satisfy both length and pattern constraints.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Use the intended dialect and validator with fixtures matching zero, one and multiple applicable branches. Composition applies constraints and is not ordinary inheritance or override behavior. The example is illustrative, not an executed result.
 
 **Result to check.** Validate a fixture violating only one constraint.
 

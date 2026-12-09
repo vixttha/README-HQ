@@ -28,7 +28,7 @@
 
 **Example (illustrative).** The next API guide lives in current docs while release 1.4 has its own snapshot.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Check source and published version routes together. Version snapshots and sidebars may be independent; archive or redirect old URLs before removing public access where intended. The example is illustrative, not an executed result.
 
 **Result to check.** Inspect both rendered version routes and their source files.
 

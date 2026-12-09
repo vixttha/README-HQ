@@ -27,7 +27,7 @@
 
 **Example (illustrative).** Use a scheduled prebuild for a low-change branch.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Check repository entitlement, configured region and branch. Prebuild freshness and availability vary; document the cold-start route rather than promising a prebuilt environment. The example is illustrative, not an executed result.
 
 **Result to check.** Review configured cadence against usage.
 

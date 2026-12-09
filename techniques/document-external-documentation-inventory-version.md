@@ -28,7 +28,7 @@
 
 **Example (illustrative).** A Python 3.12 example links to the matching language reference inventory.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Match the Sphinx extension and dependency reference versions. Check generated targets and offline inventory availability; an external link resolving today does not prove compatibility with another release. The example is illustrative, not an executed result.
 
 **Result to check.** Build and inspect the generated external link.
 

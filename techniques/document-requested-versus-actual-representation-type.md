@@ -28,7 +28,7 @@
 
 **Example (illustrative).** A request asks for CSV and the response identifies CSV.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Check actual response media type and variation headers rather than assuming the requested format was selected. Test unsupported preferences and cache variants with synthetic content. The example is illustrative, not an executed result.
 
 **Result to check.** Check the response header and decode each supported fixture.
 

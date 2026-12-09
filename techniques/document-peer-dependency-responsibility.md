@@ -31,7 +31,7 @@
 
 **Example (illustrative).** A chart plugin expects the host chart library in the application.
 
-**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+**Limits.** Inspect the actual packed archive, package metadata and clean consumer install. Repository files, public registry visibility, dependency relationships and lifecycle execution are separate facts. The example is illustrative, not an executed result.
 
 **Result to check.** Install the plugin with a supported host and run the integration example.
 
