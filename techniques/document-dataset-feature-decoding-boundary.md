@@ -28,8 +28,12 @@
 
 **Example (illustrative).** An audio record has a stored reference and a decoded sample representation.
 
-**Limits.** Check the dataset revision, split, decoding and cache configuration. Use a small authorized fixture for writes or invalidation; avoid implying that a sampled shard establishes full coverage. The illustrative example is not an executed result.
+**Limits.** Decoding support and object types depend on the library release and feature. Do not assume all media types share the same API. The example and proposed check are not target execution evidence.
 
-**Result to check.** Inspect raw metadata and the decoded fixture result separately.
+**Result to check.** Read one authorized audio fixture with decoding enabled and disabled using the documented supported API; record the returned types without printing private paths.
 
-**Evidence.** [Primary research lead](https://huggingface.co/docs/datasets/en/stream). Proposed documentation adaptation, not an independently executed target check.
+**Evidence.** [Inspected source documentation](https://github.com/huggingface/datasets/blob/47755a1fb06c03c385e97484f0cc32faeeb8a483/docs/source/audio_load.mdx#L95-L115). Original documentation adaptation; target-specific effectiveness is unverified.
+
+**Source reconciliation (2026-12-09).** The audio example distinguishes decoded objects from access to paths/bytes with decoding disabled in the documented streaming interface. This supports the documented mechanism, not a target execution or reader outcome.
+
+**Related technique.** [distinguish dataset streaming from materialized loading](distinguish-dataset-streaming-from-materialized-loading.md). Feature representation on access, rather than overall dataset access mode.

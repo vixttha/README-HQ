@@ -28,8 +28,12 @@
 
 **Example (illustrative).** A first-example command uses a named subset of published shards.
 
-**Limits.** Check the dataset revision, split, decoding and cache configuration. Use a small authorized fixture for writes or invalidation; avoid implying that a sampled shard establishes full coverage. The illustrative example is not an executed result.
+**Limits.** A file glob may change with the source revision. A selected subset is not evidence of complete dataset coverage. The example and proposed check are not target execution evidence.
 
-**Result to check.** Compare the retrieved shard inventory with the documented selection.
+**Result to check.** Use a local synthetic inventory of named files; resolve the stated selection and check file names and split assignment against it.
 
-**Evidence.** [Primary research lead](https://huggingface.co/docs/datasets/en/stream). Proposed documentation adaptation, not an independently executed target check.
+**Evidence.** [Inspected source documentation](https://github.com/huggingface/datasets/blob/47755a1fb06c03c385e97484f0cc32faeeb8a483/docs/source/loading.mdx#L40-L66). Original documentation adaptation; target-specific effectiveness is unverified.
+
+**Source reconciliation (2026-12-09).** The loader accepts data_files/data_dir to select a subset and map files to splits. This supports the documented mechanism, not a target execution or reader outcome.
+
+**Related technique.** [document dataset iteration order assumptions](document-dataset-iteration-order-assumptions.md). Which files are included, rather than the order in which records appear.

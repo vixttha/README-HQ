@@ -718,3 +718,7 @@ Reviewed the remaining 136 metadata pairs (ranks 96–231) in the existing heuri
 #### Standalone library license — owner-approved continuation
 
 On 2026-12-09 the owner approved PolyForm Strict 1.0.0 for the independent Technique Library with permission for humans and agents to learn and apply practices in independently authored READMEs without permission to redistribute the library. See [LICENSE](LICENSE) and the [scope and separate permission](README.md#license-and-independent-readme-use). Earlier statements about unresolved licensing above describe their historical checkpoints. No third-party rights or previous valid grants are superseded; no technique identities, evidence levels, generated indexes or workflow changes are made by this licensing change. Full source and semantic review remain open.
+
+#### Dataset-processing reconciliation (2026-12-09)
+
+Reviewed all ten dataset-processing records against [pinned Datasets documentation](https://github.com/huggingface/datasets/tree/47755a1fb06c03c385e97484f0cc32faeeb8a483/docs/source). Replaced broad streaming references with specific cache, batch cardinality, decoding, ordering, resume, fingerprint, shuffle, cache bypass and selection references; rewrote ten limits and ten proposed reader checks, and distinguished the related mechanisms. No evidence promotion, inventory, index or workflow change. Full source and semantic review remain incomplete.

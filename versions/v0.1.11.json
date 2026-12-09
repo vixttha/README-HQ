@@ -1278,6 +1278,15 @@
           "confirmed_additional_duplicates": 0,
           "scope": "Completed review of all ranked metadata candidates in the existing cross-family screen; selected body comparisons only, not exhaustive semantic clearance."
         }
+      },
+      "dataset_followup": {
+        "records_refined": 10,
+        "source_references_commit_pinned": 10,
+        "reader_checks_rewritten": 10,
+        "limits_rewritten": 10,
+        "evidence_promotions": 0,
+        "source_commit": "47755a1fb06c03c385e97484f0cc32faeeb8a483",
+        "scope": "All ten dataset-processing records; full source and semantic review remain incomplete."
       }
     }
   }

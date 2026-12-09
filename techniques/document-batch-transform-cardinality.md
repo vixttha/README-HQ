@@ -28,8 +28,12 @@
 
 **Example (illustrative).** A chunking transform emits multiple segments per original example.
 
-**Limits.** Check the dataset revision, split, decoding and cache configuration. Use a small authorized fixture for writes or invalidation; avoid implying that a sampled shard establishes full coverage. The illustrative example is not an executed result.
+**Limits.** A valid equal-length batch does not prove labels remain meaningful; check the transformation's intended correspondence. The example and proposed check are not target execution evidence.
 
-**Result to check.** Check row counts and field alignment for a small synthetic batch.
+**Result to check.** Map a synthetic three-row batch into six rows, remove or expand retained columns as required, and check output lengths and label alignment.
 
-**Evidence.** [Primary research lead](https://huggingface.co/docs/datasets/en/stream). Proposed documentation adaptation, not an independently executed target check.
+**Evidence.** [Inspected source documentation](https://github.com/huggingface/datasets/blob/47755a1fb06c03c385e97484f0cc32faeeb8a483/docs/source/about_map_batch.mdx#L16-L29). Original documentation adaptation; target-specific effectiveness is unverified.
+
+**Source reconciliation (2026-12-09).** Output batches can differ in size from input batches; every returned field in one batch must have the same number of elements. This supports the documented mechanism, not a target execution or reader outcome.
+
+**Related technique.** [document dataset transform cache identity](document-dataset-transform-cache-identity.md). Output row and field alignment, rather than cache reuse.

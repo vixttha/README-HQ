@@ -28,8 +28,12 @@
 
 **Example (illustrative).** A changed preprocessing configuration has a different expected cache identity.
 
-**Limits.** Check the dataset revision, split, decoding and cache configuration. Use a small authorized fixture for writes or invalidation; avoid implying that a sampled shard establishes full coverage. The illustrative example is not an executed result.
+**Limits.** Fingerprint equality is not independent proof of semantic correctness or external input provenance. The example and proposed check are not target execution evidence.
 
-**Result to check.** Inspect a controlled transform's cache metadata before and after the change.
+**Result to check.** Run a small serializable transform twice with the same parameters, then change one parameter and compare the documented fingerprints and outputs.
 
-**Evidence.** [Primary research lead](https://huggingface.co/docs/datasets/en/stream). Proposed documentation adaptation, not an independently executed target check.
+**Evidence.** [Inspected source documentation](https://github.com/huggingface/datasets/blob/47755a1fb06c03c385e97484f0cc32faeeb8a483/docs/source/about_cache.mdx#L5-L33). Original documentation adaptation; target-specific effectiveness is unverified.
+
+**Source reconciliation (2026-12-09).** Fingerprints combine prior state and transform identity, including map parameters; non-hashable transforms can receive random fingerprints. This supports the documented mechanism, not a target execution or reader outcome.
+
+**Related technique.** [explain dataset cache invalidation conditions](explain-dataset-cache-invalidation-conditions.md). Identity of cached results, rather than explicitly forcing recomputation.

@@ -28,8 +28,12 @@
 
 **Example (illustrative).** A fixture resumes from a recorded iterator state under the matching configuration.
 
-**Limits.** Check the dataset revision, split, decoding and cache configuration. Use a small authorized fixture for writes or invalidation; avoid implying that a sampled shard establishes full coverage. The illustrative example is not an executed result.
+**Limits.** Resume can reread the current shard. Do not promise exact continuation with shuffle or changed data/worker configuration. The example and proposed check are not target execution evidence.
 
-**Result to check.** Interrupt and resume a synthetic stream and inspect its documented continuation behavior.
+**Result to check.** Checkpoint an unshuffled synthetic iterator, resume using state_dict/load_state_dict, and compare its remaining IDs; separately document the shuffle-buffer caveat.
 
-**Evidence.** [Primary research lead](https://huggingface.co/docs/datasets/en/stream). Proposed documentation adaptation, not an independently executed target check.
+**Evidence.** [Inspected source documentation](https://github.com/huggingface/datasets/blob/47755a1fb06c03c385e97484f0cc32faeeb8a483/docs/source/stream.mdx#L524-L577). Original documentation adaptation; target-specific effectiveness is unverified.
+
+**Source reconciliation (2026-12-09).** Iterator state tracks position within a shard; checkpoint resume can lose buffered shuffle examples. This supports the documented mechanism, not a target execution or reader outcome.
+
+**Related technique.** [document dataset iteration order assumptions](document-dataset-iteration-order-assumptions.md). Continuation from a saved position, rather than ordering of a fresh iteration.
