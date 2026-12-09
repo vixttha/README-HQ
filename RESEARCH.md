@@ -650,3 +650,22 @@ Recomputed against the candidate's unchanged catalog index. Exact normalized com
 | primary tag families without observed or verified record | 174 |
 
 Remaining research work: inspect unresolved individual source claims, review semantically related records beyond exact matching, and preserve honest evidence classifications. The standalone reuse grant remains owner-controlled. No new gate or runtime subsystem.
+
+### v0.1.11 full technique-body reconciliation
+
+A temporary non-gating read-only diagnostic on the public Ubuntu runner inspected all 997 active technique bodies using the 1,138-record index. The first run identified 133 missing explicit Problem sections and 129 missing Limits sections. The 133 affected existing records received individual problem and limitation guidance while preserving all metadata, examples, existing result checks and evidence classifications. The four records with an existing Limits section retained it. No new records or runtime features.
+
+| Section | Missing before | Missing after |
+| --- | ---: | ---: |
+| check | 0 | 0 |
+| evidence | 0 | 0 |
+| example | 0 | 0 |
+| limits | 129 | 0 |
+| practice | 0 | 0 |
+| problem | 133 | 0 |
+
+- [Initial diagnostic run](https://github.com/vixttha/README-HQ/actions/runs/48232589437), tested merge preview `96f75adff156452aca60f915cf063f2ec29ad02e`.
+- [Post-repair diagnostic run](https://github.com/vixttha/README-HQ/actions/runs/48233386835), tested merge preview `e36171feaced683e647b4a91e0187fdf82f014e2`, development head `fb4b40e8e63d03380292dc39d729aedd08d1d6af`.
+- [Exact legacy repair diff](https://github.com/vixttha/README-HQ/compare/9f9874b6bca6c1196a5f5edd21be0410013536d5...fb4b40e8e63d03380292dc39d729aedd08d1d6af).
+
+The second audit detected no missing sections or broken relative-path candidates under its limited parser, and every elevated-evidence technique has at least one external Markdown link. It counted 488 distinct external Markdown URLs, 581 active records using the broad-primary-lead/no-separate-source-note heuristic, 56 active records without an external Markdown link, 151 groups of repeated normalized evidence text and 147 groups of repeated normalized limitations. These are triage signals, not proof that individual references are invalid, that records are duplicates, or that an original illustrative technique requires an external source. External link availability, fragments, exact source support and target execution were not checked by the diagnostic. No evidence promotions or licensing changes. The temporary workflow step was removed, restoring the preceding workflow exactly.

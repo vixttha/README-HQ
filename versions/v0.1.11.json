@@ -1116,6 +1116,48 @@
         "primary_tag_families_without_observed_or_verified_record": 174
       },
       "scope": "Bounded documentation review of five families; exact normalized metadata screen across all active records, not exhaustive semantics or target execution."
+    },
+    "full_record_body_reconciliation": {
+      "legacy_technique_records_refined": 133,
+      "problem_sections_added": 133,
+      "limits_sections_added": 129,
+      "evidence_promotions": 0,
+      "active_techniques_screened": 997,
+      "indexed_records": 1138,
+      "prior_audit": {
+        "head": "9f9874b6bca6c1196a5f5edd21be0410013536d5",
+        "tested_merge_preview": "96f75adff156452aca60f915cf063f2ec29ad02e",
+        "run": 48232589437,
+        "missing_sections": {
+          "check": 0,
+          "evidence": 0,
+          "example": 0,
+          "limits": 129,
+          "practice": 0,
+          "problem": 133
+        }
+      },
+      "after_audit": {
+        "head": "fb4b40e8e63d03380292dc39d729aedd08d1d6af",
+        "tested_merge_preview": "e36171feaced683e647b4a91e0187fdf82f014e2",
+        "run": 48233386835,
+        "missing_sections": {
+          "check": 0,
+          "evidence": 0,
+          "example": 0,
+          "limits": 0,
+          "practice": 0,
+          "problem": 0
+        },
+        "broken_relative_path_candidates": 0,
+        "broad_only_source_lead_heuristic": 581,
+        "active_without_external_markdown_links": 56,
+        "unique_external_urls": 488,
+        "repeated_evidence_groups": 151,
+        "repeated_limits_groups": 147,
+        "elevated_evidence_without_external_link": 0
+      },
+      "scope": "Full active technique body-format audit and specific reader guidance; relative path existence only, not external-link availability, anchor validity, source-claim correctness, target execution or semantic completeness. Temporary diagnostic removed; no permanent gate."
     }
   }
 }
