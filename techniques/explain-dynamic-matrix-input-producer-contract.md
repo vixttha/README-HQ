@@ -35,6 +35,8 @@
 
 **Limits.** Inspect the generated job list and each actual result. Matrix declarations, parallel limits and aggregate status do not prove every intended combination ran. The example is illustrative, not an executed result.
 
-**Result to check.** Inspect the emitted JSON and generated jobs.
+**Result to check.** In a disposable workflow, emit a synthetic JSON array or include-list through the named job output; inspect the consuming `fromJSON` expression, generated job identities and each actual outcome. Compare the list against the intended cases and report missing or skipped cases separately.
 
-**Evidence.** [Primary research lead](https://docs.github.com/en/actions/how-tos/write-workflows/choose-what-workflows-do/run-job-variations). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
+**Evidence.** [GitHub Docs pinned matrix guidance](https://github.com/github/docs/blob/f8cddd70cbdf4ea08e5858cb71a7ebae0634e0f6/content/actions/how-tos/write-workflows/choose-what-workflows-do/run-job-variations.md). A producer output can define a downstream matrix. Commit-pinned reference; target execution and README adoption remain unverified.
+
+**Related technique.** [show how another workflow consumes an output](show-how-another-workflow-consumes-an-output.md). The general handoff names the producer and consumer interface; a dynamic matrix additionally transforms a serialized output into the actual set of jobs.

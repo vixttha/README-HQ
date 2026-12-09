@@ -33,3 +33,5 @@
 **Evidence.** [PostgreSQL 18 documentation — Description and options --dbname, --create, --exit-on-error](https://www.postgresql.org/docs/18/app-pgrestore.html). The explicit connection destination and archive database name may differ when database creation is requested; restore executes SQL from its source. Edition-specific documentation, not a commit pin; target execution and README adoption remain unverified.
 
 **Source reconciliation (2026-12-08).** [PostgreSQL 18 destination and Warning](https://www.postgresql.org/docs/18/app-pgrestore.html). The restore utility can execute source-controlled SQL. Use a trusted archive and independent destination. Edition-specific documentation; not an immutable commit. This establishes source context only; the target check has not been executed.
+
+**Related technique.** [show a restore check against a separate destination](show-a-restore-check-against-a-separate-destination.md). The general rehearsal demonstrates recoverability; this PostgreSQL specialization verifies the destination server, database, role and version before any restore command.

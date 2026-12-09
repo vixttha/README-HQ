@@ -30,6 +30,8 @@
 
 **Limits.** Check source and published version routes together. Version snapshots and sidebars may be independent; archive or redirect old URLs before removing public access where intended. The example is illustrative, not an executed result.
 
-**Result to check.** Follow representative old links and inspect the documented archival route.
+**Result to check.** In a disposable versioned-site fixture, inspect `versions.json`, the selected version snapshot and sidebar, and any deployed-version filtering. Build before and after the documented removal in separate copies; verify representative old paths and the retained historical source route.
 
-**Evidence.** [Primary research lead](https://docusaurus.io/docs/versioning). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
+**Evidence.** [Docusaurus versioning](https://docusaurus.io/docs/versioning/). The guide describes the version inventory and removal procedure; it does not establish redirects or historical access for a particular site. Live reference inspected; target execution and README adoption remain unverified.
+
+**Related technique.** [document published documentation redirect expectations](document-published-documentation-redirect-expectations.md). Version retirement removes or hides a version from the published inventory; redirect handling is a separate URL compatibility policy.

@@ -31,6 +31,8 @@
 
 **Limits.** Test supported assistive technology and actual focus behavior. A visual status message or accessible-name inspection alone does not prove that an announcement is delivered. The example is illustrative, not an executed result.
 
-**Result to check.** Verify focus and announcement independently.
+**Result to check.** In the supported rendered fixture, trigger a synthetic status update with keyboard focus on a known control; verify the focus stays where intended and independently inspect the assistive-technology announcement. Repeat for a separately documented interactive dialog.
 
-**Evidence.** [Primary research lead](https://www.w3.org/WAI/WCAG21/Understanding/status-messages.html). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
+**Evidence.** [WCAG 2.2 dated recommendation — status messages](https://www.w3.org/TR/2023/REC-WCAG22-20231005/#status-messages). Status messages within the criterion's scope must be programmatically determinable without receiving focus. Dated recommendation; target execution and README adoption remain unverified.
+
+**Related technique.** [explain a focus transition after an action](explain-a-focus-transition-after-an-action.md). A nonblocking status announcement can be exposed without moving focus; the linked focus technique concerns the next active region after an actual transition.

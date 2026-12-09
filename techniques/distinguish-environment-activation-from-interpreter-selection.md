@@ -34,3 +34,5 @@
 **Result to check.** Inspect the interpreter and installed package locations.
 
 **Evidence.** [Primary research lead](https://docs.python.org/3/library/venv.html). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
+
+**Related technique.** [document environment activation identity in examples](document-environment-activation-identity-in-examples.md). A Python virtual-environment executable can be invoked directly without shell activation; the Conda record separately identifies which named environment a command actually uses.

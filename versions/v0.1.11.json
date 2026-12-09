@@ -1250,6 +1250,18 @@
           "github/docs": "f8cddd70cbdf4ea08e5858cb71a7ebae0634e0f6"
         },
         "scope": "Five families of previously unverified records; existing observed image-alternatives record preserved. Source mechanisms and adapted reader checks, not executed target tests or full semantic clearance."
+      },
+      "semantic_continuation": {
+        "screen": "Existing 231 cross-primary-tag IDF-weighted cosine candidates, ranks 29–95; same index and algorithm as preceding pass.",
+        "additional_metadata_pairs_examined": 67,
+        "cumulative_metadata_pairs_examined": 95,
+        "remaining_screen_candidates": 136,
+        "actual_record_bodies_examined": 15,
+        "records_refined": 13,
+        "source_checks_rewritten": 7,
+        "confirmed_additional_duplicates": 0,
+        "evidence_promotions": 0,
+        "scope": "Selected potential general/specialist overlaps, including reciprocal help/recovery and interpreter-selection/activation distinctions. Remaining screen and exhaustive semantic review not cleared."
       }
     }
   }

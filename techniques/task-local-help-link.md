@@ -35,3 +35,5 @@
 **Result to check.** A reader stuck at the step can find the matching remedy in one hop.
 
 **Evidence.** Illustrative practice. Add a project example or test result when this technique is evaluated.
+
+**Related technique.** [recovery beside the failed step](recovery-beside-the-failed-step.md). This record verifies that targeted help is discoverable from the task; use the recovery technique to explain and exercise a concrete failure and remedy.

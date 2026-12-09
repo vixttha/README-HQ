@@ -30,6 +30,8 @@
 
 **Limits.** Use the actual board revision, KiCad release and fabricator requirements. Inspect generated outputs and design rules; a render or sample stackup is not manufacturing approval. The example is illustrative, not an executed result.
 
-**Result to check.** Compare the archive contents with supplier requirements.
+**Result to check.** Inspect the actual board revision and supplier requirements; generate authorized disposable outputs and inventory the fabrication layer and drill files, component placement files and applicable parts list. Check coordinates, side, units and revision against the intended supplier route.
 
-**Evidence.** [Primary research lead](https://docs.kicad.org/9.0/en/pcbnew/pcbnew.html). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
+**Evidence.** [KiCad 9.0 PCB editor](https://docs.kicad.org/9.0/en/pcbnew/pcbnew.html). Gerber and component placement exports have distinct purposes; some combined formats can contain both categories. Edition-specific reference; target execution and README adoption remain unverified.
+
+**Related technique.** [link a parts list for the hardware revision](link-a-parts-list-for-the-hardware-revision.md). A bill of materials identifies parts and quantities; this fabrication/assembly record distinguishes manufacturing geometry and drill information from placement and assembly deliverables.

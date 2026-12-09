@@ -27,8 +27,10 @@
 
 **Example (illustrative).** The reader activates analysis-demo before running the fixture.
 
-**Limits.** Use the actual platform and solver/export format. Portable direct dependencies and exact platform-specific resolved inventories serve different reproducibility purposes. The example is illustrative, not an executed result.
+**Limits.** Use the actual supported shell and Conda version. Activation changes shell environment and may invoke configured scripts; do not activate an untrusted environment. A displayed name alone is not proof of the interpreter or installed dependencies. The example is illustrative, not an executed result.
 
-**Result to check.** Inspect active environment and interpreter path.
+**Result to check.** Create two disposable environments with distinct names. Activate the intended fixture using the supported shell; inspect `conda info --envs` and the Python interpreter path using `python -c "import sys; print(sys.executable)"`. Repeat for the alternate environment and verify the documented identity check detects the difference.
 
-**Evidence.** [Primary research lead](https://docs.conda.io/projects/conda/en/stable/commands/env/export.html). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
+**Evidence.** [Conda environment management](https://docs.conda.io/projects/conda/en/24.7.x/user-guide/tasks/manage-environments.html). The guide describes activation and identifying the current environment in the environment list. Edition-specific source inspected; target execution and README adoption remain unverified.
+
+**Related technique.** [distinguish environment activation from interpreter selection](distinguish-environment-activation-from-interpreter-selection.md). This Conda specialization concerns named environment identity and effective interpreter after activation; direct interpreter selection is a separate Python venv technique.
