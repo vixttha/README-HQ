@@ -1,20 +1,18 @@
-# Features
+# Features — index (derived)
 
-[Provenistem](../README.md) · [Feature starter](../templates/feature.json)
+> Generated from canonical feature records. This index is a convenience view; the records in `features/records/` are authoritative. Optional generator: `python tools/library.py build`.
 
-## Available in README HQ
-
-| Record | Capability | Source |
-| --- | --- | --- |
-| [FEAT-000001](records/FEAT-000001.json) | Versioned README archives and publication records | [Version index](https://github.com/vixttha/README-HQ/blob/f50e3749dab90ddfe35894284d1660097a1fb1a8/versions/README.md) |
-| [FEAT-000002](records/FEAT-000002.json) | Graphify maps for README HQ versions | [Graphify map index](https://github.com/vixttha/README-HQ/blob/f50e3749dab90ddfe35894284d1660097a1fb1a8/graphify-hq/README.md) |
-| [FEAT-000009](records/FEAT-000009.json) | Source-based repository audit workflow | [Audit guide](https://github.com/vixttha/README-HQ/blob/f50e3749dab90ddfe35894284d1660097a1fb1a8/audits/README.md) |
-| [FEAT-000010](records/FEAT-000010.json) | Reusable README technique registry | [Technique library](https://github.com/vixttha/README-HQ/tree/5eb7412e306f4fcaa7315cb1b97485ae177e6b48) |
-
-## Implemented in a draft
-
-| Record | Capability | Review |
-| --- | --- | --- |
-| [FEAT-000003](records/FEAT-000003.json) | Validate the combined v0.0.6.67 repair candidate | [Draft PR #68](https://github.com/vixttha/README-HQ/pull/68) |
-
-[Feature proposals and plans](PLANNED.md)
+| ID | Feature | Lifecycle | Implementation |
+| --- | --- | --- | --- |
+| [FEAT-000001](records/FEAT-000001.json) | Versioned README archives and publication records | implemented | implemented |
+| [FEAT-000002](records/FEAT-000002.json) | Graphify maps for README HQ versions | implemented | implemented |
+| [FEAT-000003](records/FEAT-000003.json) | Validate the combined v0.0.6.67 repair candidate | implemented | implemented |
+| [FEAT-000004](records/FEAT-000004.json) | Dedicated README HQ self-use workspace | proposed | not\_planned |
+| [FEAT-000005](records/FEAT-000005.json) | First-use output receipts | proposed | not\_planned |
+| [FEAT-000006](records/FEAT-000006.json) | Theme-aware README image checks | proposed | not\_planned |
+| [FEAT-000007](records/FEAT-000007.json) | Standalone adoption walkthrough | proposed | not\_planned |
+| [FEAT-000008](records/FEAT-000008.json) | Repair checkpoint evidence for v0.0.6.68 through v0.0.6.128 | planned | not\_planned |
+| [FEAT-000009](records/FEAT-000009.json) | Source-based repository audit workflow | implemented | implemented |
+| [FEAT-000010](records/FEAT-000010.json) | Reusable README technique registry | implemented | implemented |
+| [FEAT-000011](records/FEAT-000011.json) | Per-task README audit coverage | proposed | not\_planned |
+| [FEAT-000012](records/FEAT-000012.json) | Reusable README technique combinations | proposed | not\_planned |
