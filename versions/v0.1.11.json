@@ -1311,6 +1311,17 @@
         "evidence_promotions": 0,
         "source_commit": "3e85c6c148fdce38a99ceeb9d2780dc7b03b4a4f",
         "scope": "All ten CLI search records. Target execution and broader source/semantic review remain incomplete."
+      },
+      "markdown_authoring_followup": {
+        "records_reviewed": 8,
+        "records_refined": 6,
+        "previously_reconciled_retained": 2,
+        "source_references_commit_pinned": 6,
+        "reader_checks_rewritten": 6,
+        "limits_rewritten": 6,
+        "evidence_promotions": 0,
+        "source_commit": "f8cddd70cbdf4ea08e5858cb71a7ebae0634e0f6",
+        "scope": "All eight Markdown authoring records inspected. Existing reconciled anchor records retained. Cross-host target execution and broader reconciliation remain incomplete."
       }
     }
   }

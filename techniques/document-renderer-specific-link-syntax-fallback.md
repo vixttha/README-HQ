@@ -28,8 +28,8 @@
 
 **Example (illustrative).** A reference to an issue uses an explicit URL in the registry copy.
 
-**Limits.** Render on each intended Markdown host. Anchor IDs, extension syntax, table escaping and line breaks vary by renderer; preserve essential text and links in a portable form. The example is illustrative, not an executed result.
+**Limits.** A visible link label does not prove destination availability or access. Preserve permissions and use a full URL for external destinations. This proposed check is not execution evidence.
 
-**Result to check.** Render the same source on each intended host and follow the link.
+**Result to check.** Render a fixture with issue shorthand and an explicit link on each supported host; follow the explicit destination.
 
-**Evidence.** [Primary research lead](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
+**Evidence.** [Inspected pinned documentation](https://github.com/github/docs/blob/f8cddd70cbdf4ea08e5858cb71a7ebae0634e0f6/content/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax.md#L115-L125). GitHub supports explicit links and automatic linking in some contexts. Do not assume that another renderer recognizes host-specific shorthand. Target-specific effectiveness remains unverified.

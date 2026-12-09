@@ -28,8 +28,8 @@
 
 **Example (illustrative).** A migration checklist is labeled as applying to release 2.0.
 
-**Limits.** Render on each intended Markdown host. Anchor IDs, extension syntax, table escaping and line breaks vary by renderer; preserve essential text and links in a portable form. The example is illustrative, not an executed result.
+**Limits.** A checkbox does not prove live deployment or verified completion. Do not claim automatic synchronization unless it exists. This proposed check is not execution evidence.
 
-**Result to check.** Compare the checklist's stated revision with the linked tracker.
+**Result to check.** Pin a README revision, identify the checklist scope, and compare it with the linked authoritative issue before presenting current progress.
 
-**Evidence.** [Primary research lead](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
+**Evidence.** [Inspected pinned documentation](https://github.com/github/docs/blob/f8cddd70cbdf4ea08e5858cb71a7ebae0634e0f6/content/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax.md#task-lists). GitHub documents checkbox syntax. A README checklist is content at a revision, not proof of synchronization with another tracker. Target-specific effectiveness remains unverified.

@@ -28,8 +28,8 @@
 
 **Example (illustrative).** An address-like multiline example renders with deliberate breaks rather than source wrapping alone.
 
-**Limits.** Render on each intended Markdown host. Anchor IDs, extension syntax, table escaping and line breaks vary by renderer; preserve essential text and links in a portable form. The example is illustrative, not an executed result.
+**Limits.** Formatters may strip trailing whitespace and hosts may filter HTML. Use paragraphs for semantic separation. This proposed check is not execution evidence.
 
-**Result to check.** Inspect the rendered paragraph and line breaks.
+**Result to check.** Render the same source lines in a README fixture with ordinary wrapping and documented hard-break syntax; compare displayed output.
 
-**Evidence.** [Primary research lead](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
+**Evidence.** [Inspected pinned documentation](https://github.com/github/docs/blob/f8cddd70cbdf4ea08e5858cb71a7ebae0634e0f6/content/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax.md#line-breaks). GitHub distinguishes newline handling in comments from Markdown files, where intentional hard breaks require explicit syntax. Target-specific effectiveness remains unverified.

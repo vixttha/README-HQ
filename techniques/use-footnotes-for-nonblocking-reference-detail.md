@@ -28,8 +28,8 @@
 
 **Example (illustrative).** A benchmark methodology nuance is in a footnote while the test scope stays visible.
 
-**Limits.** Render on each intended Markdown host. Anchor IDs, extension syntax, table escaping and line breaks vary by renderer; preserve essential text and links in a portable form. The example is illustrative, not an executed result.
+**Limits.** Keep prerequisites and material safety or claim limitations in the main text. Footnote support varies by host. This proposed check is not execution evidence.
 
-**Result to check.** Check that the main statement is accurate even before opening the note.
+**Result to check.** Render a fixture with a linked qualification; confirm the main statement is accurate without opening the note and inspect an inline fallback.
 
-**Evidence.** [Primary research lead](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
+**Evidence.** [Inspected pinned documentation](https://github.com/github/docs/blob/f8cddd70cbdf4ea08e5858cb71a7ebae0634e0f6/content/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax.md#footnotes). GitHub renders footnotes at the bottom regardless of definition position and documents that wikis do not support them. Target-specific effectiveness remains unverified.

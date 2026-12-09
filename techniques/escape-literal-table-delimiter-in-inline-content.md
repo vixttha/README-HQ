@@ -28,8 +28,8 @@
 
 **Example (illustrative).** A command with a literal pipe is shown outside a wide comparison matrix.
 
-**Limits.** Render on each intended Markdown host. Anchor IDs, extension syntax, table escaping and line breaks vary by renderer; preserve essential text and links in a portable form. The example is illustrative, not an executed result.
+**Limits.** Table parsing and code-span handling vary by host. Move complex commands outside a table if their copied text changes. This proposed check is not execution evidence.
 
-**Result to check.** Render the table and verify its column count and copied example.
+**Result to check.** Render a two-column table with an escaped pipe in a cell; count cells and compare the displayed and copied text.
 
-**Evidence.** [Primary research lead](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
+**Evidence.** [Inspected pinned documentation](https://github.com/github/docs/blob/f8cddd70cbdf4ea08e5858cb71a7ebae0634e0f6/content/get-started/writing-on-github/working-with-advanced-formatting/organizing-information-with-tables.md#L72-L81). GitHub documents escaping a literal pipe within a cell with a backslash. Target-specific effectiveness remains unverified.

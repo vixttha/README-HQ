@@ -28,8 +28,8 @@
 
 **Example (illustrative).** A four-backtick outer fence contains a three-backtick sample.
 
-**Limits.** Render on each intended Markdown host. Anchor IDs, extension syntax, table escaping and line breaks vary by renderer; preserve essential text and links in a portable form. The example is illustrative, not an executed result.
+**Limits.** Check the longest delimiter sequence in the example and renderer support. Highlighting alone does not prove literal preservation. This proposed check is not execution evidence.
 
-**Result to check.** Render the README and copy the full literal sample.
+**Result to check.** Render a literal Markdown sample containing a triple-backtick fence inside a longer outer fence; compare the copied source with the fixture.
 
-**Evidence.** [Primary research lead](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
+**Evidence.** [Inspected pinned documentation](https://github.com/github/docs/blob/f8cddd70cbdf4ea08e5858cb71a7ebae0634e0f6/content/get-started/writing-on-github/working-with-advanced-formatting/creating-and-highlighting-code-blocks.md#L35-L45). GitHub documents a four-backtick enclosure for displaying literal triple backticks. Target-specific effectiveness remains unverified.
