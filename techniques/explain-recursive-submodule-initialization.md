@@ -30,6 +30,6 @@
 
 **Limits.** Inspect exact parent and dependency refs and authorized object access. Test initialization or fetch in an isolated checkout; do not advance a dependency pin when the reader only intends to materialize it. The illustrative example is not an executed result.
 
-**Result to check.** Inspect all needed initialized child revisions before building.
+**Result to check.** In an authorized fixture, run `git submodule update --init --recursive --checkout` after reviewing dependency URLs and required access. Compare `git submodule status --recursive` against the expected pins, then check the nested input files.
 
-**Evidence.** [Primary research lead](https://git-scm.com/docs/gitsubmodules). Proposed documentation adaptation, not an independently executed target check.
+**Evidence.** [Git manual, live reference](https://git-scm.com/docs/git-submodule) — Update: --recursive. Recursive updating covers nested registered submodules. Mechanism inspected; README adoption and target execution remain unverified.

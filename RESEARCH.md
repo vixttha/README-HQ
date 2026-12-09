@@ -507,3 +507,18 @@ Ten additional existing records received specific mechanism references and concr
 - [document-submodule-url-resolution](techniques/document-submodule-url-resolution.md)
 - [document-worktree-specific-uncommitted-state](techniques/document-worktree-specific-uncommitted-state.md)
 - [explain-locked-worktree-intent](techniques/explain-locked-worktree-intent.md)
+
+### v0.1.11 Git documentation reconciliation — third pass
+
+Ten more existing records received specific source notes and proposed checks for Git mechanism behavior. Eight edition-specific and two live references; no new technique or evidence promotion. Distinct reader goals were preserved. No target execution is asserted. Remaining source families and wider semantic review are still open.
+
+- [explain-recorded-merge-conflict-resolution-reuse](techniques/explain-recorded-merge-conflict-resolution-reuse.md)
+- [explain-recursive-submodule-initialization](techniques/explain-recursive-submodule-initialization.md)
+- [explain-reflog-locality-boundary](techniques/explain-reflog-locality-boundary.md)
+- [explain-shared-git-metadata-across-worktrees](techniques/explain-shared-git-metadata-across-worktrees.md)
+- [explain-submodule-update-versus-dependency-upgrade](techniques/explain-submodule-update-versus-dependency-upgrade.md)
+- [identify-detached-worktree-purpose](techniques/identify-detached-worktree-purpose.md)
+- [identify-linked-worktree-location-assumptions](techniques/identify-linked-worktree-location-assumptions.md)
+- [publish-automated-regression-search-exit-contract](techniques/publish-automated-regression-search-exit-contract.md)
+- [retain-regression-search-decision-log](techniques/retain-regression-search-decision-log.md)
+- [show-nonmutating-inspection-before-ref-recovery](techniques/show-nonmutating-inspection-before-ref-recovery.md)

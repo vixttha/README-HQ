@@ -32,6 +32,6 @@
 
 **Limits.** Reflogs are repository-local and subject to expiration. Inspect objects without changing references first, and use an isolated recovery branch when needed; do not promise remote recovery of a missing local reflog. The example is illustrative, not an executed result.
 
-**Result to check.** Confirm content without rewriting an existing branch.
+**Result to check.** Resolve the selected reflog entry to a full commit, inspect it with `git show --stat COMMIT`, and compare the current branch tip and status before and after. If restoration is authorized, preserve the object using a separate recovery branch rather than overwriting the existing ref.
 
-**Evidence.** [Primary research lead](https://git-scm.com/docs/git-reflog). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
+**Evidence.** [Git manual, version-specific edition](https://git-scm.com/docs/git-reflog/2.50.0) — Description. Prior reference values can identify objects without immediately changing a branch. Mechanism inspected; README adoption and target execution remain unverified.

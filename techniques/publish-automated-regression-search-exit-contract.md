@@ -32,6 +32,6 @@
 
 **Limits.** Use a disposable checkout, known good and bad revisions and a deterministic bounded predicate. Distinguish untestable revisions from failures and restore the starting checkout after recording the result. The example is illustrative, not an executed result.
 
-**Result to check.** Exercise each exit case with fixtures.
+**Result to check.** Exercise a fixture wrapper with explicit 0 (good), 1 (bad), 125 (skip), and 128 (abort) cases. Guard missing commands and infrastructure failures rather than treating 126 or 127 as proof of a product regression.
 
-**Evidence.** [Primary research lead](https://git-scm.com/docs/git-bisect). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
+**Evidence.** [Git manual, version-specific edition](https://git-scm.com/docs/git-bisect/2.50.0) — Bisect run. The script result distinguishes good, bad, skipped and aborting outcomes. Mechanism inspected; README adoption and target execution remain unverified.

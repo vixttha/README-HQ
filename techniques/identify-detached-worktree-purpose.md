@@ -30,6 +30,6 @@
 
 **Limits.** Use a disposable clone or designated worktree for removal, checkout and recovery examples. Inspect uncommitted changes and shared refs before any state-changing step. The illustrative example is not an executed result.
 
-**Result to check.** Inspect the checked-out revision and branch state.
+**Result to check.** In a disposable repository, create an inspection worktree with `git worktree add --detach path/to/review COMMIT`, confirm its HEAD equals the requested commit and `git symbolic-ref -q HEAD` reports no branch. Preserve any intentional edits before cleanup.
 
-**Evidence.** [Primary research lead](https://git-scm.com/docs/git-worktree). Proposed documentation adaptation, not an independently executed target check.
+**Evidence.** [Git manual, version-specific edition](https://git-scm.com/docs/git-worktree/2.48.0) — Options: --detach. A worktree can be created with detached HEAD for a chosen revision. Mechanism inspected; README adoption and target execution remain unverified.

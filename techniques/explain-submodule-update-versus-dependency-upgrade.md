@@ -30,6 +30,6 @@
 
 **Limits.** Inspect exact parent and dependency refs and authorized object access. Test initialization or fetch in an isolated checkout; do not advance a dependency pin when the reader only intends to materialize it. The illustrative example is not an executed result.
 
-**Result to check.** Inspect parent and child revisions to verify the documented selection.
+**Result to check.** Inspect the parent gitlink and child HEAD after ordinary pinned checkout. For a separately authorized upgrade, record the new child revision and review the parent gitlink diff; do not combine the two workflows.
 
-**Evidence.** [Primary research lead](https://git-scm.com/docs/gitsubmodules). Proposed documentation adaptation, not an independently executed target check.
+**Evidence.** [Git manual, live reference](https://git-scm.com/docs/git-submodule) — Options: --remote and --checkout. Remote updating selects a remote-tracking target instead of the parent's recorded commit. Mechanism inspected; README adoption and target execution remain unverified.

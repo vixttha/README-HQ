@@ -32,6 +32,6 @@
 
 **Limits.** Recorded resolutions are local unless explicitly transferred and reviewed. Inspect the resulting diff and staged state; a reused resolution may no longer fit changed context. The example is illustrative, not an executed result.
 
-**Result to check.** Inspect the reused resolution and run tests.
+**Result to check.** Repeat a known conflict in a disposable fixture with reuse enabled, compare the resulting file and index to the expected resolution, and run the regression. Record a missed or incorrect reuse as such.
 
-**Evidence.** [Primary research lead](https://git-scm.com/docs/git-rerere). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
+**Evidence.** [Git manual, version-specific edition](https://git-scm.com/docs/git-rerere/2.39.0) — Description and discussion. When enabled, rerere can apply a previously recorded manual resolution to a recurring conflict. Mechanism inspected; README adoption and target execution remain unverified.
