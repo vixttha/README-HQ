@@ -34,3 +34,5 @@
 **Result to check.** A reader knows the next task and reaches its first step from the result.
 
 **Evidence.** Illustrative practice. Add a project example or test result when this technique is evaluated.
+
+**Related technique.** [first success milestone](first-success-milestone.md). The first-result technique establishes the initial success signal; this record provides a separate next task only after that result is recognized.

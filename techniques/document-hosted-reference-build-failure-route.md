@@ -30,6 +30,8 @@
 
 **Limits.** Match crate version, target and features used by the hosted documentation. A generated reference can expose APIs unavailable under default consumer features; compile the actual example. The example is illustrative, not an executed result.
 
-**Result to check.** Inspect the build status and generate the reference in the documented fixture.
+**Result to check.** Inspect the released crate's hosted build status and accessible logs; identify the actual selected target, features and documented build restrictions. Generate documentation for a trusted exact-version fixture with the matching supported configuration and compare the result with the reader's required API.
 
-**Evidence.** [Primary research lead](https://docs.rs/about/metadata). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
+**Evidence.** [Docs.rs build guidance](https://docs.rs/about/builds#diagnosing-failed-builds) and [metadata configuration](https://docs.rs/about/metadata). The host documents build diagnostics and package-specific configuration. Live sources inspected; target execution and README adoption remain unverified.
+
+**Related technique.** [document documentation deployment failure location](document-documentation-deployment-failure-location.md). The general publication diagnostic distinguishes build and deployment failure; the docs.rs specialization identifies the crate-specific hosted failure and a version/target/feature-matched local reference route.

@@ -19,14 +19,16 @@
 
 **Use when.** A repository supports coordinated vulnerability handling.
 
-**Problem.** A repository supports coordinated vulnerability handling. Without a clear explanation, readers can select an incorrect route or misinterpret the result.
+**Problem.** A reader may submit sensitive vulnerability details publicly when a private reporting route is available, or mistake a private draft for a published advisory.
 
 **Practice.** Explain the private advisory route and the separately published advisory destination without exposing vulnerability details prematurely.
 
 **Example (illustrative).** A reporter uses the private route; a published advisory is linked after disclosure.
 
-**Limits.** Adapt this to the actual target capability and platform; do not assert compatibility, rights or execution that have not been established.
+**Limits.** Use only read-only inspection or harmless synthetic fixtures. Do not publish, disclose or create real advisory reports during a documentation check. Distinguish configured private reporting from maintainer-only advisory operations and preserve embargoes.
 
-**Result to check.** Inspect that the stated reporting route and public advisory destination exist.
+**Result to check.** Read the repository's actual security policy, private-reporting availability and an already public advisory route if available. Verify the documentation labels each correctly without submitting reports or publishing any vulnerability information.
 
-**Evidence.** Primary guidance: [advisory documentation](https://docs.github.com/en/code-security/reference/permissions/repository-security-advisory). This is a proposed README adaptation, not an independently observed reader outcome.
+**Evidence.** [GitHub repository security advisories](https://docs.github.com/en/code-security/concepts/vulnerability-reporting-and-management/repository-security-advisories) and [private reporting guidance](https://docs.github.com/en/code-security/how-tos/report-and-fix-vulnerabilities/report-privately). Private reporting and public advisory publication are separate operations. Live sources inspected; target execution and README adoption remain unverified.
+
+**Related technique.** [security reporting route](security-reporting-route.md). The general reporting technique directs readers to the authorized contact. This record distinguishes private handling from a separately published advisory.

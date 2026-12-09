@@ -1261,7 +1261,17 @@
         "source_checks_rewritten": 7,
         "confirmed_additional_duplicates": 0,
         "evidence_promotions": 0,
-        "scope": "Selected potential general/specialist overlaps, including reciprocal help/recovery and interpreter-selection/activation distinctions. Remaining screen and exhaustive semantic review not cleared."
+        "scope": "Selected potential general/specialist overlaps, including reciprocal help/recovery and interpreter-selection/activation distinctions. Remaining screen and exhaustive semantic review not cleared.",
+        "remaining_ranked_screen": {
+          "additional_metadata_pairs_examined": 136,
+          "screen_candidates_examined_total": 231,
+          "remaining_screen_candidates": 0,
+          "actual_record_bodies_examined": 16,
+          "records_refined": 11,
+          "source_checks_rewritten": 6,
+          "confirmed_additional_duplicates": 0,
+          "scope": "Completed review of all ranked metadata candidates in the existing cross-family screen; selected body comparisons only, not exhaustive semantic clearance."
+        }
       }
     }
   }

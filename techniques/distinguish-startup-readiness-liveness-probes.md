@@ -19,14 +19,16 @@
 
 **Use when.** A deployed service has several health signals with different consequences.
 
-**Problem.** A deployed service has several health signals with different consequences. Without a clear explanation, readers can select an incorrect route or misinterpret the result.
+**Problem.** A reader may mistake a failed readiness check for a restart trigger or assume an initialization check means the service can already receive traffic.
 
 **Practice.** Explain which probe allows traffic, which protects initialization and which may trigger restart.
 
 **Example (illustrative).** A startup probe delays other probes while readiness indicates traffic eligibility.
 
-**Limits.** Adapt this to the actual target capability and platform; do not assert compatibility, rights or execution that have not been established.
+**Limits.** Use an isolated fixture and the actual probe thresholds, restart policy and service configuration. Do not induce outages in production or infer external availability from Pod readiness alone. The example is illustrative, not an executed result.
 
-**Result to check.** Inspect declared probe configuration and observe the corresponding test workload state.
+**Result to check.** Inspect the actual startupProbe, readinessProbe and livenessProbe configuration in a disposable Kubernetes fixture. Observe delayed startup, a controlled readiness failure and an independently configured liveness failure; record Pod readiness, endpoint eligibility and container restart count separately.
 
-**Evidence.** Primary guidance: [probe documentation](https://kubernetes.io/docs/concepts/workloads/pods/probes/). This is a proposed README adaptation, not an independently observed reader outcome.
+**Evidence.** [Kubernetes probe guidance](https://kubernetes.io/docs/concepts/workloads/pods/probes/). Startup success enables the other configured probes; repeated startup/liveness failure can cause a restart, while readiness failure makes the Pod unready without itself restarting the container. Live source inspected; target execution and README adoption remain unverified.
+
+**Related technique.** [give a readiness check before the first request](give-a-readiness-check-before-the-first-request.md). The generic readiness check tells the reader when a dependency can accept requests. This Kubernetes-specific record distinguishes startup gating, traffic eligibility and restart consequences.

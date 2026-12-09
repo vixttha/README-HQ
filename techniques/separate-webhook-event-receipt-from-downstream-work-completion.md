@@ -35,3 +35,5 @@
 **Result to check.** Trace the event to the final processing record.
 
 **Evidence.** [Primary research lead](https://docs.stripe.com/webhooks). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
+
+**Related technique.** [separate broker publish confirmation from consumer processing completion](separate-broker-publish-confirmation-from-consumer-processing-completion.md). A webhook receiver acknowledges a provider event at the HTTP boundary; the broker technique separately documents publisher confirmation and consumer acknowledgment semantics.

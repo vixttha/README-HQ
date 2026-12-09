@@ -31,3 +31,5 @@
 **Result to check.** Start from the documented supported entry point in a synthetic fixture, follow the stated route to the required mode and verify the first action is available. Test a representative alternate starting state separately.
 
 **Evidence.** [Google developer documentation style guide](https://developers.google.com/style/procedures). The procedure identifies the environment or interface context before actions depend on it. Live guidance inspected; target execution and README adoption remain unverified.
+
+**Related technique.** [prerequisites next to the task](prerequisites-next-to-the-task.md). Installed tools, access and dependencies belong in task prerequisites. This record describes the selected object, screen or session state immediately before an action.

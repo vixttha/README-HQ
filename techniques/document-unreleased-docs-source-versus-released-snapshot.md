@@ -30,6 +30,8 @@
 
 **Limits.** Check source and published version routes together. Version snapshots and sidebars may be independent; archive or redirect old URLs before removing public access where intended. The example is illustrative, not an executed result.
 
-**Result to check.** Inspect both rendered version routes and their source files.
+**Result to check.** Inspect the current docs source, an exact frozen version directory, the version inventory and the rendered routes from a disposable site build. Confirm each route uses the intended content and distinguish the current development label from the last published version.
 
-**Evidence.** [Primary research lead](https://docusaurus.io/docs/versioning). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
+**Evidence.** [Docusaurus versioning](https://docusaurus.io/docs/versioning/). The guide describes current docs, versioned snapshots and version routes. Live source inspected; target execution and README adoption remain unverified.
+
+**Related technique.** [separate unreleased changes from published changelog entries](separate-unreleased-changes-from-published-changelog-entries.md). A versioned documentation source tree and its published route can differ from a release changelog's pending and released entries; verify both independently.

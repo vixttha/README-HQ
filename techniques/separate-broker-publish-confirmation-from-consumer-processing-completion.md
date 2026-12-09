@@ -32,3 +32,5 @@
 **Result to check.** Observe both stages for a fixture message.
 
 **Evidence.** [Primary research lead](https://www.rabbitmq.com/docs/confirms). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
+
+**Related technique.** [separate webhook event receipt from downstream work completion](separate-webhook-event-receipt-from-downstream-work-completion.md). Broker publisher confirmation, consumer acknowledgment and business completion are distinct transport/application milestones; the webhook record concerns HTTP event receipt and subsequent processing.
