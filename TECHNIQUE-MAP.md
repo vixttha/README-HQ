@@ -228,3 +228,68 @@ Search titles and aliases before adding an entry. Reuse the existing record ID w
 - [Label cached data freshness](techniques/label-cached-data-freshness.md) — offline: A dashboard or query tool can return cached data without contacting its source.
 - [Disclose inventory coverage and unknowns](techniques/disclose-inventory-coverage-and-unknowns.md) — sync: An inventory or search result depends on credentials, query scope or partial retrieval.
 - [Explain identity across renames and transfers](techniques/explain-identity-across-renames-and-transfers.md) — continuity: A tool persists records whose source repository name or location can change.
+
+## Specialist practices: api
+
+- [Map authentication requirements per operation](techniques/operation-authentication-matrix.md) — Public and authenticated API operations differ.
+- [Document structured API error responses](techniques/document-structured-api-error-responses.md) — Clients need to distinguish failures with the same status code.
+- [Show API server selection rules](techniques/show-api-server-selection-rules.md) — A contract exposes multiple server addresses.
+- [Document callback registration lifecycle](techniques/document-callback-registration-lifecycle.md) — An API sends asynchronous callbacks tied to a client operation.
+- [Explain alternative authentication requirements](techniques/explain-alternative-authentication-requirements.md) — A contract supports alternative or jointly required credentials.
+
+## Specialist practices: terraform
+
+- [Document provider source and version constraints](techniques/document-provider-source-and-version-constraints.md) — Infrastructure modules depend on registry providers.
+- [Distinguish root and child module configuration](techniques/distinguish-root-and-child-module-configuration.md) — A reusable module is configured by a caller.
+- [Document module input and output units](techniques/document-module-input-output-units.md) — A module exposes typed inputs and outputs with operational meaning.
+- [Explain infrastructure state exposure](techniques/explain-infrastructure-state-exposure.md) — An infrastructure tool persists sensitive state.
+- [Separate stateful and replaceable resource lifecycles](techniques/separate-stateful-and-replaceable-resource-lifecycles.md) — A deployment contains durable data and disposable compute.
+
+## Specialist practices: pwa
+
+- [Distinguish web installability from offline support](techniques/distinguish-web-installability-from-offline-support.md) — A web app can be installed but not necessarily used offline.
+- [Document installed web app instance boundaries](techniques/document-installed-web-app-instance-boundary.md) — Browser-installed apps have separate local storage contexts.
+- [Document service worker update activation](techniques/document-service-worker-update-activation.md) — A new web build may coexist with an older active worker.
+- [Map offline feature availability](techniques/map-offline-feature-availability.md) — Offline behavior differs by task.
+- [Document browser storage eviction risk](techniques/document-browser-storage-eviction-risk.md) — Browser storage is used for valuable local data.
+
+## Specialist practices: mobile
+
+- [Document deep-link domain association](techniques/document-deep-link-domain-association.md) — A mobile app claims verified links from a web domain.
+- [Document the permission request moment](techniques/document-permission-request-moment.md) — Mobile features request runtime permissions only when needed.
+- [Document denied or revoked permission behavior](techniques/document-denied-or-revoked-permission-behavior.md) — A user may deny or revoke an app permission.
+
+## Specialist practices: kubernetes
+
+- [Distinguish startup readiness and liveness probes](techniques/distinguish-startup-readiness-liveness-probes.md) — A deployed service has several health signals with different consequences.
+- [Document disruption budget scope](techniques/document-disruption-budget-scope.md) — A workload relies on availability controls during maintenance.
+
+## Specialist practices: containers
+
+- [Document container build context](techniques/document-container-build-context.md) — The same Dockerfile can be built from different context paths.
+- [Document container build stage targets](techniques/document-container-build-stage-targets.md) — A container build exposes multiple named stages or targets.
+- [Separate build secrets from runtime configuration](techniques/separate-build-secrets-from-runtime-configuration.md) — A build requires credentials distinct from application configuration.
+- [Document container runtime user and writable paths](techniques/document-container-runtime-user-and-writable-paths.md) — An image runs with a particular user and persistence layout.
+
+## Specialist practices: supply-chain
+
+- [Separate provenance and SBOM attestations](techniques/separate-provenance-and-sbom-attestations.md) — A project publishes multiple types of artifact attestation.
+- [Document offline attestation trust material](techniques/document-offline-attestation-trust-material.md) — A consumer must verify artifact attestations without network access.
+
+## Specialist practices: ci
+
+- [Document CI artifact retention window](techniques/document-ci-artifact-retention-window.md) — Evidence links depend on CI artifact retention.
+- [Map deployment environments to targets](techniques/map-deployment-environments-to-targets.md) — A workflow can deploy to different environments.
+- [Document superseded workflow run semantics](techniques/document-superseded-workflow-run-semantics.md) — New commits can cancel or queue earlier CI runs.
+
+## Specialist practices: governance
+
+- [Route path-specific maintainer ownership](techniques/route-path-specific-maintainer-ownership.md) — Different paths have different maintainers.
+- [Distinguish private advisory and public disclosure](techniques/distinguish-private-advisory-and-public-disclosure.md) — A repository supports coordinated vulnerability handling.
+
+## Specialist practices: ai-ml
+
+- [Document model pipeline task metadata](techniques/document-model-pipeline-task-metadata.md) — A model host discovers supported tasks through card metadata.
+- [Link evaluation results to dataset identity](techniques/link-evaluation-results-to-dataset-identity.md) — Model scores are reported for named evaluation datasets.
+- [Document model library integration metadata](techniques/document-model-library-integration-metadata.md) — A model host uses library metadata for loading routes.
+- [Document model license metadata alignment](techniques/document-model-license-metadata-alignment.md) — A model host displays license metadata separately from license files.

@@ -15,3 +15,4 @@ The original v0.0.1 roster remains frozen. Later records are development candida
 | [v0.0.9](v0.0.9.json) | Standalone catalog adoption witness candidate; distribution terms pending |
 | [v0.1.0](v0.1.0.json) | Integrated reference library: frozen roster, standalone selection, learning and catalog validation ([PR #171](https://github.com/vixttha/README-HQ/pull/171)) |
 | [v0.1.1](v0.1.1.json) | Knowledge expansion: 166 techniques, 72 combinations, 19 presets; candidate |
+| [v0.1.2](v0.1.2.json) | Specialist expansion: 201 techniques, 107 combinations, 31 presets; candidate |

@@ -249,6 +249,32 @@ class CatalogTests(unittest.TestCase):
                           ("new_preset_ids", "preset")):
             self.assertTrue(all(by_id[i]["kind"] == kind for i in manifest[key]))
 
+    def test_specialist_expansion(self):
+        source = SCRIPT.parent.parent
+        manifest_path = source / "versions" / "v0.1.2.json"
+        if not manifest_path.is_file():
+            self.skipTest("specialist expansion not present")
+        manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+        for name in ("techniques", "combinations", "presets", "versions"):
+            shutil.copytree(source / name, self.root / name)
+        self.invoke("build")
+        self.invoke("check")
+        records = json.loads((self.root / "catalog/index.json").read_text(encoding="utf-8"))["records"]
+        by_id = {r["id"]: r for r in records}
+        for field, kind in (("new_technique_ids", "technique"), ("new_combination_ids", "combination"),
+                            ("new_preset_ids", "preset")):
+            self.assertEqual(len(manifest[field]), len(set(manifest[field])))
+            self.assertTrue(all(by_id[i]["kind"] == kind for i in manifest[field]))
+        for identity in manifest["new_combination_ids"]:
+            selected = frozenset(by_id[identity]["steps"])
+            self.assertEqual(sum(r["kind"] == "combination" and frozenset(r.get("steps", [])) == selected
+                                 for r in records), 1, identity)
+        for identity in manifest["new_preset_ids"]:
+            result = json.loads(self.invoke("resolve", identity, "--json").stdout)
+            ids = [r["id"] for r in result["techniques"]]
+            self.assertGreaterEqual(len(ids), 2)
+            self.assertEqual(len(ids), len(set(ids)))
+
 
 if __name__ == "__main__":
     unittest.main()
