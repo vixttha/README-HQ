@@ -1,0 +1,34 @@
+<!-- catalog
+{
+  "title": "Expose synchronous function error envelope",
+  "summary": "Document how function failures appear in returned metadata or payload.",
+  "tasks": [
+    "handoff"
+  ],
+  "tags": [
+    "lambda-invocation",
+    "research-expansion",
+    "expansion-v017"
+  ],
+  "aliases": [],
+  "evidence": "unverified",
+  "status": "active",
+  "use_when": "A synchronous invocation returns transport metadata and function output."
+}
+-->
+
+# Expose synchronous function error envelope
+
+**Use when.** A synchronous invocation returns transport metadata and function output.
+
+**Problem.** Callers inspect only the transport status.
+
+**Practice.** Document how function failures appear in returned metadata or payload.
+
+**Example (illustrative).** Inspect FunctionError and the response body.
+
+**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+
+**Result to check.** Invoke a harmless failing fixture and inspect both fields.
+
+**Evidence.** [Primary research lead](https://docs.aws.amazon.com/lambda/latest/api/API_Invoke.html). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.

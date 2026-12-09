@@ -1,0 +1,188 @@
+{
+  "version": "v0.1.7",
+  "previous": "v0.1.6",
+  "status": "candidate",
+  "baseline_commit": "b1bb658ed3f7059036598c1536881bd44f156497",
+  "scope": "Cloud, robotics, hardware, development environment and game asset documentation practices.",
+  "counts": {
+    "techniques": 805,
+    "combinations": 107,
+    "presets": 31,
+    "total": 943
+  },
+  "new_technique_ids": [
+    "distinguish-host-initialization-from-container-setup",
+    "document-rebuild-versus-restart-effects",
+    "explain-attachment-hook-recurrence",
+    "expose-lifecycle-readiness-boundary",
+    "identify-remote-and-container-user-roles",
+    "separate-remote-from-container-environment-variables",
+    "describe-workspace-mount-and-working-directory",
+    "list-development-container-feature-inputs",
+    "publish-prebuild-eligibility-conditions",
+    "distinguish-prebuild-freshness-from-source-freshness",
+    "explain-fallback-when-prebuild-is-unavailable",
+    "document-prebuild-resource-tradeoffs",
+    "explain-forwarded-port-visibility",
+    "separate-local-listening-address-from-forwarded-url",
+    "specify-browser-callback-host-for-remote-development",
+    "list-workspace-secret-names-without-values",
+    "describe-workspace-secret-availability-timing",
+    "differentiate-workspace-secrets-from-automation-secrets",
+    "differentiate-invocation-acceptance-from-execution-success",
+    "expose-synchronous-function-error-envelope",
+    "describe-invocation-payload-encoding",
+    "document-invocation-timeout-ownership",
+    "distinguish-unpublished-function-from-published-revision",
+    "document-version-snapshot-coverage",
+    "describe-alias-traffic-weight-semantics",
+    "distinguish-alias-rollback-from-data-rollback",
+    "expose-executed-function-revision-in-diagnostics",
+    "differentiate-reserved-concurrency-from-preinitialized-capacity",
+    "document-throttling-at-concurrency-boundaries",
+    "identify-account-and-function-concurrency-scopes",
+    "distinguish-event-source-polling-from-direct-invocation",
+    "describe-event-batch-failure-granularity",
+    "explain-consumer-starting-position-for-retained-streams",
+    "publish-event-mapping-pause-behavior",
+    "distinguish-failure-destination-from-dead-letter-payload",
+    "document-event-retention-age-boundary",
+    "describe-destination-delivery-failure-observation",
+    "expose-object-version-identifiers-in-recovery-examples",
+    "explain-delete-marker-visibility",
+    "differentiate-suspended-versioning-from-never-enabled",
+    "document-version-specific-retention-costs",
+    "describe-presigned-url-credential-lifetime-ceiling",
+    "label-presigned-urls-as-sensitive-capabilities",
+    "distinguish-upload-and-download-signed-operations",
+    "distinguish-multipart-upload-completion-from-part-transfer",
+    "publish-incomplete-upload-cleanup-ownership",
+    "document-multipart-part-ordering-contract",
+    "distinguish-multipart-etag-from-content-checksum",
+    "map-robot-node-responsibilities-to-graph-interfaces",
+    "differentiate-node-name-from-executable-identity",
+    "describe-namespace-effects-on-robotics-interfaces",
+    "separate-graph-discovery-from-functional-readiness",
+    "explain-firmware-update-slot-layout",
+    "differentiate-installed-image-from-validated-firmware",
+    "document-firmware-rollback-eligibility",
+    "identify-interruption-behavior-during-firmware-update",
+    "separate-firmware-version-from-hardware-compatibility",
+    "differentiate-editable-pcb-source-from-fabrication-output",
+    "map-fabrication-layers-to-board-functions",
+    "document-drill-file-origin-consistency",
+    "distinguish-fabrication-from-assembly-deliverables",
+    "publish-board-stackup-as-manufacturing-metadata",
+    "differentiate-assigned-and-transformed-coordinate-systems",
+    "publish-project-display-crs-separately-from-layer-crs",
+    "describe-coordinate-transformation-operation-choice",
+    "label-map-measurement-units-and-projection-scope",
+    "publish-geographic-extent-constraints-for-projections",
+    "distinguish-original-game-assets-from-imported-cache",
+    "document-game-asset-reimport-triggers",
+    "identify-platform-specific-asset-import-assumptions",
+    "explain-asset-import-setting-persistence",
+    "differentiate-player-build-from-addressable-content-build",
+    "map-addressable-profile-to-content-hosting-environment",
+    "publish-content-catalog-compatibility-boundary",
+    "distinguish-local-and-remote-game-content-availability"
+  ],
+  "research_families": [
+    {
+      "tag": "devcontainer-lifecycle",
+      "source": "https://github.com/devcontainers/spec/blob/main/docs/specs/devcontainerjson-reference.md",
+      "count": 8
+    },
+    {
+      "tag": "codespaces",
+      "source": "https://docs.github.com/en/codespaces/prebuilding-your-codespaces/configuring-prebuilds",
+      "count": 4
+    },
+    {
+      "tag": "codespaces-network",
+      "source": "https://docs.github.com/en/codespaces/developing-in-a-codespace/forwarding-ports-in-your-codespace",
+      "count": 3
+    },
+    {
+      "tag": "codespaces-secrets",
+      "source": "https://docs.github.com/en/codespaces/managing-your-codespaces/managing-your-account-specific-secrets-for-github-codespaces",
+      "count": 3
+    },
+    {
+      "tag": "lambda-invocation",
+      "source": "https://docs.aws.amazon.com/lambda/latest/api/API_Invoke.html",
+      "count": 4
+    },
+    {
+      "tag": "lambda-versions",
+      "source": "https://docs.aws.amazon.com/lambda/latest/dg/configuration-versions.html",
+      "count": 2
+    },
+    {
+      "tag": "lambda-alias",
+      "source": "https://docs.aws.amazon.com/lambda/latest/dg/configuring-alias-routing.html",
+      "count": 3
+    },
+    {
+      "tag": "lambda-concurrency",
+      "source": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-concurrency.html",
+      "count": 3
+    },
+    {
+      "tag": "lambda-event-sources",
+      "source": "https://docs.aws.amazon.com/lambda/latest/dg/invocation-eventsourcemapping.html",
+      "count": 4
+    },
+    {
+      "tag": "lambda-async",
+      "source": "https://docs.aws.amazon.com/lambda/latest/dg/invocation-async-retain-records.html",
+      "count": 3
+    },
+    {
+      "tag": "s3-versioning",
+      "source": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/versioning-workflows.html",
+      "count": 4
+    },
+    {
+      "tag": "s3-signed-access",
+      "source": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/using-presigned-url.html",
+      "count": 3
+    },
+    {
+      "tag": "s3-multipart",
+      "source": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/mpuoverview.html",
+      "count": 4
+    },
+    {
+      "tag": "ros-nodes",
+      "source": "https://github.com/ros2/ros2_documentation/blob/rolling/source/ROS-Framework/About-Nodes.rst",
+      "count": 4
+    },
+    {
+      "tag": "esp-ota",
+      "source": "https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-reference/system/ota.html",
+      "count": 5
+    },
+    {
+      "tag": "kicad-fabrication",
+      "source": "https://docs.kicad.org/9.0/en/pcbnew/pcbnew.html",
+      "count": 5
+    },
+    {
+      "tag": "qgis-projections",
+      "source": "https://documentation.qgis.org/3.44/en/docs/user_manual/working_with_projections/working_with_projections.html",
+      "count": 5
+    },
+    {
+      "tag": "godot-import",
+      "source": "https://docs.godotengine.org/en/stable/tutorials/assets_pipeline/import_process.html",
+      "count": 4
+    },
+    {
+      "tag": "unity-addressables",
+      "source": "https://docs.unity.cn/Packages/com.unity.addressables%402.7/manual/builds-full-build.html",
+      "count": 4
+    }
+  ],
+  "evidence": "Research-informed original proposals; target-specific effectiveness and complete semantic distinctness are unverified."
+}

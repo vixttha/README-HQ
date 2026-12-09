@@ -1,0 +1,34 @@
+<!-- catalog
+{
+  "title": "Describe event batch failure granularity",
+  "summary": "Explain supported partial failure reporting and duplicate handling.",
+  "tasks": [
+    "handoff"
+  ],
+  "tags": [
+    "lambda-event-sources",
+    "research-expansion",
+    "expansion-v017"
+  ],
+  "aliases": [],
+  "evidence": "unverified",
+  "status": "active",
+  "use_when": "A handler receives multiple messages."
+}
+-->
+
+# Describe event batch failure granularity
+
+**Use when.** A handler receives multiple messages.
+
+**Problem.** One failed item may cause successful items to be retried.
+
+**Practice.** Explain supported partial failure reporting and duplicate handling.
+
+**Example (illustrative).** One invalid fixture record is reported separately.
+
+**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+
+**Result to check.** Verify outcomes for a mixed test batch.
+
+**Evidence.** [Primary research lead](https://docs.aws.amazon.com/lambda/latest/dg/invocation-eventsourcemapping.html). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.

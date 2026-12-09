@@ -1,0 +1,34 @@
+<!-- catalog
+{
+  "title": "Differentiate installed image from validated firmware",
+  "summary": "Describe the validation milestone before declaring the update successful.",
+  "tasks": [
+    "handoff"
+  ],
+  "tags": [
+    "esp-ota",
+    "research-expansion",
+    "expansion-v017"
+  ],
+  "aliases": [],
+  "evidence": "unverified",
+  "status": "active",
+  "use_when": "A new image can boot pending confirmation."
+}
+-->
+
+# Differentiate installed image from validated firmware
+
+**Use when.** A new image can boot pending confirmation.
+
+**Problem.** Operators announce success too early.
+
+**Practice.** Describe the validation milestone before declaring the update successful.
+
+**Example (illustrative).** A device self-test confirms the candidate image.
+
+**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+
+**Result to check.** Use a simulator or designated test device to observe the state.
+
+**Evidence.** [Primary research lead](https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-reference/system/ota.html). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.

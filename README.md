@@ -4,7 +4,7 @@ A field guide to reusable README techniques. Find a technique for a reader task,
 
 ## Version and scope
 
-**Development candidate:** [v0.1.6](versions/v0.1.6.json) — 730 techniques, 107 combinations, 31 presets. [Version history](versions/README.md). This catalog is independently versioned from README HQ. Its knowledge records and search tools require no README HQ installation, AI provider, or other companion product.
+**Development candidate:** [v0.1.7](versions/v0.1.7.json) — 805 techniques, 107 combinations, 31 presets. [Version history](versions/README.md). This catalog is independently versioned from README HQ. Its knowledge records and search tools require no README HQ installation, AI provider, or other companion product.
 
 Use the [project examples](examples/README.md) to see how to select and adapt practices. The examples are source inspections, not claims of execution in those other projects.
 
@@ -49,6 +49,8 @@ The [v0.1.4 candidate](versions/v0.1.4.json) adds 87 specialist practices across
 The [v0.1.5 candidate](versions/v0.1.5.json) adds 69 further practices for network protocols, messaging, data storage and computational notebooks. Search by `--tag expansion-v015`. Source leads and original illustrative examples do not establish target execution.
 
 The [v0.1.6 candidate](versions/v0.1.6.json) adds 74 further practices for Markdown, documentation publishing, packaging ecosystems, mobile and desktop delivery, and license metadata. Search by `--tag expansion-v016`. Source leads and illustrative examples do not establish target execution.
+
+The [v0.1.7 candidate](versions/v0.1.7.json) adds 75 further practices for cloud systems, hardware, robotics, and development environments. Search by `--tag expansion-v017`. Source leads and illustrative examples do not establish target execution.
 
 ## Find and learn a technique
 
@@ -95,4 +97,4 @@ Use the scope and limitations in each record to judge whether it transfers to yo
 
 ## Use independently
 
-Browse the branch on GitHub or use an authorized checkout with Python 3.12 or newer. No third-party Python packages or README HQ runtime are needed for catalog search, resolution or validation. Pin a reviewed full commit for reproducible selection; run `python tools/catalog.py build` then `python tools/catalog.py check` in the checkout. The generated pages are derived from the record files. Search and resolution do not edit any target repo. Check applicable reuse terms before copying or redistributing library files; public visibility is not a blanket reuse grant. The library is a standalone reference catalog; no separate distribution package or new reuse grant is asserted. The README HQ product's scoped distribution terms do not automatically cover this branch. See the [version record](versions/v0.1.6.json) for the candidate scope.
+Browse the branch on GitHub or use an authorized checkout with Python 3.12 or newer. No third-party Python packages or README HQ runtime are needed for catalog search, resolution or validation. Pin a reviewed full commit for reproducible selection; run `python tools/catalog.py build` then `python tools/catalog.py check` in the checkout. The generated pages are derived from the record files. Search and resolution do not edit any target repo. Check applicable reuse terms before copying or redistributing library files; public visibility is not a blanket reuse grant. The library is a standalone reference catalog; no separate distribution package or new reuse grant is asserted. The README HQ product's scoped distribution terms do not automatically cover this branch. See the [version record](versions/v0.1.7.json) for the candidate scope.

@@ -1101,3 +1101,137 @@ Search titles and aliases before adding an entry. Reuse the existing record ID w
 - [Document license exception binding to specific license](techniques/document-license-exception-binding-to-specific-license.md) — Preserve grouping and explain which license the exception qualifies.
 - [Document custom license reference resolution](techniques/document-custom-license-reference-resolution.md) — Map the custom reference to its authoritative license text and applicable scope.
 - [Document compound license expression grouping](techniques/document-compound-license-expression-grouping.md) — Display the complete expression with intentional parentheses and link its authoritative metadata.
+
+## v0.1.7 cloud, robotics and development environment research expansion
+
+### devcontainer lifecycle
+
+- [Distinguish host initialization from container setup](techniques/distinguish-host-initialization-from-container-setup.md) — Label each hook with its execution host and prerequisites.
+- [Document rebuild versus restart effects](techniques/document-rebuild-versus-restart-effects.md) — Identify changes requiring rebuild and state what persists.
+- [Explain attachment hook recurrence](techniques/explain-attachment-hook-recurrence.md) — Describe attachment hooks as recurring and make commands idempotent.
+- [Expose lifecycle readiness boundary](techniques/expose-lifecycle-readiness-boundary.md) — State which lifecycle stage establishes readiness.
+- [Identify remote and container user roles](techniques/identify-remote-and-container-user-roles.md) — Describe each user setting and expected ownership.
+- [Separate remote from container environment variables](techniques/separate-remote-from-container-environment-variables.md) — Document the scope of each variable injection mechanism.
+- [Describe workspace mount and working directory](techniques/describe-workspace-mount-and-working-directory.md) — Publish mount destination and editor workspace directory separately.
+- [List development container feature inputs](techniques/list-development-container-feature-inputs.md) — Document enabled feature IDs, versions and options.
+
+### codespaces
+
+- [Publish prebuild eligibility conditions](techniques/publish-prebuild-eligibility-conditions.md) — List eligible branches, configurations and regions.
+- [Distinguish prebuild freshness from source freshness](techniques/distinguish-prebuild-freshness-from-source-freshness.md) — Explain update triggers and which setup executes after creation.
+- [Explain fallback when prebuild is unavailable](techniques/explain-fallback-when-prebuild-is-unavailable.md) — Describe normal creation fallback and progress indicators.
+- [Document prebuild resource tradeoffs](techniques/document-prebuild-resource-tradeoffs.md) — List update cadence and resource considerations.
+
+### codespaces network
+
+- [Explain forwarded port visibility](techniques/explain-forwarded-port-visibility.md) — State default visibility and authorized sharing conditions.
+- [Separate local listening address from forwarded URL](techniques/separate-local-listening-address-from-forwarded-url.md) — Show the internal port and the platform-provided preview route.
+- [Specify browser callback host for remote development](techniques/specify-browser-callback-host-for-remote-development.md) — Document the approved preview hostname and provider configuration.
+
+### codespaces secrets
+
+- [List workspace secret names without values](techniques/list-workspace-secret-names-without-values.md) — Publish names, owners and intended access scopes only.
+- [Describe workspace secret availability timing](techniques/describe-workspace-secret-availability-timing.md) — Explain when secret changes become available and necessary restart actions.
+- [Differentiate workspace secrets from automation secrets](techniques/differentiate-workspace-secrets-from-automation-secrets.md) — Map each workflow to its credential source.
+
+### lambda invocation
+
+- [Differentiate invocation acceptance from execution success](techniques/differentiate-invocation-acceptance-from-execution-success.md) — Explain the response boundary and where execution outcomes are observed.
+- [Expose synchronous function error envelope](techniques/expose-synchronous-function-error-envelope.md) — Document how function failures appear in returned metadata or payload.
+- [Describe invocation payload encoding](techniques/describe-invocation-payload-encoding.md) — Provide the accepted content encoding and minimal event structure.
+- [Document invocation timeout ownership](techniques/document-invocation-timeout-ownership.md) — State timeout boundaries and avoid promising cancellation.
+
+### lambda versions
+
+- [Distinguish unpublished function from published revision](techniques/distinguish-unpublished-function-from-published-revision.md) — State whether each example uses a published version or mutable target.
+- [Document version snapshot coverage](techniques/document-version-snapshot-coverage.md) — Identify which configuration belongs to the version and which remains external.
+
+### lambda alias
+
+- [Describe alias traffic weight semantics](techniques/describe-alias-traffic-weight-semantics.md) — Explain probabilistic routing and observation limits.
+- [Distinguish alias rollback from data rollback](techniques/distinguish-alias-rollback-from-data-rollback.md) — Describe code routing rollback separately from data recovery.
+- [Expose executed function revision in diagnostics](techniques/expose-executed-function-revision-in-diagnostics.md) — Explain how to capture the executed version in logs or metadata.
+
+### lambda concurrency
+
+- [Differentiate reserved concurrency from preinitialized capacity](techniques/differentiate-reserved-concurrency-from-preinitialized-capacity.md) — Describe reserved limits separately from provisioned environments.
+- [Document throttling at concurrency boundaries](techniques/document-throttling-at-concurrency-boundaries.md) — Describe the throttling response and supported retry strategy.
+- [Identify account and function concurrency scopes](techniques/identify-account-and-function-concurrency-scopes.md) — Explain the account scope and the function reservation.
+
+### lambda event sources
+
+- [Distinguish event source polling from direct invocation](techniques/distinguish-event-source-polling-from-direct-invocation.md) — Identify who polls and how batches reach the handler.
+- [Describe event batch failure granularity](techniques/describe-event-batch-failure-granularity.md) — Explain supported partial failure reporting and duplicate handling.
+- [Explain consumer starting position for retained streams](techniques/explain-consumer-starting-position-for-retained-streams.md) — State the selected starting position and replay implications.
+- [Publish event mapping pause behavior](techniques/publish-event-mapping-pause-behavior.md) — Describe what stopping consumption changes and what remains.
+
+### lambda async
+
+- [Distinguish failure destination from dead letter payload](techniques/distinguish-failure-destination-from-dead-letter-payload.md) — Describe which destination is configured and its record envelope.
+- [Document event retention age boundary](techniques/document-event-retention-age-boundary.md) — State the configured age and retry limits.
+- [Describe destination delivery failure observation](techniques/describe-destination-delivery-failure-observation.md) — Identify delivery failure signals and investigation route.
+
+### s3 versioning
+
+- [Expose object version identifiers in recovery examples](techniques/expose-object-version-identifiers-in-recovery-examples.md) — Show how to identify the exact version used in a recovery.
+- [Explain delete marker visibility](techniques/explain-delete-marker-visibility.md) — Describe current visibility separately from retained versions.
+- [Differentiate suspended versioning from never enabled](techniques/differentiate-suspended-versioning-from-never-enabled.md) — Describe the state transition and retained data behavior.
+- [Document version-specific retention costs](techniques/document-version-specific-retention-costs.md) — Include noncurrent versions in storage planning.
+
+### s3 signed access
+
+- [Describe presigned URL credential lifetime ceiling](techniques/describe-presigned-url-credential-lifetime-ceiling.md) — State both expiry boundaries.
+- [Label presigned URLs as sensitive capabilities](techniques/label-presigned-urls-as-sensitive-capabilities.md) — Use redacted examples and describe secure distribution.
+- [Distinguish upload and download signed operations](techniques/distinguish-upload-and-download-signed-operations.md) — Document method and required request conditions.
+
+### s3 multipart
+
+- [Distinguish multipart upload completion from part transfer](techniques/distinguish-multipart-upload-completion-from-part-transfer.md) — Document the completion operation and final object check.
+- [Publish incomplete upload cleanup ownership](techniques/publish-incomplete-upload-cleanup-ownership.md) — Explain responsibility for aborting or expiring incomplete uploads.
+- [Document multipart part ordering contract](techniques/document-multipart-part-ordering-contract.md) — Describe ordered part identifiers and completion manifest.
+- [Distinguish multipart ETag from content checksum](techniques/distinguish-multipart-etag-from-content-checksum.md) — Identify the supported checksum mechanism and avoid universal ETag assumptions.
+
+### ros nodes
+
+- [Map robot node responsibilities to graph interfaces](techniques/map-robot-node-responsibilities-to-graph-interfaces.md) — List each node and the topics, services or actions it owns.
+- [Differentiate node name from executable identity](techniques/differentiate-node-name-from-executable-identity.md) — Show executable names and resolved node names separately.
+- [Describe namespace effects on robotics interfaces](techniques/describe-namespace-effects-on-robotics-interfaces.md) — Show namespace and resolved example interface names.
+- [Separate graph discovery from functional readiness](techniques/separate-graph-discovery-from-functional-readiness.md) — Document discovery and a separate safe readiness check.
+
+### esp ota
+
+- [Explain firmware update slot layout](techniques/explain-firmware-update-slot-layout.md) — Describe the supported partition layout and image roles.
+- [Differentiate installed image from validated firmware](techniques/differentiate-installed-image-from-validated-firmware.md) — Describe the validation milestone before declaring the update successful.
+- [Document firmware rollback eligibility](techniques/document-firmware-rollback-eligibility.md) — State rollback prerequisites and supported limitations.
+- [Identify interruption behavior during firmware update](techniques/identify-interruption-behavior-during-firmware-update.md) — Describe documented interruption outcomes and recovery route for supported hardware.
+- [Separate firmware version from hardware compatibility](techniques/separate-firmware-version-from-hardware-compatibility.md) — List supported board and partition configurations alongside firmware version.
+
+### kicad fabrication
+
+- [Differentiate editable PCB source from fabrication output](techniques/differentiate-editable-pcb-source-from-fabrication-output.md) — Label editable design files and generated manufacturing files separately.
+- [Map fabrication layers to board functions](techniques/map-fabrication-layers-to-board-functions.md) — List exported layers and their purpose.
+- [Document drill file origin consistency](techniques/document-drill-file-origin-consistency.md) — State the coordinate origin convention for the exported package.
+- [Distinguish fabrication from assembly deliverables](techniques/distinguish-fabrication-from-assembly-deliverables.md) — List fabrication and assembly artifacts as separate deliverables.
+- [Publish board stackup as manufacturing metadata](techniques/publish-board-stackup-as-manufacturing-metadata.md) — Record approved stackup and relevant manufacturing constraints.
+
+### qgis projections
+
+- [Differentiate assigned and transformed coordinate systems](techniques/differentiate-assigned-and-transformed-coordinate-systems.md) — Explain assignment versus coordinate transformation and when each applies.
+- [Publish project display CRS separately from layer CRS](techniques/publish-project-display-crs-separately-from-layer-crs.md) — Document project and source layer coordinate systems.
+- [Describe coordinate transformation operation choice](techniques/describe-coordinate-transformation-operation-choice.md) — Identify the selected operation and required grids where relevant.
+- [Label map measurement units and projection scope](techniques/label-map-measurement-units-and-projection-scope.md) — State measurement units, CRS and appropriate extent.
+- [Publish geographic extent constraints for projections](techniques/publish-geographic-extent-constraints-for-projections.md) — Document intended geographic coverage and limitations.
+
+### godot import
+
+- [Distinguish original game assets from imported cache](techniques/distinguish-original-game-assets-from-imported-cache.md) — Identify source files and reproducible imported artifacts.
+- [Document game asset reimport triggers](techniques/document-game-asset-reimport-triggers.md) — Show how import changes become effective.
+- [Identify platform specific asset import assumptions](techniques/identify-platform-specific-asset-import-assumptions.md) — State relevant target settings and supported platform differences.
+- [Explain asset import setting persistence](techniques/explain-asset-import-setting-persistence.md) — Identify the project-managed import metadata that should be retained.
+
+### unity addressables
+
+- [Differentiate player build from addressable content build](techniques/differentiate-player-build-from-addressable-content-build.md) — Document both build outputs and their relationship.
+- [Map addressable profile to content hosting environment](techniques/map-addressable-profile-to-content-hosting-environment.md) — Identify profile, resolved paths and environment.
+- [Publish content catalog compatibility boundary](techniques/publish-content-catalog-compatibility-boundary.md) — State the supported relationship between player and content versions.
+- [Distinguish local and remote game content availability](techniques/distinguish-local-and-remote-game-content-availability.md) — Label offline-capable features and network-dependent content.

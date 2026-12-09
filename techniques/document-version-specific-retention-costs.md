@@ -1,0 +1,34 @@
+<!-- catalog
+{
+  "title": "Document version-specific retention costs",
+  "summary": "Include noncurrent versions in storage planning.",
+  "tasks": [
+    "handoff"
+  ],
+  "tags": [
+    "s3-versioning",
+    "research-expansion",
+    "expansion-v017"
+  ],
+  "aliases": [],
+  "evidence": "unverified",
+  "status": "active",
+  "use_when": "Multiple historical object versions accumulate."
+}
+-->
+
+# Document version-specific retention costs
+
+**Use when.** Multiple historical object versions accumulate.
+
+**Problem.** Maintainers estimate storage only from current objects.
+
+**Practice.** Include noncurrent versions in storage planning.
+
+**Example (illustrative).** Track current and retained test object sizes.
+
+**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+
+**Result to check.** Compare inventory with lifecycle configuration.
+
+**Evidence.** [Primary research lead](https://docs.aws.amazon.com/AmazonS3/latest/userguide/versioning-workflows.html). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
