@@ -4,7 +4,9 @@ A field guide to reusable README techniques. Find a technique for a reader task,
 
 ## Version and scope
 
-**Development candidate:** [v0.1.11](versions/v0.1.11.json) — 1,000 retained technique IDs (997 active, 3 retired), 107 combinations, 31 presets. [Version history](versions/README.md). This catalog is independently versioned from README HQ. Its knowledge records and search tools require no README HQ installation, AI provider, or other companion product.
+The canonical `README-Technique-Library` branch is the standalone library distribution. Development branches and pull-request previews are not published versions. No separate packaged release is required.
+
+**Library version:** [v0.1.11](versions/v0.1.11.json) — 1,000 retained technique IDs (997 active, 3 retired), 107 combinations, 31 presets. [Version history](versions/README.md). This catalog is independently versioned from README HQ. Its knowledge records and search tools require no README HQ installation, AI provider, or other companion product.
 
 Use the [project examples](examples/README.md) to see how to select and adapt practices. The examples are source inspections, not claims of execution in those other projects.
 
@@ -58,7 +60,7 @@ The [v0.1.9 candidate](versions/v0.1.9.json) adds 42 further practices for brows
 
 The [v0.1.10 candidate](versions/v0.1.10.json) adds 97 further practices for repository operations, release semantics, runtime configuration and data exchange, reaching 1,000 individual technique records. Search by `--tag expansion-v0110`. Source leads and illustrative examples do not establish target execution or full semantic uniqueness.
 
-The [v0.1.11 maintenance candidate](versions/v0.1.11.json) freezes record growth, reconciles three duplicate identities, improves task and technology discovery, and adds replacement resolution. Source and semantic review remain incomplete; do not interpret the record count as verified distinct practices.
+The [v0.1.11 maintenance release](versions/v0.1.11.json) freezes record growth, reconciles three duplicate identities, improves task and technology discovery, and adds replacement resolution. The bounded release establishes catalog functionality and integrity, not exhaustive source verification or semantic uniqueness. Individual knowledge improvements continue in future versions.
 
 ## Find and learn a technique
 
@@ -95,6 +97,8 @@ For a local preview, run `python tools/catalog.py build`. Run `python tools/cata
 
 ## How to read the evidence
 
+v0.1.11 retains 3 verified, 33 observed and 964 unverified technique records (including retired identities). Passing catalog regression tests does not verify individual practices. Read each record's evidence and validate applicability in the target README.
+
 | Status | Meaning |
 | --- | --- |
 | Observed | The technique appears in a pinned source. Its effect on the reader task still needs a check. |
@@ -105,7 +109,7 @@ Use the scope and limitations in each record to judge whether it transfers to yo
 
 ## Use independently
 
-Browse the branch on GitHub or use an authorized checkout with Python 3.12 or newer. No third-party Python packages or README HQ runtime are needed for catalog search, resolution or validation. Pin a reviewed full commit for reproducible selection; run `python tools/catalog.py build` then `python tools/catalog.py check` in the checkout. The generated pages are derived from the record files. Search and resolution do not edit any target repo. See the [version record](versions/v0.1.11.json) for the candidate scope.
+Browse the branch on GitHub or use an authorized checkout with Python 3.12 or newer. No third-party Python packages or README HQ runtime are needed for catalog search, resolution or validation. Pin a reviewed full commit for reproducible selection; run `python tools/catalog.py build` then `python tools/catalog.py check` in the checkout. The generated pages are derived from the record files. Search and resolution do not edit any target repo. See the [version record](versions/v0.1.11.json) for the release scope.
 
 ## License and independent README use
 

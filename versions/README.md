@@ -1,6 +1,6 @@
 # Independent library versions
 
-The original v0.0.1 roster remains frozen. Later records are development candidates until accepted and qualified; they are not product releases or separate published packages.
+The original v0.0.1 roster remains frozen. Intermediate manifests preserve development checkpoints. The current accepted library version is v0.1.11 on the canonical `README-Technique-Library` branch following qualified PR integration. No separate published package is asserted.
 
 | Version | Scope |
 | --- | --- |
@@ -24,4 +24,4 @@ The original v0.0.1 roster remains frozen. Later records are development candida
 | [v0.1.8](v0.1.8.json) | Data and accessibility expansion: 861 techniques, 107 combinations, 31 presets; candidate |
 | [v0.1.9](v0.1.9.json) | Browser and integration expansion: 903 techniques, 107 combinations, 31 presets; candidate |
 | [v0.1.10](v0.1.10.json) | Repository operations and runtime expansion: 1000 techniques, 107 combinations, 31 presets; candidate |
-| [v0.1.11](v0.1.11.json) | Knowledge quality and catalog reliability; 1000 retained IDs, 997 active, 3 retired; candidate |
+| [v0.1.11](v0.1.11.json) | Knowledge quality and catalog reliability; 1000 retained IDs, 997 active, 3 retired; bounded maintenance release |

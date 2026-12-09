@@ -2,7 +2,7 @@
   "inventory_schema": 1,
   "version": "v0.1.11",
   "previous": "v0.1.10",
-  "status": "candidate",
+  "status": "released",
   "baseline_commit": "b77c846d147cb686145cbe9a974d5007d810f06b",
   "scope": "Knowledge quality and catalog reliability; no new technique, combination or preset IDs.",
   "counts": {
@@ -1161,7 +1161,7 @@
     },
     "combined_finalization": {
       "baseline": "33530879772db9bda6297054a8509dee45ceaedd",
-      "scope": "A + C; no deferral or feature expansion; preserve existing inventory and licensing boundaries until a separate exact grant is authorized.",
+      "scope": "Owner-approved Option C, bounded final material-defect review and canonical release. Feature expansion frozen; ongoing exhaustive research and semantic improvement are maintenance work, not v0.1.11 release prerequisites.",
       "security_families": {
         "records_refined": 20,
         "commit_pinned_references": 19,
@@ -1173,10 +1173,10 @@
       },
       "publication": {
         "workflow": "read-only; committed indexes checked on PR and canonical push; no CI push",
-        "branch_protection": "reported disabled; admin endpoint 403; ruleset readback unavailable; activation not performed"
+        "branch_protection": "Canonical branch reported unprotected; administration access unavailable. Read-only CI and PR integration retained. Platform hardening remains a maintenance concern, not a catalog correctness defect."
       },
       "licensing": {
-        "status": "implemented on development candidate",
+        "status": "owner-approved and implemented",
         "proposal": "separate prospective owner-held library scope; preserve prior and third-party terms; determine reference-only versus additional copy/adaptation/hosting rights",
         "reviewed_tree_scope": {
           "reference_candidate": "71cd247144ea304ec0884f3424129864f26d56c9",
@@ -1197,7 +1197,7 @@
         "ownership_limit": "No independent title attestation; grant applies only to rights held by owner."
       },
       "coderabbit": {
-        "status": "blocked by provider file-count limit; no review ran",
+        "status": "Optional; provider declined full PR due to file limit; no completed review claimed.",
         "request": "https://github.com/vixttha/README-HQ/pull/172#issuecomment-7545647982",
         "observed_response": "Review skipped: 1125 files exceed the limit of 100.",
         "response_url": "https://github.com/vixttha/README-HQ/pull/172#issuecomment-7545650256",
@@ -1205,7 +1205,7 @@
       },
       "source_review_complete": false,
       "semantic_review_complete": false,
-      "merge": "blocked pending completion and exact candidate qualification",
+      "merge": "Release through PR #172 after exact candidate qualification; canonical branch is the distribution; no main integration or separate package publication.",
       "observability_families": {
         "records_refined": 20,
         "commit_pinned_references": 20,
@@ -1322,6 +1322,38 @@
         "evidence_promotions": 0,
         "source_commit": "f8cddd70cbdf4ea08e5858cb71a7ebae0634e0f6",
         "scope": "All eight Markdown authoring records inspected. Existing reconciled anchor records retained. Cross-host target execution and broader reconciliation remain incomplete."
+      },
+      "bounded_release": {
+        "owner_selected": "Option C",
+        "scope": "Functional release with transparent evidence and bounded material-defect screening; no exhaustive research or semantic uniqueness claim.",
+        "audited_checkpoint": "03e78e84ec302ce20c55f653d465b5b6ec4be1ce",
+        "qualification_run": 48278528823,
+        "regressions": {
+          "ubuntu": 17,
+          "windows": 17
+        },
+        "catalog_screen": {
+          "records": 1138,
+          "unique_ids": 1138,
+          "unique_paths": 1138,
+          "active_techniques": 997,
+          "retired_techniques": 3,
+          "combinations": 107,
+          "presets": 31,
+          "missing_paths": 0,
+          "unindexed_records": 0,
+          "invalid_active_references": 0,
+          "duplicate_active_titles": 0,
+          "duplicate_active_summaries": 0,
+          "missing_active_metadata_fields": 0
+        },
+        "evidence": {
+          "verified": 3,
+          "observed": 33,
+          "unverified": 964
+        },
+        "remaining": "Individual research and semantic refinements continue in future versions; branch-protection administration is unavailable; no CodeRabbit review claimed.",
+        "publication": "README-Technique-Library branch upon qualified integration of PR #172."
       }
     }
   }
