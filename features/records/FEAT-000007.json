@@ -4,8 +4,8 @@
   "title": "Standalone adoption walkthrough",
   "summary": "Describe the steps and expected first result for adopting README HQ in a new repository at a pinned template revision.",
   "kind": "workflow",
-  "lifecycle_status": "proposed",
-  "implementation_status": "not_planned",
+  "lifecycle_status": "in_progress",
+  "implementation_status": "in_progress",
   "idea_ids": [
     "IDEA-000002",
     "IDEA-000005"

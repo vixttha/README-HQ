@@ -4,8 +4,8 @@
   "title": "Theme-aware README image checks",
   "summary": "Report missing light or dark image sources and validate that informative images have accessible names.",
   "kind": "capability",
-  "lifecycle_status": "proposed",
-  "implementation_status": "not_planned",
+  "lifecycle_status": "verified",
+  "implementation_status": "implemented",
   "idea_ids": [
     "IDEA-000006"
   ],
@@ -14,7 +14,11 @@
     "A valid light and dark pair passes and preserves accessible-name checks."
   ],
   "testing": {
-    "status": "untested"
+    "status": "tested",
+    "outcome": "pass",
+    "refs": [
+      "https://github.com/vixttha/README-HQ/actions/runs/48194435904"
+    ]
   },
   "evidence": [
     {

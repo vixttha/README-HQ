@@ -4,8 +4,8 @@
   "title": "Per-task README audit coverage",
   "summary": "Expose whether each requested reader or agent validation ran and what happened, with an explicit result for coverage the validator could not exercise.",
   "kind": "capability",
-  "lifecycle_status": "proposed",
-  "implementation_status": "not_planned",
+  "lifecycle_status": "implemented",
+  "implementation_status": "implemented",
   "idea_ids": [
     "IDEA-000011"
   ],
@@ -15,7 +15,11 @@
     "Record the relevant source SHA and task evidence so readers can review the outcome."
   ],
   "testing": {
-    "status": "untested"
+    "status": "tested",
+    "outcome": "pass",
+    "refs": [
+      "https://github.com/vixttha/README-HQ/actions/runs/48194435904"
+    ]
   },
   "evidence": [
     {

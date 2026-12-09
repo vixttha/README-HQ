@@ -4,8 +4,8 @@
   "title": "Reusable README technique combinations",
   "summary": "Help an adopter choose and adapt a pinned combination from README-Technique-Library. Keep the selection, rationale, and outcome with the project and use README HQ's drafting and verification workflow.",
   "kind": "workflow",
-  "lifecycle_status": "proposed",
-  "implementation_status": "not_planned",
+  "lifecycle_status": "in_progress",
+  "implementation_status": "in_progress",
   "idea_ids": [
     "IDEA-000012",
     "IDEA-000011"

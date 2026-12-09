@@ -4,8 +4,8 @@
   "title": "First-use output receipts",
   "summary": "Capture expected and actual first-use outputs in evidence that identifies the commit, command, and relevant artifact.",
   "kind": "capability",
-  "lifecycle_status": "proposed",
-  "implementation_status": "not_planned",
+  "lifecycle_status": "verified",
+  "implementation_status": "implemented",
   "idea_ids": [
     "IDEA-000003"
   ],
@@ -14,7 +14,11 @@
     "An unchanged pre-existing file fails the generation check for that outcome."
   ],
   "testing": {
-    "status": "untested"
+    "status": "tested",
+    "outcome": "pass",
+    "refs": [
+      "https://github.com/vixttha/README-HQ/actions/runs/48194435904"
+    ]
   },
   "evidence": [
     {

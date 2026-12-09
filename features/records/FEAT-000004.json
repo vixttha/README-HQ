@@ -4,8 +4,8 @@
   "title": "Dedicated README HQ self-use workspace",
   "summary": "Prepare an isolated dogfooding workspace to validate the documented reader and agent paths against README HQ itself.",
   "kind": "workflow",
-  "lifecycle_status": "proposed",
-  "implementation_status": "not_planned",
+  "lifecycle_status": "in_progress",
+  "implementation_status": "in_progress",
   "idea_ids": [
     "IDEA-000001",
     "IDEA-000002",
