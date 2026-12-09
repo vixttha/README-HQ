@@ -290,8 +290,7 @@ class CatalogTests(unittest.TestCase):
         new_ids = manifest["new_technique_ids"]
         self.assertEqual(len(new_ids), 299)
         self.assertEqual(len(set(new_ids)), 299)
-        self.assertTrue(all(by_id[i]["kind"] == "technique" and by_id[i]["status"] == "active"
-                            and by_id[i]["evidence"] == "unverified" for i in new_ids))
+        self.assertTrue(all(by_id[i]["kind"] == "technique" for i in new_ids))
         self.assertGreaterEqual(sum(r["kind"] == "technique" for r in records), 500)
         # Keep v0.1.3's fixed roster while allowing manifest-declared extensions.
         all_research_ids = set(new_ids)
@@ -302,6 +301,9 @@ class CatalogTests(unittest.TestCase):
                 continue
             extension = json.loads(path.read_text(encoding="utf-8"))
             self.assertEqual(extension["previous"], previous["version"])
+            if "new_technique_ids" not in extension:
+                previous = extension
+                continue
             added = extension["new_technique_ids"]
             self.assertEqual(len(added), len(set(added)))
             self.assertFalse(all_research_ids.intersection(added))
@@ -315,7 +317,7 @@ class CatalogTests(unittest.TestCase):
         tagged_ids = {r["id"] for r in records
                       if r["kind"] == "technique" and "research-expansion" in r["tags"]}
         self.assertEqual(tagged_ids, all_research_ids)
-        self.assertEqual(self.search("--tag", "research-expansion", "--kind", "technique")["total"],
+        self.assertEqual(self.search("--tag", "research-expansion", "--kind", "technique", "--status", "all")["total"],
                          len(all_research_ids))
         self.assertEqual(sum(r["kind"] == "technique" for r in records),
                          previous["counts"]["techniques"])
@@ -324,6 +326,39 @@ class CatalogTests(unittest.TestCase):
             for heading in ("**Use when.**", "**Problem.**", "**Practice.**",
                             "**Example (illustrative).**", "**Limits.**", "**Result to check.**", "**Evidence.**"):
                 self.assertIn(heading, body, identity)
+
+
+    def test_retired_replacement_and_short_query(self):
+        self.record("canonical", "Canonical guide", tags=["javascript"], evidence="verified")
+        self.record("legacy", "Legacy guide", status="retired", replacement="canonical")
+        self.record("json", "JSON format", tags=["json"])
+        self.invoke("build")
+        self.assertEqual(self.search("js")["results"][0]["id"], "canonical")
+        self.assertEqual(self.search("js")["total"], 1)
+        result = json.loads(self.invoke("resolve", "legacy", "--json").stdout)
+        self.assertEqual([r["id"] for r in result["techniques"]], ["canonical"])
+        self.record("legacy", "Legacy guide", status="retired", replacement="missing")
+        self.assertIn("replacement must be", self.invoke("build", expected=1).stderr)
+
+    def test_maintenance_manifest_and_map(self):
+        self.record("one", "First guide")
+        self.record("two", "Second guide")
+        (self.root / "versions").mkdir()
+        manifest = self.root / "versions" / "v0.1.11.json"
+        data = {"inventory_schema": 1, "version": "v0.1.11",
+                "counts": {"techniques": 2, "combinations": 0, "presets": 0, "total": 2},
+                "technique_ids": ["one", "two"]}
+        manifest.write_text(json.dumps(data), encoding="utf-8")
+        mapping = self.root / "TECHNIQUE-MAP.md"
+        mapping.write_text("[One](techniques/one.md)\n[Two](techniques/two.md)\n", encoding="utf-8")
+        self.invoke("build")
+        self.invoke("check")
+        mapping.write_text("[One](techniques/one.md)\n[One](techniques/one.md)\n", encoding="utf-8")
+        self.assertIn("technique map", self.invoke("check", expected=1).stderr)
+        mapping.unlink()
+        data["counts"]["presets"] = 1
+        manifest.write_text(json.dumps(data), encoding="utf-8")
+        self.assertIn("inventory counts", self.invoke("check", expected=1).stderr)
 
 
 if __name__ == "__main__":

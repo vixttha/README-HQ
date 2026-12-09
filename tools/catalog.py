@@ -63,7 +63,7 @@ def read_record(path, kind):
         raise ValueError("expected a catalog metadata comment followed by Markdown")
     data = json.loads(header, object_pairs_hook=unique_keys)
     fields = FIELDS | ({"steps"} if kind in ("combination", "preset") else set())
-    if not isinstance(data, dict) or data.keys() - {"use_when"} != fields:
+    if not isinstance(data, dict) or data.keys() - {"use_when", "replacement"} != fields:
         raise ValueError(f"expected metadata keys {', '.join(sorted(fields))}")
     for key, limit in (("title", 100), ("summary", 200), ("use_when", 200)):
         if key not in data:
@@ -91,6 +91,8 @@ def read_record(path, kind):
         raise ValueError("tags must be lowercase slugs")
     if data["evidence"] not in EVIDENCE or data["status"] not in STATUSES:
         raise ValueError("unknown evidence level or lifecycle status")
+    if "replacement" in data and (data["status"] != "retired" or not isinstance(data["replacement"], str) or not SLUG.fullmatch(data["replacement"])):
+        raise ValueError("replacement must name a canonical record for a retired record")
     if kind in ("combination", "preset") and (len(data["steps"]) < 2 or any(not SLUG.fullmatch(step) for step in data["steps"])):
         raise ValueError(f"a {kind} needs at least two distinct record IDs in order")
     return Record(path.stem, f"{path.parent.name}/{path.name}", kind, data)
@@ -100,6 +102,8 @@ def load_records(root):
     records, names = {}, {}
     for directory, kind in DIRECTORIES.items():
         folder = root / directory
+        if folder.is_symlink():
+            raise ValueError(f"{directory} must not be a symlink")
         if not folder.exists():
             continue
         for path in sorted(folder.iterdir()):
@@ -123,6 +127,11 @@ def load_records(root):
             except (OSError, ValueError) as exc:
                 raise ValueError(f"{directory}/{path.name}: {exc}") from exc
     for record in records.values():
+        replacement = record.metadata.get("replacement")
+        if replacement:
+            target = records.get(replacement)
+            if not target or target.kind != record.kind or target.metadata["status"] != "active":
+                raise ValueError(f"{record.path}: replacement must be an active record of the same kind")
         for step in record.metadata.get("steps", []):
             target = records.get(step)
             allowed = ("technique",) if record.kind == "combination" else ("technique", "combination")
@@ -134,9 +143,19 @@ def load_records(root):
     return sorted(records.values(), key=lambda record: (normalize(record.metadata["title"]), record.id))
 
 
+QUERY_SYNONYMS = {
+    "nodejs": "node js", "k8s": "kubernetes",
+    "a11y": "accessibility", "c sharp": "csharp", "continuous integration": "ci cd",
+    "ai agent": "agent", "js": "javascript",
+}
+
+
 def search(records, query, task, kind, tag, evidence, status):
     query = normalize(query)
+    query = QUERY_SYNONYMS.get(query, query)
     terms = query.split()
+    def matches_term(term, word):
+        return word == term if len(term) <= 2 else word.startswith(term)
     matches = []
     for record in records:
         data = record.metadata
@@ -147,23 +166,26 @@ def search(records, query, task, kind, tag, evidence, status):
         names = [normalize(name) for name in (record.id, data["title"], *data["aliases"])]
         primary = " ".join(names + [normalize(tag) for tag in data["tags"]]).split()
         words = primary + normalize(data["summary"] + " " + data.get("use_when", "")).split()
-        if not all(any(word.startswith(term) for word in words) for term in terms):
+        if not all(any(matches_term(term, word) for word in words) for term in terms):
             continue
         score = 0
         if query and query in names:
             score = 2
-        elif terms and all(any(word.startswith(term) for word in primary) for term in terms):
+        elif terms and all(any(matches_term(term, word) for word in primary) for term in terms):
             score = 1
-        matches.append((score, record))
-    return [record for _, record in sorted(matches, key=lambda match: -match[0])]
+        evidence_rank = {"verified": 2, "observed": 1, "unverified": 0}[data["evidence"]] if terms else 0
+        matches.append(((score, evidence_rank), record))
+    return [record for _, record in sorted(matches, key=lambda match: match[0], reverse=True)]
 
 
 def resolve(records, identity):
     """Expand a selected record to ordered, distinct techniques without side effects."""
     by_id = {record.id: record for record in records}
     record = by_id.get(identity)
+    if record and record.metadata["status"] == "retired" and record.metadata.get("replacement"):
+        record = by_id[record.metadata["replacement"]]
     if not record or record.metadata["status"] != "active":
-        raise ValueError("unknown or retired record: " + identity)
+        raise ValueError("unknown or retired record without replacement: " + identity)
     result = {}
     def visit(item):
         if item.kind == "technique":
@@ -194,6 +216,37 @@ def check_baseline(root, records):
             or any(not isinstance(identity, str) or identity not in known for identity in ids)
             or len(set(ids)) != len(ids)):
         raise ValueError("v0.0.1 must reference its pinned baseline and 144 distinct technique IDs")
+
+
+def check_current_inventory(root, records):
+    """Check a declared maintenance snapshot independently of historical evidence/status."""
+    manifests = []
+    for path in (root / "versions").glob("v*.json"):
+        data = json.loads(path.read_text(encoding="utf-8"), object_pairs_hook=unique_keys)
+        if isinstance(data, dict) and data.get("inventory_schema") == 1:
+            version = tuple(int(part) for part in path.stem[1:].split("."))
+            if data.get("version") != path.stem:
+                raise ValueError("maintenance manifest version disagrees with filename")
+            manifests.append((version, data))
+    if manifests:
+        _, current = max(manifests, key=lambda item: item[0])
+        counts = {directory: sum(r.kind == kind for r in records) for directory, kind in DIRECTORIES.items()}
+        counts["total"] = len(records)
+        if current.get("counts") != counts:
+            raise ValueError("current inventory counts disagree with records")
+        techniques = {r.id for r in records if r.kind == "technique"}
+        roster = current.get("technique_ids", [])
+        if not isinstance(roster, list) or len(roster) != len(techniques) or set(roster) != techniques:
+            raise ValueError("current technique roster disagrees with records")
+        active = sum(r.kind == "technique" and r.metadata["status"] == "active" for r in records)
+        if current.get("active_techniques", active) != active or current.get("retired_techniques", len(techniques) - active) != len(techniques) - active:
+            raise ValueError("current lifecycle counts disagree with records")
+    path = root / "TECHNIQUE-MAP.md"
+    if path.is_file():
+        links = re.findall(r"\]\(techniques/([a-z0-9-]+)\.md\)", path.read_text(encoding="utf-8"))
+        identities = {r.id for r in records if r.kind == "technique"}
+        if len(links) != len(identities) or set(links) != identities:
+            raise ValueError("technique map must link each technique exactly once")
 
 
 def markdown(text):
@@ -353,6 +406,7 @@ def main():
             return 0
         if args.command != "search":
             check_baseline(ROOT, records)
+            check_current_inventory(ROOT, records)
             sync_pages(ROOT, pages(records), check=args.command == "check")
             print(f"{args.command}: {len(records)} records, {len(TASKS)} task indexes")
             return 0
