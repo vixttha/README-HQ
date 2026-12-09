@@ -1301,6 +1301,16 @@
           "spdx/spdx-spec": "bc6f1c0bb3cc5a84fc665df11819a1d3af51b42d"
         },
         "scope": "Bounded claim and semantic reconciliation across two families. Remaining full source and semantic review incomplete."
+      },
+      "cli_search_followup": {
+        "records_refined": 10,
+        "problem_rewrites": 10,
+        "source_references_commit_pinned": 10,
+        "reader_checks_rewritten": 10,
+        "limits_rewritten": 10,
+        "evidence_promotions": 0,
+        "source_commit": "3e85c6c148fdce38a99ceeb9d2780dc7b03b4a4f",
+        "scope": "All ten CLI search records. Target execution and broader source/semantic review remain incomplete."
       }
     }
   }

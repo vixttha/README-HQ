@@ -20,16 +20,18 @@
 
 **Use when.** Search results depend on multiple exclusion sources.
 
-**Problem.** Search results depend on multiple exclusion sources. An unexplained boundary makes the reader's next action or interpretation ambiguous.
+**Problem.** A match may be absent because conflicting ignore rules excluded its path, not because the pattern was wrong.
 
 **Practice.** Name supported exclusion sources and their precedence for a representative conflicting rule.
 
 **Example (illustrative).** A project-local ignore rule and a global ignore rule may affect the same fixture.
 
-**Limits.** Apply only to the behavior actually supported by the target and its selected version. Do not present illustrative values as observed results.
+**Limits.** Rule nesting and explicit command flags can change the effective path set; keep the example confined to a known directory. The example and proposed check are not target execution evidence.
 
-**Result to check.** Use a controlled directory and compare the documented rule precedence.
+**Result to check.** In a disposable Git fixture place a marker in a file excluded by .gitignore, override it using .ignore, and compare with a conflicting .rgignore rule; inspect rg --files.
 
-**Evidence.** [Primary research lead](https://github.com/BurntSushi/ripgrep/blob/master/GUIDE.md). Original adaptation proposal; the cited guide or repository informs the practice, not an independent target execution witness.
+**Evidence.** [Inspected pinned source documentation](https://github.com/BurntSushi/ripgrep/blob/3e85c6c148fdce38a99ceeb9d2780dc7b03b4a4f/GUIDE.md#L176-L202). Original documentation adaptation; target-specific effectiveness is unverified.
 
-**Source reconciliation (2026-12-08).** [Automatic filtering](https://github.com/BurntSushi/ripgrep/blob/3e85c6c148fdce38a99ceeb9d2780dc7b03b4a4f/GUIDE.md#L176-L201). The guide describes default exclusions; precedence needs the exact rule combination and version to be checked. Reference supports the stated mechanism only; no target execution or observed README outcome is asserted.
+**Source reconciliation (2026-12-09).** The guide orders .rgignore above .ignore above gitignore for conflicting rules. This supports the documented mechanism, not a target execution or reader outcome.
+
+**Related technique.** [show hidden file inclusion explicitly](show-hidden-file-inclusion-explicitly.md). Ignore-rule precedence is distinct from hidden-path filtering.

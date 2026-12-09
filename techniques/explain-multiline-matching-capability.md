@@ -20,16 +20,18 @@
 
 **Use when.** A query may span line boundaries.
 
-**Problem.** A query may span line boundaries. An unexplained boundary makes the reader's next action or interpretation ambiguous.
+**Problem.** A pattern intended to cross a newline may fail under line-oriented search.
 
 **Practice.** State whether matches can cross lines and what supported mode changes that behavior.
 
 **Example (illustrative).** A fixture containing a two-line phrase is searched with and without multiline mode.
 
-**Limits.** Apply only to the behavior actually supported by the target and its selected version. Do not present illustrative values as observed results.
+**Limits.** Allowing cross-line matches does not automatically change dot semantics or guarantee streaming memory usage. The example and proposed check are not target execution evidence.
 
-**Result to check.** The reader can reproduce which mode returns the intended match.
+**Result to check.** Create a two-line alpha/beta fixture and compare a regex containing an explicit newline with and without -U; record errors as well as matches.
 
-**Evidence.** [Primary research lead](https://github.com/BurntSushi/ripgrep/blob/master/GUIDE.md). Original adaptation proposal; the cited guide or repository informs the practice, not an independent target execution witness.
+**Evidence.** [Inspected pinned source documentation](https://github.com/BurntSushi/ripgrep/blob/3e85c6c148fdce38a99ceeb9d2780dc7b03b4a4f/GUIDE.md#L1017). Original documentation adaptation; target-specific effectiveness is unverified.
 
-**Source reconciliation (2026-12-08).** [multiline flag summary](https://github.com/BurntSushi/ripgrep/blob/3e85c6c148fdce38a99ceeb9d2780dc7b03b4a4f/GUIDE.md#L1017). The guide explicitly names the mode allowing cross-line matching. Observed in pinned source documentation; reader outcome not executed.
+**Source reconciliation (2026-12-09).** The multiline option permits matches to span lines. This supports the documented mechanism, not a target execution or reader outcome.
+
+**Related technique.** [explain literal versus pattern matching](explain-literal-versus-pattern-matching.md). The match boundary is separate from whether a query is a literal or regex.

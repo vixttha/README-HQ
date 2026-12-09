@@ -20,16 +20,18 @@
 
 **Use when.** A search intentionally excludes hidden paths by default.
 
-**Problem.** A search intentionally excludes hidden paths by default. An unexplained boundary makes the reader's next action or interpretation ambiguous.
+**Problem.** A default recursive search can miss hidden configuration files without signaling that its path scope was restricted.
 
 **Practice.** Name the hidden-file behavior and the supported opt-in when the reader needs those files.
 
 **Example (illustrative).** A normal search omits a hidden fixture; the documented inclusion mode finds it.
 
-**Limits.** Apply only to the behavior actually supported by the target and its selected version. Do not present illustrative values as observed results.
+**Limits.** Hidden inclusion does not independently disable ignore rules or binary filtering. Do not search real secret files for an example. The example and proposed check are not target execution evidence.
 
-**Result to check.** Run both modes against the same synthetic directory.
+**Result to check.** Create visible and hidden files with the same harmless marker; compare recursive searches with and without --hidden, then check an explicit hidden-file path.
 
-**Evidence.** [Primary research lead](https://github.com/BurntSushi/ripgrep/blob/master/GUIDE.md). Original adaptation proposal; the cited guide or repository informs the practice, not an independent target execution witness.
+**Evidence.** [Inspected pinned source documentation](https://github.com/BurntSushi/ripgrep/blob/3e85c6c148fdce38a99ceeb9d2780dc7b03b4a4f/GUIDE.md#L176-L202). Original documentation adaptation; target-specific effectiveness is unverified.
 
-**Source reconciliation (2026-12-08).** [automatic filtering](https://github.com/BurntSushi/ripgrep/blob/3e85c6c148fdce38a99ceeb9d2780dc7b03b4a4f/GUIDE.md#L176-L201). The guide identifies hidden-file defaults and an opt-in flag. Observed in pinned source documentation; reader outcome not executed.
+**Source reconciliation (2026-12-09).** The guide lists hidden-file filtering separately and documents --hidden as the opt-in. This supports the documented mechanism, not a target execution or reader outcome.
+
+**Related technique.** [explain search exclusion precedence](explain-search-exclusion-precedence.md). Hidden-path visibility is distinct from ignore-rule precedence.

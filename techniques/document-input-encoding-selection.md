@@ -20,16 +20,18 @@
 
 **Use when.** A tool reads text that may use different encodings.
 
-**Problem.** A tool reads text that may use different encodings. An unexplained boundary makes the reader's next action or interpretation ambiguous.
+**Problem.** A visually identical string can use different bytes, so a correct query may miss an encoded file.
 
 **Practice.** Identify supported automatic detection and explicit encoding overrides; use an example with known encoding.
 
 **Example (illustrative).** A UTF-16 fixture is read using the documented encoding option when necessary.
 
-**Limits.** Apply only to the behavior actually supported by the target and its selected version. Do not present illustrative values as observed results.
+**Limits.** BOM detection is not universal encoding identification; replacement of invalid data and explicit overrides can change matches. The example and proposed check are not target execution evidence.
 
-**Result to check.** Search a known encoded fixture and confirm the expected match.
+**Result to check.** Create harmless UTF-8 and UTF-16 fixtures, including a BOM-free file, and compare automatic and explicitly selected encodings against a known non-ASCII string.
 
-**Evidence.** [Primary research lead](https://github.com/BurntSushi/ripgrep/blob/master/GUIDE.md). Original adaptation proposal; the cited guide or repository informs the practice, not an independent target execution witness.
+**Evidence.** [Inspected pinned source documentation](https://github.com/BurntSushi/ripgrep/blob/3e85c6c148fdce38a99ceeb9d2780dc7b03b4a4f/GUIDE.md#L643-L680). Original documentation adaptation; target-specific effectiveness is unverified.
 
-**Source reconciliation (2026-12-08).** [File encoding](https://github.com/BurntSushi/ripgrep/blob/3e85c6c148fdce38a99ceeb9d2780dc7b03b4a4f/GUIDE.md#L629). The guide has a dedicated encoding section; check the actual file encoding and flag support. Reference supports the stated mechanism only; no target execution or observed README outcome is asserted.
+**Source reconciliation (2026-12-09).** Automatic mode recognizes UTF-16 BOMs; explicit encoding supports transcoding, while none disables encoding processing. This supports the documented mechanism, not a target execution or reader outcome.
+
+**Related technique.** [explain binary detection boundaries](explain-binary-detection-boundaries.md). Text decoding is separate from binary detection during search.

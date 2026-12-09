@@ -21,14 +21,18 @@
 
 **Use when.** An automated search consumes exit status.
 
-**Problem.** An automated search consumes exit status. An unexplained boundary makes the reader's next action or interpretation ambiguous.
+**Problem.** A script can incorrectly report an input error as a successful search with zero matches.
 
 **Practice.** Document separate outcome meanings and stable stderr or status behavior where available.
 
 **Example (illustrative).** An empty match set is not the same outcome as an unreadable input error.
 
-**Limits.** Apply only to the behavior actually supported by the target and its selected version. Do not present illustrative values as observed results.
+**Limits.** Do not assume every command uses these codes; quiet mode can suppress the error outcome when a match is found. The example and proposed check are not target execution evidence.
 
-**Result to check.** Run no-match and invalid-input fixtures and compare documented statuses.
+**Result to check.** Use a known text fixture, absent pattern and nonexistent explicit input. Record stdout, stderr and exit status separately for each.
 
-**Evidence.** [Primary research lead](https://github.com/BurntSushi/ripgrep/blob/master/GUIDE.md). Original adaptation proposal; the cited guide or repository informs the practice, not an independent target execution witness.
+**Evidence.** [Inspected pinned source documentation](https://github.com/BurntSushi/ripgrep/blob/3e85c6c148fdce38a99ceeb9d2780dc7b03b4a4f/crates/core/flags/doc/template.rg.1#L126-L142). Original documentation adaptation; target-specific effectiveness is unverified.
+
+**Source reconciliation (2026-12-09).** For an ordinary search the manual defines 0 for match, 1 for no match, 2 for error, with a quiet-mode exception when a match was found. This supports the documented mechanism, not a target execution or reader outcome.
+
+**Related technique.** [explain search exclusion precedence](explain-search-exclusion-precedence.md). Result classification is different from which paths were eligible for search.

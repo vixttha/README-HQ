@@ -20,16 +20,18 @@
 
 **Use when.** A search language interprets special characters.
 
-**Problem.** A search language interprets special characters. An unexplained boundary makes the reader's next action or interpretation ambiguous.
+**Problem.** A punctuation character in a search term can act as a regex metacharacter rather than its literal value.
 
 **Practice.** Show when a query is literal versus a pattern and give the supported literal-mode route.
 
 **Example (illustrative).** Search for a literal period rather than using it as a regular-expression wildcard.
 
-**Limits.** Apply only to the behavior actually supported by the target and its selected version. Do not present illustrative values as observed results.
+**Limits.** Shell expansion is a separate interpretation layer; quote for the actual shell and avoid assuming literal mode changes case handling. The example and proposed check are not target execution evidence.
 
-**Result to check.** A controlled fixture distinguishes the two modes.
+**Result to check.** Create lines a.b and axb; compare rg 'a.b' with rg -F 'a.b' using appropriate shell quoting.
 
-**Evidence.** [Primary research lead](https://github.com/BurntSushi/ripgrep/blob/master/GUIDE.md). Original adaptation proposal; the cited guide or repository informs the practice, not an independent target execution witness.
+**Evidence.** [Inspected pinned source documentation](https://github.com/BurntSushi/ripgrep/blob/3e85c6c148fdce38a99ceeb9d2780dc7b03b4a4f/GUIDE.md#L1004-L1006). Original documentation adaptation; target-specific effectiveness is unverified.
 
-**Source reconciliation (2026-12-08).** [fixed-strings flag summary](https://github.com/BurntSushi/ripgrep/blob/3e85c6c148fdce38a99ceeb9d2780dc7b03b4a4f/GUIDE.md#L1004). The guide explicitly distinguishes literal matching from regular-expression matching. Observed in pinned source documentation; reader outcome not executed.
+**Source reconciliation (2026-12-09).** The fixed-strings option disables regex matching for the supplied pattern. This supports the documented mechanism, not a target execution or reader outcome.
+
+**Related technique.** [document case matching policy](document-case-matching-policy.md). Pattern grammar is independent of case policy.

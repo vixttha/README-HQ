@@ -20,16 +20,18 @@
 
 **Use when.** A search tool treats binary content differently from text.
 
-**Problem.** A search tool treats binary content differently from text. An unexplained boundary makes the reader's next action or interpretation ambiguous.
+**Problem.** A NUL byte can cause directory searches to stop early, even if later bytes would match.
 
 **Practice.** Describe the detection criterion or documented behavior and the supported binary search mode, if any.
 
 **Example (illustrative).** A fixture containing a NUL byte is handled differently from a plain text fixture.
 
-**Limits.** Apply only to the behavior actually supported by the target and its selected version. Do not present illustrative values as observed results.
+**Limits.** Text mode may expose control bytes or consume substantial memory; do not dump arbitrary binary contents to a terminal. The example and proposed check are not target execution evidence.
 
-**Result to check.** Inspect the documented result and exit behavior for both fixture types.
+**Result to check.** Create a small fixture containing NUL and a later marker; compare recursive, explicit-file and --binary searches and capture any warning.
 
-**Evidence.** [Primary research lead](https://github.com/BurntSushi/ripgrep/blob/master/GUIDE.md). Original adaptation proposal; the cited guide or repository informs the practice, not an independent target execution witness.
+**Evidence.** [Inspected pinned source documentation](https://github.com/BurntSushi/ripgrep/blob/3e85c6c148fdce38a99ceeb9d2780dc7b03b4a4f/GUIDE.md#L725-L767). Original documentation adaptation; target-specific effectiveness is unverified.
 
-**Source reconciliation (2026-12-08).** [automatic filtering and binary data](https://github.com/BurntSushi/ripgrep/blob/3e85c6c148fdce38a99ceeb9d2780dc7b03b4a4f/GUIDE.md#L176-L201). The guide identifies the NUL-byte heuristic and binary filtering; actual output varies with mode. Observed in pinned source documentation; reader outcome not executed.
+**Source reconciliation (2026-12-09).** The guide distinguishes default recursive filtering, binary mode and text mode; directly named binary files do not follow the same default as recursive traversal. This supports the documented mechanism, not a target execution or reader outcome.
+
+**Related technique.** [document input encoding selection](document-input-encoding-selection.md). Binary classification is distinct from selecting a character encoding.

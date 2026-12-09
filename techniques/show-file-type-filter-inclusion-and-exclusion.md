@@ -20,16 +20,18 @@
 
 **Use when.** A search supports named file-type filters.
 
-**Problem.** A search supports named file-type filters. An unexplained boundary makes the reader's next action or interpretation ambiguous.
+**Problem.** A named file type can cover more extensions or globs than its everyday name implies.
 
 **Practice.** Explain the filter's mapping to file patterns and the difference between include and exclude selections.
 
 **Example (illustrative).** A Python-only search includes sample Python files while excluding JavaScript fixtures.
 
-**Limits.** Apply only to the behavior actually supported by the target and its selected version. Do not present illustrative values as observed results.
+**Limits.** Type rules classify paths, not file content, and custom type definitions may alter the result. The example and proposed check are not target execution evidence.
 
-**Result to check.** Inspect the returned paths against the controlled file set.
+**Result to check.** Use .py and .js fixtures containing the same marker; inspect --type-list and compare -tpy and -Tpy returned paths.
 
-**Evidence.** [Primary research lead](https://github.com/BurntSushi/ripgrep/blob/master/GUIDE.md). Original adaptation proposal; the cited guide or repository informs the practice, not an independent target execution witness.
+**Evidence.** [Inspected pinned source documentation](https://github.com/BurntSushi/ripgrep/blob/3e85c6c148fdce38a99ceeb9d2780dc7b03b4a4f/GUIDE.md#L335-L378). Original documentation adaptation; target-specific effectiveness is unverified.
 
-**Source reconciliation (2026-12-08).** [Manual filtering: file types](https://github.com/BurntSushi/ripgrep/blob/3e85c6c148fdce38a99ceeb9d2780dc7b03b4a4f/GUIDE.md#L266). The guide explains file-type filtering in its dedicated section. Reference supports the stated mechanism only; no target execution or observed README outcome is asserted.
+**Source reconciliation (2026-12-09).** The type flag selects a named glob set; type-not excludes a named set, and type-list exposes definitions. This supports the documented mechanism, not a target execution or reader outcome.
+
+**Related technique.** [explain search exclusion precedence](explain-search-exclusion-precedence.md). Named type sets differ from ignore-rule priority.
