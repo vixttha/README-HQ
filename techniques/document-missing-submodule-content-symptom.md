@@ -30,6 +30,6 @@
 
 **Limits.** Inspect exact parent and dependency refs and authorized object access. Test initialization or fetch in an isolated checkout; do not advance a dependency pin when the reader only intends to materialize it. The illustrative example is not an executed result.
 
-**Result to check.** Compare a disposable checkout before and after initialization.
+**Result to check.** In an authorized disposable checkout, compare `git submodule status -- path/to/child` before and after `git submodule update --init --checkout -- path/to/child`. Verify the expected child file and recorded commit.
 
-**Evidence.** [Primary research lead](https://git-scm.com/docs/gitsubmodules). Proposed documentation adaptation, not an independently executed target check.
+**Evidence.** [Git manual, live reference](https://git-scm.com/docs/git-submodule) — Status; update --init. Status marks uninitialized children and update can initialize them. Mechanism inspected; README adoption and target execution remain unverified.

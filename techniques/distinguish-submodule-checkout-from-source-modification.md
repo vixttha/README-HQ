@@ -30,6 +30,6 @@
 
 **Limits.** Inspect exact parent and dependency refs and authorized object access. Test initialization or fetch in an isolated checkout; do not advance a dependency pin when the reader only intends to materialize it. The illustrative example is not an executed result.
 
-**Result to check.** Check child status and parent gitlink before and after read-only inspection.
+**Result to check.** Record `git submodule status`, the child `git status --short --branch`, and parent `git diff --submodule` before and after inspection. Confirm the child revision and parent pin have not changed.
 
-**Evidence.** [Primary research lead](https://git-scm.com/docs/gitsubmodules). Proposed documentation adaptation, not an independently executed target check.
+**Evidence.** [Git manual, live reference](https://git-scm.com/docs/git-submodule) — Update: checkout. The default checkout procedure selects the parent-recorded child commit without attaching a child branch. Mechanism inspected; README adoption and target execution remain unverified.

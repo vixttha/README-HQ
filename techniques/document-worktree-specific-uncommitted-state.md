@@ -30,6 +30,6 @@
 
 **Limits.** Use a disposable clone or designated worktree for removal, checkout and recovery examples. Inspect uncommitted changes and shared refs before any state-changing step. The illustrative example is not an executed result.
 
-**Result to check.** Inspect both working directory statuses independently.
+**Result to check.** Use `git worktree list --porcelain` to identify paths; run `git -C path/to/worktree status --porcelain` for each relevant path. Report inaccessible paths as unknown rather than clean.
 
-**Evidence.** [Primary research lead](https://git-scm.com/docs/git-worktree). Proposed documentation adaptation, not an independently executed target check.
+**Evidence.** [Git manual, version-specific edition](https://git-scm.com/docs/git-worktree/2.48.0) — Add; refs. Linked worktrees have separate index and HEAD state. Mechanism inspected; README adoption and target execution remain unverified.

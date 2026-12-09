@@ -1054,6 +1054,16 @@
     "optional_presets_reviewed": 31,
     "optional_specialist_links": 93,
     "optional_specialist_unique_ids": 74,
-    "optional_previously_unreferenced_ids": 72
+    "optional_previously_unreferenced_ids": 72,
+    "git_mechanism_followup": {
+      "previous_edition_specific_notes": 10,
+      "additional_notes": 10,
+      "additional_reader_checks": 10,
+      "corrected_retention_notes": 1,
+      "additional_edition_specific_notes": 4,
+      "additional_live_notes": 6,
+      "evidence_promotions": 0,
+      "scope": "Git mechanisms only; no exhaustive source or semantic closure."
+    }
   }
 }

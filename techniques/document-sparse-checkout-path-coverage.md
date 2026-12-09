@@ -30,6 +30,6 @@
 
 **Limits.** Use a disposable clone or designated worktree for removal, checkout and recovery examples. Inspect uncommitted changes and shared refs before any state-changing step. The illustrative example is not an executed result.
 
-**Result to check.** Inspect sparse selection and verify required task inputs exist.
+**Result to check.** List the selection with `git sparse-checkout list`, enumerate the files required by the documented task, and verify that each is present and readable before attempting the task. Record omissions separately.
 
-**Evidence.** [Primary research lead](https://git-scm.com/docs/git-worktree). Proposed documentation adaptation, not an independently executed target check.
+**Evidence.** [Git manual, live reference](https://git-scm.com/docs/git-sparse-checkout) — Commands: list and set. The list command exposes the configured sparse directories or patterns. Mechanism inspected; README adoption and target execution remain unverified.

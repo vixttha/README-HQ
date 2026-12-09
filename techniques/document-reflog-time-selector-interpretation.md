@@ -32,6 +32,6 @@
 
 **Limits.** Reflogs are repository-local and subject to expiration. Inspect objects without changing references first, and use an isolated recovery branch when needed; do not promise remote recovery of a missing local reflog. The example is illustrative, not an executed result.
 
-**Result to check.** Verify the resolved commit before any recovery.
+**Result to check.** Inspect `git reflog show HEAD`, resolve a selected entry with `git rev-parse --verify 'HEAD@{1}^{commit}'` and record the full object ID. Do not publish the relative selector as a stable identifier.
 
-**Evidence.** [Primary research lead](https://git-scm.com/docs/git-reflog). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
+**Evidence.** [Git manual, version-specific edition](https://git-scm.com/docs/gitrevisions/2.39.3) — Specifying revisions. Date and ordinal selectors refer to earlier local reference values, not commit creation times. Mechanism inspected; README adoption and target execution remain unverified.

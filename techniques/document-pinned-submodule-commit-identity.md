@@ -30,6 +30,6 @@
 
 **Limits.** Inspect exact parent and dependency refs and authorized object access. Test initialization or fetch in an isolated checkout; do not advance a dependency pin when the reader only intends to materialize it. The illustrative example is not an executed result.
 
-**Result to check.** Compare the recorded gitlink and initialized child checkout.
+**Result to check.** Compare `git ls-tree HEAD -- path/to/child`, `git submodule status --cached -- path/to/child`, and `git -C path/to/child rev-parse HEAD`; distinguish a staged parent pin from the committed pin.
 
-**Evidence.** [Primary research lead](https://git-scm.com/docs/gitsubmodules). Proposed documentation adaptation, not an independently executed target check.
+**Evidence.** [Git manual, live reference](https://git-scm.com/docs/git-submodule) — Status --cached. The cached status reports the recorded child commit rather than the child's current checkout. Mechanism inspected; README adoption and target execution remain unverified.

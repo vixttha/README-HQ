@@ -34,4 +34,4 @@
 
 **Result to check.** Inspect `git config --get-regexp '^gc\..*reflogexpire'` and `git reflog show HEAD`; account for absent overrides and ref-specific settings. Report entries actually present rather than promising recovery until a stated date.
 
-**Evidence.** [Git manual, version-specific edition](https://git-scm.com/docs/git-reflog/2.50.0) — Options for expire. The manual specifies separate age policies for reachable and unreachable entries; the defaults are 90 and 30 days respectively. This supports the underlying mechanism, not an observed README adoption or executed target result; the technique remains unverified.
+**Evidence.** [Git manual, version-specific edition](https://git-scm.com/docs/git-reflog/2.50.0) — Options for expire. The default general expiration is 90 days; unreachable entries are eligible for earlier expiration after 30 days. Both policies may be overridden. This supports the underlying mechanism, not an observed README adoption or executed target result; the technique remains unverified.

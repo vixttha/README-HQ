@@ -30,6 +30,6 @@
 
 **Limits.** Use a disposable clone or designated worktree for removal, checkout and recovery examples. Inspect uncommitted changes and shared refs before any state-changing step. The illustrative example is not an executed result.
 
-**Result to check.** Inspect its worktree status and avoid treating absence as deletion authority.
+**Result to check.** Read `git worktree list --porcelain` for the lock and reason, and use `git worktree prune --dry-run --verbose` only for nonmutating inspection. Do not unlock or remove an unavailable worktree without authorization.
 
-**Evidence.** [Primary research lead](https://git-scm.com/docs/git-worktree). Proposed documentation adaptation, not an independently executed target check.
+**Evidence.** [Git manual, version-specific edition](https://git-scm.com/docs/git-worktree/2.48.0) — Lock; list. A lock protects worktree administration against automatic pruning and can include a reason. Mechanism inspected; README adoption and target execution remain unverified.

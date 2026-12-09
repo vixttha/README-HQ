@@ -30,6 +30,6 @@
 
 **Limits.** Use a disposable clone or designated worktree for removal, checkout and recovery examples. Inspect uncommitted changes and shared refs before any state-changing step. The illustrative example is not an executed result.
 
-**Result to check.** Compare committed tree identity with working directory selection.
+**Result to check.** Compare `git ls-tree HEAD -- path/to/file`, `git sparse-checkout list`, and actual file presence. Where supported, use `git sparse-checkout check-rules` with the path on standard input. Do not diagnose deletion from absence alone.
 
-**Evidence.** [Primary research lead](https://git-scm.com/docs/git-worktree). Proposed documentation adaptation, not an independently executed target check.
+**Evidence.** [Git manual, live reference](https://git-scm.com/docs/git-sparse-checkout) — Commands: list, check-rules. Sparse rules select working-directory paths; excluded content can still belong to the commit. Mechanism inspected; README adoption and target execution remain unverified.

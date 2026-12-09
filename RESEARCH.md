@@ -492,3 +492,18 @@ Reviewed ten existing technique records against four version-specific Git manual
 - [document-branch-checkout-exclusivity](techniques/document-branch-checkout-exclusivity.md)
 - [document-local-conflict-resolution-cache-boundary](techniques/document-local-conflict-resolution-cache-boundary.md)
 - [document-per-worktree-configuration-scope](techniques/document-per-worktree-configuration-scope.md)
+
+### v0.1.11 Git documentation reconciliation — second pass
+
+Ten additional existing records received specific mechanism references and concrete proposed reader checks; one prior reflog retention note was corrected (general expiry versus earlier unreachable-entry expiry). Sources inspected: edition-specific Git worktree, bisect and revision manuals; live submodule and sparse-checkout manuals. Live references remain mutable. No execution or README adoption claim, evidence promotion, identity change, or ordered-step change. Related records remain separate where the target reader task differs (diagnosis vs selection; pin verification vs upgrade; local state vs shared metadata). Remaining families are outside this batch.
+
+- [distinguish-sparse-omission-from-missing-tracked-files](techniques/distinguish-sparse-omission-from-missing-tracked-files.md)
+- [distinguish-submodule-checkout-from-source-modification](techniques/distinguish-submodule-checkout-from-source-modification.md)
+- [document-missing-submodule-content-symptom](techniques/document-missing-submodule-content-symptom.md)
+- [document-pinned-submodule-commit-identity](techniques/document-pinned-submodule-commit-identity.md)
+- [document-reflog-time-selector-interpretation](techniques/document-reflog-time-selector-interpretation.md)
+- [document-reproducible-regression-search-endpoints](techniques/document-reproducible-regression-search-endpoints.md)
+- [document-sparse-checkout-path-coverage](techniques/document-sparse-checkout-path-coverage.md)
+- [document-submodule-url-resolution](techniques/document-submodule-url-resolution.md)
+- [document-worktree-specific-uncommitted-state](techniques/document-worktree-specific-uncommitted-state.md)
+- [explain-locked-worktree-intent](techniques/explain-locked-worktree-intent.md)

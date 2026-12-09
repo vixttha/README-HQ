@@ -30,6 +30,6 @@
 
 **Limits.** Inspect exact parent and dependency refs and authorized object access. Test initialization or fetch in an isolated checkout; do not advance a dependency pin when the reader only intends to materialize it. The illustrative example is not an executed result.
 
-**Result to check.** Inspect the resolved URL without exposing private access information.
+**Result to check.** In a disposable fork fixture, compare the intended `.gitmodules` URL with the initialized local `submodule.<name>.url` setting. Redact credentials and verify the authorized destination before fetching.
 
-**Evidence.** [Primary research lead](https://git-scm.com/docs/gitsubmodules). Proposed documentation adaptation, not an independently executed target check.
+**Evidence.** [Git manual, live reference](https://git-scm.com/docs/git-submodule) — Init; add. Relative URLs depend on the parent's default remote; initialization can retain pre-existing local configuration. Mechanism inspected; README adoption and target execution remain unverified.
