@@ -20,14 +20,14 @@
 
 **Use when.** One test definition expands into several cases.
 
-**Problem.** A parameterized failure may be impossible to reproduce if the parameter identity and invocation are omitted.
+**Problem.** A failing parameterized case can be hard to reproduce when the identifier is opaque.
 
 **Practice.** Name meaningful parameter values and case identifiers so results can be mapped to tested behavior.
 
 **Example (illustrative).** A parser test identifies separate empty, valid and malformed sample cases.
 
-**Limits.** Keep setup and teardown confined to test-owned resources. Report collected, executed, skipped and failed cases separately; a fixture passing does not establish behavior outside its configured scope. The illustrative example is not an executed result.
+**Limits.** A generated ID may change with parameter ordering or configuration. Parameter values should not expose private data; a single selected case does not cover the parameter matrix. The example is illustrative, not an executed result.
 
-**Result to check.** Compare reported test IDs with the actual parameter set.
+**Result to check.** Declare two synthetic parameter sets with meaningful IDs, collect their node IDs, and execute one exact node ID. Compare the reported input, expected result and outcome without embedding secrets in identifiers.
 
-**Evidence.** [Primary research lead](https://docs.pytest.org/en/stable/how-to/fixtures.html). Proposed documentation adaptation, not an independently executed target check.
+**Evidence.** [Pytest pinned source](https://github.com/pytest-dev/pytest/blob/26a3e489cd504a7302540d0fd929fa91c54b0b20/doc/en/how-to/parametrize.rst). Parametrization expands a definition into distinct input/expectation cases and can expose explicit case IDs. Source mechanism inspected; target execution and README adoption remain unverified.

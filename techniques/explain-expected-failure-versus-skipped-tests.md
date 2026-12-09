@@ -20,14 +20,14 @@
 
 **Use when.** A suite marks known failures or inapplicable tests.
 
-**Problem.** A skipped test provides no executed outcome, whereas an expected failure exercises a known defect under specified conditions.
+**Problem.** An expected failure or skipped case may be mistaken for a passing assertion.
 
 **Practice.** State why each relevant marker is used and distinguish expected failure, skip and unexpected success.
 
 **Example (illustrative).** A documented unsupported condition is skipped; a known failing case is marked separately.
 
-**Limits.** Keep setup and teardown confined to test-owned resources. Report collected, executed, skipped and failed cases separately; a fixture passing does not establish behavior outside its configured scope. The illustrative example is not an executed result.
+**Limits.** Do not count skipped or expected-failure cases as demonstrated success. Explain whether strict unexpected passes fail the suite and why the marker is present. The example is illustrative, not an executed result.
 
-**Result to check.** Inspect actual result categories and their recorded reasons.
+**Result to check.** Create trusted synthetic skip, xfail and unexpected-pass cases; run `pytest -rxXs` and compare each category. Repeat with explicit strict xfail policy where relevant and record the exit result.
 
-**Evidence.** [Primary research lead](https://docs.pytest.org/en/stable/how-to/fixtures.html). Proposed documentation adaptation, not an independently executed target check.
+**Evidence.** [Pytest pinned source](https://github.com/pytest-dev/pytest/blob/26a3e489cd504a7302540d0fd929fa91c54b0b20/doc/en/how-to/skipping.rst). Skip, expected failure and unexpected pass are separate reported outcomes; strict policy can change suite status. Source mechanism inspected; target execution and README adoption remain unverified.

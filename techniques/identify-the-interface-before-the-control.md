@@ -20,14 +20,14 @@
 
 **Use when.** The same control name appears in several screens.
 
-**Problem.** The same control name appears in several screens. An unexplained boundary makes the reader's next action or interpretation ambiguous.
+**Problem.** A repeated control label may refer to another panel or instance and change the wrong object.
 
 **Practice.** Name the screen or panel before its action so the reader knows which instance to use.
 
 **Example (illustrative).** In the account settings panel, choose Export.
 
-**Limits.** Apply only to the behavior actually supported by the target and its selected version. Do not present illustrative values as observed results.
+**Limits.** Use actual interface names and avoid relying solely on coordinates. A screenshot can supplement but not replace the identifying text. The example is illustrative, not an executed result.
 
-**Result to check.** A reader can locate the intended control without guessing.
+**Result to check.** In a disposable view with two similarly named controls, follow the written interface context and label; verify the intended control and its harmless effect on the selected synthetic object.
 
-**Evidence.** [Primary research lead](https://developers.google.com/style/procedures). Original adaptation proposal; the cited guide or repository informs the practice, not an independent target execution witness.
+**Evidence.** [Google developer documentation style guide](https://developers.google.com/style/ui-elements). Control names and contextual locations can distinguish otherwise similar UI elements. Live guidance inspected; target execution and README adoption remain unverified.

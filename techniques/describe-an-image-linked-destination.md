@@ -21,14 +21,14 @@
 
 **Use when.** An image also serves as a navigation link.
 
-**Problem.** An image also serves as a navigation link. An unexplained boundary makes the reader's next action or interpretation ambiguous.
+**Problem.** A linked graphic can expose a vague accessible name that does not tell the reader where activation leads.
 
 **Practice.** Give the link an accessible name describing its destination or action rather than only the picture.
 
 **Example (illustrative).** A linked package icon has the accessible destination label package documentation.
 
-**Limits.** Apply only to the behavior actually supported by the target and its selected version. Do not present illustrative values as observed results.
+**Limits.** If adjacent text supplies the same accessible name, avoid duplicating it. Verify the host's rendering rather than assuming Markdown syntax gives the intended result. The example is illustrative, not an executed result.
 
-**Result to check.** Inspect the link's accessible name and confirm its target.
+**Result to check.** Inspect the rendered link's accessible name and destination for a synthetic image-only link; verify a keyboard user can identify its purpose before activation.
 
-**Evidence.** [Primary research lead](https://developers.google.com/style/accessibility). Original adaptation proposal; the cited guide or repository informs the practice, not an independent target execution witness.
+**Evidence.** [WCAG 2.2 dated recommendation](https://www.w3.org/TR/2023/REC-WCAG22-20231005/#non-text-content). A functional image needs a text alternative that conveys its role; link purpose is a separate requirement. Fixed dated recommendation inspected; target execution and README adoption remain unverified.

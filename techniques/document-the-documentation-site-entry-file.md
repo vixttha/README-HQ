@@ -21,14 +21,14 @@
 
 **Use when.** A host selects among possible landing files.
 
-**Problem.** A valid page may not be served at the site's entry URL if the generator or host expects a different entry file.
+**Problem.** A root README may be edited while the actual site starts from another configured file.
 
 **Practice.** Name the actual expected entry file in the configured source rather than assuming a root README wins.
 
 **Example (illustrative).** The publication source has its own index page.
 
-**Limits.** Check the published host, source ref and renderer, not only local Markdown. Avoid changing production DNS or deployment state to demonstrate a disposable documentation fixture. The illustrative example is not an executed result.
+**Limits.** Do not generalize repository README selection rules to site generation. Multiple candidate files, themes and build outputs can alter the effective entry. The example is illustrative, not an executed result.
 
-**Result to check.** Inspect the built site root and confirm the intended landing content.
+**Result to check.** Inspect the configured source mode and its top-level entry file. In a trusted fixture, compare the generated entry page and title with the expected document; for a workflow-based site inspect the artifact root.
 
-**Evidence.** [Primary research lead](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site). Proposed documentation adaptation, not an independently executed target check.
+**Evidence.** [GitHub Docs pinned source](https://github.com/github/docs/blob/f8cddd70cbdf4ea08e5858cb71a7ebae0634e0f6/content/pages/getting-started-with-github-pages/creating-a-github-pages-site.md#creating-your-site). GitHub Pages identifies supported entry files at the top of the configured source folder or deployed artifact. Source mechanism inspected; target execution and README adoption remain unverified.

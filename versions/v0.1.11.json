@@ -1228,6 +1228,28 @@
           "records": 2,
           "reason": "Edition-specific hosted URL could not be accessed; actual tagged source retrieved and inspected."
         }
+      },
+      "reader_and_test_followup": {
+        "records_refined": 50,
+        "family_coverage": {
+          "test-design": 10,
+          "docs-publication": 10,
+          "writing": 10,
+          "accessibility": 10,
+          "internationalization": 10
+        },
+        "problem_rewrites": 50,
+        "limits_rewrites": 50,
+        "reader_checks_rewritten": 50,
+        "commit_pinned_references": 20,
+        "dated_or_edition_specific_references": 11,
+        "live_references": 19,
+        "evidence_promotions": 0,
+        "source_commits": {
+          "pytest-dev/pytest": "26a3e489cd504a7302540d0fd929fa91c54b0b20",
+          "github/docs": "f8cddd70cbdf4ea08e5858cb71a7ebae0634e0f6"
+        },
+        "scope": "Five families of previously unverified records; existing observed image-alternatives record preserved. Source mechanisms and adapted reader checks, not executed target tests or full semantic clearance."
       }
     }
   }

@@ -20,14 +20,14 @@
 
 **Use when.** An action depends on a particular UI state or prior session.
 
-**Problem.** An action depends on a particular UI state or prior session. An unexplained boundary makes the reader's next action or interpretation ambiguous.
+**Problem.** The right control can be unavailable when a reader begins in a different screen, mode or selected object.
 
 **Practice.** State the required active screen, selected object or mode before step one, not only installed prerequisites.
 
 **Example (illustrative).** Open the existing workspace in edit mode before selecting its settings.
 
-**Limits.** Apply only to the behavior actually supported by the target and its selected version. Do not present illustrative values as observed results.
+**Limits.** Separate installed prerequisites from current interface state. Do not assume every account has the same role, default selection or layout. The example is illustrative, not an executed result.
 
-**Result to check.** A reader can verify the initial state before taking action.
+**Result to check.** Start from the documented supported entry point in a synthetic fixture, follow the stated route to the required mode and verify the first action is available. Test a representative alternate starting state separately.
 
-**Evidence.** [Primary research lead](https://developers.google.com/style/procedures). Original adaptation proposal; the cited guide or repository informs the practice, not an independent target execution witness.
+**Evidence.** [Google developer documentation style guide](https://developers.google.com/style/procedures). The procedure identifies the environment or interface context before actions depend on it. Live guidance inspected; target execution and README adoption remain unverified.

@@ -20,14 +20,14 @@
 
 **Use when.** A product handles calendar dates and timestamped events.
 
-**Problem.** A calendar date without a time zone is not an instant; converting it as one can shift the intended date.
+**Problem.** Converting a date-only field to an instant can shift the apparent date when displayed in another zone.
 
 **Practice.** Explain whether a field is a calendar date or an instant with a time basis.
 
 **Example (illustrative).** A due date has no time-of-day meaning while a recorded event has an explicit time basis.
 
-**Limits.** Test the locale, time zone, direction and translation fallback actually supported. A single English or Gregorian example cannot establish correct behavior for all languages and calendars. The illustrative example is not an executed result.
+**Limits.** Do not infer midnight UTC from a date-only value unless that conversion is part of the actual contract. Identify calendar, precision and time basis. The example is illustrative, not an executed result.
 
-**Result to check.** Inspect fixture parsing and rendering for both field types.
+**Result to check.** Store a synthetic date-only value and a separate explicit instant; display them in two supported zones. Verify the date-only field retains its calendar meaning while the instant changes its local presentation.
 
-**Evidence.** [Primary research lead](https://www.w3.org/TR/international-specs/). Proposed documentation adaptation, not an independently executed target check.
+**Evidence.** [Internationalization reference](https://www.w3.org/TR/2024/DNOTE-i18n-glossary-20240118/). Calendar-field values and instants have different semantics; floating values are not fixed to one instant. Dated or edition-specific reference inspected; target execution and README adoption remain unverified.

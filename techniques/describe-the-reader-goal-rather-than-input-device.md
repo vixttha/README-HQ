@@ -21,14 +21,14 @@
 
 **Use when.** An instruction can be performed with multiple input methods.
 
-**Problem.** An instruction can be performed with multiple input methods. An unexplained boundary makes the reader's next action or interpretation ambiguous.
+**Problem.** A reader using keyboard, touch or assistive input may be excluded by instructions that assume a mouse.
 
 **Practice.** Use action words appropriate to the control rather than assuming a mouse gesture unless the gesture is essential.
 
 **Example (illustrative).** Choose Save rather than click Save when keyboard operation is also supported.
 
-**Limits.** Apply only to the behavior actually supported by the target and its selected version. Do not present illustrative values as observed results.
+**Limits.** Some operations depend on a particular gesture or input path. Name it accurately when necessary and do not promise alternative controls that are unavailable. The example is illustrative, not an executed result.
 
-**Result to check.** The instruction makes sense with keyboard and pointer use.
+**Result to check.** Identify the intended action and test the supported non-pointer route alongside the usual pointer route in a fixture. Compare the documented action with the actual result.
 
-**Evidence.** [Primary research lead](https://developers.google.com/style/accessibility). Original adaptation proposal; the cited guide or repository informs the practice, not an independent target execution witness.
+**Evidence.** [Google developer documentation style guide](https://developers.google.com/style/ui-elements). Goal-oriented instructions can avoid unnecessary device-specific gestures; some tasks still require explicit interaction detail. Live guidance inspected; target execution and README adoption remain unverified.

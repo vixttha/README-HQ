@@ -21,14 +21,14 @@
 
 **Use when.** A fixture setup fails before the test body runs.
 
-**Problem.** A failure before a test body executes may be mistaken for an assertion failure in the product behavior.
+**Problem.** A setup failure may be mislabeled as a product assertion failure or counted as executed coverage.
 
 **Practice.** Describe how the failure is reported and distinguish it from a tested assertion failure.
 
 **Example (illustrative).** A temporary service cannot start, so the dependent test never reaches its assertions.
 
-**Limits.** Keep setup and teardown confined to test-owned resources. Report collected, executed, skipped and failed cases separately; a fixture passing does not establish behavior outside its configured scope. The illustrative example is not an executed result.
+**Limits.** Do not deliberately break shared or production dependencies. A setup error establishes an incomplete test outcome, not the correctness of the unexecuted assertion. The example is illustrative, not an executed result.
 
-**Result to check.** Inspect the setup error and confirm the test body's execution status.
+**Result to check.** Construct a synthetic fixture that raises during setup and a dependent test with a harmless sentinel assertion. Verify the report records a setup error, the sentinel is not reached, and unaffected independent cases are reported separately.
 
-**Evidence.** [Primary research lead](https://docs.pytest.org/en/stable/how-to/fixtures.html). Proposed documentation adaptation, not an independently executed target check.
+**Evidence.** [Pytest pinned source](https://github.com/pytest-dev/pytest/blob/26a3e489cd504a7302540d0fd929fa91c54b0b20/doc/en/how-to/fixtures.rst). Fixture errors prevent dependent test bodies from executing and can affect multiple consumers. Source mechanism inspected; target execution and README adoption remain unverified.

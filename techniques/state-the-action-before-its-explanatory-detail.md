@@ -20,14 +20,14 @@
 
 **Use when.** A numbered procedure contains rationale and actions.
 
-**Problem.** A numbered procedure contains rationale and actions. An unexplained boundary makes the reader's next action or interpretation ambiguous.
+**Problem.** A lengthy explanation can hide the actionable instruction or make its sequence unclear.
 
 **Practice.** Put the actionable instruction at the start of its step and follow it with the reason or outcome.
 
 **Example (illustrative).** Select Export, then explain where the file is written.
 
-**Limits.** Apply only to the behavior actually supported by the target and its selected version. Do not present illustrative values as observed results.
+**Limits.** Do not postpone safety warnings, prerequisites or applicability conditions until after a consequential action. The example is illustrative, not an executed result.
 
-**Result to check.** A reader can scan the first clause of each step to reconstruct the task.
+**Result to check.** Have a reader identify the required action and expected response in a representative fixture step, then perform it and compare the observed result. Confirm essential conditions precede the action.
 
-**Evidence.** [Primary research lead](https://developers.google.com/style/procedures). Original adaptation proposal; the cited guide or repository informs the practice, not an independent target execution witness.
+**Evidence.** [Google developer documentation style guide](https://developers.google.com/style/procedures#steps-with-results-or-justifications). When a step includes an action and its resulting response, the guide places the action first; necessary context or purpose can precede it. Live guidance inspected; target execution and README adoption remain unverified.

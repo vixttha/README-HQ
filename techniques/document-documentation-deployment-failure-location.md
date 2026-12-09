@@ -22,14 +22,14 @@
 
 **Use when.** A site build fails independently of product runtime.
 
-**Problem.** A deployment can fail even after a local documentation build succeeds, leaving readers on an older site.
+**Problem.** Readers may troubleshoot the product runtime when only the documentation generator or deploy step failed.
 
 **Practice.** Link the actual documentation build evidence and identify where readers can find its current status.
 
 **Example (illustrative).** A site deployment failure does not imply the application runtime failed.
 
-**Limits.** Check the published host, source ref and renderer, not only local Markdown. Avoid changing production DNS or deployment state to demonstrate a disposable documentation fixture. The illustrative example is not an executed result.
+**Limits.** Do not intentionally break a live site. A build diagnostic does not prove a production outage or successful recovery. The example is illustrative, not an executed result.
 
-**Result to check.** Inspect the documentation deployment run and report its own outcome.
+**Result to check.** Inspect a known synthetic malformed site configuration in a disposable build; identify the failed build step and diagnostic. Separately distinguish a deploy failure from a successful build, using the actual workflow status.
 
-**Evidence.** [Primary research lead](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site). Proposed documentation adaptation, not an independently executed target check.
+**Evidence.** [GitHub Docs pinned source](https://github.com/github/docs/blob/f8cddd70cbdf4ea08e5858cb71a7ebae0634e0f6/content/pages/setting-up-a-github-pages-site-with-jekyll/troubleshooting-jekyll-build-errors-for-github-pages-sites.md). Build errors have specific diagnostics and can occur independently of product code. Source mechanism inspected; target execution and README adoption remain unverified.

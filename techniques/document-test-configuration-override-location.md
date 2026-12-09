@@ -20,14 +20,14 @@
 
 **Use when.** A test suite can use command-line and stored configuration.
 
-**Problem.** Users can edit an inactive configuration file or override the wrong setting and obtain a misleading test result.
+**Problem.** A different working directory or configuration file can silently change test selection and behavior.
 
 **Practice.** Name the effective configuration source and how the documented invocation selects a different one.
 
 **Example (illustrative).** A dedicated integration configuration changes the test environment without altering the default file.
 
-**Limits.** Keep setup and teardown confined to test-owned resources. Report collected, executed, skipped and failed cases separately; a fixture passing does not establish behavior outside its configured scope. The illustrative example is not an executed result.
+**Limits.** Do not assume rootdir changes sys.path or that all configuration files are merged. Record command-line options and environment overrides separately. The example is illustrative, not an executed result.
 
-**Result to check.** Inspect the effective test configuration for both invocations.
+**Result to check.** Run a trusted fixture with its normal configuration and then with `pytest -c alternate.ini --collect-only`. Compare the reported rootdir, configfile and selected node IDs; inspect the actual settings changed.
 
-**Evidence.** [Primary research lead](https://docs.pytest.org/en/stable/how-to/fixtures.html). Proposed documentation adaptation, not an independently executed target check.
+**Evidence.** [Pytest pinned source](https://github.com/pytest-dev/pytest/blob/26a3e489cd504a7302540d0fd929fa91c54b0b20/doc/en/reference/customize.rst). Pytest determines rootdir and configfile separately from import-path handling; an explicit configuration can change the effective settings. Source mechanism inspected; target execution and README adoption remain unverified.

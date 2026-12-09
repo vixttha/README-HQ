@@ -20,14 +20,14 @@
 
 **Use when.** A framework discovers tests before running them.
 
-**Problem.** A suite that discovers tests successfully may still fail or never execute the intended cases.
+**Problem.** A discovery count can be mistaken for a passing regression result.
 
 **Practice.** Distinguish collected cases from executed outcomes and show the supported collection inspection route.
 
 **Example (illustrative).** A collection report lists cases without claiming they passed.
 
-**Limits.** Keep setup and teardown confined to test-owned resources. Report collected, executed, skipped and failed cases separately; a fixture passing does not establish behavior outside its configured scope. The illustrative example is not an executed result.
+**Limits.** Collection can import modules and execute collection hooks; it is not a sandbox. Neither collection success nor selected-case counts establish test execution. The example is illustrative, not an executed result.
 
-**Result to check.** Compare collected identifiers with a completed execution report.
+**Result to check.** Run `pytest --collect-only -q` in a trusted disposable fixture, record node IDs, then run the selected cases and compare outcome counts against the collected list.
 
-**Evidence.** [Primary research lead](https://docs.pytest.org/en/stable/how-to/fixtures.html). Proposed documentation adaptation, not an independently executed target check.
+**Evidence.** [Pytest pinned source](https://github.com/pytest-dev/pytest/blob/26a3e489cd504a7302540d0fd929fa91c54b0b20/doc/en/how-to/usage.rst). The collection-only invocation enumerates selected test identities without running their test bodies. Source mechanism inspected; target execution and README adoption remain unverified.

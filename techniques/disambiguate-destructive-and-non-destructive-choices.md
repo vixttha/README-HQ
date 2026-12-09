@@ -20,14 +20,14 @@
 
 **Use when.** A UI presents similarly named actions with different side effects.
 
-**Problem.** A UI presents similarly named actions with different side effects. An unexplained boundary makes the reader's next action or interpretation ambiguous.
+**Problem.** Two similarly labeled controls may remove different amounts of state, so an ambiguous instruction risks data loss.
 
 **Practice.** Name the exact control and describe its concrete consequence before the reader selects it.
 
 **Example (illustrative).** Remove from list detaches an entry; Delete data removes the stored object.
 
-**Limits.** Apply only to the behavior actually supported by the target and its selected version. Do not present illustrative values as observed results.
+**Limits.** Use reversible inspection or disposable fixtures, not actual user data. Do not promise recovery or undo that is not supported. The example is illustrative, not an executed result.
 
-**Result to check.** A disposable fixture demonstrates the difference without risking real state.
+**Result to check.** Inspect the actual confirmation dialogs for two disposable synthetic objects. Compare the wording with the README's stated consequences and verify the non-destructive route preserves the intended sentinel.
 
-**Evidence.** [Primary research lead](https://developers.google.com/style/procedures). Original adaptation proposal; the cited guide or repository informs the practice, not an independent target execution witness.
+**Evidence.** [Google developer documentation style guide](https://developers.google.com/style/ui-elements). Instructions identify controls by their actual labels and relevant context; consequence disclosure is an additional safety adaptation. Live guidance inspected; target execution and README adoption remain unverified.

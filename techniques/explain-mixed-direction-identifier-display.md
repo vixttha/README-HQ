@@ -20,14 +20,14 @@
 
 **Use when.** A localized document embeds identifiers from another writing direction.
 
-**Problem.** Identifiers embedded in right-to-left text can appear visually reordered without changing their logical value.
+**Problem.** A command or identifier embedded in RTL prose may appear in a misleading visual order even though its stored characters are unchanged.
 
 **Practice.** Keep code and identifiers legible and distinguish their visual ordering from surrounding prose.
 
 **Example (illustrative).** A right-to-left example includes a separately isolated left-to-right file identifier.
 
-**Limits.** Test the locale, time zone, direction and translation fallback actually supported. A single English or Gregorian example cannot establish correct behavior for all languages and calendars. The illustrative example is not an executed result.
+**Limits.** Do not reverse stored text or insert unreviewed invisible characters into executable code. Use display-level isolation where the renderer supports it. The example is illustrative, not an executed result.
 
-**Result to check.** Inspect the identifier display in the supported renderer.
+**Result to check.** Render a synthetic mixed-direction sentence with an identifier using the target's supported isolation mechanism. Compare visual placement and copied identifier code points with the original fixture.
 
-**Evidence.** [Primary research lead](https://www.w3.org/TR/international-specs/). Proposed documentation adaptation, not an independently executed target check.
+**Evidence.** [Internationalization reference](https://www.w3.org/TR/string-meta/). Direction metadata and isolation support presentation of mixed-direction strings while preserving their logical content. Live reference inspected; target execution and README adoption remain unverified.

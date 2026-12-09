@@ -21,14 +21,14 @@
 
 **Use when.** A README uses unfamiliar acronyms.
 
-**Problem.** A README uses unfamiliar acronyms. An unexplained boundary makes the reader's next action or interpretation ambiguous.
+**Problem.** A reader may not recognize a specialized abbreviation before it is used in a prerequisite or command explanation.
 
 **Practice.** Expand an acronym in its first useful context and link deeper reference where needed.
 
 **Example (illustrative).** Software bill of materials (SBOM) is introduced before its verification instructions.
 
-**Limits.** Apply only to the behavior actually supported by the target and its selected version. Do not present illustrative values as observed results.
+**Limits.** Do not expand literal command identifiers or change recognized product names. Avoid repeatedly expanding familiar terms when that impedes readability. The example is illustrative, not an executed result.
 
-**Result to check.** A new reader can identify the abbreviation without an external search.
+**Result to check.** Scan the first task route in a representative README and identify unexplained abbreviations. Verify the expansions against actual project terminology; check that a new reader can identify the referenced concept.
 
-**Evidence.** [Primary research lead](https://developers.google.com/style/accessibility). Original adaptation proposal; the cited guide or repository informs the practice, not an independent target execution witness.
+**Evidence.** [Google developer documentation style guide](https://developers.google.com/style/accessibility). Defining unfamiliar shortened terms at their first relevant occurrence supports comprehension. Live guidance inspected; target execution and README adoption remain unverified.

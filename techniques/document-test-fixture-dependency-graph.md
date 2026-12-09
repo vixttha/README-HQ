@@ -20,14 +20,14 @@
 
 **Use when.** Several fixtures depend on other setup components.
 
-**Problem.** A fixture may depend on other setup steps that are not obvious from the test body, making isolated reproduction fail.
+**Problem.** A reader may initialize an external prerequisite too late or rely on incidental fixture order.
 
 **Practice.** Link the real dependency order and explain what readers must prepare outside the fixture system.
 
 **Example (illustrative).** A database fixture depends on a temporary data directory fixture.
 
-**Limits.** Keep setup and teardown confined to test-owned resources. Report collected, executed, skipped and failed cases separately; a fixture passing does not establish behavior outside its configured scope. The illustrative example is not an executed result.
+**Limits.** The plan is not proof of successful setup. Equal-scope fixtures with ambiguous ordering need explicit dependencies rather than reliance on source position. The example is illustrative, not an executed result.
 
-**Result to check.** Inspect the actual fixture dependencies and setup sequence.
+**Result to check.** Inspect fixture dependencies and run `pytest --setup-plan` in the trusted fixture. Compare the planned order with an actual `--setup-show` run using synthetic resources; identify externally provisioned dependencies.
 
-**Evidence.** [Primary research lead](https://docs.pytest.org/en/stable/how-to/fixtures.html). Proposed documentation adaptation, not an independently executed target check.
+**Evidence.** [Pytest pinned source](https://github.com/pytest-dev/pytest/blob/26a3e489cd504a7302540d0fd929fa91c54b0b20/doc/en/reference/fixtures.rst). Fixture instantiation depends on scope, dependency requests and autouse behavior rather than definition order alone. Source mechanism inspected; target execution and README adoption remain unverified.

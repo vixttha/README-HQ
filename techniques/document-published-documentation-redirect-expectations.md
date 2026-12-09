@@ -21,14 +21,14 @@
 
 **Use when.** A documentation URL changes during reorganization.
 
-**Problem.** A changed redirect can send users to a different version or remove access to a previously shared guide.
+**Problem.** A reader following an old link may land on an unintended page or assume every previous URL still works.
 
 **Practice.** Identify intentionally retained redirects and distinguish them from unsupported old routes.
 
 **Example (illustrative).** An old guide URL redirects to its current equivalent when supported.
 
-**Limits.** Check the published host, source ref and renderer, not only local Markdown. Avoid changing production DNS or deployment state to demonstrate a disposable documentation fixture. The illustrative example is not an executed result.
+**Limits.** Do not promise automatic redirects on every rename. Distinguish HTTP redirects, client-side navigation and missing pages; the cited generator guide is contextual, not proof of any redirect policy. The example is illustrative, not an executed result.
 
-**Result to check.** Open the old URL and verify the actual destination and status.
+**Result to check.** Inventory intentionally supported historical routes and their intended destinations. Inspect configured redirect rules and test fixture HTTP or rendered redirect behavior, including one unsupported old path.
 
-**Evidence.** [Primary research lead](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site). Proposed documentation adaptation, not an independently executed target check.
+**Evidence.** [GitHub Docs pinned source](https://github.com/github/docs/blob/f8cddd70cbdf4ea08e5858cb71a7ebae0634e0f6/content/pages/setting-up-a-github-pages-site-with-jekyll/about-github-pages-and-jekyll.md#plugins). The generator supports configured plugins, but redirect behavior depends on the actual generator and deployment. Source mechanism inspected; target execution and README adoption remain unverified.

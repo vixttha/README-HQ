@@ -20,14 +20,14 @@
 
 **Use when.** A product can display one language with another regional formatting preference.
 
-**Problem.** Translated interface text does not guarantee that dates, numbers or currency follow the reader's formatting conventions.
+**Problem.** A reader may assume translated labels also determine the number, date or currency format.
 
 **Practice.** Name the separately configured language and locale when both affect examples.
 
 **Example (illustrative).** An English interface uses a selected regional date format.
 
-**Limits.** Test the locale, time zone, direction and translation fallback actually supported. A single English or Gregorian example cannot establish correct behavior for all languages and calendars. The illustrative example is not an executed result.
+**Limits.** Do not claim that all products allow independent selection or that a language tag determines every regional preference. The example is illustrative, not an executed result.
 
-**Result to check.** Inspect the actual settings and formatted fixture output.
+**Result to check.** Use a synthetic configuration with separately selected content language and formatting locale. Verify the displayed translation and formatted number or date independently; record the effective settings.
 
-**Evidence.** [Primary research lead](https://www.w3.org/TR/international-specs/). Proposed documentation adaptation, not an independently executed target check.
+**Evidence.** [Internationalization reference](https://www.w3.org/TR/2026/DNOTE-ltli-20261120/). The natural language of content and preferences for formatting and collation describe different aspects of internationalization. Dated or edition-specific reference inspected; target execution and README adoption remain unverified.

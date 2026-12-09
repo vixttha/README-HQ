@@ -20,14 +20,14 @@
 
 **Use when.** The effect of a procedure is not immediately visible.
 
-**Problem.** The effect of a procedure is not immediately visible. An unexplained boundary makes the reader's next action or interpretation ambiguous.
+**Problem.** A reader can execute a command without recognizing whether the intended object or state transition occurred.
 
 **Practice.** Identify the actual state transition or created object next to the relevant step.
 
 **Example (illustrative).** Saving a configuration creates a new profile; applying it changes the active profile.
 
-**Limits.** Apply only to the behavior actually supported by the target and its selected version. Do not present illustrative values as observed results.
+**Limits.** Avoid narrating obvious effects for every step; prioritize consequential or ambiguous changes. Do not infer unrelated side effects. The example is illustrative, not an executed result.
 
-**Result to check.** A reader can inspect the documented change before proceeding.
+**Result to check.** Capture the initial state of a disposable fixture, perform the exact documented action, then inspect the named changed object and unaffected sentinel. Compare with the expected result.
 
-**Evidence.** [Primary research lead](https://developers.google.com/style/procedures). Original adaptation proposal; the cited guide or repository informs the practice, not an independent target execution witness.
+**Evidence.** [Google developer documentation style guide](https://developers.google.com/style/procedures#steps-with-results-or-justifications). An action can be followed by its observable result when that helps navigation. Live guidance inspected; target execution and README adoption remain unverified.

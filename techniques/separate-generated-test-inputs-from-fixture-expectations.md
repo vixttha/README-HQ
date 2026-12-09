@@ -20,14 +20,14 @@
 
 **Use when.** A suite generates inputs dynamically.
 
-**Problem.** Generated input files can change independently from expected outputs, masking a regression when both are regenerated together.
+**Problem.** An input generator can conceal an incorrect oracle when both derive their result from the same implementation.
 
 **Practice.** Record the generation configuration separately from the expected invariant or oracle.
 
 **Example (illustrative).** A generated sequence is checked against a specified property rather than a fixed copied output.
 
-**Limits.** Keep setup and teardown confined to test-owned resources. Report collected, executed, skipped and failed cases separately; a fixture passing does not establish behavior outside its configured scope. The illustrative example is not an executed result.
+**Limits.** Pytest parametrization is not itself a property-testing engine or a guarantee of reproducibility. Record any actual random seed, strategy and shrink behavior only when the target supports them. The example is illustrative, not an executed result.
 
-**Result to check.** Inspect the generated fixture and the actual assertion.
+**Result to check.** For a trusted generated-case fixture, record the generator configuration and selected cases separately from an independently stated invariant. Include a known failing synthetic case to demonstrate that the assertion can detect an incorrect result.
 
-**Evidence.** [Primary research lead](https://docs.pytest.org/en/stable/how-to/fixtures.html). Proposed documentation adaptation, not an independently executed target check.
+**Evidence.** [Pytest pinned source](https://github.com/pytest-dev/pytest/blob/26a3e489cd504a7302540d0fd929fa91c54b0b20/doc/en/how-to/parametrize.rst). Custom generation and explicit input/expected parameter sets illustrate separating case production from assertions. Source mechanism inspected; target execution and README adoption remain unverified.

@@ -20,14 +20,14 @@
 
 **Use when.** A task switches from developer to administrator or operator.
 
-**Problem.** A task switches from developer to administrator or operator. An unexplained boundary makes the reader's next action or interpretation ambiguous.
+**Problem.** A reader may attempt a privileged action from the wrong account or miss an administrator-to-user handoff.
 
 **Practice.** Label the actor at the transition and state the needed access, rather than writing every step as if one role performs it.
 
 **Example (illustrative).** An administrator enables access; the developer then runs the sample request.
 
-**Limits.** Apply only to the behavior actually supported by the target and its selected version. Do not present illustrative values as observed results.
+**Limits.** Do not share credentials or increase privileges to make a procedure pass. Identify real permissions rather than inventing role names. The example is illustrative, not an executed result.
 
-**Result to check.** Each actor can identify their own action and handoff.
+**Result to check.** Use a synthetic administrator and ordinary user fixture. Walk through the documented actor transitions and verify each permitted action and the handoff state; record denied actions separately.
 
-**Evidence.** [Primary research lead](https://developers.google.com/style/procedures). Original adaptation proposal; the cited guide or repository informs the practice, not an independent target execution witness.
+**Evidence.** [Google developer documentation style guide](https://developers.google.com/style/highlights). Active voice and explicit actors clarify who performs an action; role handoff is a project-specific application. Live guidance inspected; target execution and README adoption remain unverified.

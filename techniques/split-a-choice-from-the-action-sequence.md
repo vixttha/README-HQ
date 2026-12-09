@@ -20,14 +20,14 @@
 
 **Use when.** An optional branch interrupts a mandatory procedure.
 
-**Problem.** An optional branch interrupts a mandatory procedure. An unexplained boundary makes the reader's next action or interpretation ambiguous.
+**Problem.** Interleaved alternative steps may lead a reader to execute incompatible branches of a procedure.
 
 **Practice.** Present the condition first, then the actions for that branch, and explicitly rejoin the main route.
 
 **Example (illustrative).** If using an existing workspace, skip creation and resume at configuration.
 
-**Limits.** Apply only to the behavior actually supported by the target and its selected version. Do not present illustrative values as observed results.
+**Limits.** Do not imply all alternatives are equivalent or mutually exclusive without checking. Preserve prerequisites unique to each path. The example is illustrative, not an executed result.
 
-**Result to check.** Both starting states lead to the intended next step.
+**Result to check.** Provide two synthetic starting conditions; follow only the applicable branch for each and confirm the documented rejoin point is reached without executing the other branch.
 
-**Evidence.** [Primary research lead](https://developers.google.com/style/procedures). Original adaptation proposal; the cited guide or repository informs the practice, not an independent target execution witness.
+**Evidence.** [Google developer documentation style guide](https://developers.google.com/style/prescriptive-documentation). Conditional instructions can identify the applicable path before directing the reader to its actions. Live guidance inspected; target execution and README adoption remain unverified.

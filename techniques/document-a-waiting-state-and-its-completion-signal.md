@@ -20,14 +20,14 @@
 
 **Use when.** A step initiates an operation that takes time.
 
-**Problem.** A step initiates an operation that takes time. An unexplained boundary makes the reader's next action or interpretation ambiguous.
+**Problem.** A reader may advance before an asynchronous operation is ready or repeat an action that is already pending.
 
 **Practice.** Name the intermediate state and the actual indication that the next step is available.
 
 **Example (illustrative).** A build reports pending until the completion status appears.
 
-**Limits.** Apply only to the behavior actually supported by the target and its selected version. Do not present illustrative values as observed results.
+**Limits.** Do not convert an estimate into a guaranteed duration or advise repeated submissions without knowing their effects. The example is illustrative, not an executed result.
 
-**Result to check.** A reader does not proceed while the operation is still running.
+**Result to check.** Observe a synthetic pending operation and its documented completion signal; verify that the next step becomes applicable only at the intended state. Record the separate failure or timeout indication.
 
-**Evidence.** [Primary research lead](https://developers.google.com/style/procedures). Original adaptation proposal; the cited guide or repository informs the practice, not an independent target execution witness.
+**Evidence.** [Google developer documentation style guide](https://developers.google.com/style/procedures#steps-with-results-or-justifications). An action and its resulting response can guide the reader to the next step. Live guidance inspected; target execution and README adoption remain unverified.

@@ -20,14 +20,14 @@
 
 **Use when.** A product displays text with different writing directions.
 
-**Problem.** Text rendered in the wrong direction can obscure the intended sequence of mixed-language content.
+**Problem.** A string with the correct language tag can still render with incorrect punctuation or mixed-direction layout.
 
 **Practice.** Identify the actual direction mechanism and distinguish direction from language identity.
 
 **Example (illustrative).** An Arabic fixture uses appropriate direction metadata for its rendered content.
 
-**Limits.** Test the locale, time zone, direction and translation fallback actually supported. A single English or Gregorian example cannot establish correct behavior for all languages and calendars. The illustrative example is not an executed result.
+**Limits.** Do not infer a single direction for all content from a locale. Distinguish document defaults from per-string overrides and renderer support. The example is illustrative, not an executed result.
 
-**Result to check.** Inspect the rendered direction and accessible text order.
+**Result to check.** Inspect the actual language and direction metadata for synthetic LTR and RTL strings; render each in the supported target and verify the intended base direction and punctuation placement.
 
-**Evidence.** [Primary research lead](https://www.w3.org/TR/international-specs/). Proposed documentation adaptation, not an independently executed target check.
+**Evidence.** [Internationalization reference](https://www.w3.org/TR/string-meta/). Language metadata and base-direction metadata address related but distinct presentation requirements. Live reference inspected; target execution and README adoption remain unverified.

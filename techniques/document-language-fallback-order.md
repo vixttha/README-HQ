@@ -20,14 +20,14 @@
 
 **Use when.** A requested translation may not exist.
 
-**Problem.** A missing translation can fall back to an unexpected language if the fallback order is not documented.
+**Problem.** A missing translation can silently substitute another language and lead the reader to the wrong localized instruction.
 
 **Practice.** Explain the actual fallback selection and how readers recognize untranslated content.
 
 **Example (illustrative).** A missing regional translation falls back to its supported base language when configured.
 
-**Limits.** Test the locale, time zone, direction and translation fallback actually supported. A single English or Gregorian example cannot establish correct behavior for all languages and calendars. The illustrative example is not an executed result.
+**Limits.** Do not assume every implementation uses RFC 4647 lookup. Distinguish language selection, missing individual message fallback and formatting locale. The example is illustrative, not an executed result.
 
-**Result to check.** Request a supported and unsupported locale and inspect the selected content.
+**Result to check.** Create a synthetic translation fixture with one regional variant missing. Request that variant, record the selected language and repeat with an unsupported language; compare the result with the documented fallback sequence.
 
-**Evidence.** [Primary research lead](https://www.w3.org/TR/international-specs/). Proposed documentation adaptation, not an independently executed target check.
+**Evidence.** [Internationalization reference](https://www.w3.org/TR/2026/NOTE-localizable-manifests-20261120/). Language-tag matching and lookup provide a defined selection approach; applications must identify their actual fallback rules. Dated or edition-specific reference inspected; target execution and README adoption remain unverified.

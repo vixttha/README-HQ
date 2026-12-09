@@ -21,14 +21,14 @@
 
 **Use when.** A UI action moves focus to a different dialog or region.
 
-**Problem.** A UI action moves focus to a different dialog or region. An unexplained boundary makes the reader's next action or interpretation ambiguous.
+**Problem.** After a dialog opens or closes, a reader may lose the location of the next actionable control.
 
 **Practice.** Describe the new active area and how to resume the task when focus movement matters.
 
 **Example (illustrative).** After opening the dialog, use its filename field and confirm the action.
 
-**Limits.** Apply only to the behavior actually supported by the target and its selected version. Do not present illustrative values as observed results.
+**Limits.** Do not infer focus management from a screenshot. Actual expected focus behavior depends on the interaction pattern; do not force a universal transition. The example is illustrative, not an executed result.
 
-**Result to check.** A keyboard-only reader can identify the next interactive region.
+**Result to check.** Activate a synthetic dialog with the supported keyboard route; inspect the new focus target and subsequent sequence, then close it and check the documented resumption point.
 
-**Evidence.** [Primary research lead](https://developers.google.com/style/accessibility). Original adaptation proposal; the cited guide or repository informs the practice, not an independent target execution witness.
+**Evidence.** [WCAG 2.2 dated recommendation](https://www.w3.org/TR/2023/REC-WCAG22-20231005/#focus-order). Sequential focus must preserve meaning and operability when sequence matters. Fixed dated recommendation inspected; target execution and README adoption remain unverified.

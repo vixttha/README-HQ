@@ -21,14 +21,14 @@
 
 **Use when.** A site has a custom domain separate from its repository URL.
 
-**Problem.** A custom domain can route to a different deployment than the repository's default hosting URL.
+**Problem.** Readers may confuse a repository URL, inherited account domain or independently configured site domain.
 
 **Practice.** Name the authorized canonical domain and distinguish repository browsing from the published site.
 
 **Example (illustrative).** A reader follows the documented custom-domain documentation route.
 
-**Limits.** Check the published host, source ref and renderer, not only local Markdown. Avoid changing production DNS or deployment state to demonstrate a disposable documentation fixture. The illustrative example is not an executed result.
+**Limits.** Do not modify DNS, claim control of an unverified domain or disclose private domain configuration. A configured name alone does not establish a working HTTPS site. The example is illustrative, not an executed result.
 
-**Result to check.** Inspect the actual domain configuration and public landing page.
+**Result to check.** Read the actual authorized domain setting, verify the intended public URL and inspect its certificate and redirects read-only. Record whether the project inherits the account domain or overrides it.
 
-**Evidence.** [Primary research lead](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site). Proposed documentation adaptation, not an independently executed target check.
+**Evidence.** [GitHub Docs pinned source](https://github.com/github/docs/blob/f8cddd70cbdf4ea08e5858cb71a7ebae0634e0f6/content/pages/configuring-a-custom-domain-for-your-github-pages-site/about-custom-domains-and-github-pages.md). Custom domains may change the public URL and can be inherited by project sites. Source mechanism inspected; target execution and README adoption remain unverified.
