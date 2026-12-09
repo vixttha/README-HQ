@@ -22,7 +22,7 @@ python tools/catalog.py recommend cli --json
 python tools/catalog.py resolve preset-cli-toolkit --json
 ```
 
-Selection is deterministic and tag-based, not an AI inference. Resolve expands the selected record in order, retaining the first occurrence of each technique. A retired record with an explicit active replacement can be resolved by its historical ID. Active selections cannot depend on retired records, and presets cannot reference other presets.
+Selection is deterministic and tag-based, not an AI inference. Resolve expands the selected record in order, retaining the first occurrence of each technique. A retired record with an explicit active replacement can be resolved by its historical ID. Active search for an exact retired title, ID or alias returns its canonical replacement, and the retired finder links directly to it. Active selections cannot depend on retired records, and presets cannot reference other presets.
 
 ## Portfolio intelligence design family
 
@@ -79,7 +79,7 @@ python tools/catalog.py search "backup restore test" --kind technique --limit 5 
 python tools/catalog.py search --kind combination --tag quickstart --limit 25 --offset 25 --json
 ```
 
-Search matches word prefixes (one- and two-character terms require exact words, and common whole-query synonyms are normalized) across titles, IDs, aliases, tags, summaries, and use cases, without regard to case or accents. All query words must match. Exact titles, IDs, and aliases rank first; equally relevant results prefer stronger evidence. Filter by task, kind, tag, evidence, or status. Search defaults to active records, and `--status all` includes retired entries.
+Search matches word prefixes (one- and two-character terms require exact words, and common synonyms are expanded without replacing an exact title, ID or alias) across titles, IDs, aliases, tags, summaries, and use cases, without regard to case or accents. All query words must match. Exact titles, IDs, and aliases rank first; equally relevant results prefer stronger evidence. Filter by task, kind, tag, evidence, or status. Search defaults to active records, and `--status all` includes retired entries.
 
 ## For coding agents
 

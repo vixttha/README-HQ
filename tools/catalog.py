@@ -150,12 +150,32 @@ QUERY_SYNONYMS = {
 }
 
 
+def query_variants(query):
+    """Keep the original query so an exact ID/title/alias never loses to a synonym."""
+    if not query:
+        return [""]
+    pattern = r"\b(?:" + "|".join(re.escape(key) for key in sorted(
+        QUERY_SYNONYMS, key=len, reverse=True)) + r")\b"
+    expanded = re.sub(pattern, lambda match: QUERY_SYNONYMS[match.group()], query)
+    # nodejs has historically been indexed as two words. Do not rewrite that
+    # generated "js" again: replace in a single pass, not recursively.
+    return list(dict.fromkeys((query, expanded)))
+
+
 def search(records, query, task, kind, tag, evidence, status):
     query = normalize(query)
-    query = QUERY_SYNONYMS.get(query, query)
-    terms = query.split()
+    variants = query_variants(query)
     def matches_term(term, word):
         return word == term if len(term) <= 2 else word.startswith(term)
+    # Exact historical names can discover their current active replacement.
+    historical = {}
+    if query and status == "active":
+        for old in records:
+            replacement = old.metadata.get("replacement")
+            if old.metadata["status"] == "retired" and replacement:
+                names = (old.id, old.metadata["title"], *old.metadata["aliases"])
+                if query in map(normalize, names):
+                    historical[replacement] = True
     matches = []
     for record in records:
         data = record.metadata
@@ -166,14 +186,22 @@ def search(records, query, task, kind, tag, evidence, status):
         names = [normalize(name) for name in (record.id, data["title"], *data["aliases"])]
         primary = " ".join(names + [normalize(tag) for tag in data["tags"]]).split()
         words = primary + normalize(data["summary"] + " " + data.get("use_when", "")).split()
-        if not all(any(matches_term(term, word) for word in words) for term in terms):
+        score = -1
+        for variant in variants:
+            terms = variant.split()
+            if not all(any(matches_term(term, word) for word in words) for term in terms):
+                continue
+            rank = 0
+            if variant and variant in names:
+                rank = 4 if variant == query else 3
+            elif terms and all(any(matches_term(term, word) for word in primary) for term in terms):
+                rank = 1
+            score = max(score, rank)
+        if record.id in historical:
+            score = max(score, 2)
+        if score < 0:
             continue
-        score = 0
-        if query and query in names:
-            score = 2
-        elif terms and all(any(matches_term(term, word) for word in primary) for term in terms):
-            score = 1
-        evidence_rank = {"verified": 2, "observed": 1, "unverified": 0}[data["evidence"]] if terms else 0
+        evidence_rank = {"verified": 2, "observed": 1, "unverified": 0}[data["evidence"]] if query else 0
         matches.append(((score, evidence_rank), record))
     return [record for _, record in sorted(matches, key=lambda match: match[0], reverse=True)]
 
@@ -219,28 +247,44 @@ def check_baseline(root, records):
 
 
 def check_current_inventory(root, records):
-    """Check a declared maintenance snapshot independently of historical evidence/status."""
+    """Validate the latest inventory and preserve identities declared by earlier snapshots."""
     manifests = []
     for path in (root / "versions").glob("v*.json"):
+        if not re.fullmatch(r"v\d+\.\d+\.\d+", path.stem):
+            continue
         data = json.loads(path.read_text(encoding="utf-8"), object_pairs_hook=unique_keys)
-        if isinstance(data, dict) and data.get("inventory_schema") == 1:
-            version = tuple(int(part) for part in path.stem[1:].split("."))
-            if data.get("version") != path.stem:
-                raise ValueError("maintenance manifest version disagrees with filename")
-            manifests.append((version, data))
-    if manifests:
+        if not isinstance(data, dict):
+            raise ValueError(f"{path.name}: expected a JSON object")
+        if "counts" not in data:
+            continue
+        version = tuple(int(part) for part in path.stem[1:].split("."))
+        if data.get("version") != path.stem:
+            raise ValueError("manifest version disagrees with filename")
+        manifests.append((version, data))
+    maintenance = [data for _, data in manifests if data.get("inventory_schema") == 1]
+    if maintenance:
         _, current = max(manifests, key=lambda item: item[0])
         counts = {directory: sum(r.kind == kind for r in records) for directory, kind in DIRECTORIES.items()}
         counts["total"] = len(records)
         if current.get("counts") != counts:
             raise ValueError("current inventory counts disagree with records")
         techniques = {r.id for r in records if r.kind == "technique"}
-        roster = current.get("technique_ids", [])
-        if not isinstance(roster, list) or len(roster) != len(techniques) or set(roster) != techniques:
+        for snapshot in maintenance:
+            roster = snapshot.get("technique_ids", [])
+            if (not isinstance(roster, list) or any(not isinstance(i, str) for i in roster)
+                    or len(roster) != len(set(roster)) or not set(roster) <= techniques
+                    or len(roster) != snapshot["counts"]["techniques"]):
+                raise ValueError("historical maintenance technique roster disagrees with records")
+        if current.get("inventory_schema") == 1 and set(current["technique_ids"]) != techniques:
             raise ValueError("current technique roster disagrees with records")
         active = sum(r.kind == "technique" and r.metadata["status"] == "active" for r in records)
         if current.get("active_techniques", active) != active or current.get("retired_techniques", len(techniques) - active) != len(techniques) - active:
             raise ValueError("current lifecycle counts disagree with records")
+        if "replacements" in current:
+            replacements = {r.id: r.metadata["replacement"] for r in records
+                            if r.kind == "technique" and "replacement" in r.metadata}
+            if current["replacements"] != replacements:
+                raise ValueError("current technique replacements disagree with records")
     path = root / "TECHNIQUE-MAP.md"
     if path.is_file():
         links = re.findall(r"\]\(techniques/([a-z0-9-]+)\.md\)", path.read_text(encoding="utf-8"))
@@ -261,6 +305,9 @@ def find_lines(records):
     for record in records:
         keywords = record.metadata["aliases"] + record.metadata["tags"]
         suffix = " · " + ", ".join(map(markdown, keywords)) if keywords else ""
+        if record.metadata.get("replacement") and record.kind == "technique":
+            replacement = record.metadata["replacement"]
+            suffix += f" · [Canonical replacement](../techniques/{replacement}.md)"
         yield f"- {link(record)} · \x60{record.id}\x60 · {record.kind}{suffix}\n"
 
 

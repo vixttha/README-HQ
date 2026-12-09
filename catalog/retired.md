@@ -6,6 +6,6 @@
 
 Use your browser's Find command (Ctrl+F or Command+F). Offline search covers every page.
 
-- [Distinguish subcommand option ownership](../techniques/distinguish-subcommand-option-ownership.md) · `distinguish-subcommand-option-ownership` · technique · python-argparse, research-expansion, expansion-v0110, python
-- [Document public compatibility surface before applying semantic versioning](../techniques/document-public-compatibility-surface-before-applying-semantic-versioning.md) · `document-public-compatibility-surface-before-applying-semantic-versioning` · technique · semver, research-expansion, expansion-v0110, release-management
-- [Explain mutually exclusive command option groups](../techniques/explain-mutually-exclusive-command-option-groups.md) · `explain-mutually-exclusive-command-option-groups` · technique · python-argparse, research-expansion, expansion-v0110, python
+- [Distinguish subcommand option ownership](../techniques/distinguish-subcommand-option-ownership.md) · `distinguish-subcommand-option-ownership` · technique · python-argparse, research-expansion, expansion-v0110, python · [Canonical replacement](../techniques/document-option-scope-before-and-after-a-subcommand.md)
+- [Document public compatibility surface before applying semantic versioning](../techniques/document-public-compatibility-surface-before-applying-semantic-versioning.md) · `document-public-compatibility-surface-before-applying-semantic-versioning` · technique · semver, research-expansion, expansion-v0110, release-management · [Canonical replacement](../techniques/declare-public-interface-boundary.md)
+- [Explain mutually exclusive command option groups](../techniques/explain-mutually-exclusive-command-option-groups.md) · `explain-mutually-exclusive-command-option-groups` · technique · python-argparse, research-expansion, expansion-v0110, python · [Canonical replacement](../techniques/explain-mutually-exclusive-command-options.md)

@@ -325,7 +325,8 @@ class CatalogTests(unittest.TestCase):
             body = (self.root / by_id[identity]["path"]).read_text(encoding="utf-8")
             for heading in ("**Use when.**", "**Problem.**", "**Practice.**",
                             "**Example (illustrative).**", "**Limits.**", "**Result to check.**", "**Evidence.**"):
-                self.assertIn(heading, body, identity)
+                self.assertTrue(any(line.startswith(heading + ' ') and line[len(heading):].strip()
+                                    for line in body.splitlines()), f'{identity}: missing or empty {heading}')
 
 
     def test_retired_replacement_and_short_query(self):
@@ -359,6 +360,42 @@ class CatalogTests(unittest.TestCase):
         data["counts"]["presets"] = 1
         manifest.write_text(json.dumps(data), encoding="utf-8")
         self.assertIn("inventory counts", self.invoke("check", expected=1).stderr)
+
+
+    def test_exact_names_and_compound_synonyms(self):
+        self.record("literal-js", "Literal JS", aliases=["JS"], tags=["cli"])
+        self.record("javascript-cache", "JavaScript cache", tags=["javascript"])
+        self.record("kube-storage", "Kubernetes storage", tags=["kubernetes", "storage"])
+        self.record("json-format", "JSON format", tags=["json"])
+        self.record("old-storage", "Legacy storage", status="retired", replacement="kube-storage")
+        self.invoke("build")
+        self.assertEqual(self.search("JS")["results"][0]["id"], "literal-js")
+        self.assertEqual(self.search("js cache")["results"][0]["id"], "javascript-cache")
+        self.assertEqual(self.search("k8s storage")["results"][0]["id"], "kube-storage")
+        self.assertNotIn("json-format", [r["id"] for r in self.search("JS")["results"]])
+        self.assertEqual(self.search("old-storage")["results"][0]["id"], "kube-storage")
+        self.assertEqual(self.search("old-storage", "--status", "all")["results"][0]["id"], "old-storage")
+        self.assertEqual(self.search("old-storage", "--tag", "cli")["total"], 0)
+        self.assertIn("../techniques/kube-storage.md", (self.root / "catalog/retired.md").read_text(encoding="utf-8"))
+
+    def test_maintenance_inventory_allows_a_later_declared_version(self):
+        self.record("one", "First guide")
+        self.record("two", "Second guide")
+        (self.root / "versions").mkdir()
+        old = {"inventory_schema": 1, "version": "v0.1.11",
+               "counts": {"techniques": 1, "combinations": 0, "presets": 0, "total": 1},
+               "technique_ids": ["one"]}
+        new = {"version": "v0.1.12",
+               "counts": {"techniques": 2, "combinations": 0, "presets": 0, "total": 2},
+               "new_technique_ids": ["two"]}
+        for manifest in (old, new):
+            (self.root / "versions" / (manifest["version"] + ".json")).write_text(
+                json.dumps(manifest), encoding="utf-8")
+        self.invoke("build")
+        self.invoke("check")
+        (self.root / "techniques/one.md").unlink()
+        self.record("three", "Third guide")
+        self.assertIn("historical maintenance technique roster", self.invoke("build", expected=1).stderr)
 
 
 if __name__ == "__main__":

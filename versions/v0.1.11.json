@@ -1041,6 +1041,8 @@
     "followup_live_references": 25,
     "followup_observed_upgrades": 20,
     "followup_concrete_check_rewrites": 16,
-    "followup_related_technique_distinctions": 10
+    "followup_related_technique_distinctions": 10,
+    "followup_search": "Exact original names outrank synonym expansions; compound queries recognize known synonyms; exact historical names surface active replacements.",
+    "followup_inventory": "Later declared versions validate their own counts while historical maintenance IDs remain present; latest replacement mapping must agree."
   }
 }
