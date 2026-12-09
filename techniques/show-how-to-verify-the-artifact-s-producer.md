@@ -24,9 +24,13 @@
 
 **Reader task.** Verification and trust.
 
+**Problem.** An artifact digest can match while the reader still lacks evidence about who built or published the artifact.
+
 **Practice.** Where a release provides a signed attestation, show how to verify it against the expected repository or workflow. This lets readers check build origin as well as artifact identity.
 
 **Example (illustrative).** Verify a release artifact against the expected repository and workflow identity.
+
+**Limits.** Use the documented verification method and expected identity or workflow. Distinguish signature or attestation validity from product quality and authorization.
 
 **Result to check.** A valid artifact matches the expected producer and a mismatched identity fails verification.
 

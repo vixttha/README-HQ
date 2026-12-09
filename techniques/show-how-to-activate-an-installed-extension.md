@@ -23,9 +23,13 @@
 
 **Reader task.** First result and recovery.
 
+**Problem.** A successful extension installation may not activate the capability the reader expects to use.
+
 **Practice.** Name the first command, view, or event that activates the extension and the behavior a reader should see. VS Code distinguishes installing an extension from activating it on a matching event.
 
 **Example (illustrative).** After installing the plugin, enable it in the editor and confirm the command appears.
+
+**Limits.** State the actual activation trigger and supported host version. Distinguish installation, activation and successful behavior.
 
 **Result to check.** A fresh install can activate the plugin and see the documented success cue.
 

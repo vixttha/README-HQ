@@ -24,9 +24,13 @@
 
 **Reader task.** Quickstart and adoption.
 
+**Problem.** A reader may follow a feature example after installing a base distribution that does not include its requirements.
+
 **Practice.** Identify what the base install enables and which feature flag or package extra enables each optional capability. Put optional setup beside the example that requires it. Tokio documents the default and the features readers can select.
 
 **Example (illustrative).** Show a small example with the optional image codec and the install flag that enables it.
+
+**Limits.** Name the exact supported extra, flag or component and applicable version. Do not imply every optional combination is compatible.
 
 **Result to check.** The default route works alone, and the feature route works with the documented extra.
 

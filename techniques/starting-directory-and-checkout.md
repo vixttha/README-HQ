@@ -23,9 +23,13 @@
 
 **Reader task.** Quickstart and adoption.
 
+**Problem.** A correct command may fail or affect the wrong files when it runs from an unexpected directory or revision.
+
 **Practice.** State where commands begin and which revision or project root they expect.
 
 **Example (illustrative).** Clone the repository, enter its demo directory, and run the command from there.
+
+**Limits.** Name the intended root and ref, and verify them before state-changing commands. Avoid assuming every checkout has an identical layout.
 
 **Result to check.** A reader following the steps from an empty directory reaches the right checkout and working path.
 
