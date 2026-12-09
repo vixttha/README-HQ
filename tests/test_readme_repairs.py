@@ -2006,6 +2006,10 @@ class EvidenceTests(unittest.TestCase):
             "techniques/old.md": record("retired"),
             "combinations/reader-path.md": record(steps=["relative-navigation", "sample"]),
             "combinations/invalid-path.md": record(steps=["relative-navigation", "old"]),
+            **{f"techniques/item-{i}.md": record() for i in range(13)},
+            "combinations/large-path.md": record(steps=[f"item-{i}" for i in range(13)]),
+            "presets/mixed.md": record(steps=["reader-path", "relative-navigation", "large-path"]),
+            "presets/invalid.md": record(steps=["mixed", "sample"]),
         }))
         catalog.git("remote", "add", "origin", "https://github.com/vixttha/README-HQ.git")
         return catalog
@@ -2263,6 +2267,49 @@ class EvidenceTests(unittest.TestCase):
                 request["findings"][1] = {**second, "source": sid, "decision": decision}
                 result = self._catalog_request(intake, request, destination, fetch=fetch)
                 self.assertEqual(len(json.loads(result.read_bytes())["recommendations"]), count)
+
+    def test_learning_large_combinations_and_presets(self):
+        loader = importlib.util.spec_from_file_location("intake", ROOT / "learning/intake.py")
+        intake = importlib.util.module_from_spec(loader)
+        loader.loader.exec_module(intake)
+        with repository({"README.md": "# Evidence"}) as tree:
+            tree.git("remote", "add", "origin", "https://github.com/example/project.git")
+            source = {"id": "one", "checkout": str(tree.root), "ref": tree.commit,
+                      "repository": "example/project", "path": "README.md", "line": 1,
+                      "anchor": "Evidence", "visibility": "public"}
+            finding = {"source": "one", "decision": "adapt", "rationale": "Match the reader task."}
+            request = {"visibility": "public", "sources": [source], "selected": ["one"],
+                       "target": {**source, "audience": "reader", "capability": "audit"},
+                       "findings": [{**finding, "preset": "mixed"}, {**finding, "combination": "large-path"}]}
+            def fetch(route):
+                return {"private": False, "visibility": "public", "full_name": "example/project", "id": 17} if route == "example/project" else {"sha": tree.commit}
+            dest = tree.root / "receipts"
+            path = self._catalog_request(intake, request, dest, fetch=fetch)
+            self.assertEqual(path, self._catalog_request(intake, request, dest, fetch=fetch))
+            result = json.loads(path.read_bytes())
+            self.assertEqual(result["schema"], 3)
+            preset = next(row["catalog_record"] for row in result["recommendations"] if "preset" in row)
+            self.assertEqual(preset["steps"], ["relative-navigation", "sample"] + [f"item-{i}" for i in range(13)])
+            self.assertEqual(len(preset["members"]), 3)
+            self.assertEqual(preset["members"][0]["sha256"], sha256(self._catalog.read("combinations/reader-path.md")).hexdigest())
+            for choice in ({"preset": "invalid"}, {"preset": "mixed", "technique": "sample"}):
+                with self.assertRaises(ValueError):
+                    self._catalog_request(intake, {**request, "findings": [{**finding, **choice}]}, dest, fetch=fetch)
+            self.assertEqual(list(dest.iterdir()), [path])
+
+    def test_review_package_runtime_parity(self):
+        for name in ("learning/intake.py", "tools/check_archive.py", "learning/README.md"):
+            self.assertEqual((ROOT / name).read_bytes(), (ROOT / "distribution" / name).read_bytes())
+        with tempfile.TemporaryDirectory() as folder:
+            import shutil
+            package = Path(folder) / "package"
+            shutil.copytree(ROOT / "distribution", package)
+            result = subprocess.run([sys.executable, str(package / "tests/test_archive.py")],
+                                    cwd=package, capture_output=True, text=True)
+            self.assertEqual(result.returncode, 0, result.stderr)
+            result = subprocess.run([sys.executable, str(package / "examples/first_action_demo.py"), str(Path(folder) / "demo")],
+                                    cwd=package, capture_output=True, text=True)
+            self.assertEqual(result.returncode, 0, result.stderr)
 
     def test_learning_hashes_the_pinned_catalog_record_used_by_the_decision(self):
         loader = importlib.util.spec_from_file_location("intake", ROOT / "learning/intake.py")

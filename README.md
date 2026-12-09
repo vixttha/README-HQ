@@ -6,13 +6,13 @@ Turn a repository into a navigable, evidence-linked project guide. README HQ hel
 
 **[Start authoring](README-GUIDE.md)** · [Try the example](#quickstart) · [Adopt README HQ](#install-and-upgrade) · [For agents](#for-coding-agents) · [Verification](#verification-and-evidence) · [BNAI Branch Tools](#bnai-branch-tools)
 
-**Development revision:** v0.0.7.7 · **Intended standalone package:** v0.0.7 · **Reader:** Git + Python 3.11 or newer (CI uses 3.12).
+**Development revision:** v0.0.7.8 · **Intended standalone package:** v0.0.7 · **Reader:** Git + Python 3.11 or newer (CI uses 3.12).
 
 [Version record](VERSION.json) · [Official releases](https://github.com/vixttha/README-HQ/releases) · [Current source checks](https://github.com/vixttha/README-HQ/actions/workflows/readme-hq.yml)
 
-**Current version** · [README HQ v0.0.6](versions/v0.0.6/README.md) (historical documentation archive only). The current development revision is v0.0.7.7; archive version and official package publication are independent.
+**Current version** · [README HQ v0.0.6](versions/v0.0.6/README.md) (historical documentation archive only). The current development revision is v0.0.7.8; archive version and official package publication are independent.
 
-**Source baseline:** [v0.0.7 integrated commit](https://github.com/vixttha/README-HQ/tree/87f61d20778dd6acd7e5d3b135225d25872f8441) passed production qualification. The v0.0.7.7 development revision adds source-facing archive continuity and history comparison on the v0.0.7.6 development baseline; it does not change the distribution bytes, package version or terms. Check the official releases page for actual availability; a source commit or successful build alone does not establish publication.
+**Source baseline:** [v0.0.7 integrated commit](https://github.com/vixttha/README-HQ/tree/87f61d20778dd6acd7e5d3b135225d25872f8441) passed production qualification. The v0.0.7.8 development revision prepares revised standalone adoption guidance, expanded learning intake and archive continuity; package bytes are review-only pending exact-scope clearance. Package version and prior approved terms are not changed. Check the official releases page for actual availability; a source commit or successful build alone does not establish publication.
 
 ## Choose your starting point
 
@@ -126,7 +126,7 @@ Use the [construction and improvement guide](README-GUIDE.md#construct-or-improv
 
 The upstream repository contains source, historical archives and developer workspaces. Only [the standalone distribution](distribution/README.md) is intended as the installation payload.
 
-**Availability:** use an actual authorized versioned ZIP and its matching SHA-256 file from the [official releases](https://github.com/vixttha/README-HQ/releases). Do not treat a source checkout, draft release or review-only package as authorization to install.
+**Availability:** the revised development package is review-only. Use an actual authorized versioned ZIP and its matching SHA-256 file from the [official releases](https://github.com/vixttha/README-HQ/releases). Do not treat a source checkout, draft release or review-only package as authorization to install.
 
 1. Select an official release and record its exact source commit and tag. If no authorized release is available, use the source trial instead of installing.
 2. Verify the downloaded ZIP against its matching checksum before extraction. Compare its inventory with `distribution/DISTRIBUTION.json` at the release's exact source commit (see [v0.0.7 baseline inventory](https://github.com/vixttha/README-HQ/blob/87f61d20778dd6acd7e5d3b135225d25872f8441/distribution/DISTRIBUTION.json)).

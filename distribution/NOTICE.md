@@ -1,5 +1,7 @@
 # README HQ v0.0.7 — scope and supplemental permissions
 
+**Review-only revised package:** the following prior approval applies to its identified original file blobs, not changed candidate bytes. No additional grant or publication is asserted.
+
 **Owner approved 2026-12-08. Effective only upon authorized publication of the qualified distribution.** Verify the official release, source revision and package checksum; this notice alone does not establish publication. The [standard license](LICENSE) is unchanged. The [exact scope](licensing/APPROVED-SCOPE.json) identifies the covered original material by relative path, mode and Git blob. The licensor grants only rights the licensor actually holds in the designated protectable expression. No rights-holder identity is inferred from Git metadata.
 
 ## Supplemental dedicated-branch installation permission

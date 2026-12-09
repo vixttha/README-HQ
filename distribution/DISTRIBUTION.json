@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "product_version": "v0.0.7",
-  "status": "OWNER_APPROVED_EFFECTIVE_ON_AUTHORIZED_PUBLICATION",
+  "status": "REVIEW_ONLY_NOT_A_GRANT",
   "prior_package_commit": "6bf35dc3ded31ff56ccb40f81181a05203aed8cc",
   "source_commit": "99301fbb685c8a933f9b52b7c28c6bb40d26c587",
   "files": [
@@ -35,10 +35,14 @@
     },
     {
       "path": "learning/README.md",
-      "source_blob": "025eb1f2a2de44aa8e832ba0e418454f3ea1d3e4",
       "mode": "100644",
-      "source_revision": "99301fbb685c8a933f9b52b7c28c6bb40d26c587",
-      "source_path": "learning/README.md"
+      "derived_from": {
+        "source_revision": "99301fbb685c8a933f9b52b7c28c6bb40d26c587",
+        "source_path": "learning/README.md",
+        "source_blob": "025eb1f2a2de44aa8e832ba0e418454f3ea1d3e4"
+      },
+      "generated": true,
+      "mirror_path": "learning/README.md"
     },
     {
       "path": "learning/intake.py",
@@ -206,7 +210,8 @@
     {
       "path": "tools/check_archive.py",
       "generated": true,
-      "mode": "100644"
+      "mode": "100644",
+      "mirror_path": "tools/check_archive.py"
     },
     {
       "path": "tests/test_archive.py",
@@ -256,5 +261,10 @@
     "portable archive byte/inventory verifier; historical provenance validation remains upstream",
     "optional Graphify kit Linux only",
     "core and full-package supplemental installation permissions staged; owner-held rights only; no vendored third-party dependencies"
-  ]
+  ],
+  "review_candidate": {
+    "revision": "v0.0.7.8",
+    "prior_approved_package_commit": "31387b2f2d94b8eee121ed7366459d2494e40499",
+    "status": "pending exact-byte scope review; no publication authorized"
+  }
 }

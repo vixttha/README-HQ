@@ -124,7 +124,7 @@ The applied change is in the [homepage quickstart](README.md#recognize-your-firs
 
 ### Public learning intake compatibility
 
-Use the existing [learning intake](learning/README.md) only for applicable public evidence. Its current schema accepts one technique or a combination with 2–12 distinct active steps, not a preset or a larger combination as a direct finding. The released library can resolve both. Preserve the larger selection's ID, library revision, ordered resolved techniques and adaptation rationale in the existing target notes; submit only the supported individual techniques or eligible combinations when a public receipt is needed. Do not mislabel component receipts as direct verification of the original preset or larger combination. This is a documented compatibility boundary, not a reason to fork the library or weaken intake validation. Native broader intake support belongs to a later reviewed package change.
+Use the existing [learning intake](learning/README.md) only for applicable public evidence. The revised intake accepts individual techniques, combinations of two or more distinct active techniques, and presets referencing active techniques or combinations. A preset receipt retains ordered unique resolved technique IDs and selected member records with their digests. Preset findings use schema 3; existing technique/combination receipts retain schema 2. Resolve historical replacements to active canonical IDs before submission; retain the original ID and rationale locally. Intake verifies public source anchors, not target execution. Keep private decisions outside shared intake.
 
 ## Construct or improve the README
 
@@ -226,6 +226,8 @@ For private, internal, unknown or inaccessible targets, use an authorized offlin
 
 ## Install on a dedicated target branch
 
+The revised package is review-only pending exact-byte rights clearance and authorized publication. Prior approval identifies its own unchanged file blobs, not this revised package. Use authorized source trials until an official release is available.
+
 Use the reviewed full source SHA, not a moving branch tip. Before copying or publishing files, confirm that applicable reuse terms authorize the installation. A trial or review-only licensing draft grants no additional rights. Verify an official published release and its exact source tag and checksum before installation; until then, use a separate authorized source checkout for read-only audits.
 
 The root checkout is the development and historical archive workspace, not the adopter package. The [standalone package](distribution/README.md) is the isolated payload. Use the official release ZIP and checksum when available; source extraction below is for authorized exact-revision verification and is not publication.
@@ -272,7 +274,7 @@ Use the existing [archive format](distribution/templates/README.md#verify-frozen
 python tools/check_archive.py --repo TARGET_DOCS_ROOT --ref CANDIDATE_SHA --previous PRIOR_ACCEPTED_SHA
 ```
 
-Replace the placeholders with the authorized documentation repository and exact commits. The prior commit must be an ancestor of the candidate. This read-only check validates both indexes and frozen bytes, then detects removed records, changed accepted metadata, and changed Git objects including rehashed replacements. Adding new versions and recording a previously accepted version's publication are supported. It cannot authenticate actual owner acceptance, target facts or remote publication; inspect those independently. Without the prior pin it verifies only the selected archive's inventory and bytes. The existing approved standalone package verifier has not yet gained this comparison mode.
+Replace the placeholders with the authorized documentation repository and exact commits. The prior commit must be an ancestor of the candidate. This read-only check validates both indexes and frozen bytes, then detects removed records, changed accepted metadata, and changed Git objects including rehashed replacements. Adding new versions and recording a previously accepted version's publication are supported. It cannot authenticate actual owner acceptance, target facts or remote publication; inspect those independently. Without the prior pin it verifies only the selected archive's inventory and bytes. The revised review-only standalone package includes this comparison mode; prior approved package bytes remain at their historical revision.
 
 For a continuation handoff, retain the latest accepted archive commit, selected product revision, current working draft, outstanding evidence and publication status in existing project records. A new agent reads those records rather than reconstructing history from a moving branch or starting over.
 

@@ -3,10 +3,10 @@
   "product": "README HQ",
   "canonical_archive_version": "v0.0.6",
   "development_version": "v0.0.7",
-  "release_status": "VERIFY_OFFICIAL_PUBLICATION_EXTERNALLY",
+  "release_status": "REVISED_PACKAGE_REVIEW_ONLY",
   "production_branch": "main",
   "production_sha": "31387b2f2d94b8eee121ed7366459d2494e40499",
-  "release_candidate_branch": "development/v0.0.7.7",
+  "release_candidate_branch": "development/v0.0.7.8",
   "source_full_candidate": "99301fbb685c8a933f9b52b7c28c6bb40d26c587",
   "prior_checkpoints": {
     "range": "v0.0.6.1–v0.0.6.140",
@@ -45,7 +45,7 @@
     "combination": "combinations/readme-hq-unified-master.md",
     "selected_techniques": 57
   },
-  "development_revision": "v0.0.7.7",
+  "development_revision": "v0.0.7.8",
   "product_identity": {
     "scope": "Branch-native README authoring, knowledge selection and application, reader/agent verification, and documentation history.",
     "responsibilities": [
@@ -68,7 +68,7 @@
         "status": "installed; 13 ideas and 12 features at reconciled checkpoint"
       }
     },
-    "package_scope": "Unchanged v0.0.7 distribution. No official product release observed at baseline; verify actual release externally."
+    "package_scope": "Revised v0.0.7 distribution candidate; review only, prior exact-byte approval preserved at historical revision."
   },
   "authoring_revision": {
     "scope": "Source-facing authoring intelligence: repository inspection, evidence states, reader/agent task selection and draft brief.",
@@ -138,5 +138,16 @@
       "FEAT-000002"
     ],
     "limits": "Does not authenticate owner authority or publication; package integration pending."
+  },
+  "portability_revision": {
+    "baseline": "1e8737c5fd3760bf7d4e82e780995ab0d28d21e5",
+    "scope": "Revised standalone guide and agent routes, native preset and larger combination intake, archive continuity parity",
+    "features": [
+      "FEAT-000007",
+      "FEAT-000012"
+    ],
+    "package_status": "REVIEW_ONLY_NOT_A_GRANT",
+    "prior_approved_distribution": "31387b2f2d94b8eee121ed7366459d2494e40499",
+    "limits": "Exact changed package bytes need owner rights clearance; official publication and live adopter readback remain open."
   }
 }
