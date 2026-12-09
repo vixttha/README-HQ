@@ -24,9 +24,13 @@
 
 **Reader task.** Verification and trust.
 
+**Problem.** A readable desktop layout may overflow or obscure information on a narrower screen.
+
 **Practice.** Check the landing page on wide and narrow layouts for overflow or unreadable content.
 
 **Example (illustrative).** Open the rendered README at narrow and wide widths and inspect its diagram and table.
+
+**Limits.** Test the actual rendered surface at representative widths. Two widths are a useful sample, not proof of every device or accessibility condition.
 
 **Result to check.** The important content remains legible and usable at both stated widths.
 

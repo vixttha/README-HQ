@@ -24,9 +24,13 @@
 
 **Reader task.** Navigation and accessibility.
 
+**Problem.** Long optional details can make the primary reading path difficult to find.
+
 **Practice.** Collapse optional details or move them to a clearly labeled supporting document.
 
 **Example (illustrative).** Keep the first-run steps visible and put optional flags in an expandable section.
+
+**Limits.** Keep essential prerequisites and warnings visible. Collapsible or linked content must remain discoverable on the supported renderer.
 
 **Result to check.** Required instructions and navigation remain available with all expandable content closed.
 

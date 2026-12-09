@@ -24,9 +24,13 @@
 
 **Reader task.** Verification and trust.
 
+**Problem.** A reader may download a draft or unrelated version when the official release is not directly identified.
+
 **Practice.** Give a direct path to the release named in the README and its release notes.
 
 **Example (illustrative).** Link v2.4 to its release page and name where the supported download is listed.
+
+**Limits.** Verify the release's publication state, artifact names and version. A tag alone does not demonstrate that downloadable assets exist.
 
 **Result to check.** The link resolves to the intended published version with the stated assets.
 

@@ -23,9 +23,13 @@
 
 **Reader task.** Purpose and audience.
 
+**Problem.** A reader may treat an experimental, unsupported or archived project as stable if its maturity is unclear.
+
 **Practice.** Distinguish a preview, stable release, or archived project.
 
 **Example (illustrative).** Experimental preview. The CLI works locally and its options may change.
+
+**Limits.** Use the maintainer's actual status definitions and evidence; avoid presenting intended milestones as delivered capabilities.
 
 **Result to check.** The label matches the project’s release and compatibility practices.
 

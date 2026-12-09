@@ -23,9 +23,13 @@
 
 **Reader task.** First result and recovery.
 
+**Problem.** A reader encountering a predictable failure may abandon the task or search through unrelated troubleshooting.
+
 **Practice.** Put a common failure and its recovery close to the command or action that produces it.
 
 **Example (illustrative).** Under the connect command, explain what a connection refusal means and link the startup check.
+
+**Limits.** Use symptom-specific, low-risk checks and documented remedies. Escalate when causes are uncertain; do not silently alter persistent state.
 
 **Result to check.** An intentionally skipped prerequisite produces the stated symptom and the recovery works.
 

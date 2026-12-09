@@ -23,9 +23,13 @@
 
 **Reader task.** Quickstart and adoption.
 
+**Problem.** Readers may apply an operation without understanding which state it will change.
+
 **Practice.** When a workflow changes state and offers a preview, give the preview and apply steps distinct labels. Explain which changes the preview can predict. Terraform documents its plan separately from apply.
 
 **Example (illustrative).** Run the plan command and inspect the file changes before using the apply command.
+
+**Limits.** Use the actual supported preview mode; verify its coverage and limitations. A preview is not a guarantee that later execution succeeds or sees unchanged inputs.
 
 **Result to check.** The preview lists the relevant changes and leaves the target unchanged.
 
