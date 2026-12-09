@@ -32,6 +32,6 @@
 
 **Limits.** Recorded resolutions are local unless explicitly transferred and reviewed. Inspect the resulting diff and staged state; a reused resolution may no longer fit changed context. The example is illustrative, not an executed result.
 
-**Result to check.** Compare disposable clones.
+**Result to check.** In two disposable clones of the same fixture history, record a resolution in only one clone and repeat the conflict with reuse enabled in both. Compare whether the resolution is reused and record the local cache retention policy; do not assume commit equality implies cache equality.
 
-**Evidence.** [Primary research lead](https://git-scm.com/docs/git-rerere). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
+**Evidence.** [Git manual, version-specific edition](https://git-scm.com/docs/git-rerere/2.39.0) — Commands: gc; discussion. The manual describes remembered conflict resolutions and configurable pruning; it does not establish automatic portability between clones. This supports the underlying mechanism, not an observed README adoption or executed target result; the technique remains unverified.

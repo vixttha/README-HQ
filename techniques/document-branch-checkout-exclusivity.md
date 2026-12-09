@@ -30,6 +30,6 @@
 
 **Limits.** Use a disposable clone or designated worktree for removal, checkout and recovery examples. Inspect uncommitted changes and shared refs before any state-changing step. The illustrative example is not an executed result.
 
-**Result to check.** Inspect the worktree list before choosing a new checkout.
+**Result to check.** Inspect `git worktree list --porcelain`; identify the existing checkout of the requested branch. Reuse that checkout or choose a separate branch or detached revision for inspection, and confirm the new inventory without forcing branch reuse.
 
-**Evidence.** [Primary research lead](https://git-scm.com/docs/git-worktree). Proposed documentation adaptation, not an independently executed target check.
+**Evidence.** [Git manual, version-specific edition](https://git-scm.com/docs/git-worktree/2.48.0) — Commands: add and list. Git normally refuses to add a worktree for a branch already checked out elsewhere. This supports the underlying mechanism, not an observed README adoption or executed target result; the technique remains unverified.

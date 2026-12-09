@@ -32,6 +32,6 @@
 
 **Limits.** Recorded resolutions are local unless explicitly transferred and reviewed. Inspect the resulting diff and staged state; a reused resolution may no longer fit changed context. The example is illustrative, not an executed result.
 
-**Result to check.** Inspect the diff and staging state.
+**Result to check.** After a repeated conflict in a disposable checkout, inspect `git status`, `git diff`, `git diff --cached` and any unresolved index entries. Check the configured autoupdate behavior and run the relevant test before accepting the resolution.
 
-**Evidence.** [Primary research lead](https://git-scm.com/docs/git-rerere). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
+**Evidence.** [Git manual, version-specific edition](https://git-scm.com/docs/git-rerere/2.39.0) — Discussion: final review. The described reuse operation writes a working-tree result; the manual calls for review and staging rather than assuming acceptance. This supports the underlying mechanism, not an observed README adoption or executed target result; the technique remains unverified.

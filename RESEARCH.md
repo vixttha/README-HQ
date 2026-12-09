@@ -477,3 +477,18 @@ Reviewed all 31 existing presets and identified 93 conditional specialist links 
 - [Document release tag target identity](techniques/document-release-tag-target-identity.md) — A release is associated with a Git tag. Evidence: `unverified`.
 - [Document CI artifact retention window](techniques/document-ci-artifact-retention-window.md) — Evidence links depend on CI artifact retention. Evidence: `unverified`.
 - [Document identity token audience agreement](techniques/document-identity-token-audience-agreement.md) — A CI job requests a token for a cloud provider. Evidence: `unverified`.
+
+### v0.1.11 Git mechanism evidence follow-up
+
+Reviewed ten existing technique records against four version-specific Git manuals (rerere 2.39.0, reflog and bisect 2.50.0, worktree 2.48.0). Replaced broad leads with edition-specific links and narrow source notes; strengthened the proposed reader checks. These are manual mechanism inspections, not target execution or direct observations of README adoption, so evidence metadata stays unverified. The closely related records remain distinct: rerere recovery, acceptance and portability; reflog retention and reference history; bisect restoration and skipped revisions; worktree removal, branch exclusivity and scoped configuration. No new identities or ordered steps.
+
+- [describe-incorrect-remembered-resolution-recovery](techniques/describe-incorrect-remembered-resolution-recovery.md)
+- [describe-reflog-expiration-limitations](techniques/describe-reflog-expiration-limitations.md)
+- [describe-regression-search-restoration-procedure](techniques/describe-regression-search-restoration-procedure.md)
+- [describe-safe-worktree-removal-boundaries](techniques/describe-safe-worktree-removal-boundaries.md)
+- [describe-untestable-regression-search-revisions](techniques/describe-untestable-regression-search-revisions.md)
+- [distinguish-local-ref-movement-history-from-commit-history](techniques/distinguish-local-ref-movement-history-from-commit-history.md)
+- [distinguish-reused-resolution-from-accepted-staged-content](techniques/distinguish-reused-resolution-from-accepted-staged-content.md)
+- [document-branch-checkout-exclusivity](techniques/document-branch-checkout-exclusivity.md)
+- [document-local-conflict-resolution-cache-boundary](techniques/document-local-conflict-resolution-cache-boundary.md)
+- [document-per-worktree-configuration-scope](techniques/document-per-worktree-configuration-scope.md)

@@ -32,6 +32,6 @@
 
 **Limits.** Use a disposable checkout, known good and bad revisions and a deterministic bounded predicate. Distinguish untestable revisions from failures and restore the starting checkout after recording the result. The example is illustrative, not an executed result.
 
-**Result to check.** Confirm the original checkout is restored.
+**Result to check.** In an isolated clean checkout, record the initial branch or detached state and `git rev-parse HEAD`, save the bisect log outside the checkout, then run `git bisect reset` and compare the resulting branch, commit and status with the starting state.
 
-**Evidence.** [Primary research lead](https://git-scm.com/docs/git-bisect). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
+**Evidence.** [Git manual, version-specific edition](https://git-scm.com/docs/git-bisect/2.50.0) — Bisect reset. The default reset restores the revision selected before bisection began; an explicit reset argument can select another revision. This supports the underlying mechanism, not an observed README adoption or executed target result; the technique remains unverified.

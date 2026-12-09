@@ -30,6 +30,6 @@
 
 **Limits.** Use a disposable clone or designated worktree for removal, checkout and recovery examples. Inspect uncommitted changes and shared refs before any state-changing step. The illustrative example is not an executed result.
 
-**Result to check.** Inspect the effective configuration in both worktrees.
+**Result to check.** In a disposable repository with the extension already enabled, compare `git config --show-origin --show-scope --get example.setting` in two worktrees after a harmless scoped override. Confirm only the intended worktree sees the override; document older-client restrictions before proposing extension adoption.
 
-**Evidence.** [Primary research lead](https://git-scm.com/docs/git-worktree). Proposed documentation adaptation, not an independently executed target check.
+**Evidence.** [Git manual, version-specific edition](https://git-scm.com/docs/git-worktree/2.48.0) — Configuration file. Configuration is normally shared; enabling the worktree configuration extension permits scoped overrides and introduces older-client compatibility concerns. This supports the underlying mechanism, not an observed README adoption or executed target result; the technique remains unverified.

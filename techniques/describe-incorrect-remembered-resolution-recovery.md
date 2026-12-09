@@ -32,6 +32,6 @@
 
 **Limits.** Recorded resolutions are local unless explicitly transferred and reviewed. Inspect the resulting diff and staged state; a reused resolution may no longer fit changed context. The example is illustrative, not an executed result.
 
-**Result to check.** Verify the new resolution rather than reusing the stale one.
+**Result to check.** In a disposable conflicted checkout, use the documented `git rerere forget -- path/to/file` route for the affected path, resolve it again, inspect the diff, and run the regression that the obsolete fix failed. Do not clear unrelated remembered resolutions.
 
-**Evidence.** [Primary research lead](https://git-scm.com/docs/git-rerere). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
+**Evidence.** [Git manual, version-specific edition](https://git-scm.com/docs/git-rerere/2.39.0) — Commands: forget. The manual defines a path-specific way to discard a resolution recorded for the current conflict. This supports the underlying mechanism, not an observed README adoption or executed target result; the technique remains unverified.

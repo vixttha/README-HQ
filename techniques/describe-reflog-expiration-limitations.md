@@ -32,6 +32,6 @@
 
 **Limits.** Reflogs are repository-local and subject to expiration. Inspect objects without changing references first, and use an isolated recovery branch when needed; do not promise remote recovery of a missing local reflog. The example is illustrative, not an executed result.
 
-**Result to check.** Inspect configured retention and available entries.
+**Result to check.** Inspect `git config --get-regexp '^gc\..*reflogexpire'` and `git reflog show HEAD`; account for absent overrides and ref-specific settings. Report entries actually present rather than promising recovery until a stated date.
 
-**Evidence.** [Primary research lead](https://git-scm.com/docs/git-reflog). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.
+**Evidence.** [Git manual, version-specific edition](https://git-scm.com/docs/git-reflog/2.50.0) — Options for expire. The manual specifies separate age policies for reachable and unreachable entries; the defaults are 90 and 30 days respectively. This supports the underlying mechanism, not an observed README adoption or executed target result; the technique remains unverified.
