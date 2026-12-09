@@ -1,10 +1,10 @@
 # README HQ v0.0.7 consolidation
 
-[Product version record](../../VERSION.json) identifies the intended product version and mandatory release gates; verified GitHub release, source tag and checksum establish actual publication. The original [archive index](../../versions/README.md) is unchanged and describes approved historical archives, not new product releases. No VIB sequencing or ledger is required. The new product work lane is `repair/v0.0.7-release-candidate`; all earlier branches retain their exact refs.
+[Product version record](../../VERSION.json) identifies the intended product version and mandatory release gates; verified GitHub release, source tag and checksum establish actual publication. The original [archive index](../../versions/README.md) is unchanged and describes approved historical archives, not new product releases. No VIB sequencing or ledger is required. The historical v0.0.7 consolidation lane was `repair/v0.0.7-release-candidate`; its integration is preserved. Continue the owner's v0.0.7.x development series from main using the assigned branch and [version record](../../VERSION.json).
 
 ## Branch landscape
 
-The [catalog](branches.json) classifies all 80 pre-consolidation branch heads: 6 Active, 15 Retired, 2 Legacy, 57 Historical. The new candidate is Active and recorded separately. Labels retire superseded work lanes, not Git objects or unresolved criteria. No renames or deletes. The [draft PR disposition record](pull-requests.json) preserves all 12 review heads. Ten are ancestors of the full source; #163 is incorporated as review material; #152 is excluded as a separate-tool adoption proposal. No separate tool is merged into the product.
+The [catalog](branches.json) classifies all 80 pre-consolidation branch heads: 6 Active, 15 Retired, 2 Legacy, 57 Historical. The original candidate was Active at consolidation and recorded separately. Labels retire superseded work lanes, not Git objects or unresolved criteria. No renames or deletes. The [draft PR disposition record](pull-requests.json) preserves all 12 review heads. Ten are ancestors of the full source; #163 is incorporated as review material; #152 is excluded as a separate-tool adoption proposal. No separate tool is merged into the product.
 
 ## Distribution
 
@@ -16,4 +16,4 @@ The [standalone review package](../../distribution/README.md) is the only candid
 
 Historical branch pins describe the consolidation observation, not a lock on future branch heads. Public verification checks that the pinned Git commit objects and reconciled ancestry remain available. Active product and companion branches may advance independently after review. The original 80-ref equality check is retained as point-in-time consolidation evidence, not a permanent release gate.
 
-The [native publication procedure](PUBLICATION.md) describes owner dispatch, exact main qualification, checksum, public installation and collision recovery. The publisher is not active until integrated into default main.
+The [native publication procedure](PUBLICATION.md) describes owner dispatch, exact main qualification, checksum, public installation and collision recovery. The publisher was integrated into default main; actual authorized dispatch, release availability, and public package readback must still be verified.

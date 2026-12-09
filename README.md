@@ -6,20 +6,20 @@ Turn a repository into a navigable, evidence-linked project guide. README HQ hel
 
 **[Start authoring](README-GUIDE.md)** · [Try the example](#quickstart) · [Adopt README HQ](#install-and-upgrade) · [For agents](#for-coding-agents) · [Verification](#verification-and-evidence) · [BNAI Branch Tools](#bnai-branch-tools)
 
-**Product:** v0.0.7 · **Homepage revision:** v0.0.7.1 · **Reader:** Git + Python 3.11 or newer (CI uses 3.12).
+**Development revision:** v0.0.7.2 · **Intended standalone package:** v0.0.7 · **Reader:** Git + Python 3.11 or newer (CI uses 3.12).
 
 [Version record](VERSION.json) · [Official releases](https://github.com/vixttha/README-HQ/releases) · [Current source checks](https://github.com/vixttha/README-HQ/actions/workflows/readme-hq.yml)
 
-**Current version** · [README HQ v0.0.6](versions/v0.0.6/README.md) (historical documentation archive only)
+**Historical archive baseline:** [README HQ v0.0.6](versions/v0.0.6/README.md). The v0.0.7.x development series is separate from the archive and official package publication.
 
-**Source baseline:** [v0.0.7 integrated commit](https://github.com/vixttha/README-HQ/tree/87f61d20778dd6acd7e5d3b135225d25872f8441) passed production qualification. This homepage revision changes documentation, not the distribution version or its terms. Check the official releases page for actual availability; a source commit or successful build alone does not establish publication.
+**Source baseline:** [v0.0.7 integrated commit](https://github.com/vixttha/README-HQ/tree/87f61d20778dd6acd7e5d3b135225d25872f8441) passed production qualification. The v0.0.7.2 consolidation changes source-facing product identity and discovery, not the distribution bytes, package version or terms. Check the official releases page for actual availability; a source commit or successful build alone does not establish publication.
 
 ## Choose your starting point
 
 | I want to… | Start here |
 | --- | --- |
 | Write or improve a README | [Authoring guide](README-GUIDE.md) |
-| Find documentation techniques | [144-technique library](https://github.com/vixttha/README-HQ/blob/88feb6971d2f49c530535f09d0defb1e9e1808bf/TECHNIQUE-MAP.md) |
+| Find documentation techniques | [Technique Library v0.1.11](https://github.com/vixttha/README-HQ/tree/792c4647fe7746206acf68627e82adaff1af7013) |
 | Review my repository | [Audit workflow](audits/README.md) |
 | Try a repeatable example | [Quickstart](#quickstart) |
 | Install in a separate branch | [Install and upgrade](#install-and-upgrade) |
@@ -32,9 +32,8 @@ Turn a repository into a navigable, evidence-linked project guide. README HQ hel
 | --- | --- |
 | Author | Clear purpose, task-specific routes, prerequisites and first action |
 | Verify | Mechanical navigation and supported markup checks; optional first-action smoke receipts |
-| Learn | Reusable documentation practices selected by reader task |
-| Archive | Accepted documentation versions with frozen source identity |
-| Trace | Version-linked evidence and exact source references |
+| Learn | Select and adapt techniques, combinations and presets from the independent library when useful |
+| Preserve | Accepted documentation versions, frozen source identity and version-linked evidence |
 
 For maintainers, README HQ provides authoring and review guidance; for coding agents, it provides discoverable instructions, reusable techniques and evidence routes. It is a branch-native documentation toolkit, not a hosted website builder or an autonomous agent. It does not need a particular AI provider, a paid execution service or another BNAI tool. Mechanical validation does not prove every product claim, live external link, or markup format; a human or agent must check the actual implementation and reader journey.
 
@@ -53,7 +52,7 @@ flowchart TD
 
 Start with the exact target revision, choose techniques that solve its reader's problem, write and test the draft, then archive the accepted content. Publishing the target homepage is a separate owner decision. The optional evidence tools assist with this workflow; they do not control it.
 
-This homepage applies the design of a [unified 57-technique combination](https://github.com/vixttha/README-HQ/blob/93a779711c64926d7842920cb4f85f0fa0881fbc/combinations/readme-hq-unified-master.md) organized around five reader journeys: understand, try, adopt, verify and maintain. Each route has a distinct purpose; the same navigation and evidence support all five.
+The v0.0.7.1 homepage design applied a [unified 57-technique combination](https://github.com/vixttha/README-HQ/blob/93a779711c64926d7842920cb4f85f0fa0881fbc/combinations/readme-hq-unified-master.md) organized around five reader journeys: understand, try, adopt, verify and maintain. Each route has a distinct purpose; the same navigation and evidence support all five. That historical design pin is retained; new selections use the released library (1,000 retained techniques, 107 combinations, 31 presets).
 
 ## Quickstart
 
@@ -144,7 +143,7 @@ Read [AGENTS.md](AGENTS.md) first. Resolve the target and the README HQ source s
 
 | Task | Authoritative entry |
 | --- | --- |
-| Discover a documentation practice | [Pinned technique index](https://github.com/vixttha/README-HQ/blob/88feb6971d2f49c530535f09d0defb1e9e1808bf/catalog/index.json) |
+| Discover a documentation practice | [Pinned v0.1.11 technique index](https://github.com/vixttha/README-HQ/blob/792c4647fe7746206acf68627e82adaff1af7013/catalog/index.json) |
 | Draft and verify text | [Authoring guide](README-GUIDE.md) |
 | Inspect a target | [Audit workflow](audits/README.md) |
 | Record a reusable discovery | [Learning intake](learning/README.md) |
@@ -159,9 +158,9 @@ README HQ is developed using Branch-Native Agent Infrastructure (BNAI): persiste
 | Tool and project-local branch | Development responsibility | Status |
 | --- | --- | --- |
 | [README HQ](https://github.com/vixttha/README-HQ/tree/readme-hq) | Documentation version archive and authoring baseline | Historical archive baseline |
-| [README Technique Library](https://github.com/vixttha/README-HQ/tree/README-Technique-Library) | Discover and combine reusable documentation techniques | Used for this homepage |
+| [README Technique Library](https://github.com/vixttha/README-HQ/tree/README-Technique-Library) | Discover and combine reusable documentation techniques | v0.1.11 released; maintenance only |
 | [Personal-Copy-README-HQ](https://github.com/vixttha/README-HQ/tree/Personal-Copy-README-HQ) | Self-use and reader-journey experiments | Dedicated dogfood workspace |
-| [Provenistem](https://github.com/vixttha/README-HQ/tree/Provenistem) | Preserve ideas, features and decision context | Legacy installation |
+| [Provenistem](https://github.com/vixttha/README-HQ/tree/Provenistem) | Preserve ideas, features and decision context | v0.0.2.32 installed; [reconciled catalog](https://github.com/vixttha/README-HQ/tree/81f37d83146d0d653fef86a793a7ee1242b6c1ba) |
 | [Veraphify](https://github.com/vixttha/README-HQ/tree/Veraphify) | Revision-specific implementation evidence and lookup | Installed preview; production replay witnessed |
 | [Lydite Test Vault](https://github.com/vixttha/README-HQ/tree/Lydite-Test-Vault) | Test catalog and reusable verification cases | Pinned starter; vault runtime qualification not asserted |
 | [Graphify HQ](https://github.com/vixttha/README-HQ/tree/graphify-hq) | Browse historical version-linked evidence maps | Legacy mapping workspace |

@@ -5,8 +5,8 @@
   "development_version": "v0.0.7",
   "release_status": "VERIFY_OFFICIAL_PUBLICATION_EXTERNALLY",
   "production_branch": "main",
-  "production_sha": "a7a989ffb6b664df86aae0ea01053ea2fc0a4405",
-  "release_candidate_branch": "repair/v0.0.7-release-candidate",
+  "production_sha": "1f2bd364b698f9f144500a6be3dc937714105e41",
+  "release_candidate_branch": "development/v0.0.7.2",
   "source_full_candidate": "99301fbb685c8a933f9b52b7c28c6bb40d26c587",
   "prior_checkpoints": {
     "range": "v0.0.6.1–v0.0.6.140",
@@ -24,8 +24,8 @@
     "authorized integration and publisher capability; optional protection is not a gate",
     "owner-authorized integration, publication, checksum and actual published-package readback"
   ],
-  "version_policy": "No VIB. A product version is a meaningful release; issue numbers and commit SHAs track work. Archive and companion versions independent. Intended version here; qualification by exact-revision evidence; official publication by verified GitHub release, tag and checksum. Update this record only by reviewed product decision.",
-  "production_sha_observation": "Historical main observation before v0.0.7 integration; verify live main and published release separately.",
+  "version_policy": "No VIB. development_revision tracks the owner's v0.0.7.x engineering series; development_version identifies the intended standalone package and must agree with its distribution manifest. Archive and companion versions are independent. Qualification is exact-revision evidence; official publication requires verified GitHub release, tag and checksum. Update this record only by reviewed product decision.",
+  "production_sha_observation": "Last observed integrated main at the v0.0.7.2 baseline; resolve live main and official publication separately. This field does not predict the integration commit.",
   "release_law": {
     "id": "README-HQ-LAW-RELEASE-001",
     "path": "docs/consolidation/RELEASE-LAW.md",
@@ -39,10 +39,35 @@
     "version": "v0.0.7.1",
     "scope": "root homepage design only; independent of product distribution version v0.0.7",
     "base_commit": "87f61d20778dd6acd7e5d3b135225d25872f8441",
-    "status": "draft",
+    "status": "integrated homepage design baseline; preserved as historical design provenance",
     "technique_catalog_commit": "88feb6971d2f49c530535f09d0defb1e9e1808bf",
     "combination_design_commit": "93a779711c64926d7842920cb4f85f0fa0881fbc",
     "combination": "combinations/readme-hq-unified-master.md",
     "selected_techniques": 57
+  },
+  "development_revision": "v0.0.7.2",
+  "product_identity": {
+    "scope": "Branch-native README authoring, knowledge selection and application, reader/agent verification, and documentation history.",
+    "responsibilities": [
+      "Author",
+      "Learn",
+      "Verify",
+      "Preserve"
+    ],
+    "independent_references": {
+      "technique_library": {
+        "branch": "README-Technique-Library",
+        "version": "v0.1.11",
+        "commit": "792c4647fe7746206acf68627e82adaff1af7013",
+        "status": "released; maintenance only"
+      },
+      "provenistem": {
+        "branch": "Provenistem",
+        "version": "v0.0.2.32",
+        "commit": "81f37d83146d0d653fef86a793a7ee1242b6c1ba",
+        "status": "installed; 13 ideas and 12 features at reconciled checkpoint"
+      }
+    },
+    "package_scope": "Unchanged v0.0.7 distribution. No official product release observed at baseline; verify actual release externally."
   }
 }
