@@ -6,13 +6,13 @@ Turn a repository into a navigable, evidence-linked project guide. README HQ hel
 
 **[Start authoring](README-GUIDE.md)** · [Try the example](#quickstart) · [Adopt README HQ](#install-and-upgrade) · [For agents](#for-coding-agents) · [Verification](#verification-and-evidence) · [BNAI Branch Tools](#bnai-branch-tools)
 
-**Development revision:** v0.0.7.4 · **Intended standalone package:** v0.0.7 · **Reader:** Git + Python 3.11 or newer (CI uses 3.12).
+**Development revision:** v0.0.7.5 · **Intended standalone package:** v0.0.7 · **Reader:** Git + Python 3.11 or newer (CI uses 3.12).
 
 [Version record](VERSION.json) · [Official releases](https://github.com/vixttha/README-HQ/releases) · [Current source checks](https://github.com/vixttha/README-HQ/actions/workflows/readme-hq.yml)
 
-**Current version** · [README HQ v0.0.6](versions/v0.0.6/README.md) (historical documentation archive only). The current development revision is v0.0.7.4; archive version and official package publication are independent.
+**Current version** · [README HQ v0.0.6](versions/v0.0.6/README.md) (historical documentation archive only). The current development revision is v0.0.7.5; archive version and official package publication are independent.
 
-**Source baseline:** [v0.0.7 integrated commit](https://github.com/vixttha/README-HQ/tree/87f61d20778dd6acd7e5d3b135225d25872f8441) passed production qualification. The v0.0.7.4 development revision adds source-facing technique selection and application guidance on the integrated v0.0.7.3 baseline; it does not change the distribution bytes, package version or terms. Check the official releases page for actual availability; a source commit or successful build alone does not establish publication.
+**Source baseline:** [v0.0.7 integrated commit](https://github.com/vixttha/README-HQ/tree/87f61d20778dd6acd7e5d3b135225d25872f8441) passed production qualification. The v0.0.7.5 development revision adds source-facing README construction and improvement guidance on the integrated v0.0.7.4 baseline; it does not change the distribution bytes, package version or terms. Check the official releases page for actual availability; a source commit or successful build alone does not establish publication.
 
 ## Choose your starting point
 
@@ -50,7 +50,7 @@ flowchart TD
     G --> H["Owner-authorized homepage publication"]
 ```
 
-Start with the exact target revision and [an evidence-backed authoring brief](README-GUIDE.md#understand-the-repository-before-writing): identify the real product, reader and first useful result before [selecting and applying techniques](README-GUIDE.md#select-and-apply-documentation-techniques). Write and test the draft, then archive the accepted content. Publishing the target homepage is a separate owner decision. The optional evidence tools assist with this workflow; they do not control it.
+Start with the exact target revision and [an evidence-backed authoring brief](README-GUIDE.md#understand-the-repository-before-writing): identify the real product, reader and first useful result before [selecting and applying techniques](README-GUIDE.md#select-and-apply-documentation-techniques). [Construct or improve the actual README](README-GUIDE.md#construct-or-improve-the-readme), test the draft and committed candidate, then archive the accepted content. Publishing the target homepage is a separate owner decision. The optional evidence tools assist with this workflow; they do not control it.
 
 The v0.0.7.1 homepage design applied a [unified 57-technique combination](https://github.com/vixttha/README-HQ/blob/93a779711c64926d7842920cb4f85f0fa0881fbc/combinations/readme-hq-unified-master.md) organized around five reader journeys: understand, try, adopt, verify and maintain. Each route has a distinct purpose; the same navigation and evidence support all five. That historical design pin is retained; new selections use the released library (1,000 retained techniques, 107 combinations, 31 presets).
 
@@ -118,6 +118,10 @@ python tools/check_readme_hq.py --repo TARGET_GIT_ROOT --ref HEAD --receipt audi
 
 Use the trial environment's Python executable in place of `python` when following the isolated setup above. The default application profile expects a discoverable first action; use `--profile reference` for reference-only documentation. This command reads the selected Git tree, not uncommitted edits. Use `--draft` to inspect tracked draft bytes when appropriate. No target command runs without an explicit smoke specification. See [smoke options and receipt behavior](README-GUIDE.md#verify-the-first-useful-action). Keep private target receipts private.
 
+### Turn the findings into an improved README
+
+Use the [construction and improvement guide](README-GUIDE.md#construct-or-improve-the-readme) to create the missing page or repair the affected reader route. Preserve accurate existing content and working links. Compare the original commit, tracked draft (where applicable) and committed candidate with separate reader receipts. For new files, verify the committed working-branch candidate; do not mistake untracked assets for checked content. Re-run the advertised first action when it changes and inspect its actual result. Keep authoring, acceptance and homepage publication distinct.
+
 ## Install and upgrade
 
 The upstream repository contains source, historical archives and developer workspaces. Only [the standalone distribution](distribution/README.md) is intended as the installation payload.
@@ -146,7 +150,7 @@ Read [AGENTS.md](AGENTS.md) first. Resolve the target and the README HQ source s
 | Task | Authoritative entry |
 | --- | --- |
 | Discover a documentation practice | [Pinned v0.1.11 technique index](https://github.com/vixttha/README-HQ/blob/792c4647fe7746206acf68627e82adaff1af7013/catalog/index.json) |
-| Draft and verify text | [Authoring guide](README-GUIDE.md) |
+| Draft and verify text | [Construction and improvement guide](README-GUIDE.md#construct-or-improve-the-readme) |
 | Inspect a target | [Audit workflow](audits/README.md) |
 | Record a reusable discovery | [Learning intake](learning/README.md) |
 | Check installed inventory | [Distribution manifest](distribution/DISTRIBUTION.json) |

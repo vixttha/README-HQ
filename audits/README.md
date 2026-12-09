@@ -11,6 +11,8 @@ A README HQ audit is a source-based review of a repository's front door. It iden
 5. For findings, distinguish static inspection from a run at the selected ref. Record severity, reader impact, source file and lines or a commit link, verification status, and a specific fix. List untested routes and any access limits.
 6. When reusable knowledge helps, use the [technique selection and application workflow](../README-GUIDE.md#select-and-apply-documentation-techniques). Compare individual techniques, combinations and presets at the pinned external catalog revision, inspect applicability and target evidence, and retain the decision and outcome locally. Do not expand the maintenance-only catalog during ordinary product work; report genuine catalog defects separately. A catalog match is not a verified reader result.
 
+When authorized to implement a finding, follow the [construction and improvement workflow](../README-GUIDE.md#construct-or-improve-the-readme). Compare the original and candidate reader routes; preserve unaffected accurate content. An audit alone does not authorize target edits or publication.
+
 ## Audit record
 
 Keep a dated Markdown record with the repo and ref, examined surfaces, top findings, first-action result, and open verification gaps. For adopted or proposed techniques, list the catalog ID, applicability, and next change. A scoped inspection leaves the target repo read-only unless edits are requested. Use only public-safe evidence in this public repository.

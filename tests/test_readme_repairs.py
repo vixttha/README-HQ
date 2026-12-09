@@ -42,6 +42,60 @@ def repository(files):
 
 
 class ReaderTests(unittest.TestCase):
+    def test_construct_and_improve_readme_from_target_evidence(self):
+        from check_readme_hq import main
+
+        original = "# Demo CLI\n\nA small command-line example that prints a readiness message.\n\n[Old guide](guide.md#missing)\n"
+        new = ("# Demo CLI\n\nA small command-line example that prints a readiness message.\n\n"
+               "## Quickstart\n\nWith Python available, run from the checkout root.\n\n"
+               "```sh\npython run.py\n```\n\nExpect `first action ready`.\n\n[Guide](guide.md#usage)\n")
+        guide = "# Usage\n\nThe example prints a readiness message.\n"
+        for existing in (False, True):
+            files = {"run.py": "print('first action ready')\n", "guide.md": guide}
+            if existing:
+                files["README.md"] = original
+            with self.subTest(existing=existing), repository(files) as tree:
+                old = tree.commit
+                before_errors, before_gaps = [], []
+                target_readme(tree, ".", before_errors, before_gaps, "application")
+                self.assertTrue(before_errors)
+                if existing:
+                    self.assertTrue(any("no discoverable first action" in e for e in before_errors))
+                readme = tree.root / "README.md"
+                readme.write_bytes(new.encode())
+                if existing:
+                    draft = GitTree(tree.root, draft=True)
+                    errors, gaps = [], []
+                    target_readme(draft, ".", errors, gaps, "application")
+                    self.assertFalse(errors, errors)
+                    self.assertEqual(tree.read("README.md"), original.encode())
+                tree.git("add", "README.md")
+                tree.git("-c", "user.name=Fixture", "-c", "user.email=test@example.invalid",
+                         "commit", "-qm", "Construct or improve README")
+                candidate = GitTree(tree.root)
+                self.assertNotEqual(candidate.commit, old)
+                self.assertEqual(candidate.read("guide.md"), guide.encode())
+                self.assertEqual(candidate.read("run.py"), files["run.py"].encode())
+                if existing:
+                    self.assertEqual(GitTree(tree.root, old).read("README.md"), original.encode())
+                else:
+                    self.assertNotIn("README.md", GitTree(tree.root, old).entries())
+                receipt, spec = tree.root / "after.json", tree.root / "smoke.json"
+                spec.write_text(json.dumps({"commit": candidate.commit, "argv": [sys.executable, "run.py"],
+                                            "expected": {"exit": 0, "contains": "first action ready"}}), encoding="utf-8")
+                args = ["check", "--repo", str(tree.root), "--ref", candidate.commit, "--smoke", str(spec),
+                        "--require-smoke", "--receipt", str(receipt)]
+                with (patch.object(sys, "argv", args), contextlib.redirect_stdout(StringIO()),
+                      contextlib.redirect_stderr(StringIO())):
+                    self.assertEqual(main(), 0)
+                data = json.loads(receipt.read_bytes())
+                self.assertEqual(data["commit"], candidate.commit)
+                self.assertEqual(data["cases"]["first_action"]["result"], "passed")
+                self.assertEqual(data["cases"]["first_action"]["documentation"]["status"], "matched")
+                self.assertEqual(data["cases"]["first_action"]["documentation"]["source_sha256"],
+                                 sha256(new.encode()).hexdigest())
+                self.assertEqual(GitTree(tree.root).commit, candidate.commit)
+
     def test_second_review_rendered_table_columns_and_references(self):
         from hq_navigation import rendered_table_cell_links
         body = "| Version | Guide | Map |\n| --- | --- | --- |\n| v1 | [Guide][g] | [Map][m] | [Discarded](extra.md) |\n\n[g]: guide.md\n[m]: map.md\n"

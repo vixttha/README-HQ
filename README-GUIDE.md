@@ -126,6 +126,64 @@ The applied change is in the [homepage quickstart](README.md#recognize-your-firs
 
 Use the existing [learning intake](learning/README.md) only for applicable public evidence. Its current schema accepts one technique or a combination with 2–12 distinct active steps, not a preset or a larger combination as a direct finding. The released library can resolve both. Preserve the larger selection's ID, library revision, ordered resolved techniques and adaptation rationale in the existing target notes; submit only the supported individual techniques or eligible combinations when a public receipt is needed. Do not mislabel component receipts as direct verification of the original preset or larger combination. This is a documented compatibility boundary, not a reason to fork the library or weaken intake validation. Native broader intake support belongs to a later reviewed package change.
 
+## Construct or improve the README
+
+Use the evidence-backed brief and any applicable technique selections to produce actual Markdown, not another planning document. Write for the target reader, not for a generic project template. Choose the smallest change that solves the documented problem.
+
+### Build a new README
+
+Start in an authorized working branch or draft workspace. Open the target's actual source, then build the reader route in this order:
+
+| Reader need | Construct from evidence |
+| --- | --- |
+| Understand | Use the actual project name, purpose, audience, status and meaningful limits. |
+| Start | Give the appropriate install, launch, copy, API or reference route; identify prerequisites and working directory before the action. |
+| Recognize success | Show a real output, resulting file, visible task outcome or useful information. Explain expected variation and the next step. |
+| Continue | Link to the relevant usage, configuration, examples, troubleshooting or support routes; avoid competing introductions. |
+| Verify and maintain | Point to evidence for consequential claims, development checks, agent instructions and applicable terms. |
+
+Choose sections and their order according to the product. A reference-only README needs useful navigation, not invented install commands. Use relative links for same-checkout files; use immutable links for claims tied to a different revision. Include images or diagrams only when they explain something useful, with accessible text and existing approved assets. Keep secrets and private evidence out of public documentation.
+
+### Improve an existing README
+
+1. Read the original page and follow its actual reader routes. Identify the precise failure or confusion, including stale claims, missing prerequisites, broken navigation, duplicated instructions or unrecognizable results.
+2. Retain accurate claims, meaningful content, working links, approved branding, notices and valid examples. Repair the underlying reader problem before polishing the layout. Do not delete useful information merely to meet a length target.
+3. Edit the affected section or reorganize when the evidence justifies it. If moving content, search for inbound links and anchors, update authorized references, and preserve a useful route for existing readers. Keep detailed reference material in supporting docs when that makes the homepage easier to use.
+4. Compare the draft with the selected original revision. Explain substantive additions, removals and changed claims against their sources. Check commands, relative paths and rendered output at the intended destination, not only in the draft workspace.
+5. Review mechanically and editorially, correct genuine defects, and retain the result and remaining gaps in the existing workspace. Do not archive an unaccepted draft or publish it without authority.
+
+### A practical draft-to-verified workflow
+
+For a tracked README in an authorized target checkout, use the existing consumer reader from the README HQ source checkout. Replace `TARGET_GIT_ROOT`, `ORIGINAL_SHA` and `CANDIDATE_SHA` with the actual values. Keep receipt output in authorized private storage for private targets. Use different output files so the comparison survives.
+
+```sh
+python tools/check_readme_hq.py --repo TARGET_GIT_ROOT --ref ORIGINAL_SHA --receipt before.json
+python tools/check_readme_hq.py --repo TARGET_GIT_ROOT --draft --receipt draft.json
+python tools/check_readme_hq.py --repo TARGET_GIT_ROOT --ref CANDIDATE_SHA --receipt after.json
+```
+
+The middle command inspects tracked working-tree bytes at HEAD; it is not proof of a committed candidate and does not include new untracked assets. For a new README or new assets, commit the authorized draft to its working branch before the exact-revision review. The last command is for that committed candidate, not a homepage publication. Use `--profile reference` for non-executable documentation and `--subproject` for the correct nested product. Read errors and unchecked gaps in the receipts; a mechanically passing page can still make an unsupported claim.
+
+When the reader task is executable, use the [first-action verification](#verify-the-first-useful-action) at the committed candidate's exact SHA. A successful unrelated command does not satisfy the documented action. Record the expected and observed result independently from link checks. No target command runs merely because it appears in Markdown.
+
+### Worked construction and improvement
+
+These short examples are original illustrative text for a disposable CLI fixture, not instructions for an external product. The fixture's `run.py` prints `first action ready`.
+
+A minimal new README should name the product, provide the real invocation and tell the reader what to expect. For example:
+
+> **Demo CLI** — A small command-line example that prints a readiness message.
+>
+> With Python available, run `python run.py` from the checkout root. Expect `first action ready`.
+
+In the actual Markdown, put the invocation in a fenced shell block under a Quickstart heading, followed by its expected outcome. For an existing README that only says “See the old guide”, preserve its accurate project description, replace the broken route with the real quickstart, and link the existing guide's valid heading rather than inventing a new one.
+
+The [construction regression](tests/test_readme_repairs.py) uses disposable Git repositories to exercise both cases: a missing README followed by a committed minimal page, and a deficient existing page followed by a tracked draft and committed correction. It compares original and revised checks, preserves the existing guide and original commit, and verifies the advertised first action against the resulting candidate. This is a deterministic local fixture, not a fresh human or external-agent adoption witness.
+
+### Apply the workflow to README HQ itself
+
+The [v0.0.7.4 homepage](https://github.com/vixttha/README-HQ/blob/31387b2f2d94b8eee121ed7366459d2494e40499/README.md) offers a useful trial and consumer-check command but leaves the path from an audit to an improved README implicit. The targeted improvement adds the draft-to-candidate route immediately after the consumer check and links to the construction guide. Existing quickstart commands, expected receipts, evidence, installation restrictions and historical versions are retained. The relevant checks are discovery of the guide, destination link integrity and the existing first-action regression; no new independent user trial is asserted.
+
 ## Verify the first useful action
 
 Run the documented commands from a clean checkout with the advertised prerequisites. Record the tested ref or release, commit, platform, invocation, expected result, and observed outcome. For an example that creates a file, verify that file or structure. Mark unavailable environments as unverified. If a route works only on the development branch or a specific release, put that boundary beside the route.
@@ -176,7 +234,7 @@ Replace APPROVED_SHA with the approved full SHA and EMPTY_DESTINATION with a new
 ## Draft, archive, and publish
 
 1. Use the [repository understanding and authoring brief](#understand-the-repository-before-writing) to record the target project, docs version, full SHA, current homepage status, first reader task and evidence-backed claims.
-2. Work in a per-version workspace. Record the intended changes, the draft, any images, and the proof for each claim. Link to the matching canonical source of each platform or compatibility statement.
+2. Use the [construction and improvement workflow](#construct-or-improve-the-readme) in the existing per-version workspace. Record the intended changes, the draft, any images, and the proof for each claim. Link to the matching canonical source of each platform or compatibility statement.
 3. When the owner accepts a draft, freeze the exact README and associated assets, record their origin and evidence, and add the version to the index.
 4. Use a distinct publication change to promote the accepted README to the homepage when authorized. Recheck relative paths in that destination. Record the resulting commit, public status, and CI evidence if run.
 5. Link to the frozen copy when answering a request for a specific version. Report a working draft, an accepted archive, and a published homepage with their observed statuses.

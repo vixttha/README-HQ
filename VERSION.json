@@ -5,8 +5,8 @@
   "development_version": "v0.0.7",
   "release_status": "VERIFY_OFFICIAL_PUBLICATION_EXTERNALLY",
   "production_branch": "main",
-  "production_sha": "d18b843a61b06087249102e355143142f8235cd7",
-  "release_candidate_branch": "development/v0.0.7.4",
+  "production_sha": "31387b2f2d94b8eee121ed7366459d2494e40499",
+  "release_candidate_branch": "development/v0.0.7.5",
   "source_full_candidate": "99301fbb685c8a933f9b52b7c28c6bb40d26c587",
   "prior_checkpoints": {
     "range": "v0.0.6.1–v0.0.6.140",
@@ -25,7 +25,7 @@
     "owner-authorized integration, publication, checksum and actual published-package readback"
   ],
   "version_policy": "No VIB. development_revision tracks the owner's v0.0.7.x engineering series; development_version identifies the intended standalone package and must agree with its distribution manifest. Archive and companion versions are independent. Qualification is exact-revision evidence; official publication requires verified GitHub release, tag and checksum. Update this record only by reviewed product decision.",
-  "production_sha_observation": "Last observed integrated main at the v0.0.7.4 planning baseline; resolve live main and official publication separately.",
+  "production_sha_observation": "Last observed integrated main at the v0.0.7.5 planning baseline; resolve live main and official publication separately.",
   "release_law": {
     "id": "README-HQ-LAW-RELEASE-001",
     "path": "docs/consolidation/RELEASE-LAW.md",
@@ -45,7 +45,7 @@
     "combination": "combinations/readme-hq-unified-master.md",
     "selected_techniques": 57
   },
-  "development_revision": "v0.0.7.4",
+  "development_revision": "v0.0.7.5",
   "product_identity": {
     "scope": "Branch-native README authoring, knowledge selection and application, reader/agent verification, and documentation history.",
     "responsibilities": [
@@ -97,5 +97,19 @@
       "FEAT-000012"
     ],
     "limits": "Use existing external resolver and public intake. Presets and combinations exceeding 12 steps are not direct intake findings; retain selection context and use supported component findings. No library or approved distribution byte change; live adopter handoff and package integration remain open."
+  },
+  "construction_revision": {
+    "scope": "Source-facing new README construction, existing README improvement, draft-to-candidate review and disposable fixture verification.",
+    "baseline": "31387b2f2d94b8eee121ed7366459d2494e40499",
+    "guide": "README-GUIDE.md#construct-or-improve-the-readme",
+    "ideas": [
+      "IDEA-000001",
+      "IDEA-000002"
+    ],
+    "features": [
+      "FEAT-000004",
+      "FEAT-000007"
+    ],
+    "limits": "No approved package byte change, live external adoption, independent fresh-agent witness or homepage publication. Package integration and broader intake compatibility remain open."
   }
 }
