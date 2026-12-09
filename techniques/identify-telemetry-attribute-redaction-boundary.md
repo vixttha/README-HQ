@@ -26,8 +26,8 @@
 
 **Example (illustrative).** An exporter removes a test credential-like field before forwarding.
 
-**Limits.** Use a non-production collector and synthetic signals when testing. Sampling and delivery failure can limit evidence; redact credentials and sensitive payload attributes. The illustrative example is not an executed result.
+**Limits.** Never use actual secrets or personal information for a redaction test. Collector-side filtering does not prevent upstream collection or other configured exports. The example is illustrative, not an executed result.
 
-**Result to check.** Inspect a dummy event before and after the configured filtering stage.
+**Result to check.** Insert a harmless synthetic marker in a disposable telemetry attribute, inspect authorized pre- and post-redaction fixture sinks, and confirm the marker is absent from the intended export and retained test artifacts.
 
-**Evidence.** [Primary research lead](https://opentelemetry.io/docs/concepts/). Proposed documentation adaptation, not an independently executed target check.
+**Evidence.** [OpenTelemetry commit-pinned documentation](https://github.com/open-telemetry/opentelemetry.io/blob/183b94bdc77ff12a9da51b7aeb58eac2492d555c/content/en/docs/security/handling-sensitive-data.md#protecting-sensitive-data). Sensitive-data minimization and processing require understanding where attributes are collected, transformed and exported. Source mechanism inspected; target execution and README adoption remain unverified.

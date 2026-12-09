@@ -27,8 +27,8 @@
 
 **Example (illustrative).** A disconnected fixture collector produces an export warning while the application follows its documented behavior.
 
-**Limits.** Use a non-production collector and synthetic signals when testing. Sampling and delivery failure can limit evidence; redact credentials and sensitive payload attributes. The illustrative example is not an executed result.
+**Limits.** Do not interrupt production telemetry. A successful recovery in one bounded outage does not guarantee delivery across longer outages or restarts. The example is illustrative, not an executed result.
 
-**Result to check.** Disconnect a disposable collector and inspect the application and telemetry outcomes.
+**Result to check.** In an isolated collector fixture, temporarily stop a synthetic destination, emit a known small set of events, restore the destination and compare delivered records with the configured queue, retry and drop signals.
 
-**Evidence.** [Primary research lead](https://opentelemetry.io/docs/concepts/). Proposed documentation adaptation, not an independently executed target check.
+**Evidence.** [OpenTelemetry commit-pinned documentation](https://github.com/open-telemetry/opentelemetry.io/blob/183b94bdc77ff12a9da51b7aeb58eac2492d555c/content/en/docs/collector/resiliency.md#circumstances-of-data-loss). Queueing, retry and persistence configuration affect whether telemetry is retained during a delivery failure. Source mechanism inspected; target execution and README adoption remain unverified.

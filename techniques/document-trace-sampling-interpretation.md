@@ -26,8 +26,8 @@
 
 **Example (illustrative).** A sampled deployment retains a documented portion of candidate traces.
 
-**Limits.** Use a non-production collector and synthetic signals when testing. Sampling and delivery failure can limit evidence; redact credentials and sensitive payload attributes. The illustrative example is not an executed result.
+**Limits.** A small sample is not proof of a statistical sampling guarantee. Missing traces may also result from export failure or filtering. The example is illustrative, not an executed result.
 
-**Result to check.** Inspect the effective sampling configuration and a controlled signal set.
+**Result to check.** Run known synthetic requests under the documented sampler configuration, compare application request counts with retained traces and inspect the configured decision point. Explain why some requests have no trace.
 
-**Evidence.** [Primary research lead](https://opentelemetry.io/docs/concepts/). Proposed documentation adaptation, not an independently executed target check.
+**Evidence.** [OpenTelemetry commit-pinned documentation](https://github.com/open-telemetry/opentelemetry.io/blob/183b94bdc77ff12a9da51b7aeb58eac2492d555c/content/en/docs/concepts/sampling/index.md). Sampling controls which traces or spans proceed through the telemetry pipeline; head and tail decisions differ. Source mechanism inspected; target execution and README adoption remain unverified.

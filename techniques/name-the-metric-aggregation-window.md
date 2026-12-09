@@ -26,8 +26,8 @@
 
 **Example (illustrative).** A request-rate value uses the documented recent interval.
 
-**Limits.** Match the metric type, units, aggregation period and actual instrumentation. A missing series, reset or sampled observation must not be treated as an unconditional measured zero. The illustrative example is not an executed result.
+**Limits.** Do not present a moving-window result as a timeless constant. Scrape interval, missing samples and reset handling can change results. The example is illustrative, not an executed result.
 
-**Result to check.** Compare the dashboard query with the stated window.
+**Result to check.** Using fixed synthetic samples, evaluate the documented query at an explicit evaluation time with two different supported range windows. Record units, grouping and returned values so the reader can reproduce the intended interpretation.
 
-**Evidence.** [Primary research lead](https://prometheus.io/docs/practices/instrumentation/). Proposed documentation adaptation, not an independently executed target check.
+**Evidence.** [Prometheus commit-pinned documentation](https://github.com/prometheus/prometheus/blob/646552db48a98789cc54f85709b3fa9aebbf1631/docs/querying/functions.md#rate). Range-vector calculations depend on the selected time interval and function. Source mechanism inspected; target execution and README adoption remain unverified.

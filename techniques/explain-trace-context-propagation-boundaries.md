@@ -26,8 +26,8 @@
 
 **Example (illustrative).** An instrumented test service forwards context to a second service; an uninstrumented hop is a gap.
 
-**Limits.** Use a non-production collector and synthetic signals when testing. Sampling and delivery failure can limit evidence; redact credentials and sensitive payload attributes. The illustrative example is not an executed result.
+**Limits.** Do not propagate sensitive baggage to untrusted destinations. Context correlation is not authorization or proof that every intermediate service was instrumented. The example is illustrative, not an executed result.
 
-**Result to check.** Inspect the trace relationship for a controlled request.
+**Result to check.** Send a synthetic request through two controlled services using the documented propagation mechanism. Compare the trace context at both services and repeat across a boundary where propagation is intentionally disabled.
 
-**Evidence.** [Primary research lead](https://opentelemetry.io/docs/concepts/). Proposed documentation adaptation, not an independently executed target check.
+**Evidence.** [OpenTelemetry commit-pinned documentation](https://github.com/open-telemetry/opentelemetry.io/blob/183b94bdc77ff12a9da51b7aeb58eac2492d555c/content/en/docs/concepts/context-propagation/index.md#propagation). Propagation carries context across supported boundaries, enabling signal correlation. Source mechanism inspected; target execution and README adoption remain unverified.

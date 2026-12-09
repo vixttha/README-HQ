@@ -26,8 +26,8 @@
 
 **Example (illustrative).** A fixture creates spans locally before export configuration is enabled.
 
-**Limits.** Use a non-production collector and synthetic signals when testing. Sampling and delivery failure can limit evidence; redact credentials and sensitive payload attributes. The illustrative example is not an executed result.
+**Limits.** Do not infer successful backend delivery from the presence of instrumentation. Verify the actual SDK, signal and exporter configuration. The example is illustrative, not an executed result.
 
-**Result to check.** Observe signal creation and delivery separately.
+**Result to check.** Run a harmless synthetic operation with instrumentation enabled and inspect a local test sink; then change only the authorized exporter destination and compare emitted versus delivered signals.
 
-**Evidence.** [Primary research lead](https://opentelemetry.io/docs/concepts/). Proposed documentation adaptation, not an independently executed target check.
+**Evidence.** [OpenTelemetry commit-pinned documentation](https://github.com/open-telemetry/opentelemetry.io/blob/183b94bdc77ff12a9da51b7aeb58eac2492d555c/content/en/docs/concepts/instrumentation/_index.md). Instrumentation produces telemetry while processing and exporting form separate parts of its delivery pipeline. Source mechanism inspected; target execution and README adoption remain unverified.

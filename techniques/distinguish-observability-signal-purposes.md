@@ -26,8 +26,8 @@
 
 **Example (illustrative).** A metric summarizes request rate while a trace follows an individual request.
 
-**Limits.** Use a non-production collector and synthetic signals when testing. Sampling and delivery failure can limit evidence; redact credentials and sensitive payload attributes. The illustrative example is not an executed result.
+**Limits.** Do not treat one signal as complete coverage of another or assume every SDK exports all signal types. The example is illustrative, not an executed result.
 
-**Result to check.** Locate each supported signal for the same disposable request.
+**Result to check.** Generate one synthetic request in a disposable application, then inspect each declared signal through its documented route. State which signals record timing, counts or events and which are absent.
 
-**Evidence.** [Primary research lead](https://opentelemetry.io/docs/concepts/). Proposed documentation adaptation, not an independently executed target check.
+**Evidence.** [OpenTelemetry commit-pinned documentation](https://github.com/open-telemetry/opentelemetry.io/blob/183b94bdc77ff12a9da51b7aeb58eac2492d555c/content/en/docs/concepts/signals/_index.md). Different signals provide different perspectives on system behavior; a project may not implement all of them. Source mechanism inspected; target execution and README adoption remain unverified.

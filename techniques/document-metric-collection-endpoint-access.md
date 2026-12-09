@@ -26,8 +26,8 @@
 
 **Example (illustrative).** A fixture collector reads a locally accessible metrics endpoint.
 
-**Limits.** Match the metric type, units, aggregation period and actual instrumentation. A missing series, reset or sampled observation must not be treated as an unconditional measured zero. The illustrative example is not an executed result.
+**Limits.** Do not expose an operational metrics endpoint publicly for documentation testing. Access controls vary by exporter and deployment. The example is illustrative, not an executed result.
 
-**Result to check.** Verify access from the intended test collector and inspect the returned metric names.
+**Result to check.** Inspect the fixture endpoint's bind address and collector configuration. Verify collection from an authorized test client and refusal or isolation from an unauthorized test context, recording only synthetic metric names.
 
-**Evidence.** [Primary research lead](https://prometheus.io/docs/practices/instrumentation/). Proposed documentation adaptation, not an independently executed target check.
+**Evidence.** [Prometheus commit-pinned documentation](https://github.com/prometheus/docs/blob/05422021747fe0809176829dd730cf35f01893fe/docs/operating/security.md#authentication-authorization-and-encryption). Metrics access has security implications and must match the configured deployment boundary. Source mechanism inspected; target execution and README adoption remain unverified.

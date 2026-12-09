@@ -26,8 +26,8 @@
 
 **Example (illustrative).** A test service has a stable service name and a distinct instance identifier.
 
-**Limits.** Use a non-production collector and synthetic signals when testing. Sampling and delivery failure can limit evidence; redact credentials and sensitive payload attributes. The illustrative example is not an executed result.
+**Limits.** Do not assume a service name alone identifies a unique instance. Do not add personal or secret values to resource attributes. The example is illustrative, not an executed result.
 
-**Result to check.** Inspect emitted fixture resource attributes.
+**Result to check.** Emit synthetic signals from two fixture instances with documented service and environment attributes. Inspect the exported resource fields and verify the backend can distinguish both instances.
 
-**Evidence.** [Primary research lead](https://opentelemetry.io/docs/concepts/). Proposed documentation adaptation, not an independently executed target check.
+**Evidence.** [OpenTelemetry commit-pinned documentation](https://github.com/open-telemetry/opentelemetry.io/blob/183b94bdc77ff12a9da51b7aeb58eac2492d555c/content/en/docs/concepts/resources/index.md). Resource attributes associate telemetry with the entity producing it. Source mechanism inspected; target execution and README adoption remain unverified.

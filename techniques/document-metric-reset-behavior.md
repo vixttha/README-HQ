@@ -26,8 +26,8 @@
 
 **Example (illustrative).** A fixture counter restarts at its initial value after restarting the test process.
 
-**Limits.** Match the metric type, units, aggregation period and actual instrumentation. A missing series, reset or sampled observation must not be treated as an unconditional measured zero. The illustrative example is not an executed result.
+**Limits.** Do not subtract arbitrary first and last counter samples across resets or assume all resets are process restarts. The example is illustrative, not an executed result.
 
-**Result to check.** Inspect the counter before and after a controlled restart.
+**Result to check.** Generate a synthetic counter sequence across a controlled fixture restart and inspect raw samples, the reset-aware query and the detected reset count. Compare with the documented expected behavior.
 
-**Evidence.** [Primary research lead](https://prometheus.io/docs/practices/instrumentation/). Proposed documentation adaptation, not an independently executed target check.
+**Evidence.** [Prometheus commit-pinned documentation](https://github.com/prometheus/prometheus/blob/646552db48a98789cc54f85709b3fa9aebbf1631/docs/querying/functions.md#resets). Counter resets require reset-aware interpretation across process lifetimes. Source mechanism inspected; target execution and README adoption remain unverified.

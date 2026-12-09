@@ -26,8 +26,8 @@
 
 **Example (illustrative).** A test request duration falls within a documented latency bucket.
 
-**Limits.** Match the metric type, units, aggregation period and actual instrumentation. A missing series, reset or sampled observation must not be treated as an unconditional measured zero. The illustrative example is not an executed result.
+**Limits.** Do not apply classic-bucket arithmetic to native histograms indiscriminately. Quantile estimates depend on the selected representation and distribution. The example is illustrative, not an executed result.
 
-**Result to check.** Inspect the exported histogram using known-duration synthetic events.
+**Result to check.** Feed known observations into a synthetic histogram with declared units and boundaries. Compare exported bucket counts, total observations and sum; identify whether the actual export uses classic cumulative buckets or another representation.
 
-**Evidence.** [Primary research lead](https://prometheus.io/docs/practices/instrumentation/). Proposed documentation adaptation, not an independently executed target check.
+**Evidence.** [Prometheus commit-pinned documentation](https://github.com/prometheus/docs/blob/05422021747fe0809176829dd730cf35f01893fe/docs/concepts/metric_types.md#histogram). Histogram representation determines how bucket boundaries and observation counts should be interpreted. Source mechanism inspected; target execution and README adoption remain unverified.

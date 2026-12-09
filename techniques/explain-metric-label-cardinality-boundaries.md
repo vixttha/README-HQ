@@ -26,8 +26,8 @@
 
 **Example (illustrative).** Use an operation category as a label rather than a unique request identifier.
 
-**Limits.** Match the metric type, units, aggregation period and actual instrumentation. A missing series, reset or sampled observation must not be treated as an unconditional measured zero. The illustrative example is not an executed result.
+**Limits.** Avoid unbounded identifiers and sensitive values as labels. A small fixture does not establish production memory or storage capacity. The example is illustrative, not an executed result.
 
-**Result to check.** Inspect a representative metric series set and its configured label dimensions.
+**Result to check.** Create a bounded synthetic label matrix with known distinct value combinations. Count actual resulting series and compare with the documented allowed dimensions; test only a small fixture.
 
-**Evidence.** [Primary research lead](https://prometheus.io/docs/practices/instrumentation/). Proposed documentation adaptation, not an independently executed target check.
+**Evidence.** [Prometheus commit-pinned documentation](https://github.com/prometheus/docs/blob/05422021747fe0809176829dd730cf35f01893fe/docs/practices/instrumentation.md#do-not-overuse-labels). Label combinations determine series cardinality and therefore resource usage. Source mechanism inspected; target execution and README adoption remain unverified.

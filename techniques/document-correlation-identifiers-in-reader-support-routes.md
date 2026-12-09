@@ -26,8 +26,8 @@
 
 **Example (illustrative).** A synthetic failure displays a request reference that maps to a test trace.
 
-**Limits.** Use a non-production collector and synthetic signals when testing. Sampling and delivery failure can limit evidence; redact credentials and sensitive payload attributes. The illustrative example is not an executed result.
+**Limits.** Only share identifiers approved for the target support workflow; trace IDs and request IDs are not universally safe or interchangeable. The example is illustrative, not an executed result.
 
-**Result to check.** Follow the reference through the authorized test backend.
+**Result to check.** Run a synthetic request through two controlled components and compare a documented shareable correlation identifier across their records. Inspect the support example to ensure it contains no authentication token or private payload.
 
-**Evidence.** [Primary research lead](https://opentelemetry.io/docs/concepts/). Proposed documentation adaptation, not an independently executed target check.
+**Evidence.** [OpenTelemetry commit-pinned documentation](https://github.com/open-telemetry/opentelemetry.io/blob/183b94bdc77ff12a9da51b7aeb58eac2492d555c/content/en/docs/concepts/context-propagation/index.md#logs). Context propagation can support correlation between logs and traces when the relevant fields are present. Source mechanism inspected; target execution and README adoption remain unverified.

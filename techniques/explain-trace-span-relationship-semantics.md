@@ -26,8 +26,8 @@
 
 **Example (illustrative).** A background job links to its initiating operation rather than remaining a synchronous child.
 
-**Limits.** Use a non-production collector and synthetic signals when testing. Sampling and delivery failure can limit evidence; redact credentials and sensitive payload attributes. The illustrative example is not an executed result.
+**Limits.** Do not interpret all links as synchronous nesting or infer wall-clock ordering solely from parentage. The example is illustrative, not an executed result.
 
-**Result to check.** Inspect the emitted fixture span relationships.
+**Result to check.** Produce a nested synthetic operation and a separate asynchronous linked operation. Inspect parent IDs and link metadata in the exported traces and compare the graph against the documented relationship.
 
-**Evidence.** [Primary research lead](https://opentelemetry.io/docs/concepts/). Proposed documentation adaptation, not an independently executed target check.
+**Evidence.** [OpenTelemetry commit-pinned documentation](https://github.com/open-telemetry/opentelemetry.io/blob/183b94bdc77ff12a9da51b7aeb58eac2492d555c/content/en/docs/concepts/signals/traces.md#span-links). Parent relationships and span links can represent distinct relationships between operations. Source mechanism inspected; target execution and README adoption remain unverified.

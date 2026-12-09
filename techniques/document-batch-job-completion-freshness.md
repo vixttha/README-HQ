@@ -26,8 +26,8 @@
 
 **Example (illustrative).** A freshness panel uses the last successful completion timestamp.
 
-**Limits.** Match the metric type, units, aggregation period and actual instrumentation. A missing series, reset or sampled observation must not be treated as an unconditional measured zero. The illustrative example is not an executed result.
+**Limits.** Do not confuse start, completion and success. A recently failed run must not refresh a last-success indicator. The example is illustrative, not an executed result.
 
-**Result to check.** Trigger a successful and failed fixture run and inspect which timestamps change.
+**Result to check.** In a disposable job fixture, record a known successful run followed by a controlled failed run. Compare the exposed last-success and completion timestamps and verify the reader's freshness calculation.
 
-**Evidence.** [Primary research lead](https://prometheus.io/docs/practices/instrumentation/). Proposed documentation adaptation, not an independently executed target check.
+**Evidence.** [Prometheus commit-pinned documentation](https://github.com/prometheus/docs/blob/05422021747fe0809176829dd730cf35f01893fe/docs/practices/instrumentation.md#batch-jobs). The last successful batch run and the last completed run can represent separate timestamps. Source mechanism inspected; target execution and README adoption remain unverified.

@@ -26,8 +26,8 @@
 
 **Example (illustrative).** A high-latency alert indicates its threshold was exceeded under the defined query.
 
-**Limits.** Match the metric type, units, aggregation period and actual instrumentation. A missing series, reset or sampled observation must not be treated as an unconditional measured zero. The illustrative example is not an executed result.
+**Limits.** Do not infer root cause or service-wide failure from the alert alone. Avoid notifying real on-call responders in a fixture. The example is illustrative, not an executed result.
 
-**Result to check.** Inspect the alert expression and reproduce its trigger with synthetic data.
+**Result to check.** Evaluate a synthetic threshold rule using known fixture inputs before and after its hold duration. Compare pending and firing results, then follow the documented diagnostic route to distinguish signal from incident.
 
-**Evidence.** [Primary research lead](https://prometheus.io/docs/practices/instrumentation/). Proposed documentation adaptation, not an independently executed target check.
+**Evidence.** [Prometheus commit-pinned documentation](https://github.com/prometheus/prometheus/blob/646552db48a98789cc54f85709b3fa9aebbf1631/docs/configuration/alerting_rules.md#defining-alerting-rules). Alert evaluation identifies matching conditions; pending and firing states do not independently establish an outage. Source mechanism inspected; target execution and README adoption remain unverified.

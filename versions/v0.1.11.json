@@ -1177,15 +1177,42 @@
       },
       "licensing": {
         "status": "unresolved",
-        "proposal": "separate prospective owner-held library scope; preserve prior and third-party terms; determine reference-only versus additional copy/adaptation/hosting rights"
+        "proposal": "separate prospective owner-held library scope; preserve prior and third-party terms; determine reference-only versus additional copy/adaptation/hosting rights",
+        "reviewed_tree_scope": {
+          "reference_candidate": "71cd247144ea304ec0884f3424129864f26d56c9",
+          "record_files": 1138,
+          "generated_catalog_files": 25,
+          "version_files": 22,
+          "source_inspection_example_files": 1,
+          "tool_and_test_files": 2,
+          "workflow_files": 1,
+          "root_guidance_files": 4,
+          "qualification": "Path-class inventory only; not an ownership/title attestation or operative license; refresh exact scope for the final candidate."
+        }
       },
       "coderabbit": {
-        "status": "full review requested; not completed",
-        "request": "https://github.com/vixttha/README-HQ/pull/172#issuecomment-7545647982"
+        "status": "blocked by provider file-count limit; no review ran",
+        "request": "https://github.com/vixttha/README-HQ/pull/172#issuecomment-7545647982",
+        "observed_response": "Review skipped: 1125 files exceed the limit of 100.",
+        "response_url": "https://github.com/vixttha/README-HQ/pull/172#issuecomment-7545650256",
+        "recovery": "sequential legitimate review scopes within provider limit; do not merge partial canonical changes or incur paid review charges; complete actual review findings before release"
       },
       "source_review_complete": false,
       "semantic_review_complete": false,
-      "merge": "blocked pending completion and exact candidate qualification"
+      "merge": "blocked pending completion and exact candidate qualification",
+      "observability_families": {
+        "records_refined": 20,
+        "commit_pinned_references": 20,
+        "reader_checks_rewritten": 20,
+        "limits_rewritten": 20,
+        "evidence_promotions": 0,
+        "source_commits": {
+          "prometheus/docs": "05422021747fe0809176829dd730cf35f01893fe",
+          "prometheus/prometheus": "646552db48a98789cc54f85709b3fa9aebbf1631",
+          "open-telemetry/opentelemetry.io": "183b94bdc77ff12a9da51b7aeb58eac2492d555c",
+          "open-telemetry/opentelemetry-specification": "d3b3d66813f3aa0ca7206eb5a58e366cabfbe492"
+        }
+      }
     }
   }
 }

@@ -26,8 +26,8 @@
 
 **Example (illustrative).** Failed operations are divided by the defined total operation count.
 
-**Limits.** Match the metric type, units, aggregation period and actual instrumentation. A missing series, reset or sampled observation must not be treated as an unconditional measured zero. The illustrative example is not an executed result.
+**Limits.** Define whether the denominator is all attempts or a subset. Do not silently convert undefined ratios to zero or average per-instance ratios without justified weighting. The example is illustrative, not an executed result.
 
-**Result to check.** Recompute the ratio using the documented fixture values.
+**Result to check.** Provide synthetic success and failure counts for a known observation interval. Calculate the declared ratio, then test the zero-traffic case and missing-series case using the actual dashboard expression.
 
-**Evidence.** [Primary research lead](https://prometheus.io/docs/practices/instrumentation/). Proposed documentation adaptation, not an independently executed target check.
+**Evidence.** [Prometheus commit-pinned documentation](https://github.com/prometheus/prometheus/blob/646552db48a98789cc54f85709b3fa9aebbf1631/docs/querying/operators.md#arithmetic-binary-operators). A derived ratio depends on both operands and their matching series; missing or zero denominators require explicit handling. Source mechanism inspected; target execution and README adoption remain unverified.
