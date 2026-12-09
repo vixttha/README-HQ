@@ -27,10 +27,10 @@
 
 **Example (illustrative).** A revoked disposable session can no longer access the designated protected route.
 
-**Limits.** Use the actual session implementation and an isolated test account. Do not publish live tokens, cookies or credentials, and do not infer server invalidation from a client-side change alone. The illustrative example is not an executed result.
+**Limits.** Do not exercise revocation on another person's account. Distributed stores and separate tokens may have different revocation boundaries. The example is illustrative, not an executed result.
 
-**Result to check.** Revoke a disposable session, then attempt a harmless protected read with that test session and confirm the expected denial.
+**Result to check.** Create a disposable test session, confirm access to a harmless protected fixture, invoke the supported revocation action, and repeat the authorized request from that same fixture session. Record refusal and any documented propagation delay without exposing tokens.
 
-**Evidence.** [Primary research lead](https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html). Proposed documentation adaptation, not an independently executed target check.
+**Evidence.** [OWASP pinned source](https://github.com/OWASP/CheatSheetSeries/blob/48077f69f5a2b5d623a8720aeb39a7ad95b03aa1/cheatsheets/Session_Management_Cheat_Sheet.md#session-expiration). Revocation requires evidence that server-side access is no longer accepted, not merely a changed client display. Source mechanism inspected; target execution and README adoption remain unverified.
 
 **Source reconciliation (2026-12-08).** [Server-side invalidation](https://github.com/OWASP/CheatSheetSeries/blob/560f4909c65fd272ee04b6c4e4b4c0c94e87f108/cheatsheets/Session_Management_Cheat_Sheet.md#L313-L317). Expiry or logout requires actual server-side invalidation; client state alone cannot prove it. This establishes source context only; the target check has not been executed.

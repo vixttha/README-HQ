@@ -26,10 +26,10 @@
 
 **Example (illustrative).** A test account obtains a fresh session after a documented authentication transition.
 
-**Limits.** Use the actual session implementation and an isolated test account. Do not publish live tokens, cookies or credentials, and do not infer server invalidation from a client-side change alone. The illustrative example is not an executed result.
+**Limits.** Never log or publish raw tokens. A periodic renewal timeout and a privilege-triggered rotation have different applicability and race conditions. The example is illustrative, not an executed result.
 
-**Result to check.** Use a synthetic account and inspect nonsecret session-identity fingerprints before and after a supported renewal event; verify the old identifier's documented disposition.
+**Result to check.** In an isolated synthetic session, perform the documented privilege transition. Compare redacted identifier fingerprints and verify that previous credentials cease working at the documented boundary.
 
-**Evidence.** [Primary research lead](https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html). Proposed documentation adaptation, not an independently executed target check.
+**Evidence.** [OWASP pinned source](https://github.com/OWASP/CheatSheetSeries/blob/48077f69f5a2b5d623a8720aeb39a7ad95b03aa1/cheatsheets/Session_Management_Cheat_Sheet.md#renew-the-session-id-after-any-privilege-level-change). A privilege transition may require replacing the session identifier; changing display state is not a renewal witness. Source mechanism inspected; target execution and README adoption remain unverified.
 
 **Source reconciliation (2026-12-08).** [Renewal after privilege changes](https://github.com/OWASP/CheatSheetSeries/blob/560f4909c65fd272ee04b6c4e4b4c0c94e87f108/cheatsheets/Session_Management_Cheat_Sheet.md#L273-L277). The reference describes identifier renewal after privilege changes; a UI countdown is not an identifier rotation. This establishes source context only; the target check has not been executed.

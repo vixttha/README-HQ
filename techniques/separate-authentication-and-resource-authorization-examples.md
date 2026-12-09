@@ -26,10 +26,10 @@
 
 **Example (illustrative).** Two test users sign in successfully but can access only their own fixture objects.
 
-**Limits.** Use the actual session implementation and an isolated test account. Do not publish live tokens, cookies or credentials, and do not infer server invalidation from a client-side change alone. The illustrative example is not an executed result.
+**Limits.** Use only authorized test environments and synthetic objects. Do not expose real identifiers or infer access-control correctness from one successful login. The example is illustrative, not an executed result.
 
-**Result to check.** Use two synthetic users with different authorized scopes and issue the same harmless protected request; assert the expected allow/deny result.
+**Result to check.** Create two synthetic authenticated identities with distinct authorized fixture resources. Use the documented permitted request for each and a controlled cross-resource request expected to be denied. Record status and safe response shape.
 
-**Evidence.** [Primary research lead](https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html). Proposed documentation adaptation, not an independently executed target check.
+**Evidence.** [OWASP pinned source](https://github.com/OWASP/CheatSheetSeries/blob/48077f69f5a2b5d623a8720aeb39a7ad95b03aa1/cheatsheets/Authorization_Cheat_Sheet.md#validate-the-permissions-on-every-request). Valid authentication is not itself permission to access a protected resource. Source mechanism inspected; target execution and README adoption remain unverified.
 
 **Source reconciliation (2026-12-08).** [Permission validation on every request](https://github.com/OWASP/CheatSheetSeries/blob/560f4909c65fd272ee04b6c4e4b4c0c94e87f108/cheatsheets/Authorization_Cheat_Sheet.md#L39-L41). A successful sign-in is distinct from permission to perform the requested operation. This establishes source context only; the target check has not been executed.

@@ -89,7 +89,7 @@ Resolve the library branch or approved version to a full commit and read the rec
 
 Use the [research guide](RESEARCH.md) to gather evidence and the [record templates](TEMPLATES.md) to add or update an entry. Each technique, combination or preset has one Markdown record. The generated indexes list it under every relevant reader task.
 
-Commit the record files. GitHub Actions validates them and refreshes the browser indexes on this branch automatically. The record files are the source for search, and the generated index commit follows a successful canonical-branch push. On a working branch or historical checkout, rebuild the index before relying on generated browser pages.
+Commit the record files and regenerated browser indexes together. GitHub Actions checks the committed indexes, rebuilds them for validation, and runs the regressions on pull requests and canonical-branch pushes. The workflow is read-only and does not push generated commits or publish a release. On a working branch or historical checkout, rebuild the indexes before relying on generated browser pages.
 
 For a local preview, run `python tools/catalog.py build`. Run `python tools/catalog.py check` to detect invalid metadata, duplicate IDs or search names, missing or retired referenced records, and stale indexes.
 

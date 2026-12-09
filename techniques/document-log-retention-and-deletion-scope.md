@@ -26,10 +26,10 @@
 
 **Example (illustrative).** A local diagnostic log expires under one policy while a separate archive has its own policy.
 
-**Limits.** Use synthetic events and the documented access role. Never expose production secrets or personal data; preserve event identity and time basis when comparing records. The illustrative example is not an executed result.
+**Limits.** Do not shorten or execute retention against production records. Actual legal, contractual and backup obligations may differ. The example is illustrative, not an executed result.
 
-**Result to check.** Inventory synthetic log copies in the active store, archive and test collector; compare the documented expiry behavior of each without deleting production data.
+**Result to check.** Use synthetic dated log entries and a disposable retention configuration. Inventory active files, archived files and test collector copies before and after the documented retention operation; distinguish verified deletion from unavailable stores.
 
-**Evidence.** [Primary research lead](https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html). Proposed documentation adaptation, not an independently executed target check.
+**Evidence.** [OWASP pinned source](https://github.com/OWASP/CheatSheetSeries/blob/48077f69f5a2b5d623a8720aeb39a7ad95b03aa1/cheatsheets/Logging_Cheat_Sheet.md#disposal-of-logs). Retention obligations apply to log copies and backups as well as primary records. Commit-pinned source; target execution and README adoption remain unverified.
 
 **Source reconciliation (2026-12-08).** [Disposal of logs](https://github.com/OWASP/CheatSheetSeries/blob/560f4909c65fd272ee04b6c4e4b4c0c94e87f108/cheatsheets/Logging_Cheat_Sheet.md#L336). Retention applies to copies, extracts and backups as well as active logs; legal and contractual terms may constrain actual policy. This establishes source context only; the target check has not been executed.

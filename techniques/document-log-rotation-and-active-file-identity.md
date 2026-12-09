@@ -26,8 +26,8 @@
 
 **Example (illustrative).** A fixture log moves to a rotated segment after the configured threshold.
 
-**Limits.** Use synthetic events and the documented access role. Never expose production secrets or personal data; preserve event identity and time basis when comparing records. The illustrative example is not an executed result.
+**Limits.** Do not assume name order identifies current contents across handlers or platforms. Test only disposable files; do not truncate operational logs. The example is illustrative, not an executed result.
 
-**Result to check.** Generate controlled test events and inspect the active and rotated segments.
+**Result to check.** Configure a bounded disposable log with the target's supported rotation route. Emit identifiable synthetic markers across a rollover and inspect the active path, archive names and subsequent writes.
 
-**Evidence.** [Primary research lead](https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html). Proposed documentation adaptation, not an independently executed target check.
+**Evidence.** [Python 3.12 handler reference](https://docs.python.org/3.12/library/logging.handlers.html#rotatingfilehandler). Rotation behavior depends on the actual handler and configuration; the Python reference is a concrete example, not a universal contract. Edition-specific reference, not a commit pin; target execution and README adoption remain unverified.

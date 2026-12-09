@@ -26,10 +26,10 @@
 
 **Example (illustrative).** A rejected sign-in event and a nonsecurity UI warning have different documented destinations.
 
-**Limits.** Use synthetic events and the documented access role. Never expose production secrets or personal data; preserve event identity and time basis when comparing records. The illustrative example is not an executed result.
+**Limits.** Do not assume separate purposes require separate physical files, nor treat debug logging as a complete audit history. The example is illustrative, not an executed result.
 
-**Result to check.** Generate synthetic security and operational events; verify each reaches its stated stream with the intended access and retention boundaries.
+**Result to check.** Emit a synthetic application diagnostic and a synthetic access-control event. Inspect their documented categories, destinations and applicable access rules; confirm readers can find the correct stream.
 
-**Evidence.** [Primary research lead](https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html). Proposed documentation adaptation, not an independently executed target check.
+**Evidence.** [OWASP pinned source](https://github.com/OWASP/CheatSheetSeries/blob/48077f69f5a2b5d623a8720aeb39a7ad95b03aa1/cheatsheets/Logging_Cheat_Sheet.md#purpose). Operational diagnostics and security-event analysis have different intended uses, even when they share storage. Commit-pinned source; target execution and README adoption remain unverified.
 
 **Source reconciliation (2026-12-08).** [Purpose of logging](https://github.com/OWASP/CheatSheetSeries/blob/560f4909c65fd272ee04b6c4e4b4c0c94e87f108/cheatsheets/Logging_Cheat_Sheet.md#L39). Security logs and ordinary operational or audit streams may serve different purposes and require different controls. This establishes source context only; the target check has not been executed.

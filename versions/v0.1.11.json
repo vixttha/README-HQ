@@ -1158,6 +1158,34 @@
         "elevated_evidence_without_external_link": 0
       },
       "scope": "Full active technique body-format audit and specific reader guidance; relative path existence only, not external-link availability, anchor validity, source-claim correctness, target execution or semantic completeness. Temporary diagnostic removed; no permanent gate."
+    },
+    "combined_finalization": {
+      "baseline": "33530879772db9bda6297054a8509dee45ceaedd",
+      "scope": "A + C; no deferral or feature expansion; preserve existing inventory and licensing boundaries until a separate exact grant is authorized.",
+      "security_families": {
+        "records_refined": 20,
+        "commit_pinned_references": 19,
+        "edition_specific_references": 1,
+        "reader_checks_rewritten": 20,
+        "limits_rewritten": 20,
+        "evidence_promotions": 0,
+        "source_commit": "48077f69f5a2b5d623a8720aeb39a7ad95b03aa1"
+      },
+      "publication": {
+        "workflow": "read-only; committed indexes checked on PR and canonical push; no CI push",
+        "branch_protection": "reported disabled; admin endpoint 403; ruleset readback unavailable; activation not performed"
+      },
+      "licensing": {
+        "status": "unresolved",
+        "proposal": "separate prospective owner-held library scope; preserve prior and third-party terms; determine reference-only versus additional copy/adaptation/hosting rights"
+      },
+      "coderabbit": {
+        "status": "full review requested; not completed",
+        "request": "https://github.com/vixttha/README-HQ/pull/172#issuecomment-7545647982"
+      },
+      "source_review_complete": false,
+      "semantic_review_complete": false,
+      "merge": "blocked pending completion and exact candidate qualification"
     }
   }
 }

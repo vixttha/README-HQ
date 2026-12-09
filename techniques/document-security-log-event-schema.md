@@ -26,10 +26,10 @@
 
 **Example (illustrative).** A test event contains timestamp, event type and a nonsecret actor reference.
 
-**Limits.** Use synthetic events and the documented access role. Never expose production secrets or personal data; preserve event identity and time basis when comparing records. The illustrative example is not an executed result.
+**Limits.** Document fields the implementation actually provides, not a universal OWASP schema. Avoid passwords, raw tokens and private payloads. The example is illustrative, not an executed result.
 
-**Result to check.** Generate an allowed and denied synthetic action; validate required field names and types and check that no credentials or private payloads are recorded.
+**Result to check.** Emit a synthetic event with known actor, action, target, time and result. Compare the actual field names, types and missing-value behavior with the documented schema; inspect the output for sensitive values.
 
-**Evidence.** [Primary research lead](https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html). Proposed documentation adaptation, not an independently executed target check.
+**Evidence.** [OWASP pinned source](https://github.com/OWASP/CheatSheetSeries/blob/48077f69f5a2b5d623a8720aeb39a7ad95b03aa1/cheatsheets/Logging_Cheat_Sheet.md#event-attributes). Security-event fields need stable meaning and sufficient context for interpretation. Commit-pinned source; target execution and README adoption remain unverified.
 
 **Source reconciliation (2026-12-08).** [Event attributes](https://github.com/OWASP/CheatSheetSeries/blob/560f4909c65fd272ee04b6c4e4b4c0c94e87f108/cheatsheets/Logging_Cheat_Sheet.md#L132-L165). The guide distinguishes actor, event, timing and outcome fields; examples must exclude secrets and unnecessary personal data. This establishes source context only; the target check has not been executed.

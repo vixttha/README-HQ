@@ -23,7 +23,7 @@ For a combination, add a `"steps"` field to the same metadata object. For exampl
 
 Use aliases that a reader would actually search for. For techniques, write a short `use_when` that describes an observable project condition. Match it exactly to the visible **Use when** line so both search and the Markdown record use the same wording. Label original examples as illustrative and make the result to check concrete enough to run on a target project.
 
-From a combination record, link to a technique with `[Relative navigation](../techniques/relative-navigation.md)`. Change the filename to the technique’s real ID. The indexes refresh when the record reaches the library branch. See [catalog maintenance](README.md#maintain-the-catalog) for local preview commands.
+From a combination record, link to a technique with `[Relative navigation](../techniques/relative-navigation.md)`. Change the filename to the technique’s real ID. Regenerate and commit the indexes with the record changes before integration into the library branch. See [catalog maintenance](README.md#maintain-the-catalog) for local preview commands.
 
 ## Technique record
 
