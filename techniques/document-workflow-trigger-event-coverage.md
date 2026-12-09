@@ -31,8 +31,8 @@
 
 **Example (illustrative).** A release-validation workflow runs on selected events, not every commit.
 
-**Limits.** Apply only to the behavior actually supported by the target and its selected version. Do not present illustrative values as observed results.
+**Limits.** A passing result on one event does not demonstrate behavior on other events or permission contexts. The example is illustrative, not an executed result.
 
-**Result to check.** Compare workflow event filters with a recorded run.
+**Result to check.** Read the workflow at the tested revision and compare actual push, pull-request or manual run metadata with the declared event/filter rules. Record the tested commit and event separately.
 
-**Evidence.** [Primary research lead](https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax). Original adaptation proposal; the cited guide or repository informs the practice, not an independent target execution witness.
+**Evidence.** [GitHub Actions workflow syntax](https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax#on). Workflow event configuration determines the event contexts eligible to run. Live reference; target execution and README adoption remain unverified.

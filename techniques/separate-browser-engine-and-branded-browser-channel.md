@@ -28,8 +28,8 @@
 
 **Example (illustrative).** A Chromium fixture run is distinguished from a separately selected branded browser channel.
 
-**Limits.** Use synthetic accounts and disposable browser state. Redact sensitive trace or screenshot contents; emulation and retries do not establish coverage of physical devices or first-attempt reliability. The illustrative example is not an executed result.
+**Limits.** A browser engine result does not establish every branded channel or version works. Do not report unavailable channels as tested. The example is illustrative, not an executed result.
 
-**Result to check.** Inspect the launch configuration and actual recorded browser identity.
+**Result to check.** Record browserName, configured channel and installed version where available. Run the representative fixture journey in each declared project and report results by exact target instead of grouping all Chromium-based browsers together.
 
-**Evidence.** [Primary research lead](https://playwright.dev/docs/test-projects). Proposed documentation adaptation, not an independently executed target check.
+**Evidence.** [Official Playwright documentation](https://playwright.dev/docs/browsers). Bundled browser engines and selected branded browser channels are distinct test targets. Live reference; target execution and README adoption remain unverified.

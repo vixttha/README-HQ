@@ -28,8 +28,8 @@
 
 **Example (illustrative).** A disposable test uses fictional content and no real session state in public evidence.
 
-**Limits.** Use synthetic accounts and disposable browser state. Redact sensitive trace or screenshot contents; emulation and retries do not establish coverage of physical devices or first-attempt reliability. The illustrative example is not an executed result.
+**Limits.** Do not upload real account state, credentials, private URLs or sensitive screenshots to public CI. A trace may reveal more than the screenshot alone. The example is illustrative, not an executed result.
 
-**Result to check.** Review the retained fixture artifact for private values before approved sharing.
+**Result to check.** Generate a trace using a synthetic fixture, inspect its snapshots and network metadata for sensitive values, and verify the artifact retention and access policy before sharing. Use a redacted or regenerated fixture if inspection fails.
 
-**Evidence.** [Primary research lead](https://playwright.dev/docs/test-projects). Proposed documentation adaptation, not an independently executed target check.
+**Evidence.** [Official Playwright documentation](https://playwright.dev/docs/trace-viewer). Traces can include snapshots, network details and action logs that expose test data. Live reference; target execution and README adoption remain unverified.

@@ -27,8 +27,8 @@
 
 **Example (illustrative).** Two separately installed distributions contribute different subpackages under one namespace.
 
-**Limits.** Apply only to the behavior actually supported by the target and its selected version. Do not present illustrative values as observed results.
+**Limits.** Do not infer an installation command from an import name. Namespace mappings may be incomplete for editable installations; validate the actual imported portions. The example is illustrative, not an executed result.
 
-**Result to check.** Inspect import locations in an isolated environment.
+**Result to check.** Install only the authorized fixture distributions in a clean environment. Compare `importlib.metadata.packages_distributions()` with the documented distribution names and import the required namespace portions. Report ambiguous or missing mappings.
 
-**Evidence.** [Primary research lead](https://packaging.python.org/en/latest/specifications/pyproject-toml/). Original adaptation proposal; the cited guide or repository informs the practice, not an independent target execution witness.
+**Evidence.** [Official Python packaging reference](https://packaging.python.org/en/latest/discussions/distribution-package-vs-import-package/). Distribution names and import names are different namespaces; one import namespace may involve multiple distributions. Live reference; target execution and README adoption remain unverified.

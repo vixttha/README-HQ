@@ -27,8 +27,8 @@
 
 **Example (illustrative).** A shipped data fixture is accessed through the package resource mechanism.
 
-**Limits.** Apply only to the behavior actually supported by the target and its selected version. Do not present illustrative values as observed results.
+**Limits.** Resource lookup is not a substitute for build configuration that includes the data. Use trusted resource names; account for supported Python API versions. The example is illustrative, not an executed result.
 
-**Result to check.** Install the wheel outside the source tree and locate the fixture.
+**Result to check.** Inspect the wheel archive for required fixture data. Install outside the source checkout and read the resource through the documented `importlib.resources` API; compare its expected bytes or digest.
 
-**Evidence.** [Primary research lead](https://packaging.python.org/en/latest/specifications/pyproject-toml/). Original adaptation proposal; the cited guide or repository informs the practice, not an independent target execution witness.
+**Evidence.** [Official Python packaging reference](https://docs.python.org/3/library/importlib.resources.html). Package resources are accessed through the import system and need not be ordinary filesystem paths. Live reference; target execution and README adoption remain unverified.

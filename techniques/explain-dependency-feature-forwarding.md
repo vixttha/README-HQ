@@ -26,8 +26,8 @@
 
 **Example (illustrative).** A wrapper's TLS mode enables the corresponding dependency integration.
 
-**Limits.** Apply only to the behavior actually supported by the target and its selected version. Do not present illustrative values as observed results.
+**Limits.** Forwarding syntax and optional dependency activation have different effects. Check whether the dependency is actually present and enabled. The example is illustrative, not an executed result.
 
-**Result to check.** Inspect the resolved feature graph against the declared forwarding route.
+**Result to check.** Inspect the wrapper feature declaration and dependency feature graph with and without the wrapper feature enabled. Test the documented consumer capability in the intended configuration.
 
-**Evidence.** [Primary research lead](https://doc.rust-lang.org/cargo/reference/features.html). Original adaptation proposal; the cited guide or repository informs the practice, not an independent target execution witness.
+**Evidence.** [Cargo Book — features](https://doc.rust-lang.org/cargo/reference/features.html#dependency-features). A package feature may request a feature on a dependency, including conditional forwarding where supported. Live reference; target execution and README adoption remain unverified.

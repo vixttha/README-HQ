@@ -28,8 +28,8 @@
 
 **Example (illustrative).** A disposable account state is reused by a configured project and never published.
 
-**Limits.** Use synthetic accounts and disposable browser state. Redact sensitive trace or screenshot contents; emulation and retries do not establish coverage of physical devices or first-attempt reliability. The illustrative example is not an executed result.
+**Limits.** Treat stored authentication state as sensitive; do not reuse production sessions. Sharing one account may be unsuitable for tests that change server-side state. The example is illustrative, not an executed result.
 
-**Result to check.** Inspect the setup and verify the isolated test route uses the intended account.
+**Result to check.** Use a dedicated synthetic account in an isolated test environment. Generate the state through the documented setup, verify the authenticated target action in a fresh context, and ensure the state file is excluded from source and public artifacts.
 
-**Evidence.** [Primary research lead](https://playwright.dev/docs/test-projects). Proposed documentation adaptation, not an independently executed target check.
+**Evidence.** [Official Playwright documentation](https://playwright.dev/docs/auth). Reusable browser authentication state may include credentials capable of impersonating the test account. Live reference; target execution and README adoption remain unverified.

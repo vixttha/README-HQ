@@ -27,8 +27,8 @@
 
 **Example (illustrative).** A build includes an adapter but it activates only when configured.
 
-**Limits.** Apply only to the behavior actually supported by the target and its selected version. Do not present illustrative values as observed results.
+**Limits.** Feature availability does not establish credentials, service readiness or successful runtime activation. The example is illustrative, not an executed result.
 
-**Result to check.** Build with the feature and inspect runtime behavior with and without configuration.
+**Result to check.** Build two fixture configurations with and without the feature. In the enabled configuration, test the actual runtime activation condition and a harmless disabled-state behavior; report build presence and runtime state independently.
 
-**Evidence.** [Primary research lead](https://doc.rust-lang.org/cargo/reference/features.html). Original adaptation proposal; the cited guide or repository informs the practice, not an independent target execution witness.
+**Evidence.** [Cargo Book — features](https://doc.rust-lang.org/cargo/reference/features.html#the-features-section). Compile-time feature selection determines included code, not whether a configured runtime service is active. Live reference; target execution and README adoption remain unverified.

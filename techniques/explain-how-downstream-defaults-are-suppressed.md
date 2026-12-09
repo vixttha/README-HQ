@@ -26,8 +26,8 @@
 
 **Example (illustrative).** A direct dependency disables defaults but another path can still request a feature.
 
-**Limits.** Apply only to the behavior actually supported by the target and its selected version. Do not present illustrative values as observed results.
+**Limits.** Do not promise default suppression based on one manifest entry; inspect the resolved graph and resolver context. The example is illustrative, not an executed result.
 
-**Result to check.** Inspect the final dependency feature graph rather than only one manifest entry.
+**Result to check.** Construct a disposable consumer with `default-features = false`, inspect the reverse feature graph using `cargo tree -e features -i dependency`, and repeat with a second path that requests defaults. Record the effective result.
 
-**Evidence.** [Primary research lead](https://doc.rust-lang.org/cargo/reference/features.html). Original adaptation proposal; the cited guide or repository informs the practice, not an independent target execution witness.
+**Evidence.** [Cargo Book — features](https://doc.rust-lang.org/cargo/reference/features.html#dependency-features). One dependency declaration disabling defaults does not prevent another path from enabling them. Live reference; target execution and README adoption remain unverified.

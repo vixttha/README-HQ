@@ -26,8 +26,8 @@
 
 **Example (illustrative).** Two alternative backend modes cannot both be enabled in the documented build.
 
-**Limits.** Apply only to the behavior actually supported by the target and its selected version. Do not present illustrative values as observed results.
+**Limits.** Do not call an untested combination incompatible. A negative test must fail for the documented incompatibility, not an unrelated compilation or dependency error. The example is illustrative, not an executed result.
 
-**Result to check.** Try a supported configuration and the named conflicting fixture configuration.
+**Result to check.** In a disposable crate fixture, run the supported individual feature configurations, then the declared incompatible combination. Record the actual diagnostic and exit status rather than assuming every combination fails or passes.
 
-**Evidence.** [Primary research lead](https://doc.rust-lang.org/cargo/reference/features.html). Original adaptation proposal; the cited guide or repository informs the practice, not an independent target execution witness.
+**Evidence.** [Cargo Book — features](https://doc.rust-lang.org/cargo/reference/features.html#mutually-exclusive-features). Cargo recommends additive features; unavoidable incompatible selections should be detected explicitly. Live reference; target execution and README adoption remain unverified.

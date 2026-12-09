@@ -31,8 +31,8 @@
 
 **Example (illustrative).** An experimental platform may fail while mandatory platforms pass.
 
-**Limits.** Apply only to the behavior actually supported by the target and its selected version. Do not present illustrative values as observed results.
+**Limits.** Do not count allowed failures as passed configurations. Distinguish job-level and step-level continue-on-error. The example is illustrative, not an executed result.
 
-**Result to check.** Inspect actual matrix job conclusions rather than only the aggregate status.
+**Result to check.** Compare the matrix configuration and each experimental job's actual step result with the aggregate conclusion. Use a harmless deliberately failing fixture to demonstrate the declared behavior.
 
-**Evidence.** [Primary research lead](https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax). Original adaptation proposal; the cited guide or repository informs the practice, not an independent target execution witness.
+**Evidence.** [GitHub Actions workflow syntax](https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax#jobsjob_idcontinue-on-error). An explicitly nonblocking job can fail without failing the workflow. Live reference; target execution and README adoption remain unverified.

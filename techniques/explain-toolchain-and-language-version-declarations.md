@@ -26,8 +26,8 @@
 
 **Example (illustrative).** A module declares a language version while CI records a newer compatible toolchain.
 
-**Limits.** Apply only to the behavior actually supported by the target and its selected version. Do not present illustrative values as observed results.
+**Limits.** Automatic toolchain selection can acquire another version. Do not treat the declared language version as proof of the toolchain actually used. The example is illustrative, not an executed result.
 
-**Result to check.** Inspect the module declaration and actual build version.
+**Result to check.** Compare the go.mod go and toolchain directives with `go version` and the actual CI toolchain. Record GOTOOLCHAIN policy and whether an approved fixture builds without unexpected toolchain acquisition.
 
-**Evidence.** [Primary research lead](https://go.dev/ref/mod). Original adaptation proposal; the cited guide or repository informs the practice, not an independent target execution witness.
+**Evidence.** [Official Go reference](https://go.dev/doc/toolchain). The go directive and toolchain selection have different roles in version compatibility. Live reference; target execution and README adoption remain unverified.

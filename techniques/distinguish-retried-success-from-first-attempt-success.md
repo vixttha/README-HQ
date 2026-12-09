@@ -28,8 +28,8 @@
 
 **Example (illustrative).** A fixture succeeds only on its second attempt and is labeled accordingly.
 
-**Limits.** Use synthetic accounts and disposable browser state. Redact sensitive trace or screenshot contents; emulation and retries do not establish coverage of physical devices or first-attempt reliability. The illustrative example is not an executed result.
+**Limits.** Retries can hide instability and change worker state. Do not infer deterministic success from a retry-assisted outcome. The example is illustrative, not an executed result.
 
-**Result to check.** Inspect attempt-level results for the named test.
+**Result to check.** Inspect the fixture report's per-attempt results and categorize each as first-pass, flaky or failed. Retain the initial diagnostic and retry count; use the documented flaky-test policy rather than reporting only the final green result.
 
-**Evidence.** [Primary research lead](https://playwright.dev/docs/test-projects). Proposed documentation adaptation, not an independently executed target check.
+**Evidence.** [Official Playwright documentation](https://playwright.dev/docs/test-retries). A test that fails initially but passes on retry is classified separately from an initial pass. Live reference; target execution and README adoption remain unverified.

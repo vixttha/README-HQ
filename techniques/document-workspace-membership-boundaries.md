@@ -26,8 +26,8 @@
 
 **Example (illustrative).** A sibling service is included only in the development workspace.
 
-**Limits.** Apply only to the behavior actually supported by the target and its selected version. Do not present illustrative values as observed results.
+**Limits.** Local workspace replacements can hide missing published dependencies. Do not rewrite workspace membership in an existing checkout during inspection. The example is illustrative, not an executed result.
 
-**Result to check.** Compare a workspace build with an individual module build.
+**Result to check.** Inspect `go env GOWORK` and the workspace use directives. Compare `go list -m all` in the workspace with an individual module using `GOWORK=off` in a disposable environment. Record dependency selection and consumer test results separately.
 
-**Evidence.** [Primary research lead](https://go.dev/ref/mod). Original adaptation proposal; the cited guide or repository informs the practice, not an independent target execution witness.
+**Evidence.** [Official Go reference](https://go.dev/ref/mod#workspaces). Workspace mode treats selected local modules as main modules. Live reference; target execution and README adoption remain unverified.

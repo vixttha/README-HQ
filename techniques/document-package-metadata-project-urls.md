@@ -27,8 +27,8 @@
 
 **Example (illustrative).** Documentation and issue tracker URLs lead to different actual destinations.
 
-**Limits.** Apply only to the behavior actually supported by the target and its selected version. Do not present illustrative values as observed results.
+**Limits.** Registry presentation may normalize labels differently. Do not treat a URL appearing in metadata as evidence the destination is accessible or current. The example is illustrative, not an executed result.
 
-**Result to check.** Inspect the built metadata and rendered listing.
+**Result to check.** Inspect built wheel METADATA Project-URL fields and compare with the README's support, documentation and source destinations. Check that each authorized destination matches the intended label.
 
-**Evidence.** [Primary research lead](https://packaging.python.org/en/latest/specifications/pyproject-toml/). Original adaptation proposal; the cited guide or repository informs the practice, not an independent target execution witness.
+**Evidence.** [Official Python packaging reference](https://packaging.python.org/en/latest/specifications/pyproject-toml/#urls). Project URL metadata associates labels with URLs. Live reference; target execution and README adoption remain unverified.

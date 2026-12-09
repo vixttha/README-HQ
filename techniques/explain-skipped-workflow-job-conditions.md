@@ -31,8 +31,8 @@
 
 **Example (illustrative).** A publication job is skipped on a normal pull request.
 
-**Limits.** Apply only to the behavior actually supported by the target and its selected version. Do not present illustrative values as observed results.
+**Limits.** A skipped job may appear nonblocking in an aggregate status; it is not proof of the skipped operation. The example is illustrative, not an executed result.
 
-**Result to check.** Compare the event and job condition with the recorded skipped result.
+**Result to check.** Record the job condition, evaluated event context and observed conclusion for applicable and inapplicable fixture cases. Confirm the required operation actually ran before treating the check as evidence.
 
-**Evidence.** [Primary research lead](https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax). Original adaptation proposal; the cited guide or repository informs the practice, not an independent target execution witness.
+**Evidence.** [GitHub Actions workflow syntax](https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax#jobsjob_idif). A job condition can prevent the job from running. Live reference; target execution and README adoption remain unverified.

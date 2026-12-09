@@ -26,8 +26,8 @@
 
 **Example (illustrative).** An organization-specific module pattern is configured using a placeholder.
 
-**Limits.** Apply only to the behavior actually supported by the target and its selected version. Do not present illustrative values as observed results.
+**Limits.** Do not disable checksum verification globally or print sensitive environment variables. Keep retrieval within approved network and credential boundaries. The example is illustrative, not an executed result.
 
-**Result to check.** Verify retrieval using an authorized disposable configuration, not public credentials.
+**Result to check.** In an authorized isolated fixture, inspect redacted GOPRIVATE, GONOPROXY and GONOSUMDB policy and confirm approved retrieval with a synthetic private module. Record failure without exposing module paths or credentials.
 
-**Evidence.** [Primary research lead](https://go.dev/ref/mod). Original adaptation proposal; the cited guide or repository informs the practice, not an independent target execution witness.
+**Evidence.** [Official Go reference](https://go.dev/ref/mod#private-modules). Private-module matching controls proxy and checksum-database behavior; authentication is separate. Live reference; target execution and README adoption remain unverified.

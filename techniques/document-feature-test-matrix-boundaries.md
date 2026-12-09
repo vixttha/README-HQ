@@ -27,8 +27,8 @@
 
 **Example (illustrative).** CI covers default, minimal and a supported full configuration.
 
-**Limits.** Apply only to the behavior actually supported by the target and its selected version. Do not present illustrative values as observed results.
+**Limits.** An all-features build does not demonstrate every subset is supported. Keep skipped, incompatible and untested combinations separate. The example is illustrative, not an executed result.
 
-**Result to check.** Compare recorded matrix jobs with the documented feature evidence.
+**Result to check.** Enumerate actual CI configurations, including default, no-default and selected feature combinations as applicable. Run the documented targeted fixture checks and record exact arguments and results for each configuration.
 
-**Evidence.** [Primary research lead](https://doc.rust-lang.org/cargo/reference/features.html). Original adaptation proposal; the cited guide or repository informs the practice, not an independent target execution witness.
+**Evidence.** [Cargo Book — features](https://doc.rust-lang.org/cargo/reference/features.html#feature-unification). Feature combinations can differ, and Cargo does not test all possible subsets automatically. Live reference; target execution and README adoption remain unverified.

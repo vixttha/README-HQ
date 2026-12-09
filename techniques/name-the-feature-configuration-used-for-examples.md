@@ -26,8 +26,8 @@
 
 **Example (illustrative).** A serialization example requires the declared serialization feature.
 
-**Limits.** Apply only to the behavior actually supported by the target and its selected version. Do not present illustrative values as observed results.
+**Limits.** Examples may require other prerequisites or target-specific features. Avoid implying that all examples run under the default configuration. The example is illustrative, not an executed result.
 
-**Result to check.** Execute the example in the stated feature configuration.
+**Result to check.** In a disposable fixture, run the documented `cargo run --example NAME --features FEATURE` invocation, with the actual flags for default selection as needed. Record the expected harmless output and test the advertised default behavior independently.
 
-**Evidence.** [Primary research lead](https://doc.rust-lang.org/cargo/reference/features.html). Original adaptation proposal; the cited guide or repository informs the practice, not an independent target execution witness.
+**Evidence.** [Cargo Book — features](https://doc.rust-lang.org/cargo/reference/features.html#command-line-feature-options). Cargo feature-selection flags determine the configuration used for a build or example. Live reference; target execution and README adoption remain unverified.

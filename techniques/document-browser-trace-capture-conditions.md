@@ -28,8 +28,8 @@
 
 **Example (illustrative).** A failed fixture is retried with tracing enabled.
 
-**Limits.** Use synthetic accounts and disposable browser state. Redact sensitive trace or screenshot contents; emulation and retries do not establish coverage of physical devices or first-attempt reliability. The illustrative example is not an executed result.
+**Limits.** Do not promise trace availability for every run. Access, capture mode, retention and retry policy affect the available evidence. The example is illustrative, not an executed result.
 
-**Result to check.** Inspect the configured trace mode and retained fixture artifact.
+**Result to check.** Inspect the effective trace option and use a disposable test with a known failure and retry behavior. Verify whether the expected trace is retained for each relevant attempt, and report absent artifacts explicitly.
 
-**Evidence.** [Primary research lead](https://playwright.dev/docs/test-projects). Proposed documentation adaptation, not an independently executed target check.
+**Evidence.** [Official Playwright documentation](https://playwright.dev/docs/trace-viewer#tracing-on-ci). Trace capture can be limited to particular retry or failure conditions. Live reference; target execution and README adoption remain unverified.

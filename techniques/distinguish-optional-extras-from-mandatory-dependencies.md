@@ -27,8 +27,8 @@
 
 **Example (illustrative).** A GUI extra installs its declared optional packages while the base remains usable.
 
-**Limits.** Apply only to the behavior actually supported by the target and its selected version. Do not present illustrative values as observed results.
+**Limits.** An extra is not automatically a runtime switch or an independently supported combination. Test the actual feature, not merely package installation. The example is illustrative, not an executed result.
 
-**Result to check.** Inspect the base and extra dependency metadata and corresponding feature availability.
+**Result to check.** Compare the package metadata and installed dependencies in separate clean base and extra fixture environments. Run a documented feature-specific import or command in each, recording the extra name and resolved dependencies.
 
-**Evidence.** [Primary research lead](https://packaging.python.org/en/latest/specifications/pyproject-toml/). Original adaptation proposal; the cited guide or repository informs the practice, not an independent target execution witness.
+**Evidence.** [Official Python packaging reference](https://packaging.python.org/en/latest/specifications/pyproject-toml/#dependencies-optional-dependencies). Extras select additional dependency declarations associated with named features. Live reference; target execution and README adoption remain unverified.

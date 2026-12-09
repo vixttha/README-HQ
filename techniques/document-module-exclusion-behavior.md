@@ -26,8 +26,8 @@
 
 **Example (illustrative).** A root excludes a known incompatible dependency version.
 
-**Limits.** Apply only to the behavior actually supported by the target and its selected version. Do not present illustrative values as observed results.
+**Limits.** Exclusion is not a universal security policy for all consumers. Do not change a production dependency graph for a test. The example is illustrative, not an executed result.
 
-**Result to check.** Inspect the selected module graph for the documented root.
+**Result to check.** Record the fixture's exclude directive and compare `go list -m all` before and after the intended exclusion in separate copies. Confirm the excluded version is absent and report the selected replacement version if any.
 
-**Evidence.** [Primary research lead](https://go.dev/ref/mod). Original adaptation proposal; the cited guide or repository informs the practice, not an independent target execution witness.
+**Evidence.** [Official Go reference](https://go.dev/ref/mod#go-mod-file-exclude). Exclusions in the main module affect its selected graph, not downstream consumers globally. Live reference; target execution and README adoption remain unverified.

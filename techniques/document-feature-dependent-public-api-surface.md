@@ -26,8 +26,8 @@
 
 **Example (illustrative).** An adapter type is exported only when its named feature is selected.
 
-**Limits.** Apply only to the behavior actually supported by the target and its selected version. Do not present illustrative values as observed results.
+**Limits.** A docs build may enable extra features; it is not proof the default build exposes the same API. The example is illustrative, not an executed result.
 
-**Result to check.** Compare public API availability across supported build configurations.
+**Result to check.** Inspect the cfg attributes for a documented public item. Compile a minimal consumer using the required features and a separate configuration without them; compare the intended API availability and link the matching documentation.
 
-**Evidence.** [Primary research lead](https://doc.rust-lang.org/cargo/reference/features.html). Original adaptation proposal; the cited guide or repository informs the practice, not an independent target execution witness.
+**Evidence.** [Cargo Book — features](https://doc.rust-lang.org/cargo/reference/features.html#the-features-section). Conditional compilation can make public items available only in selected feature configurations. Live reference; target execution and README adoption remain unverified.

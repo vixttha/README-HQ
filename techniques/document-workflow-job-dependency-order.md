@@ -31,8 +31,8 @@
 
 **Example (illustrative).** A package job depends on a completed build job.
 
-**Limits.** Apply only to the behavior actually supported by the target and its selected version. Do not present illustrative values as observed results.
+**Limits.** A downstream skipped job is not a successful execution. Job dependency order is distinct from steps within a job. The example is illustrative, not an executed result.
 
-**Result to check.** Inspect the workflow graph and a representative recorded run.
+**Result to check.** Inspect the needs graph, then compare start order and job conclusions in a small fixture with successful and failing prerequisites. Verify the actual behavior of any explicit condition overrides.
 
-**Evidence.** [Primary research lead](https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax). Original adaptation proposal; the cited guide or repository informs the practice, not an independent target execution witness.
+**Evidence.** [GitHub Actions workflow syntax](https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax#jobsjob_idneeds). Named job dependencies and conditions determine whether downstream jobs can run. Live reference; target execution and README adoption remain unverified.

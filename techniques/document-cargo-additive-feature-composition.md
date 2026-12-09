@@ -26,8 +26,8 @@
 
 **Example (illustrative).** Two consumers enable different features of the same dependency in a shared build.
 
-**Limits.** Apply only to the behavior actually supported by the target and its selected version. Do not present illustrative values as observed results.
+**Limits.** Resolver and target contexts can separate feature sets; do not claim a global union across every dependency context. The example is illustrative, not an executed result.
 
-**Result to check.** Inspect the resolved feature graph for the representative configuration.
+**Result to check.** Use `cargo tree -e features` to inspect a fixture with two consumers requesting different features. Compare the effective feature set with the project documentation and test the combined configuration.
 
-**Evidence.** [Primary research lead](https://doc.rust-lang.org/cargo/reference/features.html). Original adaptation proposal; the cited guide or repository informs the practice, not an independent target execution witness.
+**Evidence.** [Cargo Book — features](https://doc.rust-lang.org/cargo/reference/features.html#feature-unification). Dependency feature requests may be unified for the same package under the applicable resolver. Live reference; target execution and README adoption remain unverified.

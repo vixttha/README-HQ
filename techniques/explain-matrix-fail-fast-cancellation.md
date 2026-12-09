@@ -31,8 +31,8 @@
 
 **Example (illustrative).** A failing configuration cancels other outstanding entries in a fail-fast run.
 
-**Limits.** Apply only to the behavior actually supported by the target and its selected version. Do not present illustrative values as observed results.
+**Limits.** A canceled entry has no completed test witness. Nonblocking failures may behave differently. The example is illustrative, not an executed result.
 
-**Result to check.** Inspect recorded conclusions and identify which configurations were never completed.
+**Result to check.** Use a bounded disposable matrix fixture with a known blocking failure and compare individual conclusions. Record canceled, failed and successful configurations separately.
 
-**Evidence.** [Primary research lead](https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax). Original adaptation proposal; the cited guide or repository informs the practice, not an independent target execution witness.
+**Evidence.** [GitHub Actions workflow syntax](https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax#jobsjob_idstrategyfail-fast). Fail-fast may cancel queued or running matrix jobs after a blocking failure. Live reference; target execution and README adoption remain unverified.

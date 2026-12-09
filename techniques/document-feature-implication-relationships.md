@@ -26,8 +26,8 @@
 
 **Example (illustrative).** An integration feature also enables its required protocol support.
 
-**Limits.** Apply only to the behavior actually supported by the target and its selected version. Do not present illustrative values as observed results.
+**Limits.** Transitive feature activation may depend on other dependency paths. Do not describe a feature implication as a runtime toggle. The example is illustrative, not an executed result.
 
-**Result to check.** Compare the documented relationship with the manifest and resolved features.
+**Result to check.** Trace the feature declarations in Cargo.toml and inspect `cargo tree -e features` with only the named feature requested. Confirm implied capabilities and distinguish them from runtime settings.
 
-**Evidence.** [Primary research lead](https://doc.rust-lang.org/cargo/reference/features.html). Original adaptation proposal; the cited guide or repository informs the practice, not an independent target execution witness.
+**Evidence.** [Cargo Book — features](https://doc.rust-lang.org/cargo/reference/features.html#the-features-section). A named feature can enable other named features or optional dependencies. Live reference; target execution and README adoption remain unverified.

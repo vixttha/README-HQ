@@ -561,3 +561,92 @@ All ten existing PostgreSQL techniques were re-read and refined against the offi
 - [explain-backup-consistency-scope](techniques/explain-backup-consistency-scope.md)
 - [explain-restore-destination-version-isolation](techniques/explain-restore-destination-version-isolation.md)
 - [identify-backup-tool-version-compatibility](techniques/identify-backup-tool-version-compatibility.md)
+
+### v0.1.11 consolidated packaging, CI and browser research pass
+
+Fifty existing techniques across five primary-tag families received claim-specific official references, distinct limitations and concrete proposed reader checks. Sources: Python Packaging User Guide and Python standard library documentation; Cargo Book; Go module, toolchain and command references; GitHub Actions workflow syntax; Playwright documentation. Sources are live references, not immutable pins. Checks are proposed fixture procedures, not executed target results. No evidence promotions, record identities, metadata, ordered steps or generated indexes were changed.
+
+#### python-packaging (10 records)
+
+- [Distinguish build backend from package runtime](techniques/distinguish-build-backend-from-package-runtime.md)
+- [Distinguish distribution name from namespace package structure](techniques/distinguish-distribution-name-from-namespace-package-structure.md)
+- [Distinguish optional extras from mandatory dependencies](techniques/distinguish-optional-extras-from-mandatory-dependencies.md)
+- [Document dynamic package metadata origin](techniques/document-dynamic-package-metadata-origin.md)
+- [Document metadata interpreter constraints](techniques/document-metadata-interpreter-constraints.md)
+- [Document package metadata project URLs](techniques/document-package-metadata-project-urls.md)
+- [Document Python environment markers](techniques/document-python-environment-markers.md)
+- [Document source distribution versus wheel contents](techniques/document-source-distribution-versus-wheel-contents.md)
+- [Explain package data inclusion](techniques/explain-package-data-inclusion.md)
+- [Identify package command entry points](techniques/identify-package-command-entry-points.md)
+
+#### rust-packaging (10 records)
+
+- [Describe incompatible feature selections](techniques/describe-incompatible-feature-selections.md)
+- [Document Cargo additive feature composition](techniques/document-cargo-additive-feature-composition.md)
+- [Document feature-dependent public API surface](techniques/document-feature-dependent-public-api-surface.md)
+- [Document feature implication relationships](techniques/document-feature-implication-relationships.md)
+- [Document feature test matrix boundaries](techniques/document-feature-test-matrix-boundaries.md)
+- [Explain Cargo default-feature behavior](techniques/explain-cargo-default-feature-behavior.md)
+- [Explain dependency feature forwarding](techniques/explain-dependency-feature-forwarding.md)
+- [Explain how downstream defaults are suppressed](techniques/explain-how-downstream-defaults-are-suppressed.md)
+- [Name the feature configuration used for examples](techniques/name-the-feature-configuration-used-for-examples.md)
+- [Separate feature availability from runtime activation](techniques/separate-feature-availability-from-runtime-activation.md)
+
+#### go-modules (10 records)
+
+- [Distinguish module cache from vendored sources](techniques/distinguish-module-cache-from-vendored-sources.md)
+- [Document major-version import paths](techniques/document-major-version-import-paths.md)
+- [Document module exclusion behavior](techniques/document-module-exclusion-behavior.md)
+- [Document module graph selection semantics](techniques/document-module-graph-selection-semantics.md)
+- [Document platform-specific build constraints](techniques/document-platform-specific-build-constraints.md)
+- [Document workspace membership boundaries](techniques/document-workspace-membership-boundaries.md)
+- [Explain module replacement scope](techniques/explain-module-replacement-scope.md)
+- [Explain private module retrieval configuration](techniques/explain-private-module-retrieval-configuration.md)
+- [Explain toolchain and language-version declarations](techniques/explain-toolchain-and-language-version-declarations.md)
+- [Explain vendor-mode dependency selection](techniques/explain-vendor-mode-dependency-selection.md)
+
+#### workflow-ci (10 records)
+
+- [Distinguish workflow job output from an artifact](techniques/distinguish-workflow-job-output-from-an-artifact.md)
+- [Document allowed-failure matrix entries](techniques/document-allowed-failure-matrix-entries.md)
+- [Document reusable workflow input contracts](techniques/document-reusable-workflow-input-contracts.md)
+- [Document timeout applicability](techniques/document-timeout-applicability.md)
+- [Document workflow job dependency order](techniques/document-workflow-job-dependency-order.md)
+- [Document workflow trigger event coverage](techniques/document-workflow-trigger-event-coverage.md)
+- [Explain matrix fail-fast cancellation](techniques/explain-matrix-fail-fast-cancellation.md)
+- [Explain skipped workflow job conditions](techniques/explain-skipped-workflow-job-conditions.md)
+- [Explain workflow path filter applicability](techniques/explain-workflow-path-filter-applicability.md)
+- [Name the actual execution shell in CI](techniques/name-the-actual-execution-shell-in-ci.md)
+
+#### browser-testing (10 records)
+
+- [Distinguish browser setup project and reader journey](techniques/distinguish-browser-setup-project-and-reader-journey.md)
+- [Distinguish retried success from first-attempt success](techniques/distinguish-retried-success-from-first-attempt-success.md)
+- [Document authenticated browser state reuse](techniques/document-authenticated-browser-state-reuse.md)
+- [Document browser context isolation](techniques/document-browser-context-isolation.md)
+- [Document browser test artifact privacy](techniques/document-browser-test-artifact-privacy.md)
+- [Document browser test project identity](techniques/document-browser-test-project-identity.md)
+- [Document browser trace capture conditions](techniques/document-browser-trace-capture-conditions.md)
+- [Document device emulation scope](techniques/document-device-emulation-scope.md)
+- [Explain browser test base URL selection](techniques/explain-browser-test-base-url-selection.md)
+- [Separate browser engine and branded browser channel](techniques/separate-browser-engine-and-branded-browser-channel.md)
+
+### Whole-catalog metadata screen
+
+Recomputed against the candidate's unchanged catalog index. Exact normalized comparison is lexical (case folding, punctuation and accents simplified), not semantic equivalence proof. Primary tag is only a grouping heuristic, not a canonical taxonomy. Direct ordered references do not include optional research-guide links; absence of a direct reference is not a defect by itself.
+
+| Measurement | Count |
+| --- | ---: |
+| active technique metadata rows | 997 |
+| primary tag families | 196 |
+| exact normalized title collision groups | 0 |
+| exact normalized summary collision groups | 0 |
+| exact normalized use when collision groups | 0 |
+| missing use when | 0 |
+| missing tags | 0 |
+| ordered active techniques | 177 |
+| unreferenced active techniques | 820 |
+| primary tag families without direct ordered reference | 157 |
+| primary tag families without observed or verified record | 174 |
+
+Remaining research work: inspect unresolved individual source claims, review semantically related records beyond exact matching, and preserve honest evidence classifications. The standalone reuse grant remains owner-controlled. No new gate or runtime subsystem.

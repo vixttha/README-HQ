@@ -1087,6 +1087,35 @@
       "edition_specific_references": 10,
       "evidence_promotions": 0,
       "scope": "All ten PostgreSQL records; PostgreSQL 18 edition; no target execution or exhaustive semantic clearance."
+    },
+    "consolidated_packaging_ci_browser_followup": {
+      "technique_records_refined": 50,
+      "reader_checks_rewritten": 50,
+      "specific_limits_rewritten": 50,
+      "new_claim_specific_notes": 50,
+      "live_references": 50,
+      "evidence_promotions": 0,
+      "family_coverage": {
+        "python-packaging": 10,
+        "rust-packaging": 10,
+        "go-modules": 10,
+        "workflow-ci": 10,
+        "browser-testing": 10
+      },
+      "metadata_screen": {
+        "active_technique_metadata_rows": 997,
+        "primary_tag_families": 196,
+        "exact_normalized_title_collision_groups": 0,
+        "exact_normalized_summary_collision_groups": 0,
+        "exact_normalized_use_when_collision_groups": 0,
+        "missing_use_when": 0,
+        "missing_tags": 0,
+        "ordered_active_techniques": 177,
+        "unreferenced_active_techniques": 820,
+        "primary_tag_families_without_direct_ordered_reference": 157,
+        "primary_tag_families_without_observed_or_verified_record": 174
+      },
+      "scope": "Bounded documentation review of five families; exact normalized metadata screen across all active records, not exhaustive semantics or target execution."
     }
   }
 }

@@ -31,8 +31,8 @@
 
 **Example (illustrative).** A documentation-only change may not trigger a runtime-specific workflow.
 
-**Limits.** Apply only to the behavior actually supported by the target and its selected version. Do not present illustrative values as observed results.
+**Limits.** Diff limits, event type and branch filters affect eligibility. Avoid treating a missing run as successful validation. The example is illustrative, not an executed result.
 
-**Result to check.** Inspect fixture changes inside and outside the documented filter.
+**Result to check.** Compare a synthetic matching change and a nonmatching change with the declared event filters and actual run history. Record absence of a run as nonexecution rather than a pass.
 
-**Evidence.** [Primary research lead](https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax). Original adaptation proposal; the cited guide or repository informs the practice, not an independent target execution witness.
+**Evidence.** [GitHub Actions workflow syntax](https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax#onpushpull_requestpull_request_targetpathspaths-ignore). Path and branch filters govern event eligibility; path-pattern order matters. Live reference; target execution and README adoption remain unverified.

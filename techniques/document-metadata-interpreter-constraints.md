@@ -27,8 +27,8 @@
 
 **Example (illustrative).** Metadata permits a version range while CI covers named versions.
 
-**Limits.** Apply only to the behavior actually supported by the target and its selected version. Do not present illustrative values as observed results.
+**Limits.** A declared range does not guarantee every interpreter or platform combination works. Do not bypass installer compatibility checks to manufacture a pass. The example is illustrative, not an executed result.
 
-**Result to check.** Compare package metadata with the supported and tested version statement.
+**Result to check.** Inspect the wheel's Requires-Python value and enumerate actual CI interpreter versions. In disposable environments test installation at a supported boundary and a rejected interpreter version where available; record missing environments as untested.
 
-**Evidence.** [Primary research lead](https://packaging.python.org/en/latest/specifications/pyproject-toml/). Original adaptation proposal; the cited guide or repository informs the practice, not an independent target execution witness.
+**Evidence.** [Official Python packaging reference](https://packaging.python.org/en/latest/specifications/pyproject-toml/#requires-python). Requires-Python declares interpreter compatibility; the tested matrix is separate evidence. Live reference; target execution and README adoption remain unverified.

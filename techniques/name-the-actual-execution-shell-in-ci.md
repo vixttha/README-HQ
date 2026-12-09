@@ -31,8 +31,8 @@
 
 **Example (illustrative).** A Windows runner executes a PowerShell command rather than a POSIX shell command.
 
-**Limits.** Apply only to the behavior actually supported by the target and its selected version. Do not present illustrative values as observed results.
+**Limits.** Do not infer shell syntax from the operating system alone. Shell-specific error propagation can differ. The example is illustrative, not an executed result.
 
-**Result to check.** Inspect workflow shell configuration and run logs for the relevant job.
+**Result to check.** Inspect workflow and job defaults plus the step override; read the public runner log for the effective shell. Run a harmless fixture command using the documented syntax on each supported configuration.
 
-**Evidence.** [Primary research lead](https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax). Original adaptation proposal; the cited guide or repository informs the practice, not an independent target execution witness.
+**Evidence.** [GitHub Actions workflow syntax](https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax#jobsjob_idstepsshell). Explicit shell configuration and platform defaults affect how a run script is interpreted. Live reference; target execution and README adoption remain unverified.

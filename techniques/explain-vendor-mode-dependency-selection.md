@@ -26,8 +26,8 @@
 
 **Example (illustrative).** A pinned offline build uses the committed vendor inventory.
 
-**Limits.** Apply only to the behavior actually supported by the target and its selected version. Do not present illustrative values as observed results.
+**Limits.** Do not assume vendor mode applies to every Go subcommand or workspace configuration. A stale vendor inventory may cause a build failure. The example is illustrative, not an executed result.
 
-**Result to check.** Build a disposable checkout in the documented vendor mode without assuming network access.
+**Result to check.** Inspect vendor/modules.txt and the documented Go version; run `go test -mod=vendor ./...` in a disposable fixture with required dependencies already available. If regeneration is authorized, compare the reviewed vendor diff separately.
 
-**Evidence.** [Primary research lead](https://go.dev/ref/mod). Original adaptation proposal; the cited guide or repository informs the practice, not an independent target execution witness.
+**Evidence.** [Official Go reference](https://go.dev/ref/mod#vendoring). Explicit vendor mode and automatic selection depend on the active module or workspace configuration. Live reference; target execution and README adoption remain unverified.

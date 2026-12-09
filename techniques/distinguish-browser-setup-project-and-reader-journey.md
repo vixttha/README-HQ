@@ -29,8 +29,8 @@
 
 **Example (illustrative).** A login setup project completes before a separate export journey.
 
-**Limits.** Use synthetic accounts and disposable browser state. Redact sensitive trace or screenshot contents; emulation and retries do not establish coverage of physical devices or first-attempt reliability. The illustrative example is not an executed result.
+**Limits.** Setup success is not user-journey success. Do not count setup tests as evidence of a reader task they did not execute. The example is illustrative, not an executed result.
 
-**Result to check.** Inspect both results instead of counting setup as the user journey.
+**Result to check.** List the named setup and target projects; run the intended disposable target project and inspect the report for setup outcomes and the separate user-journey assertions. Record skipped dependent tests if setup fails.
 
-**Evidence.** [Primary research lead](https://playwright.dev/docs/test-projects). Proposed documentation adaptation, not an independently executed target check.
+**Evidence.** [Official Playwright documentation](https://playwright.dev/docs/test-projects#dependencies). Project dependencies can run setup before the selected project tests. Live reference; target execution and README adoption remain unverified.

@@ -26,8 +26,8 @@
 
 **Example (illustrative).** A minimal build disables default integrations and enables only the needed capability.
 
-**Limits.** Apply only to the behavior actually supported by the target and its selected version. Do not present illustrative values as observed results.
+**Limits.** Disabling defaults for the root package does not guarantee every dependency default is disabled. The example is illustrative, not an executed result.
 
-**Result to check.** Compare the actual enabled feature sets and supported build results.
+**Result to check.** Compare `cargo tree -e features` for a default fixture build and `cargo tree -e features --no-default-features`; run the intended minimal and default behavior checks.
 
-**Evidence.** [Primary research lead](https://doc.rust-lang.org/cargo/reference/features.html). Original adaptation proposal; the cited guide or repository informs the practice, not an independent target execution witness.
+**Evidence.** [Cargo Book — features](https://doc.rust-lang.org/cargo/reference/features.html#the-default-feature). The default feature set is enabled unless the relevant invocation or dependency configuration disables it. Live reference; target execution and README adoption remain unverified.

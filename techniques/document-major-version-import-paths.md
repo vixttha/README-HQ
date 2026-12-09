@@ -26,8 +26,8 @@
 
 **Example (illustrative).** A version-two module uses its declared major-version import path.
 
-**Limits.** Apply only to the behavior actually supported by the target and its selected version. Do not present illustrative values as observed results.
+**Limits.** Do not derive an import path from the Git tag alone. Account for legacy and gopkg.in conventions where applicable. The example is illustrative, not an executed result.
 
-**Result to check.** Compile a fixture importing the documented path at the selected version.
+**Result to check.** Inspect the module directive and actual consumer imports for the chosen version. Compile a minimal consumer in a disposable fixture and confirm the intended module path with `go list -m`.
 
-**Evidence.** [Primary research lead](https://go.dev/ref/mod). Original adaptation proposal; the cited guide or repository informs the practice, not an independent target execution witness.
+**Evidence.** [Official Go reference](https://go.dev/ref/mod#major-version-suffixes). Major versions from v2 normally require the major suffix in module paths, subject to documented exceptions. Live reference; target execution and README adoption remain unverified.

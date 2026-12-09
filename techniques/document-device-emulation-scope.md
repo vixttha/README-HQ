@@ -28,8 +28,8 @@
 
 **Example (illustrative).** A desktop browser emulates a viewport and touch input without proving physical-device behavior.
 
-**Limits.** Use synthetic accounts and disposable browser state. Redact sensitive trace or screenshot contents; emulation and retries do not establish coverage of physical devices or first-attempt reliability. The illustrative example is not an executed result.
+**Limits.** Do not claim real-device battery, sensor, hardware or operating-system validation from browser emulation. The example is illustrative, not an executed result.
 
-**Result to check.** Inspect the emulation settings and label the evidence accordingly.
+**Result to check.** Record the exact emulation descriptor and overridden viewport, input and user-agent settings. Run the intended fixture journey and inspect its actual configuration; report physical-device checks as separate evidence.
 
-**Evidence.** [Primary research lead](https://playwright.dev/docs/test-projects). Proposed documentation adaptation, not an independently executed target check.
+**Evidence.** [Official Playwright documentation](https://playwright.dev/docs/emulation). Emulation configures selected browser/device characteristics, not a physical device. Live reference; target execution and README adoption remain unverified.

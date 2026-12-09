@@ -31,8 +31,8 @@
 
 **Example (illustrative).** A digest is passed as an output while a binary is retained as an artifact.
 
-**Limits.** Apply only to the behavior actually supported by the target and its selected version. Do not present illustrative values as observed results.
+**Limits.** Do not put secrets or large file contents in job outputs. Artifact availability depends on upload, access and retention. The example is illustrative, not an executed result.
 
-**Result to check.** Inspect how a downstream job accesses each documented result.
+**Result to check.** In a disposable workflow, inspect a nonsecret job output consumed via needs and a separate uploaded test file. Verify the downstream value and the retrieved artifact's digest independently.
 
-**Evidence.** [Primary research lead](https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax). Original adaptation proposal; the cited guide or repository informs the practice, not an independent target execution witness.
+**Evidence.** [GitHub Actions workflow syntax](https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax#jobsjob_idoutputs). Job outputs convey named values to downstream jobs; retained files are workflow artifacts. Live reference; target execution and README adoption remain unverified.

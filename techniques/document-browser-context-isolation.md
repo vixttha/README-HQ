@@ -28,8 +28,8 @@
 
 **Example (illustrative).** A fresh context has no prior fixture cookie unless setup explicitly restores one.
 
-**Limits.** Use synthetic accounts and disposable browser state. Redact sensitive trace or screenshot contents; emulation and retries do not establish coverage of physical devices or first-attempt reliability. The illustrative example is not an executed result.
+**Limits.** Browser context isolation does not isolate a shared backend, database or external account. Persistent context behavior requires its own check. The example is illustrative, not an executed result.
 
-**Result to check.** Inspect storage across two disposable contexts.
+**Result to check.** Create two fixture contexts; write a synthetic cookie or local-storage key in one and verify it is absent in the other. Close and recreate the first context and inspect the declared lifetime of its state.
 
-**Evidence.** [Primary research lead](https://playwright.dev/docs/test-projects). Proposed documentation adaptation, not an independently executed target check.
+**Evidence.** [Official Playwright documentation](https://playwright.dev/docs/browser-contexts). Browser contexts provide separate browser-side storage for test isolation. Live reference; target execution and README adoption remain unverified.

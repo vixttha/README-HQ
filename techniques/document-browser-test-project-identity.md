@@ -28,8 +28,8 @@
 
 **Example (illustrative).** A named Firefox project tests the same fixture route as a Chromium project.
 
-**Limits.** Use synthetic accounts and disposable browser state. Redact sensitive trace or screenshot contents; emulation and retries do not establish coverage of physical devices or first-attempt reliability. The illustrative example is not an executed result.
+**Limits.** A project name is a label, not proof of its browser configuration. Keep the project configuration and actual result together. The example is illustrative, not an executed result.
 
-**Result to check.** Inspect the actual project configuration and recorded job result.
+**Result to check.** Record the selected project name, browser type, channel if configured, test runner version and actual report metadata. Run a harmless representative reader journey and associate its result with the exact project.
 
-**Evidence.** [Primary research lead](https://playwright.dev/docs/test-projects). Proposed documentation adaptation, not an independently executed target check.
+**Evidence.** [Official Playwright documentation](https://playwright.dev/docs/test-projects). Named projects group test configurations and execution choices. Live reference; target execution and README adoption remain unverified.

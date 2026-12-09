@@ -27,8 +27,8 @@
 
 **Example (illustrative).** A dependency is selected only on a supported operating system.
 
-**Limits.** Apply only to the behavior actually supported by the target and its selected version. Do not present illustrative values as observed results.
+**Limits.** Cross-environment marker evaluation is not execution on the target platform. Record unavailable target environments as untested. The example is illustrative, not an executed result.
 
-**Result to check.** Compare resolved dependencies for representative supported environments.
+**Result to check.** Inspect marker-bearing Requires-Dist entries in the fixture wheel. Evaluate them for the actual documented interpreter and platform configurations, then compare installed dependencies in matching clean test environments.
 
-**Evidence.** [Primary research lead](https://packaging.python.org/en/latest/specifications/pyproject-toml/). Original adaptation proposal; the cited guide or repository informs the practice, not an independent target execution witness.
+**Evidence.** [Official Python packaging reference](https://packaging.python.org/en/latest/specifications/dependency-specifiers/#environment-markers). Markers make dependency requirements conditional on the evaluation environment. Live reference; target execution and README adoption remain unverified.

@@ -26,8 +26,8 @@
 
 **Example (illustrative).** A dependency requested at different versions is resolved to the documented selected version.
 
-**Limits.** Apply only to the behavior actually supported by the target and its selected version. Do not present illustrative values as observed results.
+**Limits.** Account for graph pruning, replacements and workspace mode. Do not treat every version in the graph as an installed selected version. The example is illustrative, not an executed result.
 
-**Result to check.** Compare the module graph with the recorded version output.
+**Result to check.** Capture `go mod graph` and `go list -m all` from a fixture with converging version requirements. Identify the actual selected version and explain why it differs from a lower direct requirement.
 
-**Evidence.** [Primary research lead](https://go.dev/ref/mod). Original adaptation proposal; the cited guide or repository informs the practice, not an independent target execution witness.
+**Evidence.** [Official Go reference](https://go.dev/ref/mod#minimal-version-selection). Minimum requirements feed module selection; the selected build list can differ from direct declarations. Live reference; target execution and README adoption remain unverified.

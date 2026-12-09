@@ -26,8 +26,8 @@
 
 **Example (illustrative).** A development root replaces a dependency with a sibling directory; external consumers do not inherit that root choice.
 
-**Limits.** Apply only to the behavior actually supported by the target and its selected version. Do not present illustrative values as observed results.
+**Limits.** Local filesystem replacements are not portable distribution paths. Workspace replacement rules may override module settings. The example is illustrative, not an executed result.
 
-**Result to check.** Build the documented development checkout and inspect a clean consumer separately.
+**Result to check.** Inspect the effective replacement in `go list -m -json all` and the relevant go.mod or go.work declaration. Test an independent consumer without the local override to reveal missing published dependencies.
 
-**Evidence.** [Primary research lead](https://go.dev/ref/mod). Original adaptation proposal; the cited guide or repository informs the practice, not an independent target execution witness.
+**Evidence.** [Official Go reference](https://go.dev/ref/mod#go-mod-file-replace). Main-module replacements affect local resolution; dependent modules' replacements are not inherited by consumers. Live reference; target execution and README adoption remain unverified.

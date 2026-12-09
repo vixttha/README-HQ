@@ -27,8 +27,8 @@
 
 **Example (illustrative).** An installed console command routes to the declared package callable.
 
-**Limits.** Apply only to the behavior actually supported by the target and its selected version. Do not present illustrative values as observed results.
+**Limits.** Executable names may collide with other installed distributions. Do not assume identical command launch behavior across console and GUI entry points. The example is illustrative, not an executed result.
 
-**Result to check.** Install the built fixture and invoke the actual entry point.
+**Result to check.** Inspect the wheel's entry_points.txt, install in a clean fixture environment, and invoke the installed command using the environment's executable path. Verify its documented harmless output without relying on the source working directory.
 
-**Evidence.** [Primary research lead](https://packaging.python.org/en/latest/specifications/pyproject-toml/). Original adaptation proposal; the cited guide or repository informs the practice, not an independent target execution witness.
+**Evidence.** [Official Python packaging reference](https://packaging.python.org/en/latest/specifications/pyproject-toml/#entry-points). Console and GUI scripts are metadata-defined entry points, distinct from source-only scripts. Live reference; target execution and README adoption remain unverified.

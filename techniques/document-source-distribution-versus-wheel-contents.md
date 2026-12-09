@@ -27,8 +27,8 @@
 
 **Example (illustrative).** A source archive includes build inputs not installed with the runtime wheel.
 
-**Limits.** Apply only to the behavior actually supported by the target and its selected version. Do not present illustrative values as observed results.
+**Limits.** Repository files, source archive contents and wheel contents need not match. Do not assume a successful editable install proves the released wheel works. The example is illustrative, not an executed result.
 
-**Result to check.** Inspect both artifact inventories from the same revision.
+**Result to check.** Build both artifact types in a disposable checkout, list the tar and wheel archive members without extracting untrusted content, install the wheel outside the checkout, and verify required modules and resources are present.
 
-**Evidence.** [Primary research lead](https://packaging.python.org/en/latest/specifications/pyproject-toml/). Original adaptation proposal; the cited guide or repository informs the practice, not an independent target execution witness.
+**Evidence.** [Official Python packaging reference](https://packaging.python.org/en/latest/discussions/package-formats/). Source distributions and wheels serve different build and installation roles. Live reference; target execution and README adoption remain unverified.

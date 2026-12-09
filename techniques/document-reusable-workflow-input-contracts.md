@@ -31,8 +31,8 @@
 
 **Example (illustrative).** A caller supplies a build-mode input and consumes a declared digest output.
 
-**Limits.** Apply only to the behavior actually supported by the target and its selected version. Do not present illustrative values as observed results.
+**Limits.** Do not infer secret permissions or output meaning from input declarations. Avoid passing private values into test evidence. The example is illustrative, not an executed result.
 
-**Result to check.** Compare the caller values with the called workflow contract.
+**Result to check.** Inspect the called workflow at its exact revision. Test a valid fixture caller and an invalid input configuration in isolation; compare declared output names and observed values.
 
-**Evidence.** [Primary research lead](https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax). Original adaptation proposal; the cited guide or repository informs the practice, not an independent target execution witness.
+**Evidence.** [GitHub Actions workflow syntax](https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax#onworkflow_callinputs). Called workflows declare accepted input types and separately handle secrets and outputs. Live reference; target execution and README adoption remain unverified.

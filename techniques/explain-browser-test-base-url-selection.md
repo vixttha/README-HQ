@@ -28,8 +28,8 @@
 
 **Example (illustrative).** A fixture navigates relative to its dedicated local test server.
 
-**Limits.** Use synthetic accounts and disposable browser state. Redact sensitive trace or screenshot contents; emulation and retries do not establish coverage of physical devices or first-attempt reliability. The illustrative example is not an executed result.
+**Limits.** A relative route does not guarantee a safe destination. Validate the actual origin and avoid production accounts and destructive operations. The example is illustrative, not an executed result.
 
-**Result to check.** Inspect resolved navigation destinations and the configured server identity.
+**Result to check.** Record the effective fixture baseURL, resolve the expected relative route, and verify the origin before navigation or mutation. Use a local or explicitly authorized synthetic test service and assert the resulting URL.
 
-**Evidence.** [Primary research lead](https://playwright.dev/docs/test-projects). Proposed documentation adaptation, not an independently executed target check.
+**Evidence.** [Official Playwright documentation](https://playwright.dev/docs/api/class-testoptions#test-options-base-url). Relative navigation uses the configured baseURL when applicable. Live reference; target execution and README adoption remain unverified.

@@ -26,8 +26,8 @@
 
 **Example (illustrative).** A module cache is not the same artifact as a committed vendor tree.
 
-**Limits.** Apply only to the behavior actually supported by the target and its selected version. Do not present illustrative values as observed results.
+**Limits.** Module commands can still contact remote sources even when build commands use vendor mode. Do not delete a shared cache for a documentation check. The example is illustrative, not an executed result.
 
-**Result to check.** Inspect the selected build mode and source inventory.
+**Result to check.** In an authorized fixture, inspect `go env GOMODCACHE`, the vendor directory and the selected build flags. Run `go list -mod=vendor -deps -f '{{.Dir}}' ./...` and compare dependency paths with a separate module-mode run.
 
-**Evidence.** [Primary research lead](https://go.dev/ref/mod). Original adaptation proposal; the cited guide or repository informs the practice, not an independent target execution witness.
+**Evidence.** [Official Go reference](https://go.dev/ref/mod#vendoring). Vendor mode uses checked-in dependency sources for builds instead of the module cache. Live reference; target execution and README adoption remain unverified.
