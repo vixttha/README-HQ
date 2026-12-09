@@ -1,0 +1,16 @@
+# Independent library versions
+
+The original v0.0.1 roster remains frozen. Later records are development candidates until accepted and qualified; they are not product releases or separate published packages.
+
+| Version | Scope |
+| --- | --- |
+| [v0.0.1](v0.0.1.json) | Frozen 144-technique roster |
+| [v0.0.2](v0.0.2.json) | Complete 15 research entries and add three practices |
+| [v0.0.3](v0.0.3.json) | 15 combinations, including the 57-technique master |
+| [v0.0.4](v0.0.4.json) | 14 project presets |
+| [v0.0.5](v0.0.5.json) | Deterministic preset recommendation and ordered resolution |
+| [v0.0.6](v0.0.6.json) | Learning and evidence improvements |
+| [v0.0.7](v0.0.7.json) | Three pinned source-inspection examples |
+| [v0.0.8](v0.0.8.json) | Catalog quality candidate |
+| v0.0.9 | Planned: independent adoption qualification and explicit reuse terms |
+| v0.1.0 | Planned: accepted mature library release after evidence supports it |

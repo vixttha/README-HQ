@@ -12,7 +12,7 @@
   "aliases": [
     "expected command output"
   ],
-  "evidence": "unverified",
+  "evidence": "observed",
   "status": "active",
   "use_when": "A command or API produces output readers or scripts need to recognize."
 }
@@ -24,10 +24,12 @@
 
 **Reader task.** First result and recovery.
 
-**Practice.** Separate stable result fields from variable example values when exact comparison matters.
+**Practice.** Name stable output fields, paths and status values, and explicitly identify generated values that vary. Put example output after the command; do not include it in copyable input.
 
-**Example (illustrative).** Show the required report filename, exit code, and success line.
+**Example.** README HQ describes three expected receipt filenames and result states, and notes that commit IDs and absolute paths vary by run.
+
+**Limits.** When values vary legitimately, compare invariants rather than copying a historical ID or path.
 
 **Result to check.** A clean run matches every machine- or human-visible success cue.
 
-**Evidence.** Illustrative practice. Add a project example or test result when this technique is evaluated.
+**Evidence.** Observed in the [pinned receipt example](https://github.com/vixttha/README-HQ/blob/1f2bd364b698f9f144500a6be3dc937714105e41/README.md#recognize-your-first-result). The exact new virtual-environment walkthrough was not independently replayed.

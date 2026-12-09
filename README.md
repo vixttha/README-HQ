@@ -1,10 +1,16 @@
 # README Technique Library
 
-A field guide to reusable README techniques. Find a technique for a reader task, see where it was observed or verified, and compare combinations that solve a larger problem, and select adaptable presets for different project types.
+A field guide to reusable README techniques. Find a technique for a reader task, see where it was observed or verified, compare combinations that solve a larger problem, and select adaptable presets for different project types.
+
+## Version and scope
+
+**Development candidate:** [v0.0.8](versions/v0.0.8.json) — 162 techniques, 15 combinations, 14 presets. [Version history](versions/README.md). This catalog is independently versioned from README HQ. Its knowledge records and search tools require no README HQ installation, AI provider, or other companion product.
+
+Use the [project examples](examples/README.md) to see how to select and adapt practices. The examples are source inspections, not claims of execution in those other projects.
 
 ## v0.0.1 baseline
 
-The [frozen 144-technique map](https://github.com/vixttha/README-HQ/blob/059f5fb4d1c0c738736f9050a016dc8e46b46178/TECHNIQUE-MAP.md) defines the v0.0.1 roster. The [version manifest](versions/v0.0.1.json) lists those 144 stable IDs and the original commit. The records on this branch provide expanded learning material for the same roster. The map also shows later research candidates awaiting learning records.
+The [frozen 144-technique map](https://github.com/vixttha/README-HQ/blob/059f5fb4d1c0c738736f9050a016dc8e46b46178/TECHNIQUE-MAP.md) defines the v0.0.1 roster. The [version manifest](versions/v0.0.1.json) lists those 144 stable IDs and the original commit. The original 144 stable IDs remain available alongside new practices. The map links the expanded records.
 
 ## Techniques, combinations and presets
 
@@ -27,7 +33,7 @@ Selection is deterministic and tag-based, not an AI inference. Resolve expands t
 ## Browse or search
 
 - [Explore the full technique map](TECHNIQUE-MAP.md) for individual practices and later research candidates.
-- [Browse by reader task](catalog/README.md) to see techniques and ordered combinations. The JSON index distinguishes their `kind` values.
+- [Browse by reader task](catalog/README.md) to see techniques, ordered combinations and presets. The JSON index distinguishes their `kind` values.
 - [Find a title, alias, ID, or tag](catalog/search.md) using your browser’s Find command. Large lists show page links. [Retired records](catalog/retired.md) have their own finder.
 - Search a checkout with Python 3.12 or newer. Add `--json` for structured output.
 
@@ -45,7 +51,7 @@ Use the [research guide](RESEARCH.md) to gather evidence and the [record templat
 
 Commit the record files. GitHub Actions validates them and refreshes the browser indexes on this branch automatically. The record files are the source for search, and the generated index commit follows when the checks pass.
 
-For a local preview, run `python tools/catalog.py build`. Run `python tools/catalog.py check` to detect invalid metadata, duplicate IDs or search names, missing technique steps, and stale indexes.
+For a local preview, run `python tools/catalog.py build`. Run `python tools/catalog.py check` to detect invalid metadata, duplicate IDs or search names, missing or retired referenced records, and stale indexes.
 
 ## How to read the evidence
 
@@ -56,3 +62,7 @@ For a local preview, run `python tools/catalog.py build`. Run `python tools/cata
 | Unverified | The research or check is incomplete. The record says what is missing. |
 
 Use the scope and limitations in each record to judge whether it transfers to your project.
+
+## Use independently
+
+Browse the branch on GitHub or use an authorized checkout with Python 3.12 or newer. No third-party Python packages or README HQ runtime are needed for catalog search, resolution or validation. Pin a reviewed full commit for reproducible selection; run `python tools/catalog.py build` then `python tools/catalog.py check` in the checkout. The generated pages are derived from the record files. Search and resolution do not edit any target repo. Check applicable reuse terms before copying or redistributing library files; public visibility is not a blanket reuse grant. A separate library distribution license and published adoption package are not established by this candidate.

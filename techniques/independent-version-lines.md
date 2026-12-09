@@ -11,7 +11,7 @@
   "aliases": [
     "separate version numbering"
   ],
-  "evidence": "unverified",
+  "evidence": "observed",
   "status": "active",
   "use_when": "A product, template, dataset, or docs set ships on its own release cadence."
 }
@@ -23,10 +23,12 @@
 
 **Reader task.** Handoff and maintenance.
 
-**Practice.** Name the product, README, or collection beside each version when their release lines differ.
+**Practice.** Label independent version lines in the same header. Link each to its own authoritative record or release history rather than calling every version a product release.
 
-**Example (illustrative).** Label the tool release and its documentation-template revision wherever both appear.
+**Example.** README HQ explicitly labels product v0.0.7, homepage revision v0.0.7.1 and historical documentation archive v0.0.6.
+
+**Limits.** Keep a historical example pinned; use the current version record for evolving product status.
 
 **Result to check.** A reader can identify which version belongs to each lifecycle.
 
-**Evidence.** Illustrative practice. Add a project example or test result when this technique is evaluated.
+**Evidence.** Observed in the [pinned README HQ homepage](https://github.com/vixttha/README-HQ/blob/1f2bd364b698f9f144500a6be3dc937714105e41/README.md). No separate reader comprehension test.

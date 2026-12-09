@@ -1,6 +1,6 @@
 # Record templates
 
-Save one record per lowercase, hyphenated ID as `techniques/<id>.md` or `combinations/<id>.md`. IDs, titles, and aliases must identify one record across both directories. Use tags for terms shared across records. Keep IDs stable when editing titles or adding evidence.
+Save one record per lowercase, hyphenated ID as `techniques/<id>.md`, `combinations/<id>.md` or `presets/<id>.md`. IDs, titles, and aliases must identify one record across all three directories. Use tags for terms shared across records. Keep IDs stable when editing titles or adding evidence.
 
 Start the file with the metadata comment below, then write the matching Markdown section. Set `tasks` to one or more IDs from the [task index](catalog/README.md). Use `observed`, `verified`, or `unverified` for evidence and `active` or `retired` for status.
 

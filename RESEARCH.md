@@ -88,3 +88,7 @@ The follow-up sweep compared eight documents to the draft map. They supplied exa
 The [USGS data-quality guidance](https://www.usgs.gov/data-management/documenting-data-quality-considerations) exposed one more task, explaining uncertainty in the published observations themselves. A final cross-check matched [NIST measurement reporting](https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-7-reporting-uncertainty) to that new technique, [Hugging Face model cards](https://huggingface.co/docs/hub/model-cards) to variant identification, [USGS process documentation](https://www.usgs.gov/data-management/process) to data lineage, and [OpenML benchmarking suites](https://docs.openml.org/benchmark/) to split documentation and benchmark comparability.
 
 The final four cross-checks yielded zero further techniques. These sources addressed specific gaps in this sample. Estimating broader coverage would require a defined corpus and a separate holdout review.
+
+### Expansion candidate
+
+The 15 previously unrecorded research candidates now have learning records, with the original source leads preserved. Three additional practices cover support lifetime, container image identity and public API boundaries. Source leads are marked unverified unless the exact practice was observed in a pinned source. Four existing records now include observations from the README HQ and Code Stack homepages. See [project examples](examples/README.md) for the inspected revisions and boundaries. No broad saturation or execution claim is made.
