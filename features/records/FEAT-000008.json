@@ -33,6 +33,13 @@
       "source_sha": "4457fc1e82f2cff0225536ff1c43e3e565fb46db",
       "source_path": "plans/v0.0.6.78-to-v0.0.6.128/README.md",
       "receipt": "https://github.com/vixttha/README-HQ/blob/4457fc1e82f2cff0225536ff1c43e3e565fb46db/plans/v0.0.6.78-to-v0.0.6.128/README.md"
+    },
+    {
+      "kind": "audit",
+      "claim": "v0.0.6.1–140 are retained historical repair checkpoints, not future product versions. Consolidation supersedes old sequencing; original issue-level acceptance gaps must not be erased.",
+      "source_sha": "1f2bd364b698f9f144500a6be3dc937714105e41",
+      "source_path": "VERSION.json",
+      "receipt": "https://github.com/vixttha/README-HQ/blob/1f2bd364b698f9f144500a6be3dc937714105e41/VERSION.json"
     }
   ],
   "release_membership": "NOT_ASSERTED"

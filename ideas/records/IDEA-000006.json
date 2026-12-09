@@ -35,6 +35,13 @@
       "repository": "vixttha/README-HQ",
       "commit": "ac07987cfe11d6592b8def2ff16b72a6b2c0a203",
       "path": "plans/v0.0.6.68-to-v0.0.6.77/README.md"
+    },
+    {
+      "relation": "supports",
+      "claim": "Responsive picture/source and accessible linked-image regressions exist; actual narrow/wide visual review is separate.",
+      "repository": "vixttha/README-HQ",
+      "commit": "1f2bd364b698f9f144500a6be3dc937714105e41",
+      "path": "tests/test_readme_repairs.py"
     }
   ]
 }

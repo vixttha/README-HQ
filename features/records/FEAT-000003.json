@@ -28,6 +28,13 @@
       "source_sha": "8d50caec2bc6fcb998994a1fd302294a029325f9",
       "source_path": ".github/workflows/readme-hq.yml",
       "receipt": "https://github.com/vixttha/README-HQ/actions/runs/44538439592"
+    },
+    {
+      "kind": "audit",
+      "claim": "Historical v0.0.6.67 test milestone retained; v0.0.7 consolidation supersedes its role as an active candidate. Do not reinterpret this as a current product release.",
+      "source_sha": "1f2bd364b698f9f144500a6be3dc937714105e41",
+      "source_path": "VERSION.json",
+      "receipt": "https://github.com/vixttha/README-HQ/blob/1f2bd364b698f9f144500a6be3dc937714105e41/VERSION.json"
     }
   ],
   "release_membership": "NOT_ASSERTED"

@@ -38,6 +38,13 @@
       "repository": "vixttha/README-HQ",
       "commit": "4457fc1e82f2cff0225536ff1c43e3e565fb46db",
       "path": "plans/v0.0.6.78-to-v0.0.6.128/README.md"
+    },
+    {
+      "relation": "supports",
+      "claim": "Shared regression suite covers receipts, provenance and related repair mechanisms; distinct historical acceptance still requires its own evidence.",
+      "repository": "vixttha/README-HQ",
+      "commit": "1f2bd364b698f9f144500a6be3dc937714105e41",
+      "path": "tests/test_readme_repairs.py"
     }
   ]
 }

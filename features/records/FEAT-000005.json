@@ -23,6 +23,13 @@
       "source_sha": "ac07987cfe11d6592b8def2ff16b72a6b2c0a203",
       "source_path": "plans/v0.0.6.68-to-v0.0.6.77/README.md",
       "receipt": "https://github.com/vixttha/README-HQ/issues/71"
+    },
+    {
+      "kind": "test",
+      "claim": "Named test_smoke_file_checks_prove_a_change rejects unchanged prior output, passes created/updated controls and checks before/after digests; main Ubuntu and Windows jobs passed.",
+      "source_sha": "1f2bd364b698f9f144500a6be3dc937714105e41",
+      "source_path": "tests/test_readme_repairs.py",
+      "receipt": "https://github.com/vixttha/README-HQ/actions/runs/48194435904"
     }
   ],
   "release_membership": "NOT_ASSERTED"

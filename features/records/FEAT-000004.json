@@ -26,6 +26,13 @@
       "source_sha": "f50e3749dab90ddfe35894284d1660097a1fb1a8",
       "source_path": "README-GUIDE.md",
       "receipt": "https://github.com/vixttha/README-HQ/issues/1"
+    },
+    {
+      "kind": "implementation",
+      "claim": "Dedicated self-use workspace exists. Its old-versus-new pinned comparative reader and agent acceptance remains unverified.",
+      "source_sha": "ecee54aacb293d89a549a78aeac4c8af0053683e",
+      "source_path": "README.md",
+      "receipt": "https://github.com/vixttha/README-HQ/blob/ecee54aacb293d89a549a78aeac4c8af0053683e/README.md"
     }
   ],
   "release_membership": "NOT_ASSERTED"

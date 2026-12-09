@@ -32,5 +32,13 @@
     "IDEA-000001",
     "IDEA-000012"
   ],
-  "evidence": []
+  "evidence": [
+    {
+      "relation": "supports",
+      "claim": "Main has a direct library route and a pinned technique index. It still advertises the old 144-technique snapshot; refresh discovery links to released v0.1.11 without copying records.",
+      "repository": "vixttha/README-HQ",
+      "commit": "1f2bd364b698f9f144500a6be3dc937714105e41",
+      "path": "README.md"
+    }
+  ]
 }

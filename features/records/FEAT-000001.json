@@ -30,6 +30,13 @@
       "source_sha": "f50e3749dab90ddfe35894284d1660097a1fb1a8",
       "source_path": "history/README.md",
       "receipt": "https://github.com/vixttha/README-HQ/blob/f50e3749dab90ddfe35894284d1660097a1fb1a8/history/README.md"
+    },
+    {
+      "kind": "implementation",
+      "claim": "Current version and archive indexes remain present; exact source qualification passed. Preserve historical publication status; no official v0.0.7 release asserted.",
+      "source_sha": "1f2bd364b698f9f144500a6be3dc937714105e41",
+      "source_path": "versions/README.md",
+      "receipt": "https://github.com/vixttha/README-HQ/blob/1f2bd364b698f9f144500a6be3dc937714105e41/versions/README.md"
     }
   ],
   "release_membership": "NOT_ASSERTED"

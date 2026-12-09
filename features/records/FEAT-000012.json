@@ -42,6 +42,13 @@
       "source_sha": "5eb7412e306f4fcaa7315cb1b97485ae177e6b48",
       "source_path": "combinations/pinned-walkthrough-with-evidence.md",
       "receipt": "https://github.com/vixttha/README-HQ/blob/5eb7412e306f4fcaa7315cb1b97485ae177e6b48/combinations/pinned-walkthrough-with-evidence.md"
+    },
+    {
+      "kind": "implementation",
+      "claim": "Intake supports pinned external catalog, selected combinations, ordered active steps, rationale, record digest and target receipt. Released library supports discovery and resolution. Full fresh-agent/clean-adopter handoff acceptance remains unverified.",
+      "source_sha": "1f2bd364b698f9f144500a6be3dc937714105e41",
+      "source_path": "learning/README.md",
+      "receipt": "https://github.com/vixttha/README-HQ/blob/1f2bd364b698f9f144500a6be3dc937714105e41/learning/README.md"
     }
   ],
   "release_membership": "NOT_ASSERTED"

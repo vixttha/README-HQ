@@ -24,6 +24,13 @@
       "source_sha": "f50e3749dab90ddfe35894284d1660097a1fb1a8",
       "source_path": "graphify-hq/README.md",
       "receipt": "https://github.com/vixttha/README-HQ/blob/f50e3749dab90ddfe35894284d1660097a1fb1a8/graphify-hq/README.md"
+    },
+    {
+      "kind": "implementation",
+      "claim": "Version-linked maps and receipts remain present; Graphify recovery/plan job passed in main workflow 48194435904.",
+      "source_sha": "1f2bd364b698f9f144500a6be3dc937714105e41",
+      "source_path": "graphify-hq/README.md",
+      "receipt": "https://github.com/vixttha/README-HQ/blob/1f2bd364b698f9f144500a6be3dc937714105e41/graphify-hq/README.md"
     }
   ],
   "release_membership": "NOT_ASSERTED"

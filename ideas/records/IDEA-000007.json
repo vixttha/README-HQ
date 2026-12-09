@@ -37,6 +37,13 @@
       "repository": "vixttha/README-HQ",
       "commit": "ac07987cfe11d6592b8def2ff16b72a6b2c0a203",
       "path": "plans/v0.0.6.68-to-v0.0.6.77/README.md"
+    },
+    {
+      "relation": "context",
+      "claim": "Current v0.0.7 consolidation supersedes VIB repair numbering as a development mechanism; retain original checkpoint evidence and do not restart the obsolete sequence.",
+      "repository": "vixttha/README-HQ",
+      "commit": "1f2bd364b698f9f144500a6be3dc937714105e41",
+      "path": "VERSION.json"
     }
   ]
 }

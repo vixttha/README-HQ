@@ -26,5 +26,13 @@
     "An idea recorded without its origin or reasoning may be hard to interpret later."
   ],
   "related_ideas": [],
-  "evidence": []
+  "evidence": [
+    {
+      "relation": "supports",
+      "claim": "Permanent Provenistem catalog recovers the 13 existing ideas at a pinned revision; adoption receipt records byte preservation. No separate product runtime requirement.",
+      "repository": "vixttha/README-HQ",
+      "commit": "85d74d0a66ee4a64c688c2cf58503350db6ef8cd",
+      "path": "ideas/INDEX.md"
+    }
+  ]
 }

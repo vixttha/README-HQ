@@ -43,6 +43,13 @@
       "repository": "vixttha/README-HQ",
       "commit": "f50e3749dab90ddfe35894284d1660097a1fb1a8",
       "path": "versions/README.md"
+    },
+    {
+      "relation": "supports",
+      "claim": "Guide distinguishes game, CLI and template routes; isolated portable source qualification exists. Actual diverse adopter journeys remain to be verified separately.",
+      "repository": "vixttha/README-HQ",
+      "commit": "1f2bd364b698f9f144500a6be3dc937714105e41",
+      "path": "README-GUIDE.md"
     }
   ]
 }

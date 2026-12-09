@@ -28,6 +28,13 @@
       "source_sha": "f50e3749dab90ddfe35894284d1660097a1fb1a8",
       "source_path": "audits/2026-11-19-foundation.md",
       "receipt": "https://github.com/vixttha/README-HQ/blob/f50e3749dab90ddfe35894284d1660097a1fb1a8/audits/2026-11-19-foundation.md"
+    },
+    {
+      "kind": "implementation",
+      "claim": "Current source-based audit guide and reader tooling remain available; source CI is green but not a claim of every real target journey.",
+      "source_sha": "1f2bd364b698f9f144500a6be3dc937714105e41",
+      "source_path": "audits/README.md",
+      "receipt": "https://github.com/vixttha/README-HQ/blob/1f2bd364b698f9f144500a6be3dc937714105e41/audits/README.md"
     }
   ],
   "release_membership": "NOT_ASSERTED"

@@ -24,6 +24,13 @@
       "source_sha": "4457fc1e82f2cff0225536ff1c43e3e565fb46db",
       "source_path": "plans/v0.0.6.78-to-v0.0.6.128/README.md",
       "receipt": "https://github.com/vixttha/README-HQ/blob/4457fc1e82f2cff0225536ff1c43e3e565fb46db/plans/v0.0.6.78-to-v0.0.6.128/README.md"
+    },
+    {
+      "kind": "test",
+      "claim": "Named required-smoke and rich-text navigation tests verify explicit pass, fail, incomplete/unchecked states and required action outcomes. Exact main public reader jobs succeeded.",
+      "source_sha": "1f2bd364b698f9f144500a6be3dc937714105e41",
+      "source_path": "tests/test_readme_repairs.py",
+      "receipt": "https://github.com/vixttha/README-HQ/actions/runs/48194435904"
     }
   ],
   "release_membership": "NOT_ASSERTED"

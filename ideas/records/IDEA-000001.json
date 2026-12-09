@@ -36,6 +36,13 @@
       "repository": "vixttha/README-HQ",
       "commit": "f50e3749dab90ddfe35894284d1660097a1fb1a8",
       "path": "README-GUIDE.md"
+    },
+    {
+      "relation": "supports",
+      "claim": "Dedicated self-use workspace exists; current main homepage also contains five reader journeys and pinned first-action example. Exact old-versus-new comparative acceptance is not established.",
+      "repository": "vixttha/README-HQ",
+      "commit": "ecee54aacb293d89a549a78aeac4c8af0053683e",
+      "path": "README.md"
     }
   ]
 }

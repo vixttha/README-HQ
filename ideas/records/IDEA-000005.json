@@ -36,6 +36,13 @@
       "repository": "vixttha/README-HQ",
       "commit": "f50e3749dab90ddfe35894284d1660097a1fb1a8",
       "path": "history/README.md"
+    },
+    {
+      "relation": "supports",
+      "claim": "Native publication procedure and rights boundary implemented; official release inventory was empty at audit. Public package readback remains outstanding.",
+      "repository": "vixttha/README-HQ",
+      "commit": "1f2bd364b698f9f144500a6be3dc937714105e41",
+      "path": "docs/consolidation/PUBLICATION.md"
     }
   ]
 }

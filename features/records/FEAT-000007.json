@@ -24,6 +24,13 @@
       "source_sha": "f50e3749dab90ddfe35894284d1660097a1fb1a8",
       "source_path": "README-GUIDE.md",
       "receipt": "https://github.com/vixttha/README-HQ/issues/24"
+    },
+    {
+      "kind": "implementation",
+      "claim": "Dedicated branch install/upgrade guide and recognizable first-result demo exist. Main portable jobs passed source-package fixtures; official public package/adopter readback remains outstanding.",
+      "source_sha": "1f2bd364b698f9f144500a6be3dc937714105e41",
+      "source_path": "README-GUIDE.md",
+      "receipt": "https://github.com/vixttha/README-HQ/blob/1f2bd364b698f9f144500a6be3dc937714105e41/README-GUIDE.md"
     }
   ],
   "release_membership": "NOT_ASSERTED"
