@@ -32,6 +32,6 @@
 
 **Result to check.** In an isolated trusted notebook fixture, record the kernel, dependency versions and working directory. Run the documented fresh execution route (for example, `jupyter nbconvert --to notebook --execute fixture.ipynb --output executed.ipynb`), inspect cell errors and compare the separately saved output with the stated invariant. Preserve the original notebook.
 
-**Evidence.** [nbconvert 7.17.2 — executing notebooks](https://nbconvert.readthedocs.io/en/7.17.2/execute_api.html). The tool can execute input cells and save a separate notebook with results. Edition-specific reference; target execution and README adoption remain unverified.
+**Evidence.** [nbconvert 7.17.2 — executing notebooks](https://github.com/jupyter/nbconvert/blob/e681152f214b65387f875aad96a4726994533a0b/docs/source/execute_api.rst). The tool can execute input cells and save a separate notebook with results. Commit-pinned v7.17.2 source; target execution and README adoption remain unverified.
 
 **Related technique.** [explain notebook rendering without kernel execution](explain-notebook-rendering-without-kernel-execution.md). A clean execution witness is more than viewing stored results; use the host-rendering technique separately when only the preview is being documented.

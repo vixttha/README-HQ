@@ -32,6 +32,6 @@
 
 **Result to check.** Inspect the saved notebook metadata for the documented widget-state representation. Open the supported rendered export and test a harmless client-side interaction, then separately exercise an authorized live kernel action that requires recomputation. Record each capability independently.
 
-**Evidence.** [nbconvert 7.17.2 — widget state](https://nbconvert.readthedocs.io/en/7.17.2/execute_api.html#widget-state). Saved widget metadata can support rendering in selected views; execution and browser behavior are distinct. Edition-specific reference; target execution and README adoption remain unverified.
+**Evidence.** [nbconvert 7.17.2 — widget state](https://github.com/jupyter/nbconvert/blob/e681152f214b65387f875aad96a4726994533a0b/docs/source/execute_api.rst). Saved widget metadata can support rendering in selected views; execution and browser behavior are distinct. Commit-pinned v7.17.2 source; target execution and README adoption remain unverified.
 
 **Related technique.** [document fresh kernel execution as notebook witness](document-fresh-kernel-execution-as-notebook-witness.md). Stored widget state may permit some client-side interaction even without a live kernel; the fresh-kernel witness separately establishes actual cell execution and generated output.

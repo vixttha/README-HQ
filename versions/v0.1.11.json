@@ -1221,7 +1221,13 @@
         "record_bodies_examined": 17,
         "records_refined": 9,
         "confirmed_additional_duplicates": 0,
-        "scope": "Nine targeted general/specialist distinctions; existing systemd readiness distinction retained. Remaining candidates and all other semantic obligations not cleared."
+        "scope": "Nine targeted general/specialist distinctions; existing systemd readiness distinction retained. Remaining candidates and all other semantic obligations not cleared.",
+        "notebook_source_pin": {
+          "source_commit": "e681152f214b65387f875aad96a4726994533a0b",
+          "source_path": "docs/source/execute_api.rst",
+          "records": 2,
+          "reason": "Edition-specific hosted URL could not be accessed; actual tagged source retrieved and inspected."
+        }
       }
     }
   }
