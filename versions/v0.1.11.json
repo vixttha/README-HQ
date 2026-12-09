@@ -1048,6 +1048,12 @@
     "operational_commit_pinned_references": 30,
     "operational_edition_references": 11,
     "operational_live_references": 7,
-    "operational_check_rewrites": 48
+    "operational_check_rewrites": 48,
+    "broader_similarity_candidates": 97,
+    "broader_similarity_disposition": "All 97 candidate metadata pairs reviewed; related mechanisms retained, no additional certain duplicate established. Heuristic screen, not a complete record-by-record semantic audit.",
+    "optional_presets_reviewed": 31,
+    "optional_specialist_links": 93,
+    "optional_specialist_unique_ids": 74,
+    "optional_previously_unreferenced_ids": 72
   }
 }

@@ -285,3 +285,195 @@ At the v0.1.11 maintenance checkpoint, added 81 claim-specific reference notes (
 ### Operational evidence reconciliation
 
 Reviewed 48 higher-risk records and added claim-specific source notes (30 commit-pinned, 11 version-scoped and 7 live references). Rewrote 48 reader checks around disposable fixtures, actual observed boundaries, and nonproduction state. Corrected the snapshot-comparison lead to the versioned restic backup guide. Evidence classifications remain unchanged for this batch: inspecting a mechanism does not execute the reader outcome. The remaining source leads and individual semantic classifications are not declared complete.
+
+### Broader semantic screening and preset reconciliation
+
+Broadened the weighted-token and title-containment screen across the same 496,506 active metadata pairs. Reviewed 97 candidates by title, summary and applicability descriptions. No additional certain duplicates were established; closely related mechanisms remain separate where their checks differ. This metadata screen does not prove exhaustive semantic uniqueness.
+
+Reviewed all 31 existing presets and identified 93 conditional specialist links covering 74 distinct existing techniques (72 not directly referenced by existing ordered steps). These links are optional discovery guidance, not ordered preset steps, and are not included by `resolve`. Select only where the target meets the stated condition; read applicability and the reader check before adopting. Evidence status is not target verification. No ordered steps, record IDs, or catalog counts changed.
+
+#### [AI model homepage](presets/preset-ai-model.md)
+
+- [Document mixed precision execution mode](techniques/document-mixed-precision-execution-mode.md) — A model run uses varying numeric precision. Evidence: `unverified`.
+- [Document model checkpoint resume coverage](techniques/document-model-checkpoint-resume-coverage.md) — A training checkpoint can contain more than model weights. Evidence: `unverified`.
+- [Identify accelerator environment in reproducibility evidence](techniques/identify-accelerator-environment-in-reproducibility-evidence.md) — A numerical run executes on particular acceleration hardware and libraries. Evidence: `unverified`.
+
+#### [API integration homepage](presets/preset-api-reference.md)
+
+- [Document requested versus actual representation type](techniques/document-requested-versus-actual-representation-type.md) — An endpoint can respond with more than one format. Evidence: `unverified`.
+- [Explain optimistic write precondition recovery](techniques/explain-optimistic-write-precondition-recovery.md) — An endpoint supports conditional writes against a resource version. Evidence: `unverified`.
+- [Document idempotency key operation identity](techniques/document-idempotency-key-operation-identity.md) — An API supports retried state-changing requests. Evidence: `unverified`.
+
+#### [BNAI-native toolkit homepage](presets/preset-bnai-native.md)
+
+- [Document an independent branch workspace directory](techniques/document-independent-branch-workspace-directory.md) — A repository has durable branch-local development tools or knowledge workspaces. Evidence: `observed`.
+- [Document branch checkout exclusivity](techniques/document-branch-checkout-exclusivity.md) — A branch may already be checked out in another worktree. Evidence: `unverified`.
+- [Document worktree-specific uncommitted state](techniques/document-worktree-specific-uncommitted-state.md) — Several working directories may each contain pending edits. Evidence: `unverified`.
+
+#### [CLI toolkit homepage](presets/preset-cli-toolkit.md)
+
+- [Document option scope before and after a subcommand](techniques/document-option-scope-before-and-after-a-subcommand.md) — A CLI interprets options differently at different command levels. Evidence: `observed`.
+- [Explain mutually exclusive command options](techniques/explain-mutually-exclusive-command-options.md) — A CLI exposes alternatives that cannot be used together. Evidence: `observed`.
+- [Distinguish a no-match result from a search failure](techniques/distinguish-a-no-match-result-from-a-search-failure.md) — An automated search consumes exit status. Evidence: `unverified`.
+
+#### [Container image strategy](presets/preset-container-image.md)
+
+- [Document build context exclusion effect on cache inputs](techniques/document-build-context-exclusion-effect-on-cache-inputs.md) — A container build excludes unused workspace files. Evidence: `unverified`.
+- [Document dependency layer ordering for build caching](techniques/document-dependency-layer-ordering-for-build-caching.md) — A container build restores dependencies before copying sources. Evidence: `unverified`.
+- [Distinguish build cache mount from image contents](techniques/distinguish-build-cache-mount-from-image-contents.md) — A build uses a persistent package-manager cache. Evidence: `unverified`.
+
+#### [Continuous deployment strategy](presets/preset-continuous-deployment.md)
+
+- [Distinguish token issuance permission from cloud authorization](techniques/distinguish-token-issuance-permission-from-cloud-authorization.md) — A CI deployment uses workload identity federation. Evidence: `unverified`.
+- [Document identity token audience agreement](techniques/document-identity-token-audience-agreement.md) — A CI job requests a token for a cloud provider. Evidence: `unverified`.
+- [Distinguish matrix parallel limit from total job count](techniques/distinguish-matrix-parallel-limit-from-total-job-count.md) — A workflow constrains concurrent matrix jobs. Evidence: `unverified`.
+
+#### [Dataset documentation homepage](presets/preset-dataset-card.md)
+
+- [Distinguish dataset streaming from materialized loading](techniques/distinguish-dataset-streaming-from-materialized-loading.md) — A dataset is available through iterable or fully materialized access. Evidence: `unverified`.
+- [Distinguish dataset cache footprint from source size](techniques/distinguish-dataset-cache-footprint-from-source-size.md) — Preparing a dataset may create additional local files. Evidence: `unverified`.
+- [Document directory partition key derivation](techniques/document-directory-partition-key-derivation.md) — A dataset encodes some columns in folder paths. Evidence: `unverified`.
+
+#### [Developer-first library homepage](presets/preset-developer-first.md)
+
+- [Map public package subpath imports](techniques/map-public-package-subpath-imports.md) — A package exports several entry points. Evidence: `unverified`.
+- [Document targeted dependency exclusion scope](techniques/document-targeted-dependency-exclusion-scope.md) — A dependency declaration excludes a conflicting transitive library. Evidence: `unverified`.
+- [Document repeatable CLI option accumulation](techniques/document-repeatable-cli-option-accumulation.md) — A parser supports flags supplied multiple times. Evidence: `observed`.
+
+#### [Evidence-first homepage](presets/preset-evidence-first.md)
+
+- [Differentiate executed statements from traversed branches](techniques/differentiate-executed-statements-from-traversed-branches.md) — A project reports code coverage. Evidence: `unverified`.
+- [Attribute coverage to execution context](techniques/attribute-coverage-to-execution-context.md) — Coverage is collected across test categories. Evidence: `unverified`.
+- [Distinguish retried success from first-attempt success](techniques/distinguish-retried-success-from-first-attempt-success.md) — A browser runner automatically retries failures. Evidence: `unverified`.
+
+#### [Flagship product homepage](presets/preset-flagship.md)
+
+- [Document release tag target identity](techniques/document-release-tag-target-identity.md) — A release is associated with a Git tag. Evidence: `unverified`.
+- [Categorize user facing change intent](techniques/categorize-user-facing-change-intent.md) — A release contains several change types. Evidence: `unverified`.
+- [Document deprecation before incompatible removal policy](techniques/document-deprecation-before-incompatible-removal-policy.md) — A public feature is scheduled for removal. Evidence: `unverified`.
+
+#### [Full-stack app homepage](presets/preset-full-stack.md)
+
+- [Document published versus container port mapping](techniques/document-published-versus-container-port-mapping.md) — A service listens on a different internal port from its host binding. Evidence: `unverified`.
+- [Differentiate browser constraint checks from server validation](techniques/differentiate-browser-constraint-checks-from-server-validation.md) — A form uses built-in HTML validation. Evidence: `unverified`.
+- [Distinguish server HTML availability from client hydration](techniques/distinguish-server-html-availability-from-client-hydration.md) — Server rendering is enabled. Evidence: `unverified`.
+
+#### [Game showcase homepage](presets/preset-game-showcase.md)
+
+- [Distinguish debug and release export behavior](techniques/distinguish-debug-and-release-export-behavior.md) — A game can be exported in debug or release form. Evidence: `unverified`.
+- [Match export templates to engine revision](techniques/match-export-templates-to-engine-revision.md) — A game build requires engine-specific export templates. Evidence: `unverified`.
+- [Separate game executable from resource pack](techniques/separate-game-executable-from-resource-pack.md) — A distribution includes executable and data artifacts. Evidence: `unverified`.
+
+#### [Hardware maker homepage](presets/preset-hardware-maker.md)
+
+- [Name the exact embedded board target](techniques/name-the-exact-embedded-board-target.md) — Firmware examples require a particular board variant. Evidence: `unverified`.
+- [Document power budget versus peripheral demand](techniques/document-power-budget-versus-peripheral-demand.md) — Attached modules draw power from a board supply. Evidence: `unverified`.
+- [Separate board power input from signal voltage](techniques/separate-board-power-input-from-signal-voltage.md) — A board accepts power at one voltage and signals at another. Evidence: `unverified`.
+
+#### [Hosted model card strategy](presets/preset-model-hosting.md)
+
+- [Document model checkpoint resume coverage](techniques/document-model-checkpoint-resume-coverage.md) — A training checkpoint can contain more than model weights. Evidence: `unverified`.
+- [Document mixed precision execution mode](techniques/document-mixed-precision-execution-mode.md) — A model run uses varying numeric precision. Evidence: `unverified`.
+- [Identify accelerator environment in reproducibility evidence](techniques/identify-accelerator-environment-in-reproducibility-evidence.md) — A numerical run executes on particular acceleration hardware and libraries. Evidence: `unverified`.
+
+#### [Kubernetes workload strategy](presets/preset-kubernetes-workload.md)
+
+- [Document network policy enforcement prerequisite](techniques/document-network-policy-enforcement-prerequisite.md) — A cluster example relies on Kubernetes NetworkPolicy. Evidence: `unverified`.
+- [Document volume access mode implications](techniques/document-volume-access-mode-implications.md) — A workload requests persistent storage with a declared access mode. Evidence: `unverified`.
+- [Document service selector to workload relationship](techniques/document-service-selector-to-workload-relationship.md) — A service selects backends using labels. Evidence: `unverified`.
+
+#### [Maintained community repository strategy](presets/preset-maintained-community.md)
+
+- [Document repository feature availability](techniques/document-repository-feature-availability.md) — A README routes users to host-specific repository features. Evidence: `unverified`.
+- [Document archived repository discovery context](techniques/document-archived-repository-discovery-context.md) — A host marks a repository as archived. Evidence: `unverified`.
+- [Distinguish repository fork identity from upstream identity](techniques/distinguish-repository-fork-identity-from-upstream-identity.md) — A repository is a fork or derivative workspace. Evidence: `unverified`.
+
+#### [Minimalist utility homepage](presets/preset-minimalist.md)
+
+- [Document CLI long option abbreviation policy](techniques/document-cli-long-option-abbreviation-policy.md) — A command parser accepts or rejects abbreviated flags. Evidence: `observed`.
+- [Explain literal versus pattern matching](techniques/explain-literal-versus-pattern-matching.md) — A search language interprets special characters. Evidence: `observed`.
+- [Distinguish a no-match result from a search failure](techniques/distinguish-a-no-match-result-from-a-search-failure.md) — An automated search consumes exit status. Evidence: `unverified`.
+
+#### [Mobile application strategy](presets/preset-mobile-app.md)
+
+- [Distinguish Android app bundle from directly installable APK](techniques/distinguish-android-app-bundle-from-directly-installable-apk.md) — A project publishes app bundles and APK files. Evidence: `unverified`.
+- [Document Android install update compatibility identity](techniques/document-android-install-update-compatibility-identity.md) — A device already has an earlier or differently signed app installed. Evidence: `unverified`.
+- [Document merged manifest as effective permission inventory](techniques/document-merged-manifest-as-effective-permission-inventory.md) — A build combines manifests from several source sets and dependencies. Evidence: `unverified`.
+
+#### [Offline dashboard strategy](presets/preset-offline-dashboard.md)
+
+- [Separate offline fallback route from cached successful response](techniques/separate-offline-fallback-route-from-cached-successful-response.md) — A fetch strategy may return a dedicated offline page. Evidence: `unverified`.
+- [Distinguish stale content transition from blank loading state](techniques/distinguish-stale-content-transition-from-blank-loading-state.md) — A UI preserves existing content during updates. Evidence: `unverified`.
+- [Distinguish absent and zero metric values](techniques/distinguish-absent-and-zero-metric-values.md) — A metrics query may return no series. Evidence: `unverified`.
+
+#### [Offline verifiable product strategy](presets/preset-offline-verifiable-product.md)
+
+- [Document wrapper distribution integrity reference](techniques/document-wrapper-distribution-integrity-reference.md) — A project downloads a build tool via its wrapper. Evidence: `unverified`.
+- [Distinguish source archive from maintainer uploaded binary](techniques/distinguish-source-archive-from-maintainer-uploaded-binary.md) — A release includes generated source bundles and explicit assets. Evidence: `unverified`.
+- [Identify Git LFS pointer versus asset bytes](techniques/identify-git-lfs-pointer-versus-asset-bytes.md) — A tracked large asset may be represented by a pointer file. Evidence: `unverified`.
+
+#### [Portfolio intelligence master strategy](presets/preset-portfolio-intelligence.md)
+
+- [Document archived repository discovery context](techniques/document-archived-repository-discovery-context.md) — A host marks a repository as archived. Evidence: `unverified`.
+- [Distinguish repository fork identity from upstream identity](techniques/distinguish-repository-fork-identity-from-upstream-identity.md) — A repository is a fork or derivative workspace. Evidence: `unverified`.
+- [Document release tag target identity](techniques/document-release-tag-target-identity.md) — A release is associated with a Git tag. Evidence: `unverified`.
+
+#### [Private-state product strategy](presets/preset-private-state-tool.md)
+
+- [Document the effective database journal mode](techniques/document-the-effective-database-journal-mode.md) — A database configuration requests a journal mode. Evidence: `unverified`.
+- [Distinguish backup repository integrity from restored application readiness](techniques/distinguish-backup-repository-integrity-from-restored-application-readiness.md) — A backup repository passes an internal check. Evidence: `unverified`.
+- [Separate integrity and relationship validation](techniques/separate-integrity-and-relationship-validation.md) — A database integrity check does not cover every logical constraint. Evidence: `unverified`.
+
+#### [Progressive web app strategy](presets/preset-progressive-web-app.md)
+
+- [Differentiate installed worker from controlling worker](techniques/differentiate-installed-worker-from-controlling-worker.md) — A worker has been registered but may not control the current page. Evidence: `unverified`.
+- [Document worker cache version cleanup](techniques/document-worker-cache-version-cleanup.md) — An offline application creates versioned caches. Evidence: `unverified`.
+- [Explain blocked browser database upgrade recovery](techniques/explain-blocked-browser-database-upgrade-recovery.md) — Open tabs retain older database connections. Evidence: `unverified`.
+
+#### [Project lifecycle intelligence strategy](presets/preset-project-lifecycle.md)
+
+- [Differentiate release draft from published version availability](techniques/differentiate-release-draft-from-published-version-availability.md) — A release is prepared privately before publication. Evidence: `unverified`.
+- [Explain immutable published version content expectation](techniques/explain-immutable-published-version-content-expectation.md) — A released version identifies distributed content. Evidence: `unverified`.
+- [Distinguish local ref movement history from commit history](techniques/distinguish-local-ref-movement-history-from-commit-history.md) — A repository has local reference logs. Evidence: `unverified`.
+
+#### [Research-grade homepage](presets/preset-research-grade.md)
+
+- [Document fresh kernel execution as notebook witness](techniques/document-fresh-kernel-execution-as-notebook-witness.md) — A saved notebook may depend on state from earlier interactive execution. Evidence: `unverified`.
+- [Document random seed coverage](techniques/document-random-seed-coverage.md) — A numerical example uses several random number generators. Evidence: `unverified`.
+- [Distinguish deterministic execution from cross-platform equivalence](techniques/distinguish-deterministic-execution-from-cross-platform-equivalence.md) — A numerical run can be reproducible in one environment but differ across environments. Evidence: `unverified`.
+
+#### [REST service strategy](presets/preset-rest-service.md)
+
+- [Document idempotency key operation identity](techniques/document-idempotency-key-operation-identity.md) — An API supports retried state-changing requests. Evidence: `unverified`.
+- [Document webhook signature input preservation](techniques/document-webhook-signature-input-preservation.md) — A webhook authenticates the incoming payload. Evidence: `unverified`.
+- [Explain webhook arrival order uncertainty](techniques/explain-webhook-arrival-order-uncertainty.md) — Notifications may arrive out of sequence. Evidence: `unverified`.
+
+#### [Software supply-chain evidence strategy](presets/preset-software-supply-chain.md)
+
+- [Document release tag target identity](techniques/document-release-tag-target-identity.md) — A release is associated with a Git tag. Evidence: `unverified`.
+- [Document wrapper distribution integrity reference](techniques/document-wrapper-distribution-integrity-reference.md) — A project downloads a build tool via its wrapper. Evidence: `unverified`.
+- [Distinguish cache version metadata from user cache key](techniques/distinguish-cache-version-metadata-from-user-cache-key.md) — Cache compatibility depends on more than the visible key. Evidence: `unverified`.
+
+#### [Stateful infrastructure deployment strategy](presets/preset-terraform-deployment.md)
+
+- [Distinguish token issuance permission from cloud authorization](techniques/distinguish-token-issuance-permission-from-cloud-authorization.md) — A CI deployment uses workload identity federation. Evidence: `unverified`.
+- [Document identity token audience agreement](techniques/document-identity-token-audience-agreement.md) — A CI job requests a token for a cloud provider. Evidence: `unverified`.
+- [Document CI artifact retention window](techniques/document-ci-artifact-retention-window.md) — Evidence links depend on CI artifact retention. Evidence: `unverified`.
+
+#### [Synchronization client strategy](presets/preset-sync-client.md)
+
+- [Document idempotency key operation identity](techniques/document-idempotency-key-operation-identity.md) — An API supports retried state-changing requests. Evidence: `unverified`.
+- [Explain webhook arrival order uncertainty](techniques/explain-webhook-arrival-order-uncertainty.md) — Notifications may arrive out of sequence. Evidence: `unverified`.
+- [Explain optimistic write precondition recovery](techniques/explain-optimistic-write-precondition-recovery.md) — An endpoint supports conditional writes against a resource version. Evidence: `unverified`.
+
+#### [Template adoption homepage](presets/preset-template-adoption.md)
+
+- [Document repository template designation](techniques/document-repository-template-designation.md) — A host offers a template creation route. Evidence: `unverified`.
+- [Document package distribution allowlist](techniques/document-package-distribution-allowlist.md) — Published npm files are selected explicitly. Evidence: `unverified`.
+- [Document deprecation before incompatible removal policy](techniques/document-deprecation-before-incompatible-removal-policy.md) — A public feature is scheduled for removal. Evidence: `unverified`.
+
+#### [Terraform module strategy](presets/preset-terraform-module.md)
+
+- [Document release tag target identity](techniques/document-release-tag-target-identity.md) — A release is associated with a Git tag. Evidence: `unverified`.
+- [Document CI artifact retention window](techniques/document-ci-artifact-retention-window.md) — Evidence links depend on CI artifact retention. Evidence: `unverified`.
+- [Document identity token audience agreement](techniques/document-identity-token-audience-agreement.md) — A CI job requests a token for a cloud provider. Evidence: `unverified`.
