@@ -1078,6 +1078,15 @@
         "git_lfs": 4,
         "sqlite": 10
       }
+    },
+    "postgresql_followup": {
+      "technique_records_refined": 10,
+      "existing_source_notes_refined": 10,
+      "reader_checks_rewritten": 10,
+      "specific_limits_rewritten": 10,
+      "edition_specific_references": 10,
+      "evidence_promotions": 0,
+      "scope": "All ten PostgreSQL records; PostgreSQL 18 edition; no target execution or exhaustive semantic clearance."
     }
   }
 }

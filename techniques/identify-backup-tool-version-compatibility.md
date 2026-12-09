@@ -26,10 +26,10 @@
 
 **Example (illustrative).** A migration record identifies all three database/tool versions.
 
-**Limits.** Check source and restore tool versions, backup type and required roles. Exercise restoration in a separate disposable destination; never infer that a live database is safe to overwrite. The illustrative example is not an executed result.
+**Limits.** Do not generalize logical dump compatibility to physical data directories. Check extension availability, server/client version policy and destination SQL support; a successful dump does not prove a successful cross-version restore. The example is illustrative, not an executed result.
 
-**Result to check.** Capture source server, dump utility and isolated target version identities; restore the supported synthetic fixture and compare schema/data.
+**Result to check.** Capture `pg_dump --version`, `pg_restore --version`, and source/target `SHOW server_version` from explicitly selected disposable connections. Compare with the tool edition's compatibility notes before using a trusted fixture. Record the supported version combination and schema/data restore results, including any refusal.
 
-**Evidence.** [Primary research lead](https://www.postgresql.org/docs/current/backup.html). Proposed documentation adaptation, not an independently executed target check.
+**Evidence.** [PostgreSQL 18 documentation — Notes: supported server versions](https://www.postgresql.org/docs/18/app-pgdump.html). The dump client rejects a newer-major source; importing into an older-major target is not guaranteed. Edition-specific documentation, not a commit pin; target execution and README adoption remain unverified.
 
 **Source reconciliation (2026-12-08).** [PostgreSQL 18 Notes](https://www.postgresql.org/docs/18/app-pgdump.html). The guide warns that output is not guaranteed to restore into an older major server; inspect source, utility and target versions. Edition-specific documentation; not an immutable commit. This establishes source context only; the target check has not been executed.

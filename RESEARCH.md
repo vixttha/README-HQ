@@ -546,3 +546,18 @@ Refined the remaining five SQLite records using their specific official manual s
 - [explain-database-lock-diagnostic-meaning](techniques/explain-database-lock-diagnostic-meaning.md)
 - [name-supported-database-attachment-scope](techniques/name-supported-database-attachment-scope.md)
 - [separate-integrity-and-relationship-validation](techniques/separate-integrity-and-relationship-validation.md)
+
+### v0.1.11 PostgreSQL documentation reconciliation
+
+All ten existing PostgreSQL techniques were re-read and refined against the official PostgreSQL 18 edition (backup methods, pg_dump, pg_restore, pg_dumpall, continuous archiving and SQL dump documentation). Replaced broad primary leads with specific edition references; retained earlier source notes and refined all ten checks and limits. Edition 18 is intentionally retained for continuity, not asserted to be the latest version. Distinct reader outcomes: archive format, recovery method, replication versus history, ownership and ACLs, global objects, PITR inputs, selective dependency coverage, snapshot scope, restore destination identity and tool compatibility. This is a documentation pass, not a database execution or library-wide semantic clearance; evidence remains unverified.
+
+- [describe-selected-backup-archive-format](techniques/describe-selected-backup-archive-format.md)
+- [distinguish-logical-dump-from-physical-backup](techniques/distinguish-logical-dump-from-physical-backup.md)
+- [distinguish-replication-from-independent-backup](techniques/distinguish-replication-from-independent-backup.md)
+- [document-backup-restoration-role-requirements](techniques/document-backup-restoration-role-requirements.md)
+- [document-database-level-versus-cluster-level-backup-scope](techniques/document-database-level-versus-cluster-level-backup-scope.md)
+- [document-point-in-time-recovery-inputs](techniques/document-point-in-time-recovery-inputs.md)
+- [document-selective-restore-boundaries](techniques/document-selective-restore-boundaries.md)
+- [explain-backup-consistency-scope](techniques/explain-backup-consistency-scope.md)
+- [explain-restore-destination-version-isolation](techniques/explain-restore-destination-version-isolation.md)
+- [identify-backup-tool-version-compatibility](techniques/identify-backup-tool-version-compatibility.md)

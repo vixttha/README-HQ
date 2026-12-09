@@ -26,10 +26,10 @@
 
 **Example (illustrative).** A per-database dump does not imply all cluster configuration is retained.
 
-**Limits.** Check source and restore tool versions, backup type and required roles. Exercise restoration in a separate disposable destination; never infer that a live database is safe to overwrite. The illustrative example is not an executed result.
+**Limits.** Global SQL can contain sensitive role details and tablespace paths. Do not publish actual production global dumps. Global exports alone do not preserve individual databases or all server configuration. The example is illustrative, not an executed result.
 
-**Result to check.** Inspect a synthetic single-database dump and separate global-object output; confirm the documented roles and tablespaces are represented in the appropriate artifact.
+**Result to check.** On a disposable cluster containing a known synthetic role, create a database dump and a separate `pg_dumpall --globals-only --no-role-passwords` output. Inspect the database archive inventory and global script for their respective objects. Confirm the documented restoration order and verify global roles in an isolated cluster if the project requires them.
 
-**Evidence.** [Primary research lead](https://www.postgresql.org/docs/current/backup.html). Proposed documentation adaptation, not an independently executed target check.
+**Evidence.** [PostgreSQL 18 documentation — Description and --globals-only](https://www.postgresql.org/docs/18/app-pg-dumpall.html). Single-database dumps omit cluster-global objects such as roles and tablespaces; pg_dumpall has a separate global-object export route. Edition-specific documentation, not a commit pin; target execution and README adoption remain unverified.
 
 **Source reconciliation (2026-12-08).** [PostgreSQL 18 global objects](https://www.postgresql.org/docs/18/app-pg-dumpall.html). The guide documents a globals-only option and distinguishes database-level and cluster-level information. Edition-specific documentation; not an immutable commit. This establishes source context only; the target check has not been executed.

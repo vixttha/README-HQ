@@ -26,10 +26,10 @@
 
 **Example (illustrative).** A custom-format archive uses the appropriate restore tool.
 
-**Limits.** Check source and restore tool versions, backup type and required roles. Exercise restoration in a separate disposable destination; never infer that a live database is safe to overwrite. The illustrative example is not an executed result.
+**Limits.** Do not infer format from a filename extension. Verify the connection destination, trust the dump source, and avoid cleanup or database creation switches that could target existing state. The example is illustrative, not an executed result.
 
-**Result to check.** In a disposable database, export a plain and custom-format fixture, inspect each artifact and restore using the corresponding supported tool.
+**Result to check.** Create trusted synthetic dumps using `pg_dump -Fp -f fixture.sql fixture_source` and `pg_dump -Fc -f fixture.dump fixture_source` against an explicitly selected disposable server. Inspect the archive with `pg_restore --list fixture.dump`. Restore to two separate empty fixture databases using `psql -X -v ON_ERROR_STOP=1 -d fixture_plain -f fixture.sql` and `pg_restore --exit-on-error -d fixture_archive fixture.dump`. Compare schema and known row values.
 
-**Evidence.** [Primary research lead](https://www.postgresql.org/docs/current/backup.html). Proposed documentation adaptation, not an independently executed target check.
+**Evidence.** [PostgreSQL 18 documentation — Description and format options](https://www.postgresql.org/docs/18/app-pgdump.html). Plain SQL requires a SQL client; custom, directory and tar archives use pg_restore. Edition-specific documentation, not a commit pin; target execution and README adoption remain unverified.
 
 **Source reconciliation (2026-12-08).** [PostgreSQL 18 pg_dump Description](https://www.postgresql.org/docs/18/app-pgdump.html). Plain SQL is restored through psql; non-plain archives use pg_restore. Versioned documentation, not a commit pin. Edition-specific documentation; not an immutable commit. This establishes source context only; the target check has not been executed.

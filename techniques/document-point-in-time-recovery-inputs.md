@@ -26,10 +26,10 @@
 
 **Example (illustrative).** A test recovery identifies its base backup and applicable log sequence.
 
-**Limits.** Check source and restore tool versions, backup type and required roles. Exercise restoration in a separate disposable destination; never infer that a live database is safe to overwrite. The illustrative example is not an executed result.
+**Limits.** Do not initiate PITR on a live cluster for a documentation example. Retain required WAL and timeline history, verify server compatibility, and use an explicitly specified recovery target; archived files alone do not demonstrate a successful restore. The example is illustrative, not an executed result.
 
-**Result to check.** On a disposable cluster, select a known synthetic transaction time and verify a restore from the specified base backup and required archived logs reaches the expected state.
+**Result to check.** In an isolated cluster, record the base backup identity, required WAL range/timeline and a synthetic transaction marker before and after the chosen recovery target. Restore to a separate cluster, verify recovery reached the intended target and compare both marker states. Record unavailable WAL and failed target attainment rather than reporting a successful recovery.
 
-**Evidence.** [Primary research lead](https://www.postgresql.org/docs/current/backup.html). Proposed documentation adaptation, not an independently executed target check.
+**Evidence.** [PostgreSQL 18 documentation — Overview and recovery procedure](https://www.postgresql.org/docs/18/continuous-archiving.html). Recovery requires a suitable base backup plus an uninterrupted applicable WAL sequence; target selection bounds replay. Edition-specific documentation, not a commit pin; target execution and README adoption remain unverified.
 
 **Source reconciliation (2026-12-08).** [PostgreSQL 18 continuous WAL and base backup](https://www.postgresql.org/docs/18/continuous-archiving.html). A continuous required WAL sequence and a compatible base backup are prerequisites; a missing segment can prevent recovery. Edition-specific documentation; not an immutable commit. This establishes source context only; the target check has not been executed.
