@@ -34,5 +34,15 @@
     "publication_status_authority": "verified GitHub release, tag/source and package checksum; this record does not assert publication",
     "implementation_status": "law and publisher implemented; verify native qualification and actual publication separately",
     "protection": "optional; owner directs main remain unprotected (2026-12-08)"
+  },
+  "documentation_revision": {
+    "version": "v0.0.7.1",
+    "scope": "root homepage design only; independent of product distribution version v0.0.7",
+    "base_commit": "87f61d20778dd6acd7e5d3b135225d25872f8441",
+    "status": "draft",
+    "technique_catalog_commit": "88feb6971d2f49c530535f09d0defb1e9e1808bf",
+    "combination_design_commit": "93a779711c64926d7842920cb4f85f0fa0881fbc",
+    "combination": "combinations/readme-hq-unified-master.md",
+    "selected_techniques": 57
   }
 }
