@@ -42,6 +42,71 @@ def repository(files):
 
 
 class ReaderTests(unittest.TestCase):
+    def test_archive_continuity_rejects_rehashed_history(self):
+        from check_archive import verify, verify_continuity
+
+        frozen = {"README.md": b"# First\n", "CHANGELOG.md": b"# Changes\n"}
+        first = {"version": "v0.0.1", "status": "accepted", "target_commit": "a" * 40,
+                 "files": {name: sha256(body).hexdigest() for name, body in frozen.items()}}
+        files = {"versions/index.json": json.dumps({"schema_version": 1, "records": [first]}),
+                 **{"versions/v0.0.1/" + name: body for name, body in frozen.items()}}
+        with repository(files) as tree:
+            old = tree.commit
+            index = tree.root / "versions/index.json"
+            def commit_records(records):
+                index.write_text(json.dumps({"schema_version": 1, "records": records}), encoding="utf-8")
+                tree.git("add", "versions")
+                tree.git("-c", "user.name=Fixture", "-c", "user.email=test@example.invalid",
+                         "commit", "-qm", "Archive update")
+                return GitTree(tree.root)
+            published = {**first, "status": "published", "publication_commit": "b" * 40}
+            self.assertEqual(verify_continuity(commit_records([published]), old), (1, 2))
+            second = {**first, "version": "v0.0.2"}
+            folder = tree.root / "versions/v0.0.2"
+            folder.mkdir()
+            for name, body in frozen.items():
+                (folder / name).write_bytes(body)
+            self.assertEqual(verify_continuity(commit_records([published, second]), old), (2, 4))
+            changed = b"# Rewritten first\n"
+            (tree.root / "versions/v0.0.1/README.md").write_bytes(changed)
+            rehashed = {**published, "files": {**published["files"], "README.md": sha256(changed).hexdigest()}}
+            candidate = commit_records([rehashed, second])
+            self.assertEqual(verify(candidate), (2, 4))
+            with self.assertRaisesRegex(ValueError, "prior archive record changed"):
+                verify_continuity(candidate, old)
+
+    def test_reader_and_agent_journeys_keep_outcomes_separate(self):
+        from check_readme_hq import main
+
+        home = ("# Demo\n\nA small tool that prints a readiness message.\n\n"
+                "[Agent instructions](AGENTS.md#verify)\n\n## Quickstart\n\n"
+                "[Open start guide](guide.md#start)\n\n```sh\npython run.py\n```\n")
+        for broken in (False, True):
+            guide = "# Start\n\n[Details](missing.md)\n" if broken else "# Start\n\nExpect ready.\n"
+            files = {"README.md": home, "guide.md": guide, "run.py": "print('ready')\n",
+                     "AGENTS.md": "# Verify\n\nRead run.py and run python run.py.\n"}
+            with self.subTest(broken=broken), repository(files) as tree:
+                errors, gaps, route = [], [], {}
+                target_readme(tree, ".", errors, gaps, "application", route=route)
+                self.assertEqual(route["result"], "failed" if broken else "passed")
+                self.assertEqual(route["guide_commits"][0]["commit"], tree.commit)
+                self.assertIn(b"run.py", tree.read("AGENTS.md"))
+                agent_errors, agent_gaps = [], []
+                check_document(tree, "AGENTS.md", agent_errors, agent_gaps)
+                self.assertFalse(agent_errors)
+                receipt, spec = tree.root / "receipt.json", tree.root / "smoke.json"
+                spec.write_text(json.dumps({"commit": tree.commit, "argv": [sys.executable, "run.py"],
+                                            "expected": {"exit": 0, "contains": "ready"}}), encoding="utf-8")
+                args = ["check", "--repo", str(tree.root), "--smoke", str(spec), "--require-smoke",
+                        "--receipt", str(receipt)]
+                with (patch.object(sys, "argv", args), contextlib.redirect_stdout(StringIO()),
+                      contextlib.redirect_stderr(StringIO())):
+                    self.assertEqual(main(), 1 if broken else 0)
+                data = json.loads(receipt.read_bytes())
+                self.assertEqual(data["commit"], tree.commit)
+                self.assertEqual(data["cases"]["first_action"]["result"], "passed")
+                self.assertEqual(data["cases"]["first_action_route"]["result"], route["result"])
+
     def test_construct_and_improve_readme_from_target_evidence(self):
         from check_readme_hq import main
 
@@ -1941,6 +2006,10 @@ class EvidenceTests(unittest.TestCase):
             "techniques/old.md": record("retired"),
             "combinations/reader-path.md": record(steps=["relative-navigation", "sample"]),
             "combinations/invalid-path.md": record(steps=["relative-navigation", "old"]),
+            **{f"techniques/item-{i}.md": record() for i in range(13)},
+            "combinations/large-path.md": record(steps=[f"item-{i}" for i in range(13)]),
+            "presets/mixed.md": record(steps=["reader-path", "relative-navigation", "large-path"]),
+            "presets/invalid.md": record(steps=["mixed", "sample"]),
         }))
         catalog.git("remote", "add", "origin", "https://github.com/vixttha/README-HQ.git")
         return catalog
@@ -2198,6 +2267,64 @@ class EvidenceTests(unittest.TestCase):
                 request["findings"][1] = {**second, "source": sid, "decision": decision}
                 result = self._catalog_request(intake, request, destination, fetch=fetch)
                 self.assertEqual(len(json.loads(result.read_bytes())["recommendations"]), count)
+
+    def test_learning_large_combinations_and_presets(self):
+        loader = importlib.util.spec_from_file_location("intake", ROOT / "learning/intake.py")
+        intake = importlib.util.module_from_spec(loader)
+        loader.loader.exec_module(intake)
+        with repository({"README.md": "# Evidence"}) as tree:
+            tree.git("remote", "add", "origin", "https://github.com/example/project.git")
+            source = {"id": "one", "checkout": str(tree.root), "ref": tree.commit,
+                      "repository": "example/project", "path": "README.md", "line": 1,
+                      "anchor": "Evidence", "visibility": "public"}
+            finding = {"source": "one", "decision": "adapt", "rationale": "Match the reader task."}
+            request = {"visibility": "public", "sources": [source], "selected": ["one"],
+                       "target": {**source, "audience": "reader", "capability": "audit"},
+                       "findings": [{**finding, "preset": "mixed"}, {**finding, "combination": "large-path"}]}
+            def fetch(route):
+                return {"private": False, "visibility": "public", "full_name": "example/project", "id": 17} if route == "example/project" else {"sha": tree.commit}
+            dest = tree.root / "receipts"
+            path = self._catalog_request(intake, request, dest, fetch=fetch)
+            self.assertEqual(path, self._catalog_request(intake, request, dest, fetch=fetch))
+            result = json.loads(path.read_bytes())
+            self.assertEqual(result["schema"], 3)
+            preset = next(row["catalog_record"] for row in result["recommendations"] if "preset" in row)
+            self.assertEqual(preset["steps"], ["relative-navigation", "sample"] + [f"item-{i}" for i in range(13)])
+            self.assertEqual(len(preset["members"]), 3)
+            self.assertEqual(preset["members"][0]["sha256"], sha256(self._catalog.read("combinations/reader-path.md")).hexdigest())
+            for choice in ({"preset": "invalid"}, {"preset": "mixed", "technique": "sample"}):
+                with self.assertRaises(ValueError):
+                    self._catalog_request(intake, {**request, "findings": [{**finding, **choice}]}, dest, fetch=fetch)
+            self.assertEqual(list(dest.iterdir()), [path])
+
+    def test_review_package_runtime_parity(self):
+        for name in ("learning/intake.py", "tools/check_archive.py", "learning/README.md"):
+            self.assertEqual((ROOT / name).read_bytes(), (ROOT / "distribution" / name).read_bytes())
+        with tempfile.TemporaryDirectory() as folder:
+            import shutil
+            package = Path(folder) / "package"
+            shutil.copytree(ROOT / "distribution", package)
+            result = subprocess.run([sys.executable, str(package / "tests/test_archive.py")],
+                                    cwd=package, capture_output=True, text=True)
+            self.assertEqual(result.returncode, 0, result.stderr)
+            result = subprocess.run([sys.executable, str(package / "examples/first_action_demo.py"), str(Path(folder) / "demo")],
+                                    cwd=package, capture_output=True, text=True)
+            self.assertEqual(result.returncode, 0, result.stderr)
+            manifest = json.loads((package / "DISTRIBUTION.json").read_bytes())
+            self.assertEqual(manifest["status"], "OWNER_APPROVED_EFFECTIVE_ON_AUTHORIZED_PUBLICATION")
+            expected = {item["path"] for item in manifest["files"]} | {"DISTRIBUTION.json"}
+            tracked = GitTree(ROOT).entries()
+            self.assertEqual({name.removeprefix("distribution/") for name in tracked
+                              if name.startswith("distribution/")}, expected)
+            result = subprocess.run([sys.executable, str(ROOT / "tools/verify_release_assurance.py"),
+                                     "install", "--output", str(Path(folder) / "install.json")],
+                                    cwd=ROOT, capture_output=True, text=True)
+            self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+            outcome = json.loads((Path(folder) / "install.json").read_bytes())
+            for key in ("collision_rejected", "main_unchanged", "adopter_record_preserved",
+                        "rollback_exact", "recovery_exact", "tampered_archive_rejected"):
+                self.assertTrue(outcome[key], key)
+            self.assertEqual(outcome["source"], GitTree(ROOT).commit)
 
     def test_learning_hashes_the_pinned_catalog_record_used_by_the_decision(self):
         loader = importlib.util.spec_from_file_location("intake", ROOT / "learning/intake.py")

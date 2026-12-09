@@ -1,6 +1,6 @@
 # Write a README for people and agents
 
-Start by identifying the project, what works now, and the first useful action. Choose the route that matches the product. A game might begin with **Play**, a CLI with **Install and run**, and a template with **Copy and verify**.
+Start with [understanding the repository](#understand-the-repository-before-writing), [select applicable techniques](#select-and-apply-documentation-techniques), [construct or improve the README](#construct-or-improve-the-readme), [verify the reader and agent journeys](#verify-reader-and-agent-journeys), then [preserve accepted history](#preserve-documentation-history-and-continuity). Start by identifying the project, what works now, and the first useful action. Choose the route that matches the product. A game might begin with **Play**, a CLI with **Install and run**, and a template with **Copy and verify**.
 
 | Section | What readers should be able to determine | Source to check |
 | --- | --- | --- |
@@ -124,7 +124,7 @@ The applied change is in the [homepage quickstart](README.md#recognize-your-firs
 
 ### Public learning intake compatibility
 
-Use the existing [learning intake](learning/README.md) only for applicable public evidence. Its current schema accepts one technique or a combination with 2–12 distinct active steps, not a preset or a larger combination as a direct finding. The released library can resolve both. Preserve the larger selection's ID, library revision, ordered resolved techniques and adaptation rationale in the existing target notes; submit only the supported individual techniques or eligible combinations when a public receipt is needed. Do not mislabel component receipts as direct verification of the original preset or larger combination. This is a documented compatibility boundary, not a reason to fork the library or weaken intake validation. Native broader intake support belongs to a later reviewed package change.
+Use the existing [learning intake](learning/README.md) only for applicable public evidence. The revised intake accepts individual techniques, combinations of two or more distinct active techniques, and presets referencing active techniques or combinations. A preset receipt retains ordered unique resolved technique IDs and selected member records with their digests. Preset findings use schema 3; existing technique/combination receipts retain schema 2. Resolve historical replacements to active canonical IDs before submission; retain the original ID and rationale locally. Intake verifies public source anchors, not target execution. Keep private decisions outside shared intake.
 
 ## Construct or improve the README
 
@@ -203,6 +203,21 @@ The example creates a disposable repository and pins its exact commit. It runs `
 
 To adapt a spec, set its `commit` to the full SHA selected by `--ref`. Pass it with `--repo`, `--smoke`, and `--receipt`. A local spec uses an `argv` array and `expected.exit` plus an output marker or file outcome. Arguments and expected files use the selected subproject in a temporary shallow checkout. An HTTPS spec uses `url` and `expected.http_status`. Only add `--allow-network` for a URL you intend to probe. The example leaves its URL probe unchecked. Add `--require-smoke` when the audit must prove a passing first action. A skipped, gated, or unresolved required check produces an incomplete receipt and exits 2. A failed expectation exits 1 and lists structured mismatch codes in the receipt. Command stdout and stderr stay out of receipts by default. For a private failure receipt, `--include-smoke-output` retains the first 512 bytes of each stream with a truncation flag. This opt-in copies raw output without secret detection. Keep those receipts out of public artifacts.
 
+## Verify reader and agent journeys
+
+Treat discovery, execution and handoff as distinct outcomes. A successful mechanical check does not establish editorial quality or an independent usability witness.
+
+| Journey | Expected outcome | Evidence |
+| --- | --- | --- |
+| Reader discovery | From the actual homepage, find the guide or action appropriate to the task. | Pinned README, route, supporting links and navigation receipt. |
+| Reader execution | Perform the advertised action at the selected revision and recognize the expected result. | Required smoke receipt for the matching command, or explicit observed evidence for a UI/reference task. |
+| Agent handoff | Starting with the repository and selected ref, locate applicable instructions, source entry, verification method and remaining gaps. | Record the actual instruction path, target SHA, action, results and missing context. |
+| Claim and media review | Distinguish actual capabilities, screenshots, compatibility and limits. | Source/test evidence and rendering review; mark untested environments explicitly. |
+
+Use the existing reader and first-action checks rather than combining their results into a single claim of success. Exit 1 means reported failure; exit 2 means required coverage incomplete. Exit 0 is not a guarantee that unchecked external links, unsupported formats, visual presentation or factual claims were verified. A passing smoke outcome cannot cancel a broken navigation route; a successful unrelated action is not evidence of the advertised task. Agent instructions must be found and read at the target revision, including applicable nested instructions. A link to an agent file is discovery, not proof of understanding or a fresh-agent handoff.
+
+For a self-use review, compare the original and candidate homepage at their exact revisions. Record the actual route to the guide, first action and evidence for each; use the target's own permitted commands and do not modify other projects. The deterministic regression exercises separate human discovery, actual command execution and static agent-instruction discovery in a disposable repository. It is not an independent human or agent trial.
+
 ## Choose an authorized validation environment
 
 Standard hosted workflow jobs are public-only. Use GitHub's trusted hosting repository metadata: visibility must be public and the private flag must be an actual Boolean false. Missing, conflicting, private or internal metadata does not authorize standard hosted execution. For a fork pull request, the hosting/base repository controls runner policy, not a fork's claimed visibility; separately record the PR head and tested merge checkout. Read-only permissions and ordinary pull-request events do not authorize access to private material.
@@ -210,6 +225,8 @@ Standard hosted workflow jobs are public-only. Use GitHub's trusted hosting repo
 For private, internal, unknown or inaccessible targets, use an authorized offline checkout (or a separately owner-configured private environment). Run the reader with `--repo`, `--ref` and a receipt path in private storage, without network or Git-fetch opt-ins. Do not upload its output, identifiers, receipts or artifacts to public locations. Report unresolved visibility and coverage to the owner. No private hosted jobs are required by README HQ.
 
 ## Install on a dedicated target branch
+
+The revised package retains the existing PolyForm Strict 1.0.0 and supplemental installation and copy-in terms. They take effect for the qualified distribution upon authorized publication. Use authorized source trials until an official release is available.
 
 Use the reviewed full source SHA, not a moving branch tip. Before copying or publishing files, confirm that applicable reuse terms authorize the installation. A trial or review-only licensing draft grants no additional rights. Verify an official published release and its exact source tag and checksum before installation; until then, use a separate authorized source checkout for read-only audits.
 
@@ -247,7 +264,23 @@ A required smoke result must match a rendered Quickstart action in the pinned RE
 
 HTTP smoke receipts include a digest of the validated specification and an origin and digest for each recorded URL. Paths, query strings, fragments, and content markers stay in the spec.
 
+## Preserve documentation history and continuity
+
+Keep a working draft, accepted archive, and published homepage distinct. The documentation version belongs to the adopter, not the README HQ package revision. Preserve the exact accepted README, changelog, assets and target commit in the adopter-owned index. A newer version must not rewrite prior accepted material. An accepted record may gain its actual publication commit when published, without changing its previously accepted content or target identity.
+
+Use the existing [archive format](distribution/templates/README.md#verify-frozen-archives). From the source toolkit, compare the committed archive against the full previously reviewed archive commit:
+
+```sh
+python tools/check_archive.py --repo TARGET_DOCS_ROOT --ref CANDIDATE_SHA --previous PRIOR_ACCEPTED_SHA
+```
+
+Replace the placeholders with the authorized documentation repository and exact commits. The prior commit must be an ancestor of the candidate. This read-only check validates both indexes and frozen bytes, then detects removed records, changed accepted metadata, and changed Git objects including rehashed replacements. Adding new versions and recording a previously accepted version's publication are supported. It cannot authenticate actual owner acceptance, target facts or remote publication; inspect those independently. Without the prior pin it verifies only the selected archive's inventory and bytes. The revised standalone package includes this comparison mode; prior approved package bytes remain at their historical revision.
+
+For a continuation handoff, retain the latest accepted archive commit, selected product revision, current working draft, outstanding evidence and publication status in existing project records. A new agent reads those records rather than reconstructing history from a moving branch or starting over.
+
 ## Inspect the publication gate
+
+The package retains its existing license and supplemental permissions. The exact-scope verifier checks approved file identities; mechanical checks do not establish legal title or publication authority. Follow the [native publication procedure](docs/consolidation/PUBLICATION.md) after substantive acceptance and exact-revision qualification.
 
 ```bash
 python tools/check_publication_rules.py vixttha/README-HQ main \

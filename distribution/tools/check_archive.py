@@ -61,18 +61,50 @@ def verify(tree):
     return len(records), len(expected) - 1
 
 
+def verify_continuity(tree, previous):
+    """Check prior accepted archive records against a reviewed ancestor."""
+    if not isinstance(previous, str) or not SHA.fullmatch(previous):
+        raise ValueError("previous archive must be a full commit SHA")
+    baseline = GitTree(tree.root, previous)
+    tree.git("merge-base", "--is-ancestor", baseline.commit, tree.commit)
+    verify(baseline)
+    count, files = verify(tree)
+    old = parse_json(baseline.read(INDEX), INDEX)["records"]
+    current = {r["version"]: r for r in parse_json(tree.read(INDEX), INDEX)["records"]}
+    for record in old:
+        version = record["version"]
+        candidate = current.get(version)
+        if candidate is None:
+            raise ValueError(f"{version}: previously accepted archive missing")
+        expected = dict(record)
+        if record["status"] == "accepted" and candidate["status"] == "published":
+            if record.get("publication_commit") not in (None, candidate["publication_commit"]):
+                raise ValueError(f"{version}: prior publication identity changed")
+            expected.update(status="published", publication_commit=candidate["publication_commit"])
+        if candidate != expected:
+            raise ValueError(f"{version}: prior archive record changed")
+        for path in record["files"]:
+            name = f"versions/{version}/{path}"
+            if baseline.entries()[name] != tree.entries()[name]:
+                raise ValueError(f"{name}: prior archive object changed")
+    return count, files
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--repo", type=Path, required=True)
     parser.add_argument("--ref", default="HEAD")
+    parser.add_argument("--previous", help="reviewed full prior archive commit for continuity comparison")
     args = parser.parse_args()
     try:
         tree = GitTree(args.repo, args.ref)
-        count, files = verify(tree)
+        count, files = verify_continuity(tree, args.previous) if args.previous else verify(tree)
     except (ValueError, KeyError, OSError, TypeError) as error:
         print(str(error), file=sys.stderr)
         return 1
     print(f"{tree.commit}: {count} archive record(s), {files} frozen files; bytes and inventory verified")
+    if args.previous:
+        print(f"Continuity against {args.previous} verified; owner authority and remote publication remain unverified")
     return 0
 
 

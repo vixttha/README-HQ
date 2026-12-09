@@ -1,5 +1,7 @@
 # README HQ v0.0.7 — standalone package
 
+**Development candidate: existing PolyForm Strict 1.0.0 and supplemental permissions take effect upon authorized publication. Do not install or redistribute this candidate as a release.**
+
 **Install only from an authorized [official release](https://github.com/vixttha/README-HQ/releases) after verifying its source tag and SHA-256 checksum. A source checkout does not establish publication.**
 
 This isolated package contains the consumer README reader, evidence receipts, first-action demonstration and public learning intake from the pinned v0.0.6.140 publication candidate. Historical source snapshots, prebuilt Graphify maps, development plans and project archives remain in the upstream repository at the exact source revision. Those historical records are not included in this tree. The optional Graphify compiler is included for adopter-owned evidence.

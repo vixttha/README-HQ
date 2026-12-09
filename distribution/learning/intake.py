@@ -124,7 +124,7 @@ def catalog_checkout(specification, fetch):
 def catalog_record(tree, kind, identifier):
     if not isinstance(identifier, str) or len(identifier) > 80 or not CATALOG_ID.fullmatch(identifier):
         raise ValueError("catalog record IDs must use lowercase hyphenated slugs")
-    folder = {"technique": "techniques", "combination": "combinations"}[kind]
+    folder = {"technique": "techniques", "combination": "combinations", "preset": "presets"}[kind]
     path = f"{folder}/{identifier}.md"
     if path not in tree.entries():
         error = UnknownTechniqueError if kind == "technique" else ValueError
@@ -142,12 +142,30 @@ def catalog_record(tree, kind, identifier):
     if kind == "technique" or metadata["status"] == "retired":
         return record
     steps = metadata.get("steps")
-    if (not isinstance(steps, list) or not 2 <= len(steps) <= 12
-            or any(not isinstance(step, str) for step in steps) or len(set(steps)) != len(steps)):
-        raise ValueError(f"{path}: expected distinct ordered technique steps")
+    if (not isinstance(steps, list) or len(steps) < 2
+            or any(not isinstance(step, str) or len(step) > 80 or not CATALOG_ID.fullmatch(step) for step in steps)
+            or len(set(steps)) != len(steps)):
+        raise ValueError(f"{path}: expected distinct ordered record steps")
+    resolved = {}
+    members = []
     for step in steps:
-        if catalog_record(tree, "technique", step)["status"] != "active":
-            raise ValueError(f"{path}: expected an active record for each combination step")
+        if kind == "combination":
+            step_kind = "technique"
+        else:
+            kinds = [k for k, directory in (("technique", "techniques"), ("combination", "combinations"))
+                     if f"{directory}/{step}.md" in tree.entries()]
+            if len(kinds) != 1 or f"presets/{step}.md" in tree.entries():
+                raise ValueError(f"{path}: preset step must identify one technique or combination")
+            step_kind = kinds[0]
+        member = catalog_record(tree, step_kind, step)
+        if member["status"] != "active":
+            raise ValueError(f"{path}: expected an active record for each {kind} step")
+        for technique in member.get("steps", [step]):
+            resolved.setdefault(technique, None)
+        if kind == "preset":
+            members.append({"id": step, "kind": step_kind, **member})
+    if kind == "preset":
+        return {**record, "steps": list(resolved), "members": members}
     return {**record, "steps": steps}
 
 
@@ -191,13 +209,14 @@ def record_intake(specification, directory, *, fetch=fetch_github):
                 raise ValueError("copied material requires an owner-approved rights review outside shared intake")
             candidates.append({"definition": {key: draft[key] for key in fields},
                                "evidence": sources[source_id], "state": "review-required"})
-        if "technique" in entry and "combination" in entry:
-            raise ValueError("a recommendation selects one technique or one combination")
-        kind = "combination" if "combination" in entry else "technique"
-        if kind not in entry:
+        kinds = [kind for kind in ("technique", "combination", "preset") if kind in entry]
+        if len(kinds) > 1:
+            raise ValueError("a recommendation selects one technique, combination or preset")
+        if not kinds:
             if not draft:
-                raise ValueError("learning finding requires a technique, combination or candidate")
+                raise ValueError("learning finding requires a technique, combination, preset or candidate")
             continue
+        kind = kinds[0]
         identifier = entry[kind]
         record = catalog_record(catalog, kind, identifier)
         status = record["status"]
@@ -222,7 +241,7 @@ def record_intake(specification, directory, *, fetch=fetch_github):
         return [json.loads(record) for record in sorted({json.dumps(item, sort_keys=True) for item in items})]
 
     audience, capability = target["audience"], target["capability"]
-    data = {"schema": 2, "visibility": "public", "target": {"repository": target["repository"],
+    data = {"schema": 3 if any("preset" in row for row in uses + excluded) else 2, "visibility": "public", "target": {"repository": target["repository"],
             "audience": audience, "capability": capability, **target_receipt},
             "catalog": {"repository": CATALOG_REPOSITORY, "branch": CATALOG_BRANCH,
                         "commit": catalog.commit, **catalog_provenance},

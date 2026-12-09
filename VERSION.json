@@ -6,7 +6,7 @@
   "release_status": "VERIFY_OFFICIAL_PUBLICATION_EXTERNALLY",
   "production_branch": "main",
   "production_sha": "31387b2f2d94b8eee121ed7366459d2494e40499",
-  "release_candidate_branch": "development/v0.0.7.5",
+  "release_candidate_branch": "development/v0.0.7.9",
   "source_full_candidate": "99301fbb685c8a933f9b52b7c28c6bb40d26c587",
   "prior_checkpoints": {
     "range": "v0.0.6.1–v0.0.6.140",
@@ -25,7 +25,7 @@
     "owner-authorized integration, publication, checksum and actual published-package readback"
   ],
   "version_policy": "No VIB. development_revision tracks the owner's v0.0.7.x engineering series; development_version identifies the intended standalone package and must agree with its distribution manifest. Archive and companion versions are independent. Qualification is exact-revision evidence; official publication requires verified GitHub release, tag and checksum. Update this record only by reviewed product decision.",
-  "production_sha_observation": "Last observed integrated main at the v0.0.7.5 planning baseline; resolve live main and official publication separately.",
+  "production_sha_observation": "Last observed integrated main (.4); .5 is a qualified unmerged development parent.",
   "release_law": {
     "id": "README-HQ-LAW-RELEASE-001",
     "path": "docs/consolidation/RELEASE-LAW.md",
@@ -45,7 +45,7 @@
     "combination": "combinations/readme-hq-unified-master.md",
     "selected_techniques": 57
   },
-  "development_revision": "v0.0.7.5",
+  "development_revision": "v0.0.7.9",
   "product_identity": {
     "scope": "Branch-native README authoring, knowledge selection and application, reader/agent verification, and documentation history.",
     "responsibilities": [
@@ -68,7 +68,7 @@
         "status": "installed; 13 ideas and 12 features at reconciled checkpoint"
       }
     },
-    "package_scope": "Unchanged v0.0.7 distribution. No official product release observed at baseline; verify actual release externally."
+    "package_scope": "Revised v0.0.7 candidate under existing PolyForm Strict and supplemental terms, effective on authorized publication."
   },
   "authoring_revision": {
     "scope": "Source-facing authoring intelligence: repository inspection, evidence states, reader/agent task selection and draft brief.",
@@ -111,5 +111,59 @@
       "FEAT-000007"
     ],
     "limits": "No approved package byte change, live external adoption, independent fresh-agent witness or homepage publication. Package integration and broader intake compatibility remain open."
+  },
+  "verification_revision": {
+    "baseline": "fff39b1acc4de5bb642d5ab024147a726b67e5d2",
+    "guide": "README-GUIDE.md#verify-reader-and-agent-journeys",
+    "scope": "Distinct discovery, execution and agent instruction discovery; source-facing regression",
+    "ideas": [
+      "IDEA-000003",
+      "IDEA-000006",
+      "IDEA-000011"
+    ],
+    "features": [
+      "FEAT-000005",
+      "FEAT-000006",
+      "FEAT-000009",
+      "FEAT-000011"
+    ],
+    "limits": "Deterministic fixture, not independent fresh-agent or visual usability witness."
+  },
+  "history_revision": {
+    "baseline": "200fea26abe4081a1ac33cf9ff1838f25795f5aa",
+    "guide": "README-GUIDE.md#preserve-documentation-history-and-continuity",
+    "scope": "Read-only exact prior archive continuity comparison",
+    "features": [
+      "FEAT-000001",
+      "FEAT-000002"
+    ],
+    "limits": "Does not authenticate owner authority or publication; package integration pending."
+  },
+  "portability_revision": {
+    "baseline": "1e8737c5fd3760bf7d4e82e780995ab0d28d21e5",
+    "scope": "Revised standalone guide and agent routes, native preset and larger combination intake, archive continuity parity",
+    "features": [
+      "FEAT-000007",
+      "FEAT-000012"
+    ],
+    "package_status": "OWNER_APPROVED_EFFECTIVE_ON_AUTHORIZED_PUBLICATION",
+    "prior_approved_distribution": "31387b2f2d94b8eee121ed7366459d2494e40499",
+    "limits": "Official publication and live adopter readback remain open."
+  },
+  "completion_revision": {
+    "baseline": "c3c7e8a420c476100b92e7b6304c635fc6d37efe",
+    "scope": "Consolidated product paths and cumulative qualification; preserve historical and owner authority boundaries.",
+    "checkpoints": {
+      "v0.0.7.5": "fff39b1acc4de5bb642d5ab024147a726b67e5d2",
+      "v0.0.7.6": "200fea26abe4081a1ac33cf9ff1838f25795f5aa",
+      "v0.0.7.7": "1e8737c5fd3760bf7d4e82e780995ab0d28d21e5",
+      "v0.0.7.8": "c3c7e8a420c476100b92e7b6304c635fc6d37efe"
+    },
+    "remaining": [
+      "Rerun exact revised package native qualification after continuing existing license terms; retain original approval as history",
+      "Fresh-agent and clean live adopter witnesses where required; do not infer from fixtures",
+      "Substantive acceptance reconciliation and explicitly authorized publication with public asset readback"
+    ],
+    "catalog_status": "13 ideas and 12 features retained on independent Provenistem; evidence mapping in consolidation guide. No lifecycle closure asserted."
   }
 }

@@ -6,21 +6,21 @@ Turn a repository into a navigable, evidence-linked project guide. README HQ hel
 
 **[Start authoring](README-GUIDE.md)** · [Try the example](#quickstart) · [Adopt README HQ](#install-and-upgrade) · [For agents](#for-coding-agents) · [Verification](#verification-and-evidence) · [BNAI Branch Tools](#bnai-branch-tools)
 
-**Development revision:** v0.0.7.5 · **Intended standalone package:** v0.0.7 · **Reader:** Git + Python 3.11 or newer (CI uses 3.12).
+**Development revision:** v0.0.7.9 · **Intended standalone package:** v0.0.7 · **Reader:** Git + Python 3.11 or newer (CI uses 3.12).
 
 [Version record](VERSION.json) · [Official releases](https://github.com/vixttha/README-HQ/releases) · [Current source checks](https://github.com/vixttha/README-HQ/actions/workflows/readme-hq.yml)
 
-**Current version** · [README HQ v0.0.6](versions/v0.0.6/README.md) (historical documentation archive only). The current development revision is v0.0.7.5; archive version and official package publication are independent.
+**Current version** · [README HQ v0.0.6](versions/v0.0.6/README.md) (historical documentation archive only). The current development revision is v0.0.7.9; archive version and official package publication are independent.
 
-**Source baseline:** [v0.0.7 integrated commit](https://github.com/vixttha/README-HQ/tree/87f61d20778dd6acd7e5d3b135225d25872f8441) passed production qualification. The v0.0.7.5 development revision adds source-facing README construction and improvement guidance on the integrated v0.0.7.4 baseline; it does not change the distribution bytes, package version or terms. Check the official releases page for actual availability; a source commit or successful build alone does not establish publication.
+**Source baseline:** [v0.0.7 integrated commit](https://github.com/vixttha/README-HQ/tree/87f61d20778dd6acd7e5d3b135225d25872f8441) passed production qualification. The v0.0.7.9 candidate consolidates the Author, Learn, Verify and Preserve workflows. The revised package retains PolyForm Strict 1.0.0 and its existing supplemental permissions, effective only upon authorized publication. The intended package version and licensing boundaries are unchanged. Check the official releases page for actual availability; a source commit or successful build alone does not establish publication.
 
 ## Choose your starting point
 
 | I want to… | Start here |
 | --- | --- |
 | Write or improve a README | [Understand the repository and plan a README](README-GUIDE.md#understand-the-repository-before-writing) |
-| Find documentation techniques | [Technique Library v0.1.11](https://github.com/vixttha/README-HQ/tree/792c4647fe7746206acf68627e82adaff1af7013) |
-| Review my repository | [Audit workflow](audits/README.md) |
+| Find documentation techniques | [Selection guide](README-GUIDE.md#select-and-apply-documentation-techniques) · [Technique Library v0.1.11](https://github.com/vixttha/README-HQ/tree/792c4647fe7746206acf68627e82adaff1af7013) |
+| Review my repository | [Audit workflow](audits/README.md) · [Reader and agent verification](README-GUIDE.md#verify-reader-and-agent-journeys) |
 | Try a repeatable example | [Quickstart](#quickstart) |
 | Install in a separate branch | [Install and upgrade](#install-and-upgrade) |
 | Guide a coding agent | [Agent instructions](AGENTS.md) |
@@ -126,7 +126,7 @@ Use the [construction and improvement guide](README-GUIDE.md#construct-or-improv
 
 The upstream repository contains source, historical archives and developer workspaces. Only [the standalone distribution](distribution/README.md) is intended as the installation payload.
 
-**Availability:** use an actual authorized versioned ZIP and its matching SHA-256 file from the [official releases](https://github.com/vixttha/README-HQ/releases). Do not treat a source checkout, draft release or review-only package as authorization to install.
+**Availability:** the revised development package is not yet published. Use an actual authorized versioned ZIP and its matching SHA-256 file from the [official releases](https://github.com/vixttha/README-HQ/releases). Do not treat a source checkout, draft release or review-only package as authorization to install.
 
 1. Select an official release and record its exact source commit and tag. If no authorized release is available, use the source trial instead of installing.
 2. Verify the downloaded ZIP against its matching checksum before extraction. Compare its inventory with `distribution/DISTRIBUTION.json` at the release's exact source commit (see [v0.0.7 baseline inventory](https://github.com/vixttha/README-HQ/blob/87f61d20778dd6acd7e5d3b135225d25872f8441/distribution/DISTRIBUTION.json)).
@@ -198,9 +198,11 @@ For the same reader regression suite used by CI, use:
 python -m unittest discover -s tests -p 'test_readme*.py' -v
 ```
 
-Inspect the receipt, not just a green result. Unchecked observations are not passing checks and are not necessarily broken links. [Source checker](tools/check_readme_hq.py) · [Consolidation evidence](docs/consolidation/README.md)
+Use the [reader and agent journey review](README-GUIDE.md#verify-reader-and-agent-journeys) to distinguish discovery, execution and handoff. Inspect the receipt, not just a green result. Unchecked observations are not passing checks and are not necessarily broken links. [Source checker](tools/check_readme_hq.py) · [Consolidation evidence](docs/consolidation/README.md)
 
 ## Version history and documentation design
+
+For adopter-owned documentation, use the [archive continuity workflow](README-GUIDE.md#preserve-documentation-history-and-continuity) to verify accepted records against a prior reviewed commit. Historical source archives remain separate.
 
 | Line | Where to look |
 | --- | --- |

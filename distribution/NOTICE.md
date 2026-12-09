@@ -1,6 +1,6 @@
 # README HQ v0.0.7 — scope and supplemental permissions
 
-**Owner approved 2026-12-08. Effective only upon authorized publication of the qualified distribution.** Verify the official release, source revision and package checksum; this notice alone does not establish publication. The [standard license](LICENSE) is unchanged. The [exact scope](licensing/APPROVED-SCOPE.json) identifies the covered original material by relative path, mode and Git blob. The licensor grants only rights the licensor actually holds in the designated protectable expression. No rights-holder identity is inferred from Git metadata.
+**Owner-approved terms established 2026-12-08; continued for the v0.0.7.9 development candidate by owner direction to use the same PolyForm Strict approach as BNAI, 2026-12-09. Effective only upon authorized publication of the qualified distribution.** Verify the official release, source revision and package checksum; this notice alone does not establish publication. The [standard license](LICENSE) is unchanged. The [exact scope](licensing/APPROVED-SCOPE.json) identifies the covered original material by relative path, mode and Git blob. The licensor grants only rights the licensor actually holds in the designated protectable expression. No rights-holder identity is inferred from Git metadata.
 
 ## Supplemental dedicated-branch installation permission
 

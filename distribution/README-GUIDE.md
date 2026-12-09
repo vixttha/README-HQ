@@ -13,6 +13,23 @@ Use this local guide with the pinned consumer reader. Start by reading the targe
 
 Use the [Technique Library](https://github.com/vixttha/README-HQ/tree/README-Technique-Library) at a reviewed exact revision when selecting practices; record IDs and rationale. No external companion product is required for manual authoring or local consumer validation.
 
+## Construct and improve a README
+
+Resolve the target's exact commit and applicable instructions. Inspect real entry points, dependencies, capabilities, tests and release evidence. Separate source observations, verified behavior, plans and unknown claims. Identify the reader's first useful task and success signal.
+
+For a new page, write the real purpose, prerequisites, first action, expected result, relevant next steps, support and terms. For an existing page, compare the original and candidate reader routes; retain accurate content, working links, branding, notices and examples. Repair the underlying reader problem rather than impose a template. Use relative links within the checkout and immutable source links for other revisions.
+
+When useful, consult the [pinned library v0.1.11](https://github.com/vixttha/README-HQ/tree/792c4647fe7746206acf68627e82adaff1af7013). Choose one technique for one gap, a combination for a reader journey or adapt a preset for broader needs. Resolve active steps in order, omit overlaps and irrelevant practices, retain selected IDs, exact library and target commits, rationale and observed outcome. The library is optional. The [public learning intake](learning/README.md) supports all three selection types; never share private evidence.
+
+Compare original and committed candidate from the package root:
+
+```sh
+python tools/check_readme_hq.py --repo TARGET_GIT_ROOT --ref ORIGINAL_SHA --receipt before.json
+python tools/check_readme_hq.py --repo TARGET_GIT_ROOT --ref CANDIDATE_SHA --receipt after.json
+```
+
+Use `--draft` only for tracked working-tree content. Commit new files on the authorized working branch before exact-revision checks. Distinguish discovery, advertised action execution and agent handoff. Linking to instructions does not prove a fresh-agent trial; unrelated command success does not prove the advertised action. Verify actual claims and visual presentation independently.
+
 ## First action
 
 From the package root, with Git and Python 3.11 or newer:
@@ -36,11 +53,13 @@ A first-action spec is JSON with the full target `commit`, an `argv` array, and 
 
 ## Maintain adopter-owned history
 
-Keep a separate adopter-owned README workspace. Use [the archive starter](templates/README.md) to distinguish working drafts, accepted archives and published homepages. Do not copy foreign records or merge the toolkit branch into product source. For adopter-owned frozen archives, follow the [archive verifier instructions](templates/README.md#verify-frozen-archives) to check the exact committed inventory and byte digests. Archive authoring remains manual; the verifier does not authenticate owner approval, remote publication or continuity against earlier accepted commits. The inherited historical provenance checks and rebuilding historical Graphify maps remain upstream-only.
+Keep a separate adopter-owned README workspace. Use [the archive starter](templates/README.md) to distinguish working drafts, accepted archives and published homepages. Do not copy foreign records or merge the toolkit branch into product source. For adopter-owned frozen archives, follow the [archive verifier instructions](templates/README.md#verify-frozen-archives) to check the exact committed inventory and byte digests. Archive authoring remains manual; the verifier does not authenticate owner approval or remote publication. Without an explicit prior commit it checks only the selected archive inventory and bytes. Use `python tools/check_archive.py --repo TARGET_DOCS_ROOT --ref CANDIDATE_SHA --previous PRIOR_ACCEPTED_SHA` to compare a committed archive with its reviewed ancestor. It detects changed or removed prior records, including rehashed replacements, and permits new versions and recording publication of accepted versions. Owner authority and remote publication remain independent. The inherited historical provenance checks and rebuilding historical Graphify maps remain upstream-only.
 
 Use the project’s actual name and approved visual identity. Do not invent a logo, mascot, wordmark or other branding. Keep companion products out of illustrative dependency diagrams. When the target has independent BNAI branch tools, list the actual durable branch names, verified local branch destinations and responsibilities in a separate directory; do not imply runtime dependency or write authority. Omit absent, retired and temporary review branches from the active directory.
 
 ## Install on a dedicated target branch
+
+The revised package retains the existing license and supplemental permissions, effective upon authorized publication. Do not install or redistribute a development candidate as an approved release.
 
 Use the reviewed full source SHA, not a moving branch tip. Before copying or publishing files, confirm that applicable reuse terms authorize the installation. A trial or review-only licensing draft grants no additional rights. Verify an official published release and its exact source tag and checksum before installation; until then, use a separate authorized source checkout for read-only audits.
 
