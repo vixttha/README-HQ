@@ -1,0 +1,34 @@
+<!-- catalog
+{
+  "title": "Document accessible name alignment with visible control text",
+  "summary": "State the expected accessible name and compare it with visible text.",
+  "tasks": [
+    "verification"
+  ],
+  "tags": [
+    "wcag-interaction",
+    "research-expansion",
+    "expansion-v018"
+  ],
+  "aliases": [],
+  "evidence": "unverified",
+  "status": "active",
+  "use_when": "A control has visible and programmatic labels."
+}
+-->
+
+# Document accessible name alignment with visible control text
+
+**Use when.** A control has visible and programmatic labels.
+
+**Problem.** Voice users cannot activate controls when names diverge.
+
+**Practice.** State the expected accessible name and compare it with visible text.
+
+**Example (illustrative).** A Save control exposes an accessible name containing Save.
+
+**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+
+**Result to check.** Inspect the accessibility tree and voice interaction.
+
+**Evidence.** [Primary research lead](https://www.w3.org/TR/WCAG22/). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.

@@ -1,0 +1,34 @@
+<!-- catalog
+{
+  "title": "Explain incremental rebuild equivalence expectations",
+  "summary": "State supported equivalence assumptions and known exceptions.",
+  "tasks": [
+    "handoff"
+  ],
+  "tags": [
+    "dbt-history",
+    "research-expansion",
+    "expansion-v018"
+  ],
+  "aliases": [],
+  "evidence": "unverified",
+  "status": "active",
+  "use_when": "An incremental transformation processes changed inputs."
+}
+-->
+
+# Explain incremental rebuild equivalence expectations
+
+**Use when.** An incremental transformation processes changed inputs.
+
+**Problem.** Readers assume repeated runs equal a complete rebuild.
+
+**Practice.** State supported equivalence assumptions and known exceptions.
+
+**Example (illustrative).** Late updates are included through the documented policy.
+
+**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+
+**Result to check.** Compare fixture incremental output with a full rebuild.
+
+**Evidence.** [Primary research lead](https://docs.getdbt.com/best-practices/how-we-handle-cdc/2-choosing-incremental-or-snapshots). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.

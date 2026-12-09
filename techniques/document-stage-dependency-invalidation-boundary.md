@@ -1,0 +1,34 @@
+<!-- catalog
+{
+  "title": "Document stage dependency invalidation boundary",
+  "summary": "List dependency files and relevant parameters explicitly.",
+  "tasks": [
+    "handoff"
+  ],
+  "tags": [
+    "dvc-pipeline",
+    "research-expansion",
+    "expansion-v018"
+  ],
+  "aliases": [],
+  "evidence": "unverified",
+  "status": "active",
+  "use_when": "A pipeline tracks declared inputs."
+}
+-->
+
+# Document stage dependency invalidation boundary
+
+**Use when.** A pipeline tracks declared inputs.
+
+**Problem.** Changing an undeclared input does not invalidate the stage.
+
+**Practice.** List dependency files and relevant parameters explicitly.
+
+**Example (illustrative).** Training depends on a dataset and a configuration key.
+
+**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+
+**Result to check.** Modify a test dependency and inspect reproduction planning.
+
+**Evidence.** [Primary research lead](https://doc.dvc.org/user-guide/project-structure/dvcyaml-files). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.

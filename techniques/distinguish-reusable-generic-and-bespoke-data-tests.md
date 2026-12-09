@@ -1,0 +1,34 @@
+<!-- catalog
+{
+  "title": "Distinguish reusable generic and bespoke data tests",
+  "summary": "Explain generic parameters versus standalone SQL tests.",
+  "tasks": [
+    "verification"
+  ],
+  "tags": [
+    "dbt-tests",
+    "research-expansion",
+    "expansion-v018"
+  ],
+  "aliases": [],
+  "evidence": "unverified",
+  "status": "active",
+  "use_when": "A transformation project supports multiple test forms."
+}
+-->
+
+# Distinguish reusable generic and bespoke data tests
+
+**Use when.** A transformation project supports multiple test forms.
+
+**Problem.** Contributors place specialized assertions in reusable declarations incorrectly.
+
+**Practice.** Explain generic parameters versus standalone SQL tests.
+
+**Example (illustrative).** A reusable not-null test differs from a custom cross-table rule.
+
+**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+
+**Result to check.** Run both tests against fixture data.
+
+**Evidence.** [Primary research lead](https://docs.getdbt.com/docs/build/data-tests). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.

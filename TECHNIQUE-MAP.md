@@ -1235,3 +1235,109 @@ Search titles and aliases before adding an entry. Reuse the existing record ID w
 - [Map addressable profile to content hosting environment](techniques/map-addressable-profile-to-content-hosting-environment.md) — Identify profile, resolved paths and environment.
 - [Publish content catalog compatibility boundary](techniques/publish-content-catalog-compatibility-boundary.md) — State the supported relationship between player and content versions.
 - [Distinguish local and remote game content availability](techniques/distinguish-local-and-remote-game-content-availability.md) — Label offline-capable features and network-dependent content.
+
+## v0.1.8 data contracts, reproducibility and accessibility research expansion
+
+### json schema object
+
+- [Distinguish declared properties from required properties](techniques/distinguish-declared-properties-from-required-properties.md) — Show the required set separately from supported optional keys.
+- [Document unknown object property handling](techniques/document-unknown-object-property-handling.md) — State the additional-property policy and illustrate rejection or acceptance.
+- [Explain pattern based object keys](techniques/explain-pattern-based-object-keys.md) — Show accepted key patterns and representative counterexamples.
+- [Describe conditional property dependencies](techniques/describe-conditional-property-dependencies.md) — Explain required companion fields when a trigger property is present.
+- [Separate object cardinality from field presence](techniques/separate-object-cardinality-from-field-presence.md) — List count limits and required names independently.
+
+### json schema composition
+
+- [Distinguish exclusive and inclusive schema alternatives](techniques/distinguish-exclusive-and-inclusive-schema-alternatives.md) — Describe whether overlapping matches are permitted.
+- [Explain intersection rather than schema inheritance](techniques/explain-intersection-rather-than-schema-inheritance.md) — Show that all applicable constraints must pass.
+- [Document negated schema exclusions](techniques/document-negated-schema-exclusions.md) — Show the excluded instance and an accepted counterpart.
+
+### json schema annotations
+
+- [Distinguish schema default annotation from automatic assignment](techniques/distinguish-schema-default-annotation-from-automatic-assignment.md) — Explain whether the application actually applies defaults.
+- [Separate read only schema annotation from access enforcement](techniques/separate-read-only-schema-annotation-from-access-enforcement.md) — Explain annotation meaning and independently enforced write policy.
+- [Label illustrative schema examples as nonexhaustive](techniques/label-illustrative-schema-examples-as-nonexhaustive.md) — Distinguish examples from constraints and enumerated values.
+
+### hypothesis replay
+
+- [Preserve minimized property test counterexample](techniques/preserve-minimized-property-test-counterexample.md) — Record the smallest reported failing input as a regression fixture.
+- [Distinguish generated case cache from durable regression fixture](techniques/distinguish-generated-case-cache-from-durable-regression-fixture.md) — Document cache reuse and a committed explicit reproduction separately.
+- [Explain replay token version dependence](techniques/explain-replay-token-version-dependence.md) — State relevant framework version and preserve a human-readable input when possible.
+
+### coverage branch
+
+- [Differentiate executed statements from traversed branches](techniques/differentiate-executed-statements-from-traversed-branches.md) — Label statement and branch coverage independently.
+- [Document structurally partial branch treatment](techniques/document-structurally-partial-branch-treatment.md) — Explain the specific unreachable transition and justification for exclusions.
+- [Explain branch report missing destination notation](techniques/explain-branch-report-missing-destination-notation.md) — Describe how to read a missing edge and map it to behavior.
+
+### coverage context
+
+- [Attribute coverage to execution context](techniques/attribute-coverage-to-execution-context.md) — Explain context labels and the context-specific report route.
+- [Distinguish static and dynamic coverage context](techniques/distinguish-static-and-dynamic-coverage-context.md) — Document the chosen context dimensions.
+- [Document coverage context retention when merging](techniques/document-coverage-context-retention-when-merging.md) — Describe retained labels and compatible collection settings.
+
+### airflow runs
+
+- [Separate workflow data interval from wall clock execution](techniques/separate-workflow-data-interval-from-wall-clock-execution.md) — Document interval start and end independently from actual run time.
+- [Explain historical interval catchup behavior](techniques/explain-historical-interval-catchup-behavior.md) — State catchup configuration and expected interval creation.
+- [Describe explicit backfill scope](techniques/describe-explicit-backfill-scope.md) — Document the selected interval range and side-effect expectations.
+- [Differentiate DAG run result from every task result](techniques/differentiate-dag-run-result-from-every-task-result.md) — Explain terminal-state aggregation and review relevant task states.
+
+### airflow pools
+
+- [Map workflow task pools to constrained resources](techniques/map-workflow-task-pools-to-constrained-resources.md) — Document pool assignment and protected resource.
+- [Explain weighted pool slot consumption](techniques/explain-weighted-pool-slot-consumption.md) — Show slot weight for expensive tasks.
+- [Document deferred task slot accounting](techniques/document-deferred-task-slot-accounting.md) — State whether deferred tasks count in the pool.
+
+### dbt tests
+
+- [Explain failing row semantics of data tests](techniques/explain-failing-row-semantics-of-data-tests.md) — Describe that returned rows identify violating records.
+- [Distinguish reusable generic and bespoke data tests](techniques/distinguish-reusable-generic-and-bespoke-data-tests.md) — Explain generic parameters versus standalone SQL tests.
+- [Document data test warning versus failure threshold](techniques/document-data-test-warning-versus-failure-threshold.md) — State configured thresholds and pipeline treatment.
+- [Publish relationship test null handling](techniques/publish-relationship-test-null-handling.md) — Document null policy and separate required-value check.
+
+### dbt history
+
+- [Differentiate current state model from historical snapshot](techniques/differentiate-current-state-model-from-historical-snapshot.md) — Label current-state and history-preserving outputs.
+- [Document historical row validity intervals](techniques/document-historical-row-validity-intervals.md) — Explain validity columns and current-row convention.
+- [Explain incremental rebuild equivalence expectations](techniques/explain-incremental-rebuild-equivalence-expectations.md) — State supported equivalence assumptions and known exceptions.
+
+### xarray io
+
+- [Distinguish encoded scientific values from decoded values](techniques/distinguish-encoded-scientific-values-from-decoded-values.md) — Describe scale and offset metadata and decoded units.
+- [Document nonstandard calendar interpretation](techniques/document-nonstandard-calendar-interpretation.md) — Name calendar and compatible decoding route.
+- [Explain scientific missing value encoding](techniques/explain-scientific-missing-value-encoding.md) — State fill-value convention and decoded representation.
+- [Separate storage chunk layout from computation chunk layout](techniques/separate-storage-chunk-layout-from-computation-chunk-layout.md) — Document on-disk chunks and in-memory task chunks separately.
+- [Publish dataset group selection path](techniques/publish-dataset-group-selection-path.md) — Name the group path used by each example.
+
+### dvc pipeline
+
+- [Separate pipeline declaration from resolved execution lock](techniques/separate-pipeline-declaration-from-resolved-execution-lock.md) — Identify editable stage declarations and resolved lock records.
+- [Document stage dependency invalidation boundary](techniques/document-stage-dependency-invalidation-boundary.md) — List dependency files and relevant parameters explicitly.
+- [Explain parameter key granularity in pipelines](techniques/explain-parameter-key-granularity-in-pipelines.md) — Document tracked parameter keys per stage.
+- [Distinguish cached pipeline outputs from persistent outputs](techniques/distinguish-cached-pipeline-outputs-from-persistent-outputs.md) — State output options and their lifecycle implications.
+
+### wcag focus
+
+- [Show keyboard focus visibility under fixed overlays](techniques/show-keyboard-focus-visibility-under-fixed-overlays.md) — Document a keyboard test for controls near viewport boundaries.
+- [Record focus visibility at zoomed layouts](techniques/record-focus-visibility-at-zoomed-layouts.md) — Include zoom and viewport conditions in the accessibility report.
+
+### wcag status
+
+- [Document assistive announcement of asynchronous results](techniques/document-assistive-announcement-of-asynchronous-results.md) — Describe expected announcement and test with supported assistive software.
+- [Distinguish status announcement from dialog focus movement](techniques/distinguish-status-announcement-from-dialog-focus-movement.md) — Document whether feedback preserves focus or opens an interactive dialog.
+
+### wcag interaction
+
+- [Document pointer drag alternative for essential operations](techniques/document-pointer-drag-alternative-for-essential-operations.md) — Show the supported non-drag path and its limitations.
+- [Publish text resizing behavior without content loss](techniques/publish-text-resizing-behavior-without-content-loss.md) — Specify the text resizing test and check clipped content.
+- [Document accessible name alignment with visible control text](techniques/document-accessible-name-alignment-with-visible-control-text.md) — State the expected accessible name and compare it with visible text.
+- [Describe noncolor indication of validation errors](techniques/describe-noncolor-indication-of-validation-errors.md) — Show accompanying text or another meaningful indicator.
+- [Document accessible authentication alternative availability](techniques/document-accessible-authentication-alternative-availability.md) — List supported accessible authentication routes without claiming universal compliance.
+- [Explain input assistance error correction route](techniques/explain-input-assistance-error-correction-route.md) — Show the correction message and required format.
+- [Document keyboard shortcut remapping scope](techniques/document-keyboard-shortcut-remapping-scope.md) — Explain disablement, remapping or focus-specific behavior where supported.
+
+### schema dialect
+
+- [Publish JSON Schema dialect identifier](techniques/publish-json-schema-dialect-identifier.md) — State the dialect and compatible validator configuration.
+- [Distinguish custom schema vocabulary support from general validation](techniques/distinguish-custom-schema-vocabulary-support-from-general-validation.md) — Identify the extension and validator that implements it.

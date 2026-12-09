@@ -1,0 +1,154 @@
+{
+  "version": "v0.1.8",
+  "previous": "v0.1.7",
+  "status": "candidate",
+  "baseline_commit": "96502fc8e93b32f1091046ec9d801279224e46e3",
+  "scope": "Data contracts, scientific reproducibility, testing, workflow orchestration and accessibility.",
+  "counts": {
+    "techniques": 861,
+    "combinations": 107,
+    "presets": 31,
+    "total": 999
+  },
+  "new_technique_ids": [
+    "distinguish-declared-properties-from-required-properties",
+    "document-unknown-object-property-handling",
+    "explain-pattern-based-object-keys",
+    "describe-conditional-property-dependencies",
+    "separate-object-cardinality-from-field-presence",
+    "distinguish-exclusive-and-inclusive-schema-alternatives",
+    "explain-intersection-rather-than-schema-inheritance",
+    "document-negated-schema-exclusions",
+    "distinguish-schema-default-annotation-from-automatic-assignment",
+    "separate-read-only-schema-annotation-from-access-enforcement",
+    "label-illustrative-schema-examples-as-nonexhaustive",
+    "preserve-minimized-property-test-counterexample",
+    "distinguish-generated-case-cache-from-durable-regression-fixture",
+    "explain-replay-token-version-dependence",
+    "differentiate-executed-statements-from-traversed-branches",
+    "document-structurally-partial-branch-treatment",
+    "explain-branch-report-missing-destination-notation",
+    "attribute-coverage-to-execution-context",
+    "distinguish-static-and-dynamic-coverage-context",
+    "document-coverage-context-retention-when-merging",
+    "separate-workflow-data-interval-from-wall-clock-execution",
+    "explain-historical-interval-catchup-behavior",
+    "describe-explicit-backfill-scope",
+    "differentiate-dag-run-result-from-every-task-result",
+    "map-workflow-task-pools-to-constrained-resources",
+    "explain-weighted-pool-slot-consumption",
+    "document-deferred-task-slot-accounting",
+    "explain-failing-row-semantics-of-data-tests",
+    "distinguish-reusable-generic-and-bespoke-data-tests",
+    "document-data-test-warning-versus-failure-threshold",
+    "publish-relationship-test-null-handling",
+    "differentiate-current-state-model-from-historical-snapshot",
+    "document-historical-row-validity-intervals",
+    "explain-incremental-rebuild-equivalence-expectations",
+    "distinguish-encoded-scientific-values-from-decoded-values",
+    "document-nonstandard-calendar-interpretation",
+    "explain-scientific-missing-value-encoding",
+    "separate-storage-chunk-layout-from-computation-chunk-layout",
+    "publish-dataset-group-selection-path",
+    "separate-pipeline-declaration-from-resolved-execution-lock",
+    "document-stage-dependency-invalidation-boundary",
+    "explain-parameter-key-granularity-in-pipelines",
+    "distinguish-cached-pipeline-outputs-from-persistent-outputs",
+    "show-keyboard-focus-visibility-under-fixed-overlays",
+    "record-focus-visibility-at-zoomed-layouts",
+    "document-assistive-announcement-of-asynchronous-results",
+    "distinguish-status-announcement-from-dialog-focus-movement",
+    "document-pointer-drag-alternative-for-essential-operations",
+    "publish-text-resizing-behavior-without-content-loss",
+    "document-accessible-name-alignment-with-visible-control-text",
+    "describe-noncolor-indication-of-validation-errors",
+    "document-accessible-authentication-alternative-availability",
+    "explain-input-assistance-error-correction-route",
+    "document-keyboard-shortcut-remapping-scope",
+    "publish-json-schema-dialect-identifier",
+    "distinguish-custom-schema-vocabulary-support-from-general-validation"
+  ],
+  "research_families": [
+    {
+      "tag": "json-schema-object",
+      "source": "https://json-schema.org/understanding-json-schema/reference/object",
+      "count": 5
+    },
+    {
+      "tag": "json-schema-composition",
+      "source": "https://json-schema.org/understanding-json-schema/reference/combining",
+      "count": 3
+    },
+    {
+      "tag": "json-schema-annotations",
+      "source": "https://json-schema.org/understanding-json-schema/reference/annotations",
+      "count": 3
+    },
+    {
+      "tag": "hypothesis-replay",
+      "source": "https://hypothesis.readthedocs.io/en/latest/tutorial/replaying-failures.html",
+      "count": 3
+    },
+    {
+      "tag": "coverage-branch",
+      "source": "https://coverage.readthedocs.io/en/latest/branch.html",
+      "count": 3
+    },
+    {
+      "tag": "coverage-context",
+      "source": "https://coverage.readthedocs.io/en/latest/contexts.html",
+      "count": 3
+    },
+    {
+      "tag": "airflow-runs",
+      "source": "https://airflow.apache.org/docs/apache-airflow/stable/core-concepts/dag-run.html",
+      "count": 4
+    },
+    {
+      "tag": "airflow-pools",
+      "source": "https://airflow.apache.org/docs/apache-airflow/stable/administration-and-deployment/pools.html",
+      "count": 3
+    },
+    {
+      "tag": "dbt-tests",
+      "source": "https://docs.getdbt.com/docs/build/data-tests",
+      "count": 4
+    },
+    {
+      "tag": "dbt-history",
+      "source": "https://docs.getdbt.com/best-practices/how-we-handle-cdc/2-choosing-incremental-or-snapshots",
+      "count": 3
+    },
+    {
+      "tag": "xarray-io",
+      "source": "https://docs.xarray.dev/en/stable/user-guide/io.html",
+      "count": 5
+    },
+    {
+      "tag": "dvc-pipeline",
+      "source": "https://doc.dvc.org/user-guide/project-structure/dvcyaml-files",
+      "count": 4
+    },
+    {
+      "tag": "wcag-focus",
+      "source": "https://www.w3.org/WAI/WCAG22/Understanding/focus-not-obscured-enhanced",
+      "count": 2
+    },
+    {
+      "tag": "wcag-status",
+      "source": "https://www.w3.org/WAI/WCAG21/Understanding/status-messages.html",
+      "count": 2
+    },
+    {
+      "tag": "wcag-interaction",
+      "source": "https://www.w3.org/TR/WCAG22/",
+      "count": 7
+    },
+    {
+      "tag": "schema-dialect",
+      "source": "https://json-schema.org/understanding-json-schema/reference/schema",
+      "count": 2
+    }
+  ],
+  "evidence": "Research-informed original proposals; target-specific effectiveness and complete semantic distinctness are unverified."
+}
