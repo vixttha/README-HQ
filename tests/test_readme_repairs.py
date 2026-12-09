@@ -80,7 +80,7 @@ class ReaderTests(unittest.TestCase):
 
         home = ("# Demo\n\nA small tool that prints a readiness message.\n\n"
                 "[Agent instructions](AGENTS.md#verify)\n\n## Quickstart\n\n"
-                "[Start guide](guide.md#start)\n\n```sh\npython run.py\n```\n")
+                "[Open start guide](guide.md#start)\n\n```sh\npython run.py\n```\n")
         for broken in (False, True):
             guide = "# Start\n\n[Details](missing.md)\n" if broken else "# Start\n\nExpect ready.\n"
             files = {"README.md": home, "guide.md": guide, "run.py": "print('ready')\n",
