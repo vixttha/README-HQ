@@ -1027,7 +1027,7 @@
     "source_reference_reviews": 18,
     "source_review_complete": false,
     "semantic_review_complete": false,
-    "license": "unresolved; owner-approved prior integration retained licensing scope unchanged; no standalone reuse grant",
+    "license": "Owner-approved PolyForm Strict 1.0.0 for original owner-held library material, with separate independent README application permission in README.md; existing third-party rights and prior grants preserved.",
     "additional_problem_rewrites": 199,
     "family_specific_limit_rewrites": 199,
     "canonical_guidance_reconciled": 3,
@@ -1176,7 +1176,7 @@
         "branch_protection": "reported disabled; admin endpoint 403; ruleset readback unavailable; activation not performed"
       },
       "licensing": {
-        "status": "unresolved",
+        "status": "implemented on development candidate",
         "proposal": "separate prospective owner-held library scope; preserve prior and third-party terms; determine reference-only versus additional copy/adaptation/hosting rights",
         "reviewed_tree_scope": {
           "reference_candidate": "71cd247144ea304ec0884f3424129864f26d56c9",
@@ -1188,7 +1188,13 @@
           "workflow_files": 1,
           "root_guidance_files": 4,
           "qualification": "Path-class inventory only; not an ownership/title attestation or operative license; refresh exact scope for the final candidate."
-        }
+        },
+        "approval_date": "2026-12-09",
+        "license_id": "PolyForm-Strict-1.0.0",
+        "license_path": "LICENSE",
+        "scope_and_separate_permission": "README.md#license-and-independent-readme-use",
+        "scope": "Original owner-held library material only; independent README application permitted; no library redistribution or additional tooling modification rights; third-party terms, statutory rights and prior grants preserved.",
+        "ownership_limit": "No independent title attestation; grant applies only to rights held by owner."
       },
       "coderabbit": {
         "status": "blocked by provider file-count limit; no review ran",
