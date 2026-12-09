@@ -275,6 +275,31 @@ class CatalogTests(unittest.TestCase):
             self.assertGreaterEqual(len(ids), 2)
             self.assertEqual(len(ids), len(set(ids)))
 
+    def test_research_expansion_roster(self):
+        source = SCRIPT.parent.parent
+        manifest_path = source / "versions" / "v0.1.3.json"
+        if not manifest_path.is_file():
+            self.skipTest("research expansion not present")
+        manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+        for name in ("techniques", "combinations", "presets", "versions"):
+            shutil.copytree(source / name, self.root / name)
+        self.invoke("build")
+        self.invoke("check")
+        records = json.loads((self.root / "catalog/index.json").read_text(encoding="utf-8"))["records"]
+        by_id = {r["id"]: r for r in records}
+        new_ids = manifest["new_technique_ids"]
+        self.assertEqual(len(new_ids), 299)
+        self.assertEqual(len(set(new_ids)), 299)
+        self.assertTrue(all(by_id[i]["kind"] == "technique" and by_id[i]["status"] == "active"
+                            and by_id[i]["evidence"] == "unverified" for i in new_ids))
+        self.assertGreaterEqual(sum(r["kind"] == "technique" for r in records), 500)
+        self.assertEqual(self.search("--tag", "research-expansion", "--kind", "technique")["total"], 299)
+        for identity in new_ids:
+            body = (self.root / by_id[identity]["path"]).read_text(encoding="utf-8")
+            for heading in ("**Use when.**", "**Problem.**", "**Practice.**",
+                            "**Example (illustrative).**", "**Limits.**", "**Result to check.**", "**Evidence.**"):
+                self.assertIn(heading, body, identity)
+
 
 if __name__ == "__main__":
     unittest.main()

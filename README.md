@@ -4,7 +4,7 @@ A field guide to reusable README techniques. Find a technique for a reader task,
 
 ## Version and scope
 
-**Development candidate:** [v0.1.3](versions/v0.1.3.json) — 401 techniques, 107 combinations, 31 presets. [Version history](versions/README.md). This catalog is independently versioned from README HQ. Its knowledge records and search tools require no README HQ installation, AI provider, or other companion product.
+**Development candidate:** [v0.1.3](versions/v0.1.3.json) — 500 techniques, 107 combinations, 31 presets. [Version history](versions/README.md). This catalog is independently versioned from README HQ. Its knowledge records and search tools require no README HQ installation, AI provider, or other companion product.
 
 Use the [project examples](examples/README.md) to see how to select and adapt practices. The examples are source inspections, not claims of execution in those other projects.
 
@@ -39,6 +39,10 @@ The design is reusable guidance, not evidence that a specific project's product 
 ## Specialist design families
 
 The [v0.1.2 expansion](versions/v0.1.2.json) adds 35 individual practices, 35 reader-task combinations and 12 project presets across APIs, infrastructure modules, web and mobile apps, Kubernetes, containers, supply-chain evidence, CI, governance and model hosting. Browse by `--tag specialist` or search for a project type. These records are independent proposals with source leads, not imported records from the unavailable deep-research archive.
+
+## Expanded research families
+
+The [v0.1.3 candidate](versions/v0.1.3.json) adds 299 original, research-informed technique records in 30 subject families. Search `--tag research-expansion` or a subject tag such as `embedded`, `browser-testing`, or `internationalization`. Each record describes a use condition, practice, illustrative example, limits, and target-specific result to check. Source leads are not independently verified reader outcomes. The unavailable 840-record research archive is not imported or counted.
 
 ## Find and learn a technique
 

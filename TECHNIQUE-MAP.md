@@ -553,3 +553,132 @@ Search titles and aliases before adding an entry. Reuse the existing record ID w
 - [Document repository template designation](techniques/document-repository-template-designation.md) — A host offers a template creation route.
 - [Distinguish repository fork identity from upstream identity](techniques/distinguish-repository-fork-identity-from-upstream-identity.md) — A repository is a fork or derivative workspace.
 - [Document repository feature availability](techniques/document-repository-feature-availability.md) — A README routes users to host-specific repository features.
+
+## Documentation practices: telemetry
+
+- [Distinguish observability signal purposes](techniques/distinguish-observability-signal-purposes.md) — A product emits metrics, logs and traces.
+- [Document telemetry resource identity](techniques/document-telemetry-resource-identity.md) — An observability backend receives data from several service instances.
+- [Explain trace context propagation boundaries](techniques/explain-trace-context-propagation-boundaries.md) — A request crosses several services.
+- [Distinguish instrumentation and telemetry export](techniques/distinguish-instrumentation-and-telemetry-export.md) — Code is instrumented independently of its configured destination.
+- [Document telemetry transport and endpoint identity](techniques/document-telemetry-transport-and-endpoint-identity.md) — An exporter accepts multiple transport configurations.
+- [Document trace sampling interpretation](techniques/document-trace-sampling-interpretation.md) — A trace pipeline retains only a subset of events.
+- [Identify telemetry attribute redaction boundary](techniques/identify-telemetry-attribute-redaction-boundary.md) — An observability pipeline filters sensitive attributes.
+- [Document telemetry delivery failure behavior](techniques/document-telemetry-delivery-failure-behavior.md) — An application can continue while its telemetry destination fails.
+- [Explain trace span relationship semantics](techniques/explain-trace-span-relationship-semantics.md) — A trace depicts operations related by parentage or links.
+- [Document correlation identifiers in reader support routes](techniques/document-correlation-identifiers-in-reader-support-routes.md) — A support workflow uses request or trace identifiers.
+
+## Documentation practices: metrics
+
+- [Distinguish counters from gauges in examples](techniques/distinguish-counters-from-gauges-in-examples.md) — A monitoring guide exposes values with different accumulation semantics.
+- [Document histogram bucket interpretation](techniques/document-histogram-bucket-interpretation.md) — A latency metric exposes bucket counts.
+- [Explain metric label cardinality boundaries](techniques/explain-metric-label-cardinality-boundaries.md) — A metric has labels whose value space affects resource usage.
+- [Document metric reset behavior](techniques/document-metric-reset-behavior.md) — An accumulating metric can reset when its process restarts.
+- [State the denominator of a derived error rate](techniques/state-the-denominator-of-a-derived-error-rate.md) — A dashboard computes a ratio from several metrics.
+- [Distinguish absent and zero metric values](techniques/distinguish-absent-and-zero-metric-values.md) — A metrics query may return no series.
+- [Name the metric aggregation window](techniques/name-the-metric-aggregation-window.md) — A dashboard reports time-dependent aggregates.
+- [Document metric collection endpoint access](techniques/document-metric-collection-endpoint-access.md) — A metrics endpoint exposes operational data.
+- [Document batch job completion freshness](techniques/document-batch-job-completion-freshness.md) — A scheduled job exposes an operational timestamp.
+- [Distinguish alert condition from incident conclusion](techniques/distinguish-alert-condition-from-incident-conclusion.md) — A monitoring alert evaluates a threshold.
+
+## Documentation practices: session-security
+
+- [Document session idle and absolute lifetime](techniques/document-session-idle-and-absolute-lifetime.md) — A product uses time-limited authenticated sessions.
+- [Explain logout invalidation scope](techniques/explain-logout-invalidation-scope.md) — A user can sign out of one or multiple sessions.
+- [Document session renewal events](techniques/document-session-renewal-events.md) — A service replaces session identifiers during particular transitions.
+- [Document simultaneous session policy](techniques/document-simultaneous-session-policy.md) — A service permits or restricts concurrent signed-in sessions.
+- [Distinguish session cookie transport protections](techniques/distinguish-session-cookie-transport-protections.md) — A service relies on cookie-based authentication.
+- [Document authentication state boundaries between origins](techniques/document-authentication-state-boundaries-between-origins.md) — A web product uses multiple origins or domains.
+- [Explain role change and session refresh behavior](techniques/explain-role-change-and-session-refresh-behavior.md) — A user's privileges may change during an existing session.
+- [Document session revocation evidence](techniques/document-session-revocation-evidence.md) — A user or administrator can revoke a session.
+- [Separate authentication and resource authorization examples](techniques/separate-authentication-and-resource-authorization-examples.md) — A signed-in reader may lack permission for a resource.
+- [Describe session recovery after credential changes](techniques/describe-session-recovery-after-credential-changes.md) — A product supports password or credential updates.
+
+## Documentation practices: security-logging
+
+- [Separate security event and application log purposes](techniques/separate-security-event-and-application-log-purposes.md) — A system produces logs for several audiences.
+- [Document security log event schema](techniques/document-security-log-event-schema.md) — A security log is consumed by operators or tooling.
+- [Document security event time basis](techniques/document-security-event-time-basis.md) — Security records may originate in different clocks or time zones.
+- [Distinguish security event occurrence from ingestion time](techniques/distinguish-security-event-occurrence-from-ingestion-time.md) — A log collector receives events after their original occurrence.
+- [Document audit log actor identity scope](techniques/document-audit-log-actor-identity-scope.md) — An audit record names an actor that may be a service or person.
+- [Explain audit action outcome semantics](techniques/explain-audit-action-outcome-semantics.md) — An audit event may record an attempt rather than a completed change.
+- [Document log retention and deletion scope](techniques/document-log-retention-and-deletion-scope.md) — Operational logs are kept for a configured duration.
+- [Document log rotation and active file identity](techniques/document-log-rotation-and-active-file-identity.md) — A logging system rotates files during operation.
+- [Explain logging failure observability](techniques/explain-logging-failure-observability.md) — An application may fail to persist or deliver a log.
+- [Document log access role boundaries](techniques/document-log-access-role-boundaries.md) — Logs can expose sensitive operational context.
+
+## Documentation practices: test-design
+
+- [Document test fixture lifetime](techniques/document-test-fixture-lifetime.md) — A test suite reuses setup across tests.
+- [Describe fixture teardown responsibility](techniques/describe-fixture-teardown-responsibility.md) — A test allocates resources that must be released.
+- [Document test fixture dependency graph](techniques/document-test-fixture-dependency-graph.md) — Several fixtures depend on other setup components.
+- [Explain parameterized case identity](techniques/explain-parameterized-case-identity.md) — One test definition expands into several cases.
+- [Document test collection versus execution](techniques/document-test-collection-versus-execution.md) — A framework discovers tests before running them.
+- [Explain expected-failure versus skipped tests](techniques/explain-expected-failure-versus-skipped-tests.md) — A suite marks known failures or inapplicable tests.
+- [Document test marker selection](techniques/document-test-marker-selection.md) — A suite groups tests by task or cost.
+- [Document test setup failure scope](techniques/document-test-setup-failure-scope.md) — A fixture setup fails before the test body runs.
+- [Separate generated test inputs from fixture expectations](techniques/separate-generated-test-inputs-from-fixture-expectations.md) — A suite generates inputs dynamically.
+- [Document test configuration override location](techniques/document-test-configuration-override-location.md) — A test suite can use command-line and stored configuration.
+
+## Documentation practices: browser-testing
+
+- [Document browser test project identity](techniques/document-browser-test-project-identity.md) — A browser test suite defines multiple named configurations.
+- [Separate browser engine and branded browser channel](techniques/separate-browser-engine-and-branded-browser-channel.md) — A browser runner can target engines or specific browser channels.
+- [Document device emulation scope](techniques/document-device-emulation-scope.md) — A browser test emulates device characteristics.
+- [Document authenticated browser state reuse](techniques/document-authenticated-browser-state-reuse.md) — A test can load retained authentication state.
+- [Distinguish browser setup project and reader journey](techniques/distinguish-browser-setup-project-and-reader-journey.md) — A test configuration runs setup dependencies before target tests.
+- [Document browser trace capture conditions](techniques/document-browser-trace-capture-conditions.md) — A test retains traces only under selected conditions.
+- [Distinguish retried success from first-attempt success](techniques/distinguish-retried-success-from-first-attempt-success.md) — A browser runner automatically retries failures.
+- [Document browser context isolation](techniques/document-browser-context-isolation.md) — A browser test shares or isolates storage between cases.
+- [Explain browser test base URL selection](techniques/explain-browser-test-base-url-selection.md) — A browser test uses relative navigation paths.
+- [Document browser test artifact privacy](techniques/document-browser-test-artifact-privacy.md) — A trace or screenshot can include private test state.
+
+## Documentation practices: dataset-processing
+
+- [Distinguish dataset streaming from materialized loading](techniques/distinguish-dataset-streaming-from-materialized-loading.md) — A dataset is available through iterable or fully materialized access.
+- [Document iterable dataset shuffle scope](techniques/document-iterable-dataset-shuffle-scope.md) — An iterable dataset uses bounded shuffling.
+- [Identify dataset shard selection](techniques/identify-dataset-shard-selection.md) — A dataset is distributed as several shards.
+- [Document dataset streaming resume state](techniques/document-dataset-streaming-resume-state.md) — A data pipeline can resume iteration from saved state.
+- [Document dataset transform cache identity](techniques/document-dataset-transform-cache-identity.md) — A dataset library reuses cached transformation results.
+- [Explain dataset cache invalidation conditions](techniques/explain-dataset-cache-invalidation-conditions.md) — A cached dataset may need regeneration when relevant inputs change.
+- [Document batch transform cardinality](techniques/document-batch-transform-cardinality.md) — A data transformation consumes and emits batches.
+- [Document dataset feature decoding boundary](techniques/document-dataset-feature-decoding-boundary.md) — A dataset stores raw values and may decode them on access.
+- [Distinguish dataset cache footprint from source size](techniques/distinguish-dataset-cache-footprint-from-source-size.md) — Preparing a dataset may create additional local files.
+- [Document dataset iteration order assumptions](techniques/document-dataset-iteration-order-assumptions.md) — A downstream example depends on sequence ordering.
+
+## Documentation practices: ml-reproducibility
+
+- [Document random seed coverage](techniques/document-random-seed-coverage.md) — A numerical example uses several random number generators.
+- [Explain deterministic algorithm availability](techniques/explain-deterministic-algorithm-availability.md) — A framework can select deterministic implementations for some operations.
+- [Distinguish deterministic execution from cross-platform equivalence](techniques/distinguish-deterministic-execution-from-cross-platform-equivalence.md) — A numerical run can be reproducible in one environment but differ across environments.
+- [Document algorithm selection performance tradeoff](techniques/document-algorithm-selection-performance-tradeoff.md) — A framework chooses algorithms using runtime or benchmark settings.
+- [Document worker randomness initialization](techniques/document-worker-randomness-initialization.md) — A data loader uses multiple workers.
+- [Identify accelerator environment in reproducibility evidence](techniques/identify-accelerator-environment-in-reproducibility-evidence.md) — A numerical run executes on particular acceleration hardware and libraries.
+- [Document mixed precision execution mode](techniques/document-mixed-precision-execution-mode.md) — A model run uses varying numeric precision.
+- [Explain model training and evaluation mode boundary](techniques/explain-model-training-and-evaluation-mode-boundary.md) — A model has mode-dependent behavior.
+- [Document model checkpoint resume coverage](techniques/document-model-checkpoint-resume-coverage.md) — A training checkpoint can contain more than model weights.
+- [Document numeric backend configuration identity](techniques/document-numeric-backend-configuration-identity.md) — A result depends on selected numerical backend settings.
+
+## Documentation practices: internationalization
+
+- [Distinguish content language from formatting locale](techniques/distinguish-content-language-from-formatting-locale.md) — A product can display one language with another regional formatting preference.
+- [Document language fallback order](techniques/document-language-fallback-order.md) — A requested translation may not exist.
+- [Document text direction metadata](techniques/document-text-direction-metadata.md) — A product displays text with different writing directions.
+- [Explain mixed-direction identifier display](techniques/explain-mixed-direction-identifier-display.md) — A localized document embeds identifiers from another writing direction.
+- [Document locale-sensitive number formatting](techniques/document-locale-sensitive-number-formatting.md) — An example contains numbers formatted differently by locale.
+- [Separate date-only and instant representations](techniques/separate-date-only-and-instant-representations.md) — A product handles calendar dates and timestamped events.
+- [Document time-zone selection in reader examples](techniques/document-time-zone-selection-in-reader-examples.md) — A displayed timestamp depends on a time-zone setting.
+- [Distinguish localized UI labels from stable configuration keys](techniques/distinguish-localized-ui-labels-from-stable-configuration-keys.md) — A reader changes settings through translated controls.
+- [Document locale-aware sorting behavior](techniques/document-locale-aware-sorting-behavior.md) — A list is sorted using language-sensitive rules.
+- [Explain localized plural or grammatical variation](techniques/explain-localized-plural-or-grammatical-variation.md) — A project produces dynamic translated messages.
+
+## Documentation practices: backup-systems
+
+- [Document backup repository identity](techniques/document-backup-repository-identity.md) — A tool manages several backup repositories.
+- [Identify backup encryption recovery requirements](techniques/identify-backup-encryption-recovery-requirements.md) — A backup repository requires authorized decryption material.
+- [Document snapshot selection dimensions](techniques/document-snapshot-selection-dimensions.md) — A backup repository contains snapshots from multiple sources.
+- [Separate backup completion from source coverage](techniques/separate-backup-completion-from-source-coverage.md) — A backup command reports a saved snapshot.
+- [Document incremental snapshot reference semantics](techniques/document-incremental-snapshot-reference-semantics.md) — Repeated backups reuse stored content.
+- [Distinguish backup retention selection from storage reclamation](techniques/distinguish-backup-retention-selection-from-storage-reclamation.md) — A backup tool removes retained snapshots separately from unused data.
+- [Document selective restore path mapping](techniques/document-selective-restore-path-mapping.md) — A backup tool can restore a subtree or selected file.
+- [Distinguish backup repository integrity from restored application readiness](techniques/distinguish-backup-repository-integrity-from-restored-application-readiness.md) — A backup repository passes an internal check.
+- [Document snapshot comparison route](techniques/document-snapshot-comparison-route.md) — A backup repository retains successive snapshots.
