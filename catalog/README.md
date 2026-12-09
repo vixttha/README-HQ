@@ -4,12 +4,12 @@
 
 [Find by title, alias, ID, or tag](search.md) · [JSON index](index.json) · [Retired records](retired.md) · [Library home](../README.md)
 
-191 active records · 0 retired
+1135 active records · 3 retired
 
-- [Understand what the project does](overview.md) · `overview` · 35
-- [See what it does in practice](demo.md) · `demo` · 18
-- [Install, run, play, or copy it](quickstart.md) · `quickstart` · 68
-- [Recognize a successful first result](first-result.md) · `first-result` · 36
-- [Find guides, support, or contribution paths](navigation.md) · `navigation` · 30
-- [Verify a claim about a release or revision](verification.md) · `verification` · 44
-- [Hand the project to a maintainer or agent](handoff.md) · `handoff` · 53
+- [Understand what the project does](overview.md) · `overview` · 81
+- [See what it does in practice](demo.md) · `demo` · 40
+- [Install, run, play, or copy it](quickstart.md) · `quickstart` · 337
+- [Recognize a successful first result](first-result.md) · `first-result` · 101
+- [Find guides, support, or contribution paths](navigation.md) · `navigation` · 115
+- [Verify a claim about a release or revision](verification.md) · `verification` · 328
+- [Hand the project to a maintainer or agent](handoff.md) · `handoff` · 518
