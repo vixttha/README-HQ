@@ -1,0 +1,6 @@
+{
+  "version": "v0.0.9",
+  "previous": "v0.0.8",
+  "status": "candidate",
+  "scope": "Isolated read-only library adoption test using only records, manifests and standard-library Python CLI; explicit distribution terms and publication remain unresolved"
+}

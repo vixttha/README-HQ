@@ -4,7 +4,7 @@ A field guide to reusable README techniques. Find a technique for a reader task,
 
 ## Version and scope
 
-**Development candidate:** [v0.0.8](versions/v0.0.8.json) — 162 techniques, 15 combinations, 14 presets. [Version history](versions/README.md). This catalog is independently versioned from README HQ. Its knowledge records and search tools require no README HQ installation, AI provider, or other companion product.
+**Development candidate:** [v0.0.9](versions/v0.0.9.json) — 162 techniques, 15 combinations, 14 presets. [Version history](versions/README.md). This catalog is independently versioned from README HQ. Its knowledge records and search tools require no README HQ installation, AI provider, or other companion product.
 
 Use the [project examples](examples/README.md) to see how to select and adapt practices. The examples are source inspections, not claims of execution in those other projects.
 

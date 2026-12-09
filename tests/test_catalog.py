@@ -179,6 +179,39 @@ class CatalogTests(unittest.TestCase):
         self.record("preset-b", "Preset B", "presets", steps=["one", "one"])
         self.assertIn("duplicate entries", self.invoke("build", expected=1).stderr)
 
+    def test_standalone_library_adoption(self):
+        source = SCRIPT.parent.parent
+        if not (source / "versions" / "v0.0.8.json").is_file():
+            self.skipTest("expanded source catalog not present")
+        for name in ("techniques", "combinations", "presets", "versions"):
+            shutil.copytree(source / name, self.root / name)
+        self.invoke("build")
+        self.invoke("check")
+        indexed = json.loads((self.root / "catalog" / "index.json").read_text(encoding="utf-8"))["records"]
+        by_id = {r["id"]: r for r in indexed}
+        baseline = json.loads((self.root / "versions" / "v0.0.1.json").read_text(encoding="utf-8"))
+        self.assertEqual(len(baseline["technique_ids"]), 144)
+        self.assertTrue(all(by_id[i]["kind"] == "technique" for i in baseline["technique_ids"]))
+        for version, field, kind in (("v0.0.2", "technique_ids", "technique"),
+                                     ("v0.0.3", "combination_ids", "combination"),
+                                     ("v0.0.4", "preset_ids", "preset")):
+            manifest = json.loads((self.root / "versions" / f"{version}.json").read_text(encoding="utf-8"))
+            self.assertEqual(len(manifest[field]), len(set(manifest[field])))
+            self.assertTrue(all(by_id[i]["kind"] == kind for i in manifest[field]))
+        for record in indexed:
+            if record["kind"] == "preset" and record["status"] == "active":
+                result = json.loads(self.invoke("resolve", record["id"], "--json").stdout)
+                ids = [r["id"] for r in result["techniques"]]
+                self.assertGreaterEqual(len(ids), 2)
+                self.assertEqual(len(ids), len(set(ids)))
+        resolved = json.loads(self.invoke("resolve", "readme-hq-unified-master", "--json").stdout)
+        self.assertEqual(len(resolved["techniques"]), 57)
+        for tag in ("cli", "game", "bnai"):
+            found = json.loads(self.invoke("recommend", tag, "--json").stdout)
+            self.assertTrue(found["results"])
+        self.assertFalse((self.root / ".git").exists())
+        self.assertFalse((self.root / "distribution").exists())
+
 
 if __name__ == "__main__":
     unittest.main()
