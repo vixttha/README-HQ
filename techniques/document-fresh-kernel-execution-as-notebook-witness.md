@@ -1,0 +1,34 @@
+<!-- catalog
+{
+  "title": "Document fresh kernel execution as notebook witness",
+  "summary": "Specify a fresh kernel execution route and its expected final artifact.",
+  "tasks": [
+    "verification"
+  ],
+  "tags": [
+    "jupyter-reproduction",
+    "research-expansion",
+    "expansion-v015"
+  ],
+  "aliases": [],
+  "evidence": "unverified",
+  "status": "active",
+  "use_when": "A saved notebook may depend on state from earlier interactive execution."
+}
+-->
+
+# Document fresh kernel execution as notebook witness
+
+**Use when.** A saved notebook may depend on state from earlier interactive execution.
+
+**Problem.** A visible result does not prove that the notebook runs in source order.
+
+**Practice.** Specify a fresh kernel execution route and its expected final artifact.
+
+**Example (illustrative).** A disposable notebook copy runs all cells in order and saves the result.
+
+**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+
+**Result to check.** Execute from a fresh kernel and inspect the final output.
+
+**Evidence.** [Primary research lead](https://nbconvert.readthedocs.io/en/stable/execute_api.html). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.

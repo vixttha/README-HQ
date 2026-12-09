@@ -18,3 +18,4 @@ The original v0.0.1 roster remains frozen. Later records are development candida
 | [v0.1.2](v0.1.2.json) | Specialist expansion: 201 techniques, 107 combinations, 31 presets; candidate |
 | [v0.1.3](v0.1.3.json) | Research expansion: 500 techniques, 107 combinations, 31 presets; candidate |
 | [v0.1.4](v0.1.4.json) | Specialist research expansion: 587 techniques, 107 combinations, 31 presets; candidate |
+| [v0.1.5](v0.1.5.json) | Protocol and data expansion: 656 techniques, 107 combinations, 31 presets; candidate |

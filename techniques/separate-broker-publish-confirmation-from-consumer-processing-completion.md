@@ -1,0 +1,34 @@
+<!-- catalog
+{
+  "title": "Separate broker publish confirmation from consumer processing completion",
+  "summary": "Show the publish confirmation and separate application completion evidence.",
+  "tasks": [
+    "handoff"
+  ],
+  "tags": [
+    "rabbitmq-delivery",
+    "research-expansion",
+    "expansion-v015"
+  ],
+  "aliases": [],
+  "evidence": "unverified",
+  "status": "active",
+  "use_when": "A message broker confirms publication before downstream processing."
+}
+-->
+
+# Separate broker publish confirmation from consumer processing completion
+
+**Use when.** A message broker confirms publication before downstream processing.
+
+**Problem.** Producers report completed business work from a broker-only signal.
+
+**Practice.** Show the publish confirmation and separate application completion evidence.
+
+**Example (illustrative).** A test publisher receives confirmation while the worker later emits a result.
+
+**Limits.** Apply only where the target actually exposes this behavior; confirm its supported version and configuration. The example is not an executed result.
+
+**Result to check.** Observe both stages for a fixture message.
+
+**Evidence.** [Primary research lead](https://www.rabbitmq.com/docs/confirms). Original documentation adaptation; source is a mutable reference and target-specific effectiveness is unverified.

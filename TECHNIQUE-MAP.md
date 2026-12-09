@@ -831,3 +831,134 @@ Search titles and aliases before adding an entry. Reuse the existing record ID w
 - [Document federated identity subject boundary](techniques/document-federated-identity-subject-boundary.md) — Name the approved repository, ref or environment represented in the trust rule.
 - [Document identity token audience agreement](techniques/document-identity-token-audience-agreement.md) — State the audience the integration requests and the value accepted by the trust configuration.
 - [Document federated credential lifetime boundary](techniques/document-federated-credential-lifetime-boundary.md) — State when the job obtains temporary credentials and how long-running tasks renew them if supported.
+
+## v0.1.5 protocol and data research expansion
+
+### http validation
+
+- [Document entity validator reuse in conditional reads](techniques/document-entity-validator-reuse-in-conditional-reads.md) — Show capturing the validator and sending it on a subsequent read of the same representation.
+- [Explain optimistic write precondition recovery](techniques/explain-optimistic-write-precondition-recovery.md) — Show the version-aware write and the recovery route for a failed precondition.
+- [Distinguish weak and strong resource validators](techniques/distinguish-weak-and-strong-resource-validators.md) — State which validator is suitable for representation comparison and which operations require stronger identity.
+- [Document response without a representation body](techniques/document-response-without-a-representation-body.md) — Describe when clients retain previously stored data instead of decoding a new body.
+
+### http caching
+
+- [Distinguish response storage prohibition from mandatory revalidation](techniques/distinguish-response-storage-prohibition-from-mandatory-revalidation.md) — Explain whether the documented response may be stored and when it must be validated.
+- [Document shared versus private cache reuse](techniques/document-shared-versus-private-cache-reuse.md) — Identify which response classes are eligible for shared reuse and which are private.
+- [Document cache age versus representation freshness](techniques/document-cache-age-versus-representation-freshness.md) — Explain the freshness lifetime and age information available from the actual caching layer.
+- [Document immutable asset URL strategy](techniques/document-immutable-asset-url-strategy.md) — Explain how a content change changes the asset reference and how HTML discovers it.
+
+### http negotiation
+
+- [Document requested versus actual representation type](techniques/document-requested-versus-actual-representation-type.md) — Pair each supported request media preference with the actual response content type.
+- [Document cache variation by request headers](techniques/document-cache-variation-by-request-headers.md) — Name the request headers that influence the response and how the service declares variation.
+- [Document unsupported representation negotiation behavior](techniques/document-unsupported-representation-negotiation-behavior.md) — Give an unsupported preference example and document the actual fallback or error behavior.
+
+### http ranges
+
+- [Document byte range support discovery](techniques/document-byte-range-support-discovery.md) — Show how the service advertises range support and give a small bounded request.
+- [Distinguish requested and returned byte ranges](techniques/distinguish-requested-and-returned-byte-ranges.md) — Show how to interpret returned interval and total length before assembling data.
+- [Document resume behavior when resource changes](techniques/document-resume-behavior-when-resource-changes.md) — Describe the validator-aware resume condition and full-download fallback.
+
+### browser cross origin
+
+- [Distinguish browser origin policy failure from server rejection](techniques/distinguish-browser-origin-policy-failure-from-server-rejection.md) — Show the browser diagnostic route and explain why a server-only test is insufficient.
+- [Document browser preflight request expectations](techniques/document-browser-preflight-request-expectations.md) — Name the expected preflight and its relationship to the following request.
+- [Document readable cross-origin response headers](techniques/document-readable-cross-origin-response-headers.md) — Identify which additional response headers the API exposes to the browser.
+
+### protobuf schema
+
+- [Document stable wire field number identity](techniques/document-stable-wire-field-number-identity.md) — Explain why the existing wire number is part of the compatibility contract.
+- [Document reservation of removed schema fields](techniques/document-reservation-of-removed-schema-fields.md) — Record reserved field numbers and names and their purpose in the migration guide.
+- [Distinguish absent from default-valued scalar fields](techniques/distinguish-absent-from-default-valued-scalar-fields.md) — Name the field presence semantics and give both payload cases.
+- [Document mutually exclusive message alternatives](techniques/document-mutually-exclusive-message-alternatives.md) — Show each valid alternative and describe the actual replacement or selection behavior.
+- [Document unknown field preservation boundary](techniques/document-unknown-field-preservation-boundary.md) — State which supported transformations preserve unknown fields and which have not been established.
+- [Document schema compiler versus runtime compatibility](techniques/document-schema-compiler-versus-runtime-compatibility.md) — Identify the supported compiler/runtime pairing and regeneration route.
+
+### grpc contracts
+
+- [Distinguish transport success from RPC application status](techniques/distinguish-transport-success-from-rpc-application-status.md) — Show how the chosen client reports final RPC status and a representative failure.
+- [Document retry level for RPC failures](techniques/document-retry-level-for-rpc-failures.md) — Map representative statuses to call retry, workflow restart or explicit repair as appropriate.
+- [Document RPC error detail compatibility](techniques/document-rpc-error-detail-compatibility.md) — Identify the supported detail schema and how to obtain it in the example client.
+
+### grpc lifecycle
+
+- [Document caller deadline budget](techniques/document-caller-deadline-budget.md) — Show where a client sets a bounded deadline and what timeout means for the operation.
+- [Document downstream deadline propagation scope](techniques/document-downstream-deadline-propagation-scope.md) — State which supported client/server bindings propagate deadlines and where explicit handling is needed.
+- [Document cancellation versus rollback guarantee](techniques/document-cancellation-versus-rollback-guarantee.md) — Describe what cancellation stops and what effects require separate recovery.
+
+### graphql operations
+
+- [Separate GraphQL operation document from variable payload](techniques/separate-graphql-operation-document-from-variable-payload.md) — Show a named operation and its variables as separate copyable blocks.
+- [Document GraphQL response shape from selection set](techniques/document-graphql-response-shape-from-selection-set.md) — Match the example response to its exact selected fields and nesting.
+- [Document GraphQL alias response key mapping](techniques/document-graphql-alias-response-key-mapping.md) — Show aliases and identify the matching response keys.
+- [Document GraphQL fragment applicability](techniques/document-graphql-fragment-applicability.md) — Name the fragment type condition and include a matching and nonmatching fixture.
+
+### graphql mutations
+
+- [Document multi-field mutation partial-effect boundary](techniques/document-multi-field-mutation-partial-effect-boundary.md) — State whether the implementation provides additional atomicity and document recovery if an earlier effect remains.
+- [Document mutation return selection as confirmation](techniques/document-mutation-return-selection-as-confirmation.md) — Select a stable identifier and the relevant changed value in the mutation response.
+
+### rabbitmq delivery
+
+- [Separate broker publish confirmation from consumer processing completion](techniques/separate-broker-publish-confirmation-from-consumer-processing-completion.md) — Show the publish confirmation and separate application completion evidence.
+- [Document consumer acknowledgement timing boundary](techniques/document-consumer-acknowledgement-timing-boundary.md) — State when the consumer acknowledges and what happens if it stops beforehand.
+- [Document acknowledgement delivery tag scope](techniques/document-acknowledgement-delivery-tag-scope.md) — Name the channel ownership rule in the example and avoid presenting tags as durable message IDs.
+- [Document consumer prefetch as in-flight work bound](techniques/document-consumer-prefetch-as-in-flight-work-bound.md) — Explain the selected prefetch scope and its intended effect on unacknowledged work.
+- [Document unroutable publish versus confirmed receipt](techniques/document-unroutable-publish-versus-confirmed-receipt.md) — Explain the routing-return behavior configured by the example and how it is checked.
+
+### rabbitmq dead letter
+
+- [Document dead letter routing destination](techniques/document-dead-letter-routing-destination.md) — Map the originating queue to its dead letter destination and routing rule.
+- [Document dead letter reason inspection](techniques/document-dead-letter-reason-inspection.md) — Show how to inspect the broker-provided reason metadata and its limits.
+
+### kafka consumers
+
+- [Document consumer group as independent progress identity](techniques/document-consumer-group-as-independent-progress-identity.md) — Name the group used by each example and its effect on stored progress.
+- [Distinguish consumer current position from committed offset](techniques/distinguish-consumer-current-position-from-committed-offset.md) — Show both positions and describe which one is used for recovery.
+- [Document missing committed offset initial behavior](techniques/document-missing-committed-offset-initial-behavior.md) — State the configured reset behavior and use an isolated group in the example.
+- [Document partition reassignment lifecycle](techniques/document-partition-reassignment-lifecycle.md) — Describe the reassignment callbacks and state cleanup expected by the application.
+- [Document offset seek scope as controlled replay](techniques/document-offset-seek-scope-as-controlled-replay.md) — Separate position adjustment from explicit progress commit and use a disposable group.
+
+### redis expiration
+
+- [Document remaining key lifetime inspection](techniques/document-remaining-key-lifetime-inspection.md) — Show how to inspect the remaining lifetime of a disposable key.
+- [Document key replacement effect on expiration](techniques/document-key-replacement-effect-on-expiration.md) — Name the write form used and whether expiration is preserved or reset.
+- [Distinguish persistent key from absent key in lifetime results](techniques/distinguish-persistent-key-from-absent-key-in-lifetime-results.md) — Document the distinct results and their recovery meaning.
+
+### redis eviction
+
+- [Distinguish expiration from memory-pressure eviction](techniques/distinguish-expiration-from-memory-pressure-eviction.md) — Describe expiration and memory-pressure removal as separate mechanisms.
+- [Document cache capacity refusal behavior](techniques/document-cache-capacity-refusal-behavior.md) — State the configured policy and the supported response to capacity errors.
+- [Document eligibility boundary for memory eviction](techniques/document-eligibility-boundary-for-memory-eviction.md) — Name the eligible key class for the actual policy and separate it from persistent storage guarantees.
+
+### redis persistence
+
+- [Document snapshot and append-log persistence artifacts](techniques/document-snapshot-and-append-log-persistence-artifacts.md) — Identify the enabled mechanism and its artifact locations using the actual deployment configuration.
+- [Document configured data-loss window assumption](techniques/document-configured-data-loss-window-assumption.md) — State the configured synchronization policy and its failure-model limits.
+- [Document startup persistence source selection](techniques/document-startup-persistence-source-selection.md) — Name which configured artifact is used during startup and how recovery is checked.
+
+### parquet datasets
+
+- [Document directory partition key derivation](techniques/document-directory-partition-key-derivation.md) — Show dataset-root reading and how partition keys are derived from the directory structure.
+- [Document partition schema interpretation](techniques/document-partition-schema-interpretation.md) — Declare the partition schema where inference would be ambiguous.
+- [Document consolidated dataset metadata identity](techniques/document-consolidated-dataset-metadata-identity.md) — Label summary metadata separately from the data files and describe its scope.
+
+### parquet files
+
+- [Distinguish Parquet row group from complete file](techniques/distinguish-parquet-row-group-from-complete-file.md) — State whether an example reads one group or the entire file and how row count is checked.
+- [Document selected-column projection coverage](techniques/document-selected-column-projection-coverage.md) — List projected fields and label the example's validation scope.
+- [Document physical versus logical data type interpretation](techniques/document-physical-versus-logical-data-type-interpretation.md) — Show the logical field type alongside any relevant physical representation.
+
+### jupyter reproduction
+
+- [Document notebook kernel identity separately from server environment](techniques/document-notebook-kernel-identity-separately-from-server-environment.md) — Name the kernel and give a simple runtime identity check inside the notebook.
+- [Document fresh kernel execution as notebook witness](techniques/document-fresh-kernel-execution-as-notebook-witness.md) — Specify a fresh kernel execution route and its expected final artifact.
+- [Document notebook execution working directory](techniques/document-notebook-execution-working-directory.md) — Name the required execution directory and give a fixture path check.
+- [Document notebook execution failure policy](techniques/document-notebook-execution-failure-policy.md) — State whether execution stops on errors and how intentionally failing cells are identified.
+- [Document saved widget state versus live interactivity](techniques/document-saved-widget-state-versus-live-interactivity.md) — Label the capabilities of the saved display and the live route.
+
+### jupyter trust
+
+- [Document notebook output trust boundary](techniques/document-notebook-output-trust-boundary.md) — Explain the trust distinction and provide a review-first path rather than blanket trust instructions.
+- [Separate notebook source review from execution authorization](techniques/separate-notebook-source-review-from-execution-authorization.md) — Tell users how to inspect cells and dependencies before running them in the intended environment.

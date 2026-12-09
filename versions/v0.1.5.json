@@ -1,0 +1,187 @@
+{
+  "version": "v0.1.5",
+  "previous": "v0.1.4",
+  "status": "candidate",
+  "baseline_commit": "73d4ce8028167696d99c997814fcd9ece83156d3",
+  "scope": "Protocol, messaging, data and reproducibility documentation techniques; preserve all preceding records.",
+  "counts": {
+    "techniques": 656,
+    "combinations": 107,
+    "presets": 31,
+    "total": 794
+  },
+  "new_technique_ids": [
+    "document-entity-validator-reuse-in-conditional-reads",
+    "explain-optimistic-write-precondition-recovery",
+    "distinguish-weak-and-strong-resource-validators",
+    "document-response-without-a-representation-body",
+    "distinguish-response-storage-prohibition-from-mandatory-revalidation",
+    "document-shared-versus-private-cache-reuse",
+    "document-cache-age-versus-representation-freshness",
+    "document-immutable-asset-url-strategy",
+    "document-requested-versus-actual-representation-type",
+    "document-cache-variation-by-request-headers",
+    "document-unsupported-representation-negotiation-behavior",
+    "document-byte-range-support-discovery",
+    "distinguish-requested-and-returned-byte-ranges",
+    "document-resume-behavior-when-resource-changes",
+    "distinguish-browser-origin-policy-failure-from-server-rejection",
+    "document-browser-preflight-request-expectations",
+    "document-readable-cross-origin-response-headers",
+    "document-stable-wire-field-number-identity",
+    "document-reservation-of-removed-schema-fields",
+    "distinguish-absent-from-default-valued-scalar-fields",
+    "document-mutually-exclusive-message-alternatives",
+    "document-unknown-field-preservation-boundary",
+    "document-schema-compiler-versus-runtime-compatibility",
+    "distinguish-transport-success-from-rpc-application-status",
+    "document-retry-level-for-rpc-failures",
+    "document-rpc-error-detail-compatibility",
+    "document-caller-deadline-budget",
+    "document-downstream-deadline-propagation-scope",
+    "document-cancellation-versus-rollback-guarantee",
+    "separate-graphql-operation-document-from-variable-payload",
+    "document-graphql-response-shape-from-selection-set",
+    "document-graphql-alias-response-key-mapping",
+    "document-graphql-fragment-applicability",
+    "document-multi-field-mutation-partial-effect-boundary",
+    "document-mutation-return-selection-as-confirmation",
+    "separate-broker-publish-confirmation-from-consumer-processing-completion",
+    "document-consumer-acknowledgement-timing-boundary",
+    "document-acknowledgement-delivery-tag-scope",
+    "document-consumer-prefetch-as-in-flight-work-bound",
+    "document-unroutable-publish-versus-confirmed-receipt",
+    "document-dead-letter-routing-destination",
+    "document-dead-letter-reason-inspection",
+    "document-consumer-group-as-independent-progress-identity",
+    "distinguish-consumer-current-position-from-committed-offset",
+    "document-missing-committed-offset-initial-behavior",
+    "document-partition-reassignment-lifecycle",
+    "document-offset-seek-scope-as-controlled-replay",
+    "document-remaining-key-lifetime-inspection",
+    "document-key-replacement-effect-on-expiration",
+    "distinguish-persistent-key-from-absent-key-in-lifetime-results",
+    "distinguish-expiration-from-memory-pressure-eviction",
+    "document-cache-capacity-refusal-behavior",
+    "document-eligibility-boundary-for-memory-eviction",
+    "document-snapshot-and-append-log-persistence-artifacts",
+    "document-configured-data-loss-window-assumption",
+    "document-startup-persistence-source-selection",
+    "document-directory-partition-key-derivation",
+    "document-partition-schema-interpretation",
+    "document-consolidated-dataset-metadata-identity",
+    "distinguish-parquet-row-group-from-complete-file",
+    "document-selected-column-projection-coverage",
+    "document-physical-versus-logical-data-type-interpretation",
+    "document-notebook-kernel-identity-separately-from-server-environment",
+    "document-fresh-kernel-execution-as-notebook-witness",
+    "document-notebook-execution-working-directory",
+    "document-notebook-execution-failure-policy",
+    "document-saved-widget-state-versus-live-interactivity",
+    "document-notebook-output-trust-boundary",
+    "separate-notebook-source-review-from-execution-authorization"
+  ],
+  "research_families": [
+    {
+      "tag": "http-validation",
+      "source": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Conditional_requests",
+      "count": 4
+    },
+    {
+      "tag": "http-caching",
+      "source": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Caching",
+      "count": 4
+    },
+    {
+      "tag": "http-negotiation",
+      "source": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Content_negotiation",
+      "count": 3
+    },
+    {
+      "tag": "http-ranges",
+      "source": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Range_requests",
+      "count": 3
+    },
+    {
+      "tag": "browser-cross-origin",
+      "source": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CORS/Errors",
+      "count": 3
+    },
+    {
+      "tag": "protobuf-schema",
+      "source": "https://protobuf.dev/programming-guides/proto3/",
+      "count": 6
+    },
+    {
+      "tag": "grpc-contracts",
+      "source": "https://grpc.io/docs/guides/status-codes/",
+      "count": 3
+    },
+    {
+      "tag": "grpc-lifecycle",
+      "source": "https://grpc.io/docs/guides/deadlines/",
+      "count": 3
+    },
+    {
+      "tag": "graphql-operations",
+      "source": "https://graphql.org/learn/queries/",
+      "count": 4
+    },
+    {
+      "tag": "graphql-mutations",
+      "source": "https://graphql.org/learn/mutations/",
+      "count": 2
+    },
+    {
+      "tag": "rabbitmq-delivery",
+      "source": "https://www.rabbitmq.com/docs/confirms",
+      "count": 5
+    },
+    {
+      "tag": "rabbitmq-dead-letter",
+      "source": "https://www.rabbitmq.com/docs/dlx",
+      "count": 2
+    },
+    {
+      "tag": "kafka-consumers",
+      "source": "https://kafka.apache.org/44/javadoc/org/apache/kafka/clients/consumer/KafkaConsumer.html",
+      "count": 5
+    },
+    {
+      "tag": "redis-expiration",
+      "source": "https://redis.io/docs/latest/commands/expire/",
+      "count": 3
+    },
+    {
+      "tag": "redis-eviction",
+      "source": "https://redis.io/docs/latest/reference/eviction/",
+      "count": 3
+    },
+    {
+      "tag": "redis-persistence",
+      "source": "https://redis.io/docs/latest/management/persistence/",
+      "count": 3
+    },
+    {
+      "tag": "parquet-datasets",
+      "source": "https://github.com/apache/arrow/blob/main/docs/source/python/parquet/parquet_datasets.rst",
+      "count": 3
+    },
+    {
+      "tag": "parquet-files",
+      "source": "https://github.com/apache/arrow/blob/main/docs/source/python/parquet/parquet.rst",
+      "count": 3
+    },
+    {
+      "tag": "jupyter-reproduction",
+      "source": "https://nbconvert.readthedocs.io/en/stable/execute_api.html",
+      "count": 5
+    },
+    {
+      "tag": "jupyter-trust",
+      "source": "https://github.com/jupyter/notebook/blob/main/docs/source/notebook.md",
+      "count": 2
+    }
+  ],
+  "evidence": "Research-informed original proposals; target-specific effectiveness and complete semantic distinctness are unverified."
+}
