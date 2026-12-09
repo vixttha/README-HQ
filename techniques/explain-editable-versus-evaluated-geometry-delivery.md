@@ -20,13 +20,13 @@
 
 **Use when.** A project distributes both editable scene data and evaluated outputs.
 
-**Problem.** A project distributes both editable scene data and evaluated outputs. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** An evaluated mesh may reproduce a visual result while omitting editable modifiers, procedural sources or rig controls.
 
 **Practice.** Identify which artifact preserves procedural controls and which is intended for direct consumption.
 
 **Example (illustrative).** A source scene contains editable geometry nodes while an export contains evaluated mesh data.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Use the Blender release and asset type actually supported by the project. For portable handoff, inspect external links and open a disposable copy on another workspace; a thumbnail is not proof of editability. The illustrative example is not an executed result.
 
 **Result to check.** Inspect both artifacts and locate the editable controls only in the appropriate source.
 

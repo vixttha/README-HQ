@@ -20,13 +20,13 @@
 
 **Use when.** A database dump utility may have version-specific compatibility.
 
-**Problem.** A database dump utility may have version-specific compatibility. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** A dump or restore tool that does not support the source or target server version may reject an otherwise valid backup.
 
 **Practice.** Name the actual source, tool and target versions and link their supported compatibility policy.
 
 **Example (illustrative).** A migration record identifies all three database/tool versions.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Check source and restore tool versions, backup type and required roles. Exercise restoration in a separate disposable destination; never infer that a live database is safe to overwrite. The illustrative example is not an executed result.
 
 **Result to check.** Test the named version route with a disposable fixture.
 

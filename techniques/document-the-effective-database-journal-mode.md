@@ -20,13 +20,13 @@
 
 **Use when.** A database configuration requests a journal mode.
 
-**Problem.** A database configuration requests a journal mode. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** Different journal modes have different concurrency and artifact behavior; assumptions based on one mode can mislead recovery.
 
 **Practice.** State the effective mode reported by the database rather than treating requested configuration as proof.
 
 **Example (illustrative).** A fixture reports WAL mode only after querying its effective setting.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Use a disposable copy with the actual engine and connection configuration. Do not treat opening a file or one integrity check as proof of schema, relationship or crash-durability correctness. The illustrative example is not an executed result.
 
 **Result to check.** Inspect the actual journal mode in the disposable database.
 

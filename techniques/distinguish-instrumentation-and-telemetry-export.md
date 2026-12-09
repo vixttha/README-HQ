@@ -20,13 +20,13 @@
 
 **Use when.** Code is instrumented independently of its configured destination.
 
-**Problem.** Code is instrumented independently of its configured destination. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** Instrumented code may generate telemetry locally without any successful delivery to the configured backend.
 
 **Practice.** Explain which instrumentation creates signals and which exporter sends them to the chosen backend.
 
 **Example (illustrative).** A fixture creates spans locally before export configuration is enabled.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Use a non-production collector and synthetic signals when testing. Sampling and delivery failure can limit evidence; redact credentials and sensitive payload attributes. The illustrative example is not an executed result.
 
 **Result to check.** Observe signal creation and delivery separately.
 

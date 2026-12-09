@@ -21,13 +21,13 @@
 
 **Use when.** A game can be exported in debug or release form.
 
-**Problem.** A game can be exported in debug or release form. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** A debug export can differ from the distributed release in diagnostics, configuration or behavior, invalidating release-only claims.
 
 **Practice.** Describe actual differences relevant to testing and distribution without assuming all debugging behavior is removed.
 
 **Example (illustrative).** A debug export enables documented diagnostic output while a release follows a separate configuration.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Use the documented engine, target platform and export configuration. Inspect a clean exported build, not merely editor behavior; never include private signing material in a published example. The illustrative example is not an executed result.
 
 **Result to check.** Compare two fixture exports against their declared settings.
 

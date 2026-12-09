@@ -21,13 +21,13 @@
 
 **Use when.** An export includes only selected project resources.
 
-**Problem.** An export includes only selected project resources. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** An export may omit required assets when its include and exclude rules differ from the editor's project inventory.
 
 **Practice.** Identify the resource inclusion and exclusion configuration and name representative runtime dependencies.
 
 **Example (illustrative).** An export includes the selected scenes and required resources but omits development fixtures.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Use the documented engine, target platform and export configuration. Inspect a clean exported build, not merely editor behavior; never include private signing material in a published example. The illustrative example is not an executed result.
 
 **Result to check.** Inspect the actual exported artifact and exercise an included scene.
 

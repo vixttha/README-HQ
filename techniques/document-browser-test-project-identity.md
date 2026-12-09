@@ -22,13 +22,13 @@
 
 **Use when.** A browser test suite defines multiple named configurations.
 
-**Problem.** A browser test suite defines multiple named configurations. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** A test project name can conceal the browser, device or configuration that actually produced the result.
 
 **Practice.** State the actual named project, browser engine and relevant configuration rather than only saying browser tests passed.
 
 **Example (illustrative).** A named Firefox project tests the same fixture route as a Chromium project.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Use synthetic accounts and disposable browser state. Redact sensitive trace or screenshot contents; emulation and retries do not establish coverage of physical devices or first-attempt reliability. The illustrative example is not an executed result.
 
 **Result to check.** Inspect the actual project configuration and recorded job result.
 

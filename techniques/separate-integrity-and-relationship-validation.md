@@ -20,13 +20,13 @@
 
 **Use when.** A database integrity check does not cover every logical constraint.
 
-**Problem.** A database integrity check does not cover every logical constraint. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** An integrity check can pass while foreign-key relationships remain invalid if relationship checks are not run.
 
 **Practice.** Document structural integrity checks separately from foreign-key or domain-specific validation.
 
 **Example (illustrative).** A fixture passes structural inspection but has a relationship violation detected by another check.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Use a disposable copy with the actual engine and connection configuration. Do not treat opening a file or one integrity check as proof of schema, relationship or crash-durability correctness. The illustrative example is not an executed result.
 
 **Result to check.** Run the applicable checks and report their distinct results.
 

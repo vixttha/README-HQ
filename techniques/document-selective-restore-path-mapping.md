@@ -20,13 +20,13 @@
 
 **Use when.** A backup tool can restore a subtree or selected file.
 
-**Problem.** A backup tool can restore a subtree or selected file. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** Restoring selected paths to the wrong destination can overwrite existing files or omit expected directory structure.
 
 **Practice.** Name how snapshot-relative paths map to the destination and avoid assuming the original absolute path is used.
 
 **Example (illustrative).** A selected fixture subfolder restores beneath a dedicated temporary destination.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Use a disposable backup repository and separate restore destination for destructive or recovery tests. Snapshot existence does not prove application-level recoverability or authorized retention. The illustrative example is not an executed result.
 
 **Result to check.** Inspect the restored file tree against the expected path mapping.
 

@@ -22,13 +22,13 @@
 
 **Use when.** A repository configures behavior differently in separate worktrees.
 
-**Problem.** A repository configures behavior differently in separate worktrees. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** Changing repository-wide configuration when only one worktree needs an override can unexpectedly affect other checkouts.
 
 **Practice.** Name the configuration scope and distinguish shared settings from local worktree settings.
 
 **Example (illustrative).** A worktree-specific checkout setting differs from the repository-wide default.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Use a disposable clone or designated worktree for removal, checkout and recovery examples. Inspect uncommitted changes and shared refs before any state-changing step. The illustrative example is not an executed result.
 
 **Result to check.** Inspect the effective configuration in both worktrees.
 

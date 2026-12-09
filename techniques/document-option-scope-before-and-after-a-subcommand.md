@@ -20,15 +20,15 @@
 
 **Use when.** A CLI interprets options differently at different command levels.
 
-**Problem.** A CLI interprets options differently at different command levels. An unexplained boundary makes the reader's next action or interpretation ambiguous.
+**Problem.** An option accepted at the top level may be rejected by a subparser, or the same spelling may select a different setting in another command.
 
-**Practice.** Place global options and subcommand options in their correct positions and name their scope.
+**Practice.** Place global and subcommand-specific options at their documented parser levels, show a complete invocation, and link the relevant help route for each level.
 
 **Example (illustrative).** A global profile argument precedes the export subcommand; output format belongs to export.
 
-**Limits.** Apply only to the behavior actually supported by the target and its selected version. Do not present illustrative values as observed results.
+**Limits.** Do not assume all parsers require global flags before the subcommand; some accept multiple placements or inherited options. Follow the actual parser and release.
 
-**Result to check.** A sample parses the intended option at the intended scope.
+**Result to check.** Run a harmless invocation at each supported level and confirm rejected placements produce the expected diagnostic.
 
 **Evidence.** [Primary research lead](https://developers.google.com/style/code-syntax). Original adaptation proposal; the cited guide or repository informs the practice, not an independent target execution witness.
 

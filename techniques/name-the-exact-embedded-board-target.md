@@ -21,13 +21,13 @@
 
 **Use when.** Firmware examples require a particular board variant.
 
-**Problem.** Firmware examples require a particular board variant. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** A build for a similarly named board may compile but use the wrong processor, pin mapping or memory configuration.
 
 **Practice.** State the build target identifier and relevant board revision beside the build command.
 
 **Example (illustrative).** A multi-core board uses the selected core's target rather than its marketing name.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Use the exact supported board revision, peripheral configuration and manufacturer limits. A simulator or successful build does not establish safe physical wiring or device behavior. The illustrative example is not an executed result.
 
 **Result to check.** Compare the target with the supported build configuration.
 

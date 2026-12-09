@@ -20,13 +20,13 @@
 
 **Use when.** A recovery process relies on a base backup and retained logs.
 
-**Problem.** A recovery process relies on a base backup and retained logs. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** A recovery cannot reach a requested point in time if the required base backup or log sequence is missing.
 
 **Practice.** Name required artifact classes and how the recovery target is specified in the supported procedure.
 
 **Example (illustrative).** A test recovery identifies its base backup and applicable log sequence.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Check source and restore tool versions, backup type and required roles. Exercise restoration in a separate disposable destination; never infer that a live database is safe to overwrite. The illustrative example is not an executed result.
 
 **Result to check.** Recover a disposable test instance to the declared target and inspect its state.
 

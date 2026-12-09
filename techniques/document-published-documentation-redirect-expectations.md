@@ -21,13 +21,13 @@
 
 **Use when.** A documentation URL changes during reorganization.
 
-**Problem.** A documentation URL changes during reorganization. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** A changed redirect can send users to a different version or remove access to a previously shared guide.
 
 **Practice.** Identify intentionally retained redirects and distinguish them from unsupported old routes.
 
 **Example (illustrative).** An old guide URL redirects to its current equivalent when supported.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Check the published host, source ref and renderer, not only local Markdown. Avoid changing production DNS or deployment state to demonstrate a disposable documentation fixture. The illustrative example is not an executed result.
 
 **Result to check.** Open the old URL and verify the actual destination and status.
 

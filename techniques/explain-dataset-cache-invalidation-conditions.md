@@ -23,13 +23,13 @@
 
 **Use when.** A cached dataset may need regeneration when relevant inputs change.
 
-**Problem.** A cached dataset may need regeneration when relevant inputs change. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** Removing an entire cache to invalidate one transform can discard unrelated valid artifacts.
 
 **Practice.** Name the supported invalidation or regeneration route and avoid indiscriminately deleting unrelated cache data.
 
 **Example (illustrative).** A fixture transform is recomputed when its documented input changes.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Check the dataset revision, split, decoding and cache configuration. Use a small authorized fixture for writes or invalidation; avoid implying that a sampled shard establishes full coverage. The illustrative example is not an executed result.
 
 **Result to check.** Compare the result and cache behavior for unchanged and changed fixture inputs.
 

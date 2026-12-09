@@ -21,13 +21,13 @@
 
 **Use when.** An asset has a generated or custom preview.
 
-**Problem.** An asset has a generated or custom preview. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** A thumbnail can be absent, stale or generated from a different view, leading users to select the wrong asset.
 
 **Practice.** Explain when the preview is generated, what it represents and how to recognize a missing preview.
 
 **Example (illustrative).** A node group uses a supplied preview rather than an automatically rendered scene.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Use the Blender release and asset type actually supported by the project. For portable handoff, inspect external links and open a disposable copy on another workspace; a thumbnail is not proof of editability. The illustrative example is not an executed result.
 
 **Result to check.** Compare the displayed preview with the actual asset's identity.
 

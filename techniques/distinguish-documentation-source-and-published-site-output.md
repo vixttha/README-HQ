@@ -21,13 +21,13 @@
 
 **Use when.** A repository builds a separate documentation website.
 
-**Problem.** A repository builds a separate documentation website. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** Editing the rendered site output instead of its source can create changes that disappear on the next build.
 
 **Practice.** Name the actual source location, build output and public site route separately.
 
 **Example (illustrative).** A source directory generates a static site at a different destination.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Check the published host, source ref and renderer, not only local Markdown. Avoid changing production DNS or deployment state to demonstrate a disposable documentation fixture. The illustrative example is not an executed result.
 
 **Result to check.** Compare the configured build input and deployed site identity.
 

@@ -20,13 +20,13 @@
 
 **Use when.** A test suite can use command-line and stored configuration.
 
-**Problem.** A test suite can use command-line and stored configuration. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** Users can edit an inactive configuration file or override the wrong setting and obtain a misleading test result.
 
 **Practice.** Name the effective configuration source and how the documented invocation selects a different one.
 
 **Example (illustrative).** A dedicated integration configuration changes the test environment without altering the default file.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Keep setup and teardown confined to test-owned resources. Report collected, executed, skipped and failed cases separately; a fixture passing does not establish behavior outside its configured scope. The illustrative example is not an executed result.
 
 **Result to check.** Inspect the effective test configuration for both invocations.
 

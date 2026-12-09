@@ -20,13 +20,13 @@
 
 **Use when.** Database durability depends on effective synchronization settings.
 
-**Problem.** Database durability depends on effective synchronization settings. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** A successful transaction does not imply identical crash durability under all synchronization configurations.
 
 **Practice.** Describe the actual configured mode and its documented tradeoffs without promising protection from every failure.
 
 **Example (illustrative).** A durability-sensitive fixture records its synchronization mode alongside journal mode.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Use a disposable copy with the actual engine and connection configuration. Do not treat opening a file or one integrity check as proof of schema, relationship or crash-durability correctness. The illustrative example is not an executed result.
 
 **Result to check.** Inspect the effective settings and limit the claim to documented behavior.
 

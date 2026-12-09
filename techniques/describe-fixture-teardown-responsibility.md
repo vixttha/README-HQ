@@ -20,13 +20,13 @@
 
 **Use when.** A test allocates resources that must be released.
 
-**Problem.** A test allocates resources that must be released. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** A fixture can leave files, processes or database records behind when cleanup ownership is unclear.
 
 **Practice.** Name the actual cleanup behavior and distinguish fixture resources from user-owned state.
 
 **Example (illustrative).** A test fixture removes only its own temporary directory.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Keep setup and teardown confined to test-owned resources. Report collected, executed, skipped and failed cases separately; a fixture passing does not establish behavior outside its configured scope. The illustrative example is not an executed result.
 
 **Result to check.** Observe resource cleanup after a successful and failing synthetic test.
 

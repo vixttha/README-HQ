@@ -21,13 +21,13 @@
 
 **Use when.** A board uses peripherals with configurable bus addresses.
 
-**Problem.** A board uses peripherals with configurable bus addresses. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** An incorrect bus address can make a working peripheral appear absent or address an unintended device.
 
 **Practice.** State how the configured address or chip select maps to the actual module and link its authoritative specifications.
 
 **Example (illustrative).** Two otherwise identical sensor modules use different supported addresses.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Use the exact supported board revision, peripheral configuration and manufacturer limits. A simulator or successful build does not establish safe physical wiring or device behavior. The illustrative example is not an executed result.
 
 **Result to check.** Compare the configured address with the physical test fixture.
 

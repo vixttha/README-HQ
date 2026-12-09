@@ -21,13 +21,13 @@
 
 **Use when.** A host transforms Markdown or other source files during publication.
 
-**Problem.** A host transforms Markdown or other source files during publication. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** Markup or assets that work in the source repository may be transformed or omitted by the static-site generator.
 
 **Practice.** State which content is processed and which is copied directly by the supported build.
 
 **Example (illustrative).** An authored page is transformed while a static image is copied.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Check the published host, source ref and renderer, not only local Markdown. Avoid changing production DNS or deployment state to demonstrate a disposable documentation fixture. The illustrative example is not an executed result.
 
 **Result to check.** Inspect generated output for a representative page and asset.
 

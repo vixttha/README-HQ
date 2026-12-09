@@ -20,13 +20,13 @@
 
 **Use when.** A tool manages several backup repositories.
 
-**Problem.** A tool manages several backup repositories. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** An operator can restore from or prune the wrong backup repository if its identity is not verified.
 
 **Practice.** Name the authorized destination and distinguish it from the source paths being protected.
 
 **Example (illustrative).** A fixture backs up a sample directory to a separate disposable repository.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Use a disposable backup repository and separate restore destination for destructive or recovery tests. Snapshot existence does not prove application-level recoverability or authorized retention. The illustrative example is not an executed result.
 
 **Result to check.** Inspect source and repository identity before creating a backup.
 

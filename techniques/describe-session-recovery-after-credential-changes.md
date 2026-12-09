@@ -20,13 +20,13 @@
 
 **Use when.** A product supports password or credential updates.
 
-**Problem.** A product supports password or credential updates. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** Changing credentials may leave existing sessions active or terminate them unexpectedly; users need the actual reauthentication behavior.
 
 **Practice.** State the actual policy for existing sessions after a credential change and the documented reauthentication route.
 
 **Example (illustrative).** A test credential change may revoke existing sessions according to the product policy.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Use the actual session implementation and an isolated test account. Do not publish live tokens, cookies or credentials, and do not infer server invalidation from a client-side change alone. The illustrative example is not an executed result.
 
 **Result to check.** Use a disposable account to inspect the documented lifecycle outcome.
 

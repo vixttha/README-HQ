@@ -20,13 +20,13 @@
 
 **Use when.** A test suite reuses setup across tests.
 
-**Problem.** A test suite reuses setup across tests. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** A shared fixture can leak state between tests if readers assume it is recreated for every test.
 
 **Practice.** Explain the actual fixture scope and whether state is recreated per test or shared over a wider run.
 
 **Example (illustrative).** A temporary workspace is created for each case while a server fixture has wider scope.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Keep setup and teardown confined to test-owned resources. Report collected, executed, skipped and failed cases separately; a fixture passing does not establish behavior outside its configured scope. The illustrative example is not an executed result.
 
 **Result to check.** Inspect setup and teardown events for a controlled test pair.
 

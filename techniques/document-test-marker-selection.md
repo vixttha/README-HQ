@@ -20,13 +20,13 @@
 
 **Use when.** A suite groups tests by task or cost.
 
-**Problem.** A suite groups tests by task or cost. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** A selected marker can exclude required tests while the remaining run still reports success.
 
 **Practice.** Name the actual marker expression used for a focused run and which categories remain outside it.
 
 **Example (illustrative).** A fast run selects unit tests while integration tests require another invocation.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Keep setup and teardown confined to test-owned resources. Report collected, executed, skipped and failed cases separately; a fixture passing does not establish behavior outside its configured scope. The illustrative example is not an executed result.
 
 **Result to check.** Inspect the selected test list for the documented expression.
 

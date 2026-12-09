@@ -20,13 +20,13 @@
 
 **Use when.** Logs can expose sensitive operational context.
 
-**Problem.** Logs can expose sensitive operational context. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** Access to logs may expose sensitive operational or personal data if readers assume all roles have equal permissions.
 
 **Practice.** Identify authorized reader roles and the supported redacted sharing route without publishing real logs.
 
 **Example (illustrative).** An operator can inspect a protected log while ordinary users receive a bounded diagnostic reference.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Use synthetic events and the documented access role. Never expose production secrets or personal data; preserve event identity and time basis when comparing records. The illustrative example is not an executed result.
 
 **Result to check.** Verify the actual access distinction with authorized synthetic roles.
 

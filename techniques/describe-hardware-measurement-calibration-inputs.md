@@ -21,13 +21,13 @@
 
 **Use when.** A peripheral reports values that depend on configuration or calibration.
 
-**Problem.** A peripheral reports values that depend on configuration or calibration. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** Unstated calibration inputs can make a sensor's reported values incomparable to the documented measurement.
 
 **Practice.** Name the calibration inputs, unit and supported procedure, linking the relevant hardware reference.
 
 **Example (illustrative).** An ADC sample documents the configured reference and scale used for a fixture.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Use the exact supported board revision, peripheral configuration and manufacturer limits. A simulator or successful build does not establish safe physical wiring or device behavior. The illustrative example is not an executed result.
 
 **Result to check.** Inspect the actual configuration and compare a known reference measurement.
 

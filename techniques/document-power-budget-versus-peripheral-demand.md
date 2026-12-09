@@ -21,13 +21,13 @@
 
 **Use when.** Attached modules draw power from a board supply.
 
-**Problem.** Attached modules draw power from a board supply. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** Adding peripherals without accounting for combined current demand can exceed the documented supply capability.
 
 **Practice.** State relevant supported supply limits and distinguish total demand from connector capability using the exact hardware documentation.
 
 **Example (illustrative).** A fixture lists its board and attached module load estimates separately.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Confirm manufacturer specifications and the exact hardware revision before using a wiring or measurement example. Do not infer electrical limits from connector shape or software names; use qualified review for unsafe or uncertain circuits. The illustrative example is not an executed result.
 
 **Result to check.** Review the sum and applicable manufacturer limits before powering the fixture.
 

@@ -20,13 +20,13 @@
 
 **Use when.** An example contains numbers formatted differently by locale.
 
-**Problem.** An example contains numbers formatted differently by locale. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** The same digits and separators can represent different numbers in different locale conventions.
 
 **Practice.** Name the locale and distinguish displayed formatting from the machine-readable numeric representation.
 
 **Example (illustrative).** A localized value uses a regional decimal separator while exported JSON retains its numeric form.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Test the locale, time zone, direction and translation fallback actually supported. A single English or Gregorian example cannot establish correct behavior for all languages and calendars. The illustrative example is not an executed result.
 
 **Result to check.** Compare display and exported fixture values.
 

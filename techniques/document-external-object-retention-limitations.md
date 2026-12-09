@@ -22,13 +22,13 @@
 
 **Use when.** A revision may reference externally stored large objects.
 
-**Problem.** A revision may reference externally stored large objects. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** A Git commit can retain a reference to an external object whose actual bytes are no longer available.
 
 **Practice.** Distinguish preserved Git history from availability of the referenced large-object payload.
 
 **Example (illustrative).** A historical pointer remains while access to its actual payload must be checked.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Inspect exact parent and dependency refs and authorized object access. Test initialization or fetch in an isolated checkout; do not advance a dependency pin when the reader only intends to materialize it. The illustrative example is not an executed result.
 
 **Result to check.** Retrieve the exact authorized historical object or report it unavailable.
 

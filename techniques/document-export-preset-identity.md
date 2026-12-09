@@ -21,13 +21,13 @@
 
 **Use when.** A game uses named export configurations.
 
-**Problem.** A game uses named export configurations. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** Selecting the wrong export preset can produce an artifact for a different platform or distribution mode.
 
 **Practice.** Name the exact preset and platform target beside the export procedure.
 
 **Example (illustrative).** A Windows release uses the repository's desktop export preset.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Use the documented engine, target platform and export configuration. Inspect a clean exported build, not merely editor behavior; never include private signing material in a published example. The illustrative example is not an executed result.
 
 **Result to check.** Inspect the selected preset and produced artifact.
 

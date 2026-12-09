@@ -20,13 +20,13 @@
 
 **Use when.** A log collector receives events after their original occurrence.
 
-**Problem.** A log collector receives events after their original occurrence. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** A delayed log delivery can make an event appear to have occurred at ingestion time rather than its recorded occurrence.
 
 **Practice.** Label original and received times separately where the system records both.
 
 **Example (illustrative).** A queued fixture event is ingested later than its creation time.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Use synthetic events and the documented access role. Never expose production secrets or personal data; preserve event identity and time basis when comparing records. The illustrative example is not an executed result.
 
 **Result to check.** Inspect both timestamps after a controlled delivery delay.
 

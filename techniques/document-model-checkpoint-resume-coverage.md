@@ -20,13 +20,13 @@
 
 **Use when.** A training checkpoint can contain more than model weights.
 
-**Problem.** A training checkpoint can contain more than model weights. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** A model-weight file may omit optimizer, scheduler or randomness state needed to resume training faithfully.
 
 **Practice.** Identify which training state is actually retained and distinguish inference loading from resuming training.
 
 **Example (illustrative).** A fixture checkpoint contains weights and the documented optimizer and progress state.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Record the actual software, device, precision, seed and algorithm settings relevant to the claim. Do not equate one deterministic configuration with universal bitwise reproducibility. The illustrative example is not an executed result.
 
 **Result to check.** Load a disposable checkpoint and inspect the restored fields.
 

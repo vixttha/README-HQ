@@ -22,13 +22,13 @@
 
 **Use when.** A dataset is available through iterable or fully materialized access.
 
-**Problem.** A dataset is available through iterable or fully materialized access. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** A streaming dataset may not support indexing, full-length calculation or reuse in the same way as materialized data.
 
 **Practice.** Describe the supported access mode and the operations or guarantees it changes.
 
 **Example (illustrative).** A streamed sample can begin before the full dataset is downloaded.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Check the dataset revision, split, decoding and cache configuration. Use a small authorized fixture for writes or invalidation; avoid implying that a sampled shard establishes full coverage. The illustrative example is not an executed result.
 
 **Result to check.** Compare the documented iteration behavior with a materialized fixture.
 

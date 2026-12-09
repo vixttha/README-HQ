@@ -20,13 +20,13 @@
 
 **Use when.** A host surfaces machine-readable citation metadata.
 
-**Problem.** A host surfaces machine-readable citation metadata. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** Researchers may cite an arbitrary branch or homepage when a dedicated citation record establishes the intended citation.
 
 **Practice.** Link the actual citation file and distinguish the hosting UI's citation route from prose instructions.
 
 **Example (illustrative).** A repository links its CITATION.cff and the host's citation control when available.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Compare the actual repository settings, enabled features and published destinations. Do not assume that a similarly named fork, owner profile or template has the same support policy. The illustrative example is not an executed result.
 
 **Result to check.** Inspect the file and rendered citation information for matching identity.
 

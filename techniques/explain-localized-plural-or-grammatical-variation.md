@@ -20,13 +20,13 @@
 
 **Use when.** A project produces dynamic translated messages.
 
-**Problem.** A project produces dynamic translated messages. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** A single translated plural template may produce incorrect grammar for other quantity categories.
 
 **Practice.** Describe supported message variants and avoid constructing translations by concatenating fixed word fragments.
 
 **Example (illustrative).** A message uses the locale's supported count-sensitive form.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Test the locale, time zone, direction and translation fallback actually supported. A single English or Gregorian example cannot establish correct behavior for all languages and calendars. The illustrative example is not an executed result.
 
 **Result to check.** Inspect representative count values in a supported translated fixture.
 

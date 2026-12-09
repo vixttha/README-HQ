@@ -20,13 +20,13 @@
 
 **Use when.** A service relies on cookie-based authentication.
 
-**Problem.** A service relies on cookie-based authentication. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** Cookie attributes can protect one transport or script-access boundary without providing every expected session protection.
 
 **Practice.** Describe configured cookie attributes and their applicable deployment context without promising protections absent from the actual environment.
 
 **Example (illustrative).** A production HTTPS deployment has separately documented cookie settings from local HTTP development.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Use the actual session implementation and an isolated test account. Do not publish live tokens, cookies or credentials, and do not infer server invalidation from a client-side change alone. The illustrative example is not an executed result.
 
 **Result to check.** Inspect nonsecret cookie attributes on the authorized test endpoints.
 

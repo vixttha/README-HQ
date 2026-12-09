@@ -21,13 +21,13 @@
 
 **Use when.** A hardware project has several power input options.
 
-**Problem.** A hardware project has several power input options. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** Assuming independently available power sources can always be combined ignores the board's actual supported power paths.
 
 **Practice.** List supported input arrangements and restrictions from the board manufacturer rather than suggesting arbitrary simultaneous supplies.
 
 **Example (illustrative).** The board guide documents its allowed external and USB power arrangements.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Confirm manufacturer specifications and the exact hardware revision before using a wiring or measurement example. Do not infer electrical limits from connector shape or software names; use qualified review for unsafe or uncertain circuits. The illustrative example is not an executed result.
 
 **Result to check.** Check the selected arrangement against the exact board documentation.
 

@@ -20,13 +20,13 @@
 
 **Use when.** A restore creates objects with ownership or privilege requirements.
 
-**Problem.** A restore creates objects with ownership or privilege requirements. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** A restore can fail or produce incorrect ownership when the required database roles are absent.
 
 **Practice.** State the actual required role and explain whether ownership restoration is applicable.
 
 **Example (illustrative).** A cluster-level restore needs authorized privileges not required by a read-only inspection.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Check source and restore tool versions, backup type and required roles. Exercise restoration in a separate disposable destination; never infer that a live database is safe to overwrite. The illustrative example is not an executed result.
 
 **Result to check.** Test with an authorized temporary destination and inspect object ownership.
 

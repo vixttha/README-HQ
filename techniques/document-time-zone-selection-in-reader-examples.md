@@ -20,13 +20,13 @@
 
 **Use when.** A displayed timestamp depends on a time-zone setting.
 
-**Problem.** A displayed timestamp depends on a time-zone setting. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** Readers may schedule the wrong instant if examples use local times without identifying their time zone.
 
 **Practice.** State the actual selected zone and distinguish it from the stored instant or server configuration.
 
 **Example (illustrative).** A fixture event is shown in the user's selected zone without changing its stored time.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Test the locale, time zone, direction and translation fallback actually supported. A single English or Gregorian example cannot establish correct behavior for all languages and calendars. The illustrative example is not an executed result.
 
 **Result to check.** Compare the same fixture in two supported zones.
 

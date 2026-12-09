@@ -20,13 +20,13 @@
 
 **Use when.** A product uses time-limited authenticated sessions.
 
-**Problem.** A product uses time-limited authenticated sessions. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** An idle timeout and a maximum session age can expire sessions at different times during a long-running task.
 
 **Practice.** State actual idle and maximum lifetimes separately where supported and explain the reauthentication route.
 
 **Example (illustrative).** An idle test session expires sooner than its absolute maximum lifetime.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Use the actual session implementation and an isolated test account. Do not publish live tokens, cookies or credentials, and do not infer server invalidation from a client-side change alone. The illustrative example is not an executed result.
 
 **Result to check.** Use a disposable account and inspect both configured expiration conditions.
 

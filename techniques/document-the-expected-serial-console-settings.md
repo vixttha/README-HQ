@@ -21,13 +21,13 @@
 
 **Use when.** A board reports results over a serial connection.
 
-**Problem.** A board reports results over a serial connection. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** A mismatch in baud rate or serial settings can make working firmware appear to emit no usable output.
 
 **Practice.** Name the correct interface, baud setting when applicable, and log output expected from the sample.
 
 **Example (illustrative).** The board's documented debug console shows a startup message.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Use the exact supported board revision, peripheral configuration and manufacturer limits. A simulator or successful build does not establish safe physical wiring or device behavior. The illustrative example is not an executed result.
 
 **Result to check.** Connect to the correct disposable test board and identify the expected output.
 

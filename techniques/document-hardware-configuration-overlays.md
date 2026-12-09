@@ -21,13 +21,13 @@
 
 **Use when.** A firmware sample needs board-specific peripheral routing.
 
-**Problem.** A firmware sample needs board-specific peripheral routing. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** An overlay selected for a different board can change pin assignments or device configuration without an obvious compilation failure.
 
 **Practice.** Identify the overlay file and which peripheral properties it changes.
 
 **Example (illustrative).** An ADC example supplies a board-specific channel overlay.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Use the exact supported board revision, peripheral configuration and manufacturer limits. A simulator or successful build does not establish safe physical wiring or device behavior. The illustrative example is not an executed result.
 
 **Result to check.** Inspect the effective devicetree for the intended channel.
 

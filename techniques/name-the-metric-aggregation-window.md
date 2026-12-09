@@ -20,13 +20,13 @@
 
 **Use when.** A dashboard reports time-dependent aggregates.
 
-**Problem.** A dashboard reports time-dependent aggregates. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** Comparing rates measured over different windows can create apparent regressions caused only by aggregation choices.
 
 **Practice.** State the time window and aggregation operation instead of presenting a changing statistic as timeless.
 
 **Example (illustrative).** A request-rate value uses the documented recent interval.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Match the metric type, units, aggregation period and actual instrumentation. A missing series, reset or sampled observation must not be treated as an unconditional measured zero. The illustrative example is not an executed result.
 
 **Result to check.** Compare the dashboard query with the stated window.
 

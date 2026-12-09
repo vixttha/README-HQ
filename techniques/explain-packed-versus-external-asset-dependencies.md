@@ -20,13 +20,13 @@
 
 **Use when.** A scene references external files that may be packed.
 
-**Problem.** A scene references external files that may be packed. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** A project file that appears self-contained may still reference files outside it, causing missing assets on another machine.
 
 **Practice.** Identify which resources are contained in the blend file and which still require external files.
 
 **Example (illustrative).** A scene packs selected textures but keeps an external library dependency.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Use the Blender release and asset type actually supported by the project. For portable handoff, inspect external links and open a disposable copy on another workspace; a thumbnail is not proof of editability. The illustrative example is not an executed result.
 
 **Result to check.** Open a disposable copied project with external resources unavailable and inspect missing dependencies.
 

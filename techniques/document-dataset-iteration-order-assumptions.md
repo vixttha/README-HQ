@@ -22,13 +22,13 @@
 
 **Use when.** A downstream example depends on sequence ordering.
 
-**Problem.** A downstream example depends on sequence ordering. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** A pipeline that relies on record order may produce different results if the data source or worker configuration changes iteration order.
 
 **Practice.** State what ordering is provided by the selected source and whether transformations may change it.
 
 **Example (illustrative).** A fixture reads shards in their documented order before any shuffle step.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Check the dataset revision, split, decoding and cache configuration. Use a small authorized fixture for writes or invalidation; avoid implying that a sampled shard establishes full coverage. The illustrative example is not an executed result.
 
 **Result to check.** Inspect the emitted order for a small controlled dataset.
 

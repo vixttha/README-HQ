@@ -20,13 +20,13 @@
 
 **Use when.** A data loader uses multiple workers.
 
-**Problem.** A data loader uses multiple workers. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** Worker processes can introduce additional randomness even when the main process uses a fixed seed.
 
 **Practice.** State how worker randomness is initialized and distinguish it from the main process seed.
 
 **Example (illustrative).** A fixture gives each data-loading worker its configured seed route.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Record the actual software, device, precision, seed and algorithm settings relevant to the claim. Do not equate one deterministic configuration with universal bitwise reproducibility. The illustrative example is not an executed result.
 
 **Result to check.** Inspect worker-specific synthetic random outputs across repeated runs.
 

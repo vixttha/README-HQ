@@ -22,13 +22,13 @@
 
 **Use when.** A data pipeline can resume iteration from saved state.
 
-**Problem.** A data pipeline can resume iteration from saved state. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** Restarting a streaming iteration without its supported state may skip or replay records.
 
 **Practice.** Describe what is retained and the conditions under which continuation is supported.
 
 **Example (illustrative).** A fixture resumes from a recorded iterator state under the matching configuration.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Check the dataset revision, split, decoding and cache configuration. Use a small authorized fixture for writes or invalidation; avoid implying that a sampled shard establishes full coverage. The illustrative example is not an executed result.
 
 **Result to check.** Interrupt and resume a synthetic stream and inspect its documented continuation behavior.
 

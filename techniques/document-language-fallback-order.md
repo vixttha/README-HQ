@@ -20,13 +20,13 @@
 
 **Use when.** A requested translation may not exist.
 
-**Problem.** A requested translation may not exist. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** A missing translation can fall back to an unexpected language if the fallback order is not documented.
 
 **Practice.** Explain the actual fallback selection and how readers recognize untranslated content.
 
 **Example (illustrative).** A missing regional translation falls back to its supported base language when configured.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Test the locale, time zone, direction and translation fallback actually supported. A single English or Gregorian example cannot establish correct behavior for all languages and calendars. The illustrative example is not an executed result.
 
 **Result to check.** Request a supported and unsupported locale and inspect the selected content.
 

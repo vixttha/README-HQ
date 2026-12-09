@@ -20,13 +20,13 @@
 
 **Use when.** A backup repository retains successive snapshots.
 
-**Problem.** A backup repository retains successive snapshots. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** Readers cannot identify changes between backups without a reproducible comparison of the intended snapshots.
 
 **Practice.** Show the supported way to compare two exact snapshot identities and interpret additions, changes and removals.
 
 **Example (illustrative).** A fixture comparison identifies a changed document between two backups.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Use a disposable backup repository and separate restore destination for destructive or recovery tests. Snapshot existence does not prove application-level recoverability or authorized retention. The illustrative example is not an executed result.
 
 **Result to check.** Compare the actual snapshots and inspect the documented difference.
 

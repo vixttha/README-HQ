@@ -22,13 +22,13 @@
 
 **Use when.** A test retains traces only under selected conditions.
 
-**Problem.** A test retains traces only under selected conditions. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** A missing trace may reflect capture settings rather than the absence of a failure.
 
 **Practice.** State when a trace is recorded and where authorized readers can inspect it, rather than promising a trace for every run.
 
 **Example (illustrative).** A failed fixture is retried with tracing enabled.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Use synthetic accounts and disposable browser state. Redact sensitive trace or screenshot contents; emulation and retries do not establish coverage of physical devices or first-attempt reliability. The illustrative example is not an executed result.
 
 **Result to check.** Inspect the configured trace mode and retained fixture artifact.
 

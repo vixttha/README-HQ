@@ -20,13 +20,13 @@
 
 **Use when.** A trace pipeline retains only a subset of events.
 
-**Problem.** A trace pipeline retains only a subset of events. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** Sampled traces do not represent a complete record of all requests; treating their absence as proof of no activity is misleading.
 
 **Practice.** State the configured sampling policy and explain why absence of a trace does not establish absence of a request.
 
 **Example (illustrative).** A sampled deployment retains a documented portion of candidate traces.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Use a non-production collector and synthetic signals when testing. Sampling and delivery failure can limit evidence; redact credentials and sensitive payload attributes. The illustrative example is not an executed result.
 
 **Result to check.** Inspect the effective sampling configuration and a controlled signal set.
 

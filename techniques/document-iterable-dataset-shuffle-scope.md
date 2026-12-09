@@ -22,13 +22,13 @@
 
 **Use when.** An iterable dataset uses bounded shuffling.
 
-**Problem.** An iterable dataset uses bounded shuffling. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** Shuffling a stream with a bounded buffer does not necessarily provide the same ordering as a full-dataset shuffle.
 
 **Practice.** Explain the configured shuffle method and distinguish it from a guaranteed global permutation.
 
 **Example (illustrative).** A stream shuffles within its configured buffer.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Check the dataset revision, split, decoding and cache configuration. Use a small authorized fixture for writes or invalidation; avoid implying that a sampled shard establishes full coverage. The illustrative example is not an executed result.
 
 **Result to check.** Inspect the configured method and sample ordering without claiming full randomization.
 

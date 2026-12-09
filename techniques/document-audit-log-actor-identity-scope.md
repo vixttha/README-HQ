@@ -20,13 +20,13 @@
 
 **Use when.** An audit record names an actor that may be a service or person.
 
-**Problem.** An audit record names an actor that may be a service or person. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** An ambiguous actor identifier can make a service action appear to have been performed directly by a human user.
 
 **Practice.** Explain how actor identity is represented and distinguish delegated or system actions when supported.
 
 **Example (illustrative).** An automated job records its service identity instead of attributing the action to an unrelated user.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Use synthetic events and the documented access role. Never expose production secrets or personal data; preserve event identity and time basis when comparing records. The illustrative example is not an executed result.
 
 **Result to check.** Inspect a synthetic automated action's recorded actor.
 

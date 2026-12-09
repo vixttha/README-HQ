@@ -95,7 +95,7 @@ The 15 previously unrecorded research candidates now have learning records, with
 
 ## v0.1.11 maintenance review
 
-The historical roster remains at 1,000 IDs, including 3 retired duplicates. All IDs and metadata were reconciled; exact semantic equivalence was confirmed only for the three named replacements. Source review covered 17 additional reference notes; other source leads remain unverified. No target-specific execution or exhaustive semantic clearance is asserted. Standalone reuse terms remain unresolved pending an explicit owner license decision.
+The historical roster remains at 1,000 IDs, including 3 retired duplicates. All IDs and metadata were reconciled; exact semantic equivalence was confirmed only for the three named replacements. Source review covered 18 additional reference notes; other source leads remain unverified. No target-specific execution or exhaustive semantic clearance is asserted. Standalone reuse terms remain unresolved pending an explicit owner license decision.
 
 ### Combination integration candidates (not new records)
 
@@ -271,3 +271,7 @@ The historical roster remains at 1,000 IDs, including 3 retired duplicates. All 
 | maintenance | 1 | [Show the order for upgrading multiple components](techniques/show-the-order-for-upgrading-multiple-components.md) |
 | publication | 1 | [Reuse a README as the package listing](techniques/reuse-a-readme-as-the-package-listing.md) |
 | troubleshooting | 1 | [Show how to activate an installed extension](techniques/show-how-to-activate-an-installed-extension.md) |
+
+### Follow-up quality and similarity review
+
+Replaced 199 repetitive problem statements with record-specific failure descriptions, and replaced their generic limits with domain-specific applicability and safety boundaries. The three canonical replacement records incorporate the specialist guidance. A token-weighted metadata screen compared all 496,506 unordered pairs of the 997 active techniques; four pairs exceeded the chosen lexical thresholds and were reviewed as distinct (Nix output selection versus environment/artifact distinction; scientific scaling versus missing-value encoding; asset registration versus relocation; repository feature availability versus offline capability). The screen is not a semantic proof and can miss paraphrases or parent-child overlap. Broader evidence verification remains open.

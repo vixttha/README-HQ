@@ -22,13 +22,13 @@
 
 **Use when.** A dependency contains further submodules.
 
-**Problem.** A dependency contains further submodules. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** Initializing only top-level submodules can leave nested dependencies missing from a fresh checkout.
 
 **Practice.** Identify whether the documented setup requires nested dependencies and the supported initialization route.
 
 **Example (illustrative).** A fixture's required child resource is located inside a nested submodule.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Inspect exact parent and dependency refs and authorized object access. Test initialization or fetch in an isolated checkout; do not advance a dependency pin when the reader only intends to materialize it. The illustrative example is not an executed result.
 
 **Result to check.** Inspect all needed initialized child revisions before building.
 

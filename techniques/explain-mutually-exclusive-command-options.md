@@ -20,15 +20,15 @@
 
 **Use when.** A CLI exposes alternatives that cannot be used together.
 
-**Problem.** A CLI exposes alternatives that cannot be used together. An unexplained boundary makes the reader's next action or interpretation ambiguous.
+**Problem.** A reader can combine individually documented flags that the parser rejects together, or omit a choice that the parser requires.
 
-**Practice.** Group exclusive flags in the syntax explanation and give one valid concrete choice for each relevant mode.
+**Practice.** Group exclusive flags in the syntax explanation; specify whether zero or exactly one must be chosen. Give a valid invocation for each mode and a conflicting invocation whose error can be recognized.
 
 **Example (illustrative).** Select either JSON output or the interactive view, not both.
 
-**Limits.** Apply only to the behavior actually supported by the target and its selected version. Do not present illustrative values as observed results.
+**Limits.** Apply only to actual mutually exclusive options. Optional and required groups differ; separate platform-specific command syntax from parser restrictions.
 
-**Result to check.** A reader selects a supported combination and recognizes the conflict error.
+**Result to check.** Run each supported alternative, an invalid combination and (where relevant) the no-option case against a harmless fixture.
 
 **Evidence.** [Primary research lead](https://developers.google.com/style/code-syntax). Original adaptation proposal; the cited guide or repository informs the practice, not an independent target execution witness.
 

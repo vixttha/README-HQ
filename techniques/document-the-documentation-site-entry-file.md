@@ -21,13 +21,13 @@
 
 **Use when.** A host selects among possible landing files.
 
-**Problem.** A host selects among possible landing files. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** A valid page may not be served at the site's entry URL if the generator or host expects a different entry file.
 
 **Practice.** Name the actual expected entry file in the configured source rather than assuming a root README wins.
 
 **Example (illustrative).** The publication source has its own index page.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Check the published host, source ref and renderer, not only local Markdown. Avoid changing production DNS or deployment state to demonstrate a disposable documentation fixture. The illustrative example is not an executed result.
 
 **Result to check.** Inspect the built site root and confirm the intended landing content.
 

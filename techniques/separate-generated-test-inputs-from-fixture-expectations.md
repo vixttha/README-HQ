@@ -20,13 +20,13 @@
 
 **Use when.** A suite generates inputs dynamically.
 
-**Problem.** A suite generates inputs dynamically. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** Generated input files can change independently from expected outputs, masking a regression when both are regenerated together.
 
 **Practice.** Record the generation configuration separately from the expected invariant or oracle.
 
 **Example (illustrative).** A generated sequence is checked against a specified property rather than a fixed copied output.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Keep setup and teardown confined to test-owned resources. Report collected, executed, skipped and failed cases separately; a fixture passing does not establish behavior outside its configured scope. The illustrative example is not an executed result.
 
 **Result to check.** Inspect the generated fixture and the actual assertion.
 

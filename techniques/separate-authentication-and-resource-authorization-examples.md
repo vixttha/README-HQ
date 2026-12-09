@@ -20,13 +20,13 @@
 
 **Use when.** A signed-in reader may lack permission for a resource.
 
-**Problem.** A signed-in reader may lack permission for a resource. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** A successful login does not imply authorization to access every resource; conflating them hides permission failures.
 
 **Practice.** Show the distinction between valid authentication and permitted resource access using synthetic accounts.
 
 **Example (illustrative).** Two test users sign in successfully but can access only their own fixture objects.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Use the actual session implementation and an isolated test account. Do not publish live tokens, cookies or credentials, and do not infer server invalidation from a client-side change alone. The illustrative example is not an executed result.
 
 **Result to check.** Verify authorized and unauthorized fixture access separately.
 

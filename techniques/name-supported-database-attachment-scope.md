@@ -20,13 +20,13 @@
 
 **Use when.** An application queries more than one database file.
 
-**Problem.** An application queries more than one database file. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** An attached database is not automatically available to every independent connection or process.
 
 **Practice.** Identify how auxiliary databases are attached, their names and whether they share transaction guarantees.
 
 **Example (illustrative).** An inspection query uses an explicitly named attached fixture database.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Use a disposable copy with the actual engine and connection configuration. Do not treat opening a file or one integrity check as proof of schema, relationship or crash-durability correctness. The illustrative example is not an executed result.
 
 **Result to check.** Inspect the connection's database list and perform a harmless fixture query.
 

@@ -21,13 +21,13 @@
 
 **Use when.** A peripheral connection depends on a shared reference or isolation.
 
-**Problem.** A peripheral connection depends on a shared reference or isolation. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** An incompatible ground or reference arrangement can yield invalid signal measurements or unsafe connections.
 
 **Practice.** Identify the reference arrangement from the actual circuit and distinguish isolated from nonisolated interfaces.
 
 **Example (illustrative).** A supported sensor wiring diagram identifies its reference connection.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Confirm manufacturer specifications and the exact hardware revision before using a wiring or measurement example. Do not infer electrical limits from connector shape or software names; use qualified review for unsafe or uncertain circuits. The illustrative example is not an executed result.
 
 **Result to check.** Inspect the documented circuit against authoritative specifications without improvising wiring.
 

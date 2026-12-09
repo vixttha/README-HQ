@@ -20,13 +20,13 @@
 
 **Use when.** A system produces logs for several audiences.
 
-**Problem.** A system produces logs for several audiences. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** Ordinary application diagnostics may not contain the accountability and event detail required for security investigation.
 
 **Practice.** Identify which events belong to the security or audit stream and which are ordinary application diagnostics.
 
 **Example (illustrative).** A rejected sign-in event and a nonsecurity UI warning have different documented destinations.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Use synthetic events and the documented access role. Never expose production secrets or personal data; preserve event identity and time basis when comparing records. The illustrative example is not an executed result.
 
 **Result to check.** Generate synthetic events and inspect their intended streams.
 

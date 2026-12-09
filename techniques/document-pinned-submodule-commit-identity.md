@@ -22,13 +22,13 @@
 
 **Use when.** A repository includes a submodule dependency.
 
-**Problem.** A repository includes a submodule dependency. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** A submodule branch name may move independently from the exact commit recorded by its parent repository.
 
 **Practice.** Name the recorded submodule commit and distinguish it from the dependency's default branch.
 
 **Example (illustrative).** A parent revision expects a particular child commit.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Inspect exact parent and dependency refs and authorized object access. Test initialization or fetch in an isolated checkout; do not advance a dependency pin when the reader only intends to materialize it. The illustrative example is not an executed result.
 
 **Result to check.** Compare the recorded gitlink and initialized child checkout.
 

@@ -20,13 +20,13 @@
 
 **Use when.** One test definition expands into several cases.
 
-**Problem.** One test definition expands into several cases. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** A parameterized failure may be impossible to reproduce if the parameter identity and invocation are omitted.
 
 **Practice.** Name meaningful parameter values and case identifiers so results can be mapped to tested behavior.
 
 **Example (illustrative).** A parser test identifies separate empty, valid and malformed sample cases.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Keep setup and teardown confined to test-owned resources. Report collected, executed, skipped and failed cases separately; a fixture passing does not establish behavior outside its configured scope. The illustrative example is not an executed result.
 
 **Result to check.** Compare reported test IDs with the actual parameter set.
 

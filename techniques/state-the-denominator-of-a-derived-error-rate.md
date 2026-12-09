@@ -20,13 +20,13 @@
 
 **Use when.** A dashboard computes a ratio from several metrics.
 
-**Problem.** A dashboard computes a ratio from several metrics. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** A percentage can be misleading when readers cannot determine whether its denominator is requests, users, jobs or another population.
 
 **Practice.** Name the numerator, denominator, observation interval and exclusions so the rate has a clear meaning.
 
 **Example (illustrative).** Failed operations are divided by the defined total operation count.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Match the metric type, units, aggregation period and actual instrumentation. A missing series, reset or sampled observation must not be treated as an unconditional measured zero. The illustrative example is not an executed result.
 
 **Result to check.** Recompute the ratio using the documented fixture values.
 

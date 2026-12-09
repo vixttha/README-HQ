@@ -21,13 +21,13 @@
 
 **Use when.** An application can continue while its telemetry destination fails.
 
-**Problem.** An application can continue while its telemetry destination fails. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** An application can continue serving requests while telemetry delivery fails silently.
 
 **Practice.** Describe actual buffering, dropping or diagnostic behavior without asserting universal delivery.
 
 **Example (illustrative).** A disconnected fixture collector produces an export warning while the application follows its documented behavior.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Use a non-production collector and synthetic signals when testing. Sampling and delivery failure can limit evidence; redact credentials and sensitive payload attributes. The illustrative example is not an executed result.
 
 **Result to check.** Disconnect a disposable collector and inspect the application and telemetry outcomes.
 

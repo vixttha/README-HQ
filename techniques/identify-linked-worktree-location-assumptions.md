@@ -22,13 +22,13 @@
 
 **Use when.** A script expects a conventional repository directory layout.
 
-**Problem.** A script expects a conventional repository directory layout. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** Assuming a linked worktree lives inside the primary checkout can break commands when it is located elsewhere.
 
 **Practice.** Document the actual Git-root discovery route instead of assuming a local .git directory is always a directory.
 
 **Example (illustrative).** A linked worktree uses a Git metadata reference file.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Use a disposable clone or designated worktree for removal, checkout and recovery examples. Inspect uncommitted changes and shared refs before any state-changing step. The illustrative example is not an executed result.
 
 **Result to check.** Run a harmless repository-root discovery command from the linked fixture.
 

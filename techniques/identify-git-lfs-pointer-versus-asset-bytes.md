@@ -22,13 +22,13 @@
 
 **Use when.** A tracked large asset may be represented by a pointer file.
 
-**Problem.** A tracked large asset may be represented by a pointer file. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** A Git LFS pointer is metadata identifying an external object, not the model, image or other asset itself.
 
 **Practice.** Explain how to recognize the pointer and retrieve the authorized actual object.
 
 **Example (illustrative).** A model asset pointer is not a runnable model file.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Inspect exact parent and dependency refs and authorized object access. Test initialization or fetch in an isolated checkout; do not advance a dependency pin when the reader only intends to materialize it. The illustrative example is not an executed result.
 
 **Result to check.** Inspect the retrieved fixture and confirm expected object identity.
 

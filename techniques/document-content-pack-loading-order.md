@@ -21,13 +21,13 @@
 
 **Use when.** A game loads multiple content packs.
 
-**Problem.** A game loads multiple content packs. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** Loading content packs in a different order can change overrides or produce conflicts not present in the documented configuration.
 
 **Practice.** Explain the supported ordering and override behavior, including any required base sequence.
 
 **Example (illustrative).** A patch follows its exact base pack in the documented order.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Use the documented engine, target platform and export configuration. Inspect a clean exported build, not merely editor behavior; never include private signing material in a published example. The illustrative example is not an executed result.
 
 **Result to check.** Load a benign fixture in the stated sequence and inspect resource resolution.
 

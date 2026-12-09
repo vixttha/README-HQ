@@ -20,13 +20,13 @@
 
 **Use when.** A library organizes assets into categories.
 
-**Problem.** A library organizes assets into categories. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** Assets can lose their intended catalog organization when catalog identifiers or their associated files are omitted.
 
 **Practice.** Link the catalog definitions and explain stable categorization versus display labels.
 
 **Example (illustrative).** An asset belongs to a named catalog rather than merely a matching filename.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Use the Blender release and asset type actually supported by the project. For portable handoff, inspect external links and open a disposable copy on another workspace; a thumbnail is not proof of editability. The illustrative example is not an executed result.
 
 **Result to check.** Inspect the actual asset browser category and catalog record.
 

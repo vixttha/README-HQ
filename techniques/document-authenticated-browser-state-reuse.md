@@ -22,13 +22,13 @@
 
 **Use when.** A test can load retained authentication state.
 
-**Problem.** A test can load retained authentication state. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** A saved authentication state file may be stale, sensitive or scoped to a different test account.
 
 **Practice.** Explain the actual setup route, isolation and sensitive nature of the state file; use test identities.
 
 **Example (illustrative).** A disposable account state is reused by a configured project and never published.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Use synthetic accounts and disposable browser state. Redact sensitive trace or screenshot contents; emulation and retries do not establish coverage of physical devices or first-attempt reliability. The illustrative example is not an executed result.
 
 **Result to check.** Inspect the setup and verify the isolated test route uses the intended account.
 

@@ -20,13 +20,13 @@
 
 **Use when.** A support workflow uses request or trace identifiers.
 
-**Problem.** A support workflow uses request or trace identifiers. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** Support reports without a stable correlation identifier can be difficult to match to the relevant request or trace.
 
 **Practice.** Name the safe identifier users can share and where to locate it without sharing session credentials.
 
 **Example (illustrative).** A synthetic failure displays a request reference that maps to a test trace.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Use a non-production collector and synthetic signals when testing. Sampling and delivery failure can limit evidence; redact credentials and sensitive payload attributes. The illustrative example is not an executed result.
 
 **Result to check.** Follow the reference through the authorized test backend.
 

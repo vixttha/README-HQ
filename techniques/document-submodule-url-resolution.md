@@ -22,13 +22,13 @@
 
 **Use when.** A submodule uses a relative or configured remote URL.
 
-**Problem.** A submodule uses a relative or configured remote URL. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** A relative submodule URL may resolve differently after a fork or remote change.
 
 **Practice.** Explain the supported remote resolution context and authorized retrieval requirements.
 
 **Example (illustrative).** A relative dependency URL resolves in relation to the parent's configured remote.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Inspect exact parent and dependency refs and authorized object access. Test initialization or fetch in an isolated checkout; do not advance a dependency pin when the reader only intends to materialize it. The illustrative example is not an executed result.
 
 **Result to check.** Inspect the resolved URL without exposing private access information.
 

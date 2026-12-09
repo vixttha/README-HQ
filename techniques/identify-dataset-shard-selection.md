@@ -22,13 +22,13 @@
 
 **Use when.** A dataset is distributed as several shards.
 
-**Problem.** A dataset is distributed as several shards. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** A shard subset can be mistaken for the complete dataset when its selection and intended coverage are unstated.
 
 **Practice.** Name the shard selection rule and distinguish a partial selection from the complete dataset.
 
 **Example (illustrative).** A first-example command uses a named subset of published shards.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Check the dataset revision, split, decoding and cache configuration. Use a small authorized fixture for writes or invalidation; avoid implying that a sampled shard establishes full coverage. The illustrative example is not an executed result.
 
 **Result to check.** Compare the retrieved shard inventory with the documented selection.
 

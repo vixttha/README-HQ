@@ -20,13 +20,13 @@
 
 **Use when.** A backup command reports a saved snapshot.
 
-**Problem.** A backup command reports a saved snapshot. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** A backup command can finish successfully while excludes or inaccessible source paths leave important data unprotected.
 
 **Practice.** State which source paths and exclusions were actually included; do not imply the entire machine is protected.
 
 **Example (illustrative).** A fixture snapshot contains selected documents but omits excluded temporary files.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Use a disposable backup repository and separate restore destination for destructive or recovery tests. Snapshot existence does not prove application-level recoverability or authorized retention. The illustrative example is not an executed result.
 
 **Result to check.** Inspect the saved snapshot inventory against the configured source selection.
 

@@ -20,13 +20,13 @@
 
 **Use when.** A tool opens an existing database for inspection.
 
-**Problem.** A tool opens an existing database for inspection. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** An ostensibly read-only opening may still require environmental prerequisites or fail when state files are unavailable.
 
 **Practice.** Explain the actual read-only mode and any associated file access requirements.
 
 **Example (illustrative).** A diagnostic opens a fixture without requesting schema changes.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Use a disposable copy with the actual engine and connection configuration. Do not treat opening a file or one integrity check as proof of schema, relationship or crash-durability correctness. The illustrative example is not an executed result.
 
 **Result to check.** Compare the fixture's stored data before and after the documented read-only operation.
 

@@ -21,13 +21,13 @@
 
 **Use when.** A build emits resolved hardware descriptions.
 
-**Problem.** A build emits resolved hardware descriptions. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** Editing generated configuration instead of its source can create a fix that disappears on the next build.
 
 **Practice.** Link the authored configuration and name the generated output readers can inspect.
 
 **Example (illustrative).** An overlay is authored; the merged device description is a build result.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Use the exact supported board revision, peripheral configuration and manufacturer limits. A simulator or successful build does not establish safe physical wiring or device behavior. The illustrative example is not an executed result.
 
 **Result to check.** Inspect the generated description after a clean build.
 

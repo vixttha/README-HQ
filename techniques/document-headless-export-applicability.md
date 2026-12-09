@@ -21,13 +21,13 @@
 
 **Use when.** A game engine supports an export without an editor window.
 
-**Problem.** A game engine supports an export without an editor window. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** An editor operation may require a display or other capability unavailable to a headless export runner.
 
 **Practice.** Name the actual noninteractive export route and its requirements separately from interactive game rendering.
 
 **Example (illustrative).** CI produces an export without displaying a window.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Use the documented engine, target platform and export configuration. Inspect a clean exported build, not merely editor behavior; never include private signing material in a published example. The illustrative example is not an executed result.
 
 **Result to check.** Run the documented export and identify the artifact, without claiming a live play test.
 

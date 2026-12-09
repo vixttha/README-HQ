@@ -20,13 +20,13 @@
 
 **Use when.** A numerical example uses several random number generators.
 
-**Problem.** A numerical example uses several random number generators. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** Setting one random seed may leave other random number generators or libraries uncontrolled.
 
 **Practice.** Name which generators are initialized and distinguish those from uncontrolled sources of randomness.
 
 **Example (illustrative).** A fixture records its framework and preprocessing seeds separately.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Record the actual software, device, precision, seed and algorithm settings relevant to the claim. Do not equate one deterministic configuration with universal bitwise reproducibility. The illustrative example is not an executed result.
 
 **Result to check.** Inspect the recorded generator configuration and rerun the fixture.
 

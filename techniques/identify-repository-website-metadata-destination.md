@@ -20,13 +20,13 @@
 
 **Use when.** A host displays a website link outside the README.
 
-**Problem.** A host displays a website link outside the README. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** A generic homepage link may send readers to an owner profile rather than the product, documentation or demo they expect.
 
 **Practice.** Ensure the configured destination is the actual project website or documentation rather than an unrelated service.
 
 **Example (illustrative).** The repository website field leads to the real product documentation.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Compare the actual repository settings, enabled features and published destinations. Do not assume that a similarly named fork, owner profile or template has the same support policy. The illustrative example is not an executed result.
 
 **Result to check.** Follow the metadata link and compare it with the README's canonical destination.
 

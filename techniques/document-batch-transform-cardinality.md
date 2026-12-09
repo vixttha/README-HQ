@@ -22,13 +22,13 @@
 
 **Use when.** A data transformation consumes and emits batches.
 
-**Problem.** A data transformation consumes and emits batches. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** A batch transform can change the number of output records, breaking assumptions about one-to-one labels or counts.
 
 **Practice.** Explain whether a transform preserves, expands or filters row count and how output fields stay aligned.
 
 **Example (illustrative).** A chunking transform emits multiple segments per original example.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Check the dataset revision, split, decoding and cache configuration. Use a small authorized fixture for writes or invalidation; avoid implying that a sampled shard establishes full coverage. The illustrative example is not an executed result.
 
 **Result to check.** Check row counts and field alignment for a small synthetic batch.
 

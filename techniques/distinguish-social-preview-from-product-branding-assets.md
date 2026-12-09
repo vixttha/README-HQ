@@ -21,13 +21,13 @@
 
 **Use when.** A repository has a link-preview image separate from in-page assets.
 
-**Problem.** A repository has a link-preview image separate from in-page assets. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** A social-card image can be mistaken for a licensed product asset or a faithful screenshot of the application.
 
 **Practice.** Identify the actual authorized preview image and avoid using invented logos or unsupported product claims.
 
 **Example (illustrative).** A social preview uses a genuine project screenshot or approved wordmark.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Compare the actual repository settings, enabled features and published destinations. Do not assume that a similarly named fork, owner profile or template has the same support policy. The illustrative example is not an executed result.
 
 **Result to check.** Inspect the configured preview and verify its provenance.
 

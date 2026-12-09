@@ -22,13 +22,13 @@
 
 **Use when.** A checkout requires Git LFS or another object provider.
 
-**Problem.** A checkout requires Git LFS or another object provider. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** A clone containing only pointer files cannot run a project that needs the corresponding large asset bytes.
 
 **Practice.** State client, network and access prerequisites separately from normal Git checkout.
 
 **Example (illustrative).** A source clone succeeds but a large asset still requires authorized retrieval.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Inspect exact parent and dependency refs and authorized object access. Test initialization or fetch in an isolated checkout; do not advance a dependency pin when the reader only intends to materialize it. The illustrative example is not an executed result.
 
 **Result to check.** Check the actual required object availability in a disposable checkout.
 

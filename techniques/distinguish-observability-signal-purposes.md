@@ -20,13 +20,13 @@
 
 **Use when.** A product emits metrics, logs and traces.
 
-**Problem.** A product emits metrics, logs and traces. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** A metric, trace or log answers different operational questions; presenting them as interchangeable hides evidence gaps.
 
 **Practice.** Explain which operational questions each actually supported signal answers and link the applicable inspection route.
 
 **Example (illustrative).** A metric summarizes request rate while a trace follows an individual request.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Use a non-production collector and synthetic signals when testing. Sampling and delivery failure can limit evidence; redact credentials and sensitive payload attributes. The illustrative example is not an executed result.
 
 **Result to check.** Locate each supported signal for the same disposable request.
 

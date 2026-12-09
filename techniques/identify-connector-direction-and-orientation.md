@@ -21,13 +21,13 @@
 
 **Use when.** A connector can be confused with a differently oriented view.
 
-**Problem.** A connector can be confused with a differently oriented view. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** A connector viewed from the wrong side can reverse pin numbering and lead to incorrect assembly.
 
 **Practice.** State the reference viewpoint, pin-one indication or actual keying in the authoritative diagram.
 
 **Example (illustrative).** The diagram labels its board-side view rather than assuming a cable-side view.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Confirm manufacturer specifications and the exact hardware revision before using a wiring or measurement example. Do not infer electrical limits from connector shape or software names; use qualified review for unsafe or uncertain circuits. The illustrative example is not an executed result.
 
 **Result to check.** Compare the drawing with the physical connector and official diagram.
 

@@ -21,13 +21,13 @@
 
 **Use when.** A board shares pins among peripheral functions.
 
-**Problem.** A board shares pins among peripheral functions. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** Assigning two functions to one multiplexed pin can cause one peripheral to stop working when the other is enabled.
 
 **Practice.** Name the mutually dependent pin assignments and which functions cannot be assumed to operate simultaneously.
 
 **Example (illustrative).** A particular interface assignment occupies pins otherwise used by another peripheral.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Confirm manufacturer specifications and the exact hardware revision before using a wiring or measurement example. Do not infer electrical limits from connector shape or software names; use qualified review for unsafe or uncertain circuits. The illustrative example is not an executed result.
 
 **Result to check.** Compare selected functions with the actual pin multiplexing configuration.
 

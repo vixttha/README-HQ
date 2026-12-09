@@ -20,13 +20,13 @@
 
 **Use when.** A hosting service displays a description outside the README.
 
-**Problem.** A hosting service displays a description outside the README. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** A misleading short description attracts readers expecting a capability that the repository does not provide.
 
 **Practice.** Use a concise description consistent with the README's actual product scope, not an unrelated slogan.
 
 **Example (illustrative).** The repository description and introduction name the same tool purpose.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Compare the actual repository settings, enabled features and published destinations. Do not assume that a similarly named fork, owner profile or template has the same support policy. The illustrative example is not an executed result.
 
 **Result to check.** Compare the displayed short description with the current homepage.
 

@@ -22,13 +22,13 @@
 
 **Use when.** A partial working tree deliberately excludes tracked paths.
 
-**Problem.** A partial working tree deliberately excludes tracked paths. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** An example path may be tracked in the repository but absent from the selected sparse checkout.
 
 **Practice.** Identify the configured sparse selection and required paths for the documented task.
 
 **Example (illustrative).** A documentation worktree includes guides but not runtime source directories.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Use a disposable clone or designated worktree for removal, checkout and recovery examples. Inspect uncommitted changes and shared refs before any state-changing step. The illustrative example is not an executed result.
 
 **Result to check.** Inspect sparse selection and verify required task inputs exist.
 

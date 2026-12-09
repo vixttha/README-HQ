@@ -20,13 +20,13 @@
 
 **Use when.** A backup repository contains snapshots from multiple sources.
 
-**Problem.** A backup repository contains snapshots from multiple sources. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** Choosing the newest snapshot by time alone can select the wrong host, path set or backup group.
 
 **Practice.** Explain the supported selection by snapshot identity, host, paths or tags rather than assuming latest is correct.
 
 **Example (illustrative).** A reader selects a snapshot matching the intended fixture host and path.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Use a disposable backup repository and separate restore destination for destructive or recovery tests. Snapshot existence does not prove application-level recoverability or authorized retention. The illustrative example is not an executed result.
 
 **Result to check.** Inspect the snapshot list and confirm the chosen identity.
 

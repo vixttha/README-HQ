@@ -20,13 +20,13 @@
 
 **Use when.** A scene must be shared with all required referenced files.
 
-**Problem.** A scene must be shared with all required referenced files. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** A handed-off project may open with missing textures or linked libraries when its external dependencies are not inventoried.
 
 **Practice.** Provide a project-specific inventory of external assets and the authorized route to obtain them.
 
 **Example (illustrative).** A handoff includes scene, textures and named library references.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Use the Blender release and asset type actually supported by the project. For portable handoff, inspect external links and open a disposable copy on another workspace; a thumbnail is not proof of editability. The illustrative example is not an executed result.
 
 **Result to check.** Open the handoff in a clean environment and report unresolved dependencies.
 

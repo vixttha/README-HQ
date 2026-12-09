@@ -20,13 +20,13 @@
 
 **Use when.** A service permits or restricts concurrent signed-in sessions.
 
-**Problem.** A service permits or restricts concurrent signed-in sessions. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** Users may assume signing in on one device invalidates another device when the product actually permits concurrent sessions.
 
 **Practice.** State the actual supported behavior when a new session is established and provide the applicable management route.
 
 **Example (illustrative).** A second disposable browser session either coexists or replaces the first as documented.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Use the actual session implementation and an isolated test account. Do not publish live tokens, cookies or credentials, and do not infer server invalidation from a client-side change alone. The illustrative example is not an executed result.
 
 **Result to check.** Sign in through two isolated test contexts and inspect outcomes.
 

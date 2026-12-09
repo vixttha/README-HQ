@@ -20,13 +20,13 @@
 
 **Use when.** A restore can target particular objects instead of an entire database.
 
-**Problem.** A restore can target particular objects instead of an entire database. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** A selective restore can omit dependencies or restore objects in a way that does not recreate the intended application.
 
 **Practice.** Explain which objects are selected and identify required dependencies that may not be included.
 
 **Example (illustrative).** A table-only fixture restore identifies its required schema dependencies.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Check source and restore tool versions, backup type and required roles. Exercise restoration in a separate disposable destination; never infer that a live database is safe to overwrite. The illustrative example is not an executed result.
 
 **Result to check.** Restore the selected objects into a disposable destination and inspect completeness.
 

@@ -20,13 +20,13 @@
 
 **Use when.** An audit event may record an attempt rather than a completed change.
 
-**Problem.** An audit event may record an attempt rather than a completed change. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** A request recorded as attempted may be mistaken for a successful action when outcome semantics are unspecified.
 
 **Practice.** State how the event distinguishes attempted, denied and completed actions.
 
 **Example (illustrative).** A denied fixture write appears as a denied attempt, not a successful mutation.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Use synthetic events and the documented access role. Never expose production secrets or personal data; preserve event identity and time basis when comparing records. The illustrative example is not an executed result.
 
 **Result to check.** Compare events for a permitted and a denied fixture action.
 

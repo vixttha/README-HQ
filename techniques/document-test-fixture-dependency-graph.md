@@ -20,13 +20,13 @@
 
 **Use when.** Several fixtures depend on other setup components.
 
-**Problem.** Several fixtures depend on other setup components. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** A fixture may depend on other setup steps that are not obvious from the test body, making isolated reproduction fail.
 
 **Practice.** Link the real dependency order and explain what readers must prepare outside the fixture system.
 
 **Example (illustrative).** A database fixture depends on a temporary data directory fixture.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Keep setup and teardown confined to test-owned resources. Report collected, executed, skipped and failed cases separately; a fixture passing does not establish behavior outside its configured scope. The illustrative example is not an executed result.
 
 **Result to check.** Inspect the actual fixture dependencies and setup sequence.
 

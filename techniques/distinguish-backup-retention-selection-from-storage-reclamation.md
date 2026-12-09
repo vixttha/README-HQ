@@ -20,13 +20,13 @@
 
 **Use when.** A backup tool removes retained snapshots separately from unused data.
 
-**Problem.** A backup tool removes retained snapshots separately from unused data. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** Selecting snapshots for retention does not necessarily reclaim their underlying storage immediately.
 
 **Practice.** Explain the actual distinction between snapshot retention decisions and repository storage cleanup.
 
 **Example (illustrative).** A disposable repository drops a selected snapshot before reclaiming unreferenced content through its supported route.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Use a disposable backup repository and separate restore destination for destructive or recovery tests. Snapshot existence does not prove application-level recoverability or authorized retention. The illustrative example is not an executed result.
 
 **Result to check.** Inspect retention results and remaining fixture snapshots without touching real backups.
 

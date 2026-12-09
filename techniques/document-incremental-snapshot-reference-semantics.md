@@ -20,13 +20,13 @@
 
 **Use when.** Repeated backups reuse stored content.
 
-**Problem.** Repeated backups reuse stored content. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** An incremental snapshot can depend on shared stored objects; treating it as an independent full copy can misrepresent its recoverability.
 
 **Practice.** Explain how logical snapshots remain distinct even when storage is deduplicated.
 
 **Example (illustrative).** A second fixture snapshot contains unchanged files without requiring duplicate stored bytes.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Use a disposable backup repository and separate restore destination for destructive or recovery tests. Snapshot existence does not prove application-level recoverability or authorized retention. The illustrative example is not an executed result.
 
 **Result to check.** Inspect both snapshot inventories and their distinct identities.
 

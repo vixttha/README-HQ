@@ -20,13 +20,13 @@
 
 **Use when.** An observability pipeline filters sensitive attributes.
 
-**Problem.** An observability pipeline filters sensitive attributes. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** Sensitive attributes can enter telemetry before export unless the actual collection and redaction boundary is understood.
 
 **Practice.** Name where redaction occurs and which other processing stages may see original values; use synthetic examples only.
 
 **Example (illustrative).** An exporter removes a test credential-like field before forwarding.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Use a non-production collector and synthetic signals when testing. Sampling and delivery failure can limit evidence; redact credentials and sensitive payload attributes. The illustrative example is not an executed result.
 
 **Result to check.** Inspect a dummy event before and after the configured filtering stage.
 

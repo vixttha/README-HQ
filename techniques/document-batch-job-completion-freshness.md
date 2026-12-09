@@ -20,13 +20,13 @@
 
 **Use when.** A scheduled job exposes an operational timestamp.
 
-**Problem.** A scheduled job exposes an operational timestamp. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** A successful job from yesterday can appear healthy when its scheduled output is now stale.
 
 **Practice.** Explain whether the metric reflects last start, last successful completion or another event.
 
 **Example (illustrative).** A freshness panel uses the last successful completion timestamp.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Match the metric type, units, aggregation period and actual instrumentation. A missing series, reset or sampled observation must not be treated as an unconditional measured zero. The illustrative example is not an executed result.
 
 **Result to check.** Trigger a successful and failed fixture run and inspect which timestamps change.
 

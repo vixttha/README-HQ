@@ -20,13 +20,13 @@
 
 **Use when.** A database copies changes to another system.
 
-**Problem.** A database copies changes to another system. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** A replica can reproduce an accidental deletion, so replication alone does not establish a recoverable historical copy.
 
 **Practice.** Explain why replicated changes are not automatically a retained independent historical restore point.
 
 **Example (illustrative).** A replica may receive a source deletion; a separately retained backup has a different purpose.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Check source and restore tool versions, backup type and required roles. Exercise restoration in a separate disposable destination; never infer that a live database is safe to overwrite. The illustrative example is not an executed result.
 
 **Result to check.** Inspect documented backup retention independently of replication status.
 

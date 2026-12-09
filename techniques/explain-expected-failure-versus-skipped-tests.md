@@ -20,13 +20,13 @@
 
 **Use when.** A suite marks known failures or inapplicable tests.
 
-**Problem.** A suite marks known failures or inapplicable tests. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** A skipped test provides no executed outcome, whereas an expected failure exercises a known defect under specified conditions.
 
 **Practice.** State why each relevant marker is used and distinguish expected failure, skip and unexpected success.
 
 **Example (illustrative).** A documented unsupported condition is skipped; a known failing case is marked separately.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Keep setup and teardown confined to test-owned resources. Report collected, executed, skipped and failed cases separately; a fixture passing does not establish behavior outside its configured scope. The illustrative example is not an executed result.
 
 **Result to check.** Inspect actual result categories and their recorded reasons.
 

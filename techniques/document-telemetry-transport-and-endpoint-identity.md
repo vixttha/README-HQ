@@ -20,13 +20,13 @@
 
 **Use when.** An exporter accepts multiple transport configurations.
 
-**Problem.** An exporter accepts multiple transport configurations. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** Selecting an incompatible transport or endpoint can prevent the exporter from reaching the intended collector.
 
 **Practice.** Name the selected protocol, endpoint and supported security configuration; distinguish a collector address from the application URL.
 
 **Example (illustrative).** A fixture exporter sends traces to its configured local collector.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Use a non-production collector and synthetic signals when testing. Sampling and delivery failure can limit evidence; redact credentials and sensitive payload attributes. The illustrative example is not an executed result.
 
 **Result to check.** Inspect the actual endpoint and received test signal.
 

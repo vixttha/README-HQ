@@ -20,13 +20,13 @@
 
 **Use when.** A monitoring guide exposes values with different accumulation semantics.
 
-**Problem.** A monitoring guide exposes values with different accumulation semantics. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** Treating a cumulative counter as a current value or a gauge as a monotonically increasing count misstates system behavior.
 
 **Practice.** State whether each named metric accumulates events or represents a current value.
 
 **Example (illustrative).** A request total increases while a queue-length gauge can decrease.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Match the metric type, units, aggregation period and actual instrumentation. A missing series, reset or sampled observation must not be treated as an unconditional measured zero. The illustrative example is not an executed result.
 
 **Result to check.** Observe both fixture metrics across controlled operations.
 

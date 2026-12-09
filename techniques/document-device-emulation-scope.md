@@ -22,13 +22,13 @@
 
 **Use when.** A browser test emulates device characteristics.
 
-**Problem.** A browser test emulates device characteristics. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** An emulated viewport or device profile does not reproduce every physical device behavior.
 
 **Practice.** State what is emulated and distinguish it from execution on physical mobile hardware.
 
 **Example (illustrative).** A desktop browser emulates a viewport and touch input without proving physical-device behavior.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Use synthetic accounts and disposable browser state. Redact sensitive trace or screenshot contents; emulation and retries do not establish coverage of physical devices or first-attempt reliability. The illustrative example is not an executed result.
 
 **Result to check.** Inspect the emulation settings and label the evidence accordingly.
 

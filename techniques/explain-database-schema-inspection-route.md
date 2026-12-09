@@ -20,13 +20,13 @@
 
 **Use when.** Readers need to understand the actual stored schema.
 
-**Problem.** Readers need to understand the actual stored schema. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** Reading an application version alone cannot establish which tables, indexes or schema revision exist in an actual database.
 
 **Practice.** Link the schema source and supported metadata inspection rather than relying on an outdated diagram.
 
 **Example (illustrative).** A fixture exposes column names, types and key declarations through schema inspection.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Use a disposable copy with the actual engine and connection configuration. Do not treat opening a file or one integrity check as proof of schema, relationship or crash-durability correctness. The illustrative example is not an executed result.
 
 **Result to check.** Compare the inspected schema with its documented fields.
 

@@ -20,13 +20,13 @@
 
 **Use when.** A web product uses multiple origins or domains.
 
-**Problem.** A web product uses multiple origins or domains. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** A login on one origin may not authenticate a different origin even if both belong to the same product.
 
 **Practice.** Explain whether authentication is shared across those origins and which supported sign-in route applies.
 
 **Example (illustrative).** Two test origins have separate sessions unless an explicit integration supplies shared authentication.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Use the actual session implementation and an isolated test account. Do not publish live tokens, cookies or credentials, and do not infer server invalidation from a client-side change alone. The illustrative example is not an executed result.
 
 **Result to check.** Compare authenticated state in isolated origin contexts.
 

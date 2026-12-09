@@ -21,13 +21,13 @@
 
 **Use when.** A board accepts power at one voltage and signals at another.
 
-**Problem.** A board accepts power at one voltage and signals at another. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** A board supply voltage does not establish the voltage tolerated by its signal pins.
 
 **Practice.** Document actual power inputs and compatible logic domains in separate fields linked to board specifications.
 
 **Example (illustrative).** A board's supply connector and its logic signals have different requirements.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Confirm manufacturer specifications and the exact hardware revision before using a wiring or measurement example. Do not infer electrical limits from connector shape or software names; use qualified review for unsafe or uncertain circuits. The illustrative example is not an executed result.
 
 **Result to check.** Compare each field with the exact board's official specifications before connection.
 

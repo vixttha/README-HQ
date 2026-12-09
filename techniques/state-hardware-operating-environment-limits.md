@@ -21,13 +21,13 @@
 
 **Use when.** A physical device has specified environmental limits.
 
-**Problem.** A physical device has specified environmental limits. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** A prototype tested in one environment may fail or become unsafe outside its documented temperature, humidity or operating limits.
 
 **Practice.** Link the manufacturer's temperature and environmental limits relevant to the project and distinguish tested conditions.
 
 **Example (illustrative).** A prototype is documented for indoor conditions, not automatically outdoor operation.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Confirm manufacturer specifications and the exact hardware revision before using a wiring or measurement example. Do not infer electrical limits from connector shape or software names; use qualified review for unsafe or uncertain circuits. The illustrative example is not an executed result.
 
 **Result to check.** Compare claimed environment with component specifications and actual tests.
 

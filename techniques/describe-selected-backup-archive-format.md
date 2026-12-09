@@ -20,13 +20,13 @@
 
 **Use when.** A backup may be plain SQL or a format handled by a dedicated restore tool.
 
-**Problem.** A backup may be plain SQL or a format handled by a dedicated restore tool. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** Choosing a restore tool for the wrong archive format can fail even when the backup file is valid.
 
 **Practice.** Identify the format and the matching restore command family instead of using one procedure for every file.
 
 **Example (illustrative).** A custom-format archive uses the appropriate restore tool.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Check source and restore tool versions, backup type and required roles. Exercise restoration in a separate disposable destination; never infer that a live database is safe to overwrite. The illustrative example is not an executed result.
 
 **Result to check.** Inspect the artifact format and restore it to a temporary database.
 

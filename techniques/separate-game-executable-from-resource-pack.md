@@ -21,13 +21,13 @@
 
 **Use when.** A distribution includes executable and data artifacts.
 
-**Problem.** A distribution includes executable and data artifacts. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** A game executable may require a separate resource pack, so distributing only the launcher can fail on a clean machine.
 
 **Practice.** Identify which files must remain together and how a standalone package differs from an external pack.
 
 **Example (illustrative).** A launcher expects its accompanying resource pack in the documented location.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Use the documented engine, target platform and export configuration. Inspect a clean exported build, not merely editor behavior; never include private signing material in a published example. The illustrative example is not an executed result.
 
 **Result to check.** Start the disposable exported build with the expected file layout.
 

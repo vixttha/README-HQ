@@ -20,13 +20,13 @@
 
 **Use when.** A list is sorted using language-sensitive rules.
 
-**Problem.** A list is sorted using language-sensitive rules. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** String sorting can differ across locales, so a fixed expected order may fail in another environment.
 
 **Practice.** State the actual sorting mode and avoid treating code-point ordering as universally alphabetical.
 
 **Example (illustrative).** A sample list is sorted according to the selected locale's configured behavior.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Test the locale, time zone, direction and translation fallback actually supported. A single English or Gregorian example cannot establish correct behavior for all languages and calendars. The illustrative example is not an executed result.
 
 **Result to check.** Compare a controlled multilingual fixture under the documented sorting settings.
 

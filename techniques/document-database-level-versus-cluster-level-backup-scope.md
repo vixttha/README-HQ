@@ -20,13 +20,13 @@
 
 **Use when.** A backup may omit global cluster objects.
 
-**Problem.** A backup may omit global cluster objects. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** A database-specific dump may omit cluster-wide roles or other databases needed to recreate the deployment.
 
 **Practice.** State whether roles, tablespaces and other global objects are included or need a separate supported backup.
 
 **Example (illustrative).** A per-database dump does not imply all cluster configuration is retained.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Check source and restore tool versions, backup type and required roles. Exercise restoration in a separate disposable destination; never infer that a live database is safe to overwrite. The illustrative example is not an executed result.
 
 **Result to check.** Inspect the backup contents and restore the required fixture objects.
 

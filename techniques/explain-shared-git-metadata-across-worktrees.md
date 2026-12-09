@@ -22,13 +22,13 @@
 
 **Use when.** A repository uses several linked worktrees.
 
-**Problem.** A repository uses several linked worktrees. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** Treating linked worktrees as independent repositories hides shared object storage and reference effects.
 
 **Practice.** State which repository objects and references are shared and which working directories are separate.
 
 **Example (illustrative).** Two worktrees share repository history but have different checked-out files.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Use a disposable clone or designated worktree for removal, checkout and recovery examples. Inspect uncommitted changes and shared refs before any state-changing step. The illustrative example is not an executed result.
 
 **Result to check.** Inspect the worktree inventory and corresponding working paths.
 

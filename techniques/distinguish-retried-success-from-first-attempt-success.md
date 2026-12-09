@@ -22,13 +22,13 @@
 
 **Use when.** A browser runner automatically retries failures.
 
-**Problem.** A browser runner automatically retries failures. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** A green result after retry can conceal a flaky first attempt and misrepresent reliability.
 
 **Practice.** Report whether a pass required retry and avoid hiding instability inside a final green aggregate.
 
 **Example (illustrative).** A fixture succeeds only on its second attempt and is labeled accordingly.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Use synthetic accounts and disposable browser state. Redact sensitive trace or screenshot contents; emulation and retries do not establish coverage of physical devices or first-attempt reliability. The illustrative example is not an executed result.
 
 **Result to check.** Inspect attempt-level results for the named test.
 

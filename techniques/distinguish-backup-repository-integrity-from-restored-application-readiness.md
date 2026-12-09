@@ -21,13 +21,13 @@
 
 **Use when.** A backup repository passes an internal check.
 
-**Problem.** A backup repository passes an internal check. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** A repository consistency check can pass while restored application data is unusable or incomplete.
 
 **Practice.** Explain that repository integrity and actual application-level restoration are different outcomes.
 
 **Example (illustrative).** A repository check succeeds but the restored fixture still requires its application data validation.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Use a disposable backup repository and separate restore destination for destructive or recovery tests. Snapshot existence does not prove application-level recoverability or authorized retention. The illustrative example is not an executed result.
 
 **Result to check.** Run both relevant checks against disposable data.
 

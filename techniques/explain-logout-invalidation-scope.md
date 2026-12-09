@@ -21,13 +21,13 @@
 
 **Use when.** A user can sign out of one or multiple sessions.
 
-**Problem.** A user can sign out of one or multiple sessions. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** Clearing a browser cookie can leave a server-side session usable if the actual logout route does not invalidate it.
 
 **Practice.** Describe which session or tokens are invalidated and which other sessions remain active.
 
 **Example (illustrative).** Signing out a test browser terminates that session but does not promise termination of every device.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Use the actual session implementation and an isolated test account. Do not publish live tokens, cookies or credentials, and do not infer server invalidation from a client-side change alone. The illustrative example is not an executed result.
 
 **Result to check.** Observe the original and separate test sessions after logout.
 

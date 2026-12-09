@@ -20,13 +20,13 @@
 
 **Use when.** A README routes users to host-specific repository features.
 
-**Problem.** A README routes users to host-specific repository features. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** A README link to disabled issues, discussions or another unavailable feature leaves readers without a support route.
 
 **Practice.** Link only enabled discussion, issue or other support surfaces and provide an actual fallback when unavailable.
 
 **Example (illustrative).** A project with discussions disabled points to its supported issue or external support route.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Compare the actual repository settings, enabled features and published destinations. Do not assume that a similarly named fork, owner profile or template has the same support policy. The illustrative example is not an executed result.
 
 **Result to check.** Inspect the available host features and follow the advertised reader route.
 

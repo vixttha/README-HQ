@@ -20,13 +20,13 @@
 
 **Use when.** A latency metric exposes bucket counts.
 
-**Problem.** A latency metric exposes bucket counts. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** Misreading cumulative histogram buckets or their units can produce misleading latency conclusions.
 
 **Practice.** Explain the bucket units, boundaries and how to interpret the actual exported counts.
 
 **Example (illustrative).** A test request duration falls within a documented latency bucket.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Match the metric type, units, aggregation period and actual instrumentation. A missing series, reset or sampled observation must not be treated as an unconditional measured zero. The illustrative example is not an executed result.
 
 **Result to check.** Inspect the exported histogram using known-duration synthetic events.
 

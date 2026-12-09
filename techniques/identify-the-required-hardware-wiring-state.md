@@ -21,13 +21,13 @@
 
 **Use when.** A firmware sample depends on a particular physical connection.
 
-**Problem.** A firmware sample depends on a particular physical connection. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** Software diagnostics alone cannot establish a correct physical connection when the expected wiring is unknown.
 
 **Practice.** List the board-specific wiring diagram and required peripheral connection before building or flashing.
 
 **Example (illustrative).** A sensor sample names the compatible bus and connection diagram.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Use the exact supported board revision, peripheral configuration and manufacturer limits. A simulator or successful build does not establish safe physical wiring or device behavior. The illustrative example is not an executed result.
 
 **Result to check.** Inspect the wiring against the documented board and peripheral before powering.
 

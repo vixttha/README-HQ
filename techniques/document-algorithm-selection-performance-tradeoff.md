@@ -20,13 +20,13 @@
 
 **Use when.** A framework chooses algorithms using runtime or benchmark settings.
 
-**Problem.** A framework chooses algorithms using runtime or benchmark settings. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** A deterministic or alternate algorithm can have different runtime or memory costs that change the meaning of performance results.
 
 **Practice.** Explain the actual selection configuration and separate measured speed from reproducibility behavior.
 
 **Example (illustrative).** A reproducibility configuration uses a different selection policy than a performance-oriented run.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Record the actual software, device, precision, seed and algorithm settings relevant to the claim. Do not equate one deterministic configuration with universal bitwise reproducibility. The illustrative example is not an executed result.
 
 **Result to check.** Compare documented settings and separately measured outcomes.
 

@@ -21,13 +21,13 @@
 
 **Use when.** A site renderer can generate different heading identifiers.
 
-**Problem.** A site renderer can generate different heading identifiers. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** A source Markdown fragment may not match the anchor emitted by the published site renderer.
 
 **Practice.** Use links appropriate to the actual rendered destination and verify the selected section.
 
 **Example (illustrative).** A repository heading link differs from the generated site's anchor.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Check the published host, source ref and renderer, not only local Markdown. Avoid changing production DNS or deployment state to demonstrate a disposable documentation fixture. The illustrative example is not an executed result.
 
 **Result to check.** Follow both documented links and inspect their resolved sections.
 

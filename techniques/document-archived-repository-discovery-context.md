@@ -20,13 +20,13 @@
 
 **Use when.** A host marks a repository as archived.
 
-**Problem.** A host marks a repository as archived. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** Visitors may spend time installing a discontinued project instead of finding its maintained successor or archived state.
 
 **Practice.** Explain how the archive status relates to current maintenance and point to an actual successor only when established.
 
 **Example (illustrative).** A historical project remains browsable but is not advertised as maintained.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Compare the actual repository settings, enabled features and published destinations. Do not assume that a similarly named fork, owner profile or template has the same support policy. The illustrative example is not an executed result.
 
 **Result to check.** Compare host archive metadata and the README's maintenance statement.
 

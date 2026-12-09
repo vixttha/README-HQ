@@ -22,13 +22,13 @@
 
 **Use when.** Preparing a dataset may create additional local files.
 
-**Problem.** Preparing a dataset may create additional local files. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** A compressed download size can seriously understate temporary, decoded and cached storage requirements.
 
 **Practice.** Describe measured or documented storage components separately from the downloaded source bytes.
 
 **Example (illustrative).** A processed cache occupies storage in addition to its input archive.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Check the dataset revision, split, decoding and cache configuration. Use a small authorized fixture for writes or invalidation; avoid implying that a sampled shard establishes full coverage. The illustrative example is not an executed result.
 
 **Result to check.** Measure a disposable small dataset preparation without generalizing to all datasets.
 

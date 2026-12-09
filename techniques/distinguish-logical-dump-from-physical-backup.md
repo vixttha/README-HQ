@@ -20,13 +20,13 @@
 
 **Use when.** A database offers multiple backup methods.
 
-**Problem.** A database offers multiple backup methods. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** A logical export and a physical cluster backup preserve different state and require different restoration procedures.
 
 **Practice.** Explain the recoverable scope and supported restoration route for each actual backup type.
 
 **Example (illustrative).** A logical dump restores selected database objects, unlike a physical cluster backup.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Check source and restore tool versions, backup type and required roles. Exercise restoration in a separate disposable destination; never infer that a live database is safe to overwrite. The illustrative example is not an executed result.
 
 **Result to check.** Restore a disposable fixture using the matching procedure.
 

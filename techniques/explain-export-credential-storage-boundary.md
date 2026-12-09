@@ -21,13 +21,13 @@
 
 **Use when.** A platform export uses signing credentials or tokens.
 
-**Problem.** A platform export uses signing credentials or tokens. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** An export preset can refer to secret signing material that should not be copied into public project files or examples.
 
 **Practice.** State which settings are shareable and which credential material must stay out of the repository.
 
 **Example (illustrative).** A preset is tracked but private signing inputs use the authorized external mechanism.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Use the documented engine, target platform and export configuration. Inspect a clean exported build, not merely editor behavior; never include private signing material in a published example. The illustrative example is not an executed result.
 
 **Result to check.** Inspect a sample checkout for the documented configuration without exposing credentials.
 

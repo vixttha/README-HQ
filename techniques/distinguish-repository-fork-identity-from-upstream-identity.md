@@ -20,13 +20,13 @@
 
 **Use when.** A repository is a fork or derivative workspace.
 
-**Problem.** A repository is a fork or derivative workspace. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** Users may file issues against the upstream project or assume upstream support for changes maintained only in the fork.
 
 **Practice.** Identify the original upstream and the fork's independent maintenance or divergence scope.
 
 **Example (illustrative).** A fork documents its own changes and links the original project.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Compare the actual repository settings, enabled features and published destinations. Do not assume that a similarly named fork, owner profile or template has the same support policy. The illustrative example is not an executed result.
 
 **Result to check.** Compare actual repository ancestry and the stated source relationship.
 

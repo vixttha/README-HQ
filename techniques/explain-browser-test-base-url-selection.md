@@ -22,13 +22,13 @@
 
 **Use when.** A browser test uses relative navigation paths.
 
-**Problem.** A browser test uses relative navigation paths. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** A relative test URL can reach a wrong host if the configured base URL differs from the documented target.
 
 **Practice.** Name the effective base URL and ensure a local test cannot silently become a production operation.
 
 **Example (illustrative).** A fixture navigates relative to its dedicated local test server.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Use synthetic accounts and disposable browser state. Redact sensitive trace or screenshot contents; emulation and retries do not establish coverage of physical devices or first-attempt reliability. The illustrative example is not an executed result.
 
 **Result to check.** Inspect resolved navigation destinations and the configured server identity.
 

@@ -21,13 +21,13 @@
 
 **Use when.** A fixture setup fails before the test body runs.
 
-**Problem.** A fixture setup fails before the test body runs. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** A failure before a test body executes may be mistaken for an assertion failure in the product behavior.
 
 **Practice.** Describe how the failure is reported and distinguish it from a tested assertion failure.
 
 **Example (illustrative).** A temporary service cannot start, so the dependent test never reaches its assertions.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Keep setup and teardown confined to test-owned resources. Report collected, executed, skipped and failed cases separately; a fixture passing does not establish behavior outside its configured scope. The illustrative example is not an executed result.
 
 **Result to check.** Inspect the setup error and confirm the test body's execution status.
 

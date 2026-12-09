@@ -20,13 +20,13 @@
 
 **Use when.** A project sits inside an organization or personal profile.
 
-**Problem.** A project sits inside an organization or personal profile. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** A portfolio homepage can obscure the support, ownership and contribution route for one individual project.
 
 **Practice.** Name the project as its own identity and distinguish a portfolio route from project-specific help.
 
 **Example (illustrative).** A project link opens its repository while a separate owner link opens the portfolio.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Compare the actual repository settings, enabled features and published destinations. Do not assume that a similarly named fork, owner profile or template has the same support policy. The illustrative example is not an executed result.
 
 **Result to check.** Verify that reader tasks are routed to the correct destination.
 

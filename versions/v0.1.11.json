@@ -1024,9 +1024,15 @@
     "modified_techniques": 523,
     "task_changes": 190,
     "generic_problem_rewrites": 42,
-    "source_reference_reviews": 17,
+    "source_reference_reviews": 18,
     "source_review_complete": false,
     "semantic_review_complete": false,
-    "license": "unresolved; no new redistribution grant"
+    "license": "unresolved; no new redistribution grant",
+    "additional_problem_rewrites": 199,
+    "family_specific_limit_rewrites": 199,
+    "canonical_guidance_reconciled": 3,
+    "active_metadata_pairs_screened": 496506,
+    "lexical_candidates_remaining": 4,
+    "lexical_candidates_disposition": "Reviewed as distinct mechanisms; lexical screening does not establish exhaustive semantic clearance."
   }
 }

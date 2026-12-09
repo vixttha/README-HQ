@@ -20,13 +20,13 @@
 
 **Use when.** A numerical run can be reproducible in one environment but differ across environments.
 
-**Problem.** A numerical run can be reproducible in one environment but differ across environments. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** Reproducibility on one hardware and software configuration does not guarantee equal numerical output on another.
 
 **Practice.** Describe the exact scope of reproducibility instead of promising identical values across all hardware and versions.
 
 **Example (illustrative).** Repeated runs on one recorded environment agree under the defined rule.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Record the actual software, device, precision, seed and algorithm settings relevant to the claim. Do not equate one deterministic configuration with universal bitwise reproducibility. The illustrative example is not an executed result.
 
 **Result to check.** Repeat on the stated environment and report cross-platform comparisons separately if performed.
 

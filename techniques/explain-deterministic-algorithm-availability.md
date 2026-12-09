@@ -20,13 +20,13 @@
 
 **Use when.** A framework can select deterministic implementations for some operations.
 
-**Problem.** A framework can select deterministic implementations for some operations. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** A deterministic algorithm may not exist for every operation or supported accelerator configuration.
 
 **Practice.** State the actual configuration and what happens when an operation lacks a supported deterministic implementation.
 
 **Example (illustrative).** A fixture requests deterministic behavior and reports an unsupported operation if encountered.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Record the actual software, device, precision, seed and algorithm settings relevant to the claim. Do not equate one deterministic configuration with universal bitwise reproducibility. The illustrative example is not an executed result.
 
 **Result to check.** Inspect effective settings and run the named fixture operations.
 

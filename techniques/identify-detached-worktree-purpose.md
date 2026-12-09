@@ -22,13 +22,13 @@
 
 **Use when.** A worktree is used for inspection rather than ongoing development.
 
-**Problem.** A worktree is used for inspection rather than ongoing development. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** A detached worktree can accumulate commits without an ordinary branch name retaining them.
 
 **Practice.** Describe detached commit inspection separately from worktree creation on a development branch.
 
 **Example (illustrative).** A read-only historical review uses an exact detached revision.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Use a disposable clone or designated worktree for removal, checkout and recovery examples. Inspect uncommitted changes and shared refs before any state-changing step. The illustrative example is not an executed result.
 
 **Result to check.** Inspect the checked-out revision and branch state.
 

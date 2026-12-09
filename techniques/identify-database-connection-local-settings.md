@@ -20,13 +20,13 @@
 
 **Use when.** Some database settings apply per connection.
 
-**Problem.** Some database settings apply per connection. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** A connection-local pragma applied to one connection may not affect another connection in the same process.
 
 **Practice.** Name the setting scope and explain where it is applied for each relevant connection.
 
 **Example (illustrative).** A connection enables its documented foreign-key setting on open.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Use a disposable copy with the actual engine and connection configuration. Do not treat opening a file or one integrity check as proof of schema, relationship or crash-durability correctness. The illustrative example is not an executed result.
 
 **Result to check.** Inspect the setting on two separately opened test connections.
 

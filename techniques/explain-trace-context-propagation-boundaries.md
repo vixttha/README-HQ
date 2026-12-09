@@ -20,13 +20,13 @@
 
 **Use when.** A request crosses several services.
 
-**Problem.** A request crosses several services. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** Trace context can be lost at a boundary, causing related operations to appear as independent requests.
 
 **Practice.** Describe where context is propagated and where correlation is not supported or deliberately stopped.
 
 **Example (illustrative).** An instrumented test service forwards context to a second service; an uninstrumented hop is a gap.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Use a non-production collector and synthetic signals when testing. Sampling and delivery failure can limit evidence; redact credentials and sensitive payload attributes. The illustrative example is not an executed result.
 
 **Result to check.** Inspect the trace relationship for a controlled request.
 

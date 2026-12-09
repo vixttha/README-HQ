@@ -21,13 +21,13 @@
 
 **Use when.** A firmware sample supports simulation and real hardware.
 
-**Problem.** A firmware sample supports simulation and real hardware. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** A simulated success may omit timing, wiring or peripheral behavior that matters on the actual board.
 
 **Practice.** State which capabilities are simulated and which require an actual connected device.
 
 **Example (illustrative).** A simulated sensor supplies fixture readings rather than a physical measurement.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Use the exact supported board revision, peripheral configuration and manufacturer limits. A simulator or successful build does not establish safe physical wiring or device behavior. The illustrative example is not an executed result.
 
 **Result to check.** Compare the documented outcome types without claiming physical execution.
 

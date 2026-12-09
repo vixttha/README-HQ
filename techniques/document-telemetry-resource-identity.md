@@ -20,13 +20,13 @@
 
 **Use when.** An observability backend receives data from several service instances.
 
-**Problem.** An observability backend receives data from several service instances. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** Telemetry without resource identity can be attributed to the wrong service, environment or release.
 
 **Practice.** Name the actual service and environment identity attributes used to distinguish sources.
 
 **Example (illustrative).** A test service has a stable service name and a distinct instance identifier.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Use a non-production collector and synthetic signals when testing. Sampling and delivery failure can limit evidence; redact credentials and sensitive payload attributes. The illustrative example is not an executed result.
 
 **Result to check.** Inspect emitted fixture resource attributes.
 

@@ -23,13 +23,13 @@
 
 **Use when.** A test configuration runs setup dependencies before target tests.
 
-**Problem.** A test configuration runs setup dependencies before target tests. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** A setup project may create authentication state without ever exercising the user journey being claimed as tested.
 
 **Practice.** Identify setup-only outcomes and the actual end-user task tested afterward.
 
 **Example (illustrative).** A login setup project completes before a separate export journey.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Use synthetic accounts and disposable browser state. Redact sensitive trace or screenshot contents; emulation and retries do not establish coverage of physical devices or first-attempt reliability. The illustrative example is not an executed result.
 
 **Result to check.** Inspect both results instead of counting setup as the user journey.
 

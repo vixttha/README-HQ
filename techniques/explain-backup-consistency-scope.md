@@ -20,13 +20,13 @@
 
 **Use when.** A backup is captured while other operations may occur.
 
-**Problem.** A backup is captured while other operations may occur. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** An inconsistent backup can contain mutually incompatible data even if every individual exported file is readable.
 
 **Practice.** Describe the documented consistency boundary and which external files or services are outside it.
 
 **Example (illustrative).** A database snapshot does not automatically include external uploads.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Check source and restore tool versions, backup type and required roles. Exercise restoration in a separate disposable destination; never infer that a live database is safe to overwrite. The illustrative example is not an executed result.
 
 **Result to check.** Compare the backup scope with all application state locations.
 

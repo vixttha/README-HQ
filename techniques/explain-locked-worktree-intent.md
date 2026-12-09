@@ -22,13 +22,13 @@
 
 **Use when.** A linked working directory may be temporarily unavailable.
 
-**Problem.** A linked working directory may be temporarily unavailable. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** An intentionally locked worktree can be mistaken for abandoned metadata and removed by maintenance.
 
 **Practice.** Describe a documented lock reason and distinguish temporarily inaccessible state from abandoned work.
 
 **Example (illustrative).** A worktree on removable storage is retained with a stated reason.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Use a disposable clone or designated worktree for removal, checkout and recovery examples. Inspect uncommitted changes and shared refs before any state-changing step. The illustrative example is not an executed result.
 
 **Result to check.** Inspect its worktree status and avoid treating absence as deletion authority.
 

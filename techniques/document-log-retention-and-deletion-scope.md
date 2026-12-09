@@ -20,13 +20,13 @@
 
 **Use when.** Operational logs are kept for a configured duration.
 
-**Problem.** Operational logs are kept for a configured duration. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** Retention duration and deletion behavior can differ across active files, archives and external sinks.
 
 **Practice.** Name the actual retention and deletion scope, separately from backups or external collectors.
 
 **Example (illustrative).** A local diagnostic log expires under one policy while a separate archive has its own policy.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Use synthetic events and the documented access role. Never expose production secrets or personal data; preserve event identity and time basis when comparing records. The illustrative example is not an executed result.
 
 **Result to check.** Inspect configured retention and disposable retained files.
 

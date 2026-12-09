@@ -20,13 +20,13 @@
 
 **Use when.** A product can display one language with another regional formatting preference.
 
-**Problem.** A product can display one language with another regional formatting preference. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** Translated interface text does not guarantee that dates, numbers or currency follow the reader's formatting conventions.
 
 **Practice.** Name the separately configured language and locale when both affect examples.
 
 **Example (illustrative).** An English interface uses a selected regional date format.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Test the locale, time zone, direction and translation fallback actually supported. A single English or Gregorian example cannot establish correct behavior for all languages and calendars. The illustrative example is not an executed result.
 
 **Result to check.** Inspect the actual settings and formatted fixture output.
 

@@ -20,13 +20,13 @@
 
 **Use when.** A host offers a template creation route.
 
-**Problem.** A host offers a template creation route. The reader needs to distinguish the applicable state, artifact or action before proceeding.
+**Problem.** Users may fork a repository when its intended adoption route is to generate a fresh project without its history.
 
 **Practice.** Distinguish the repository's actual template designation from ordinary fork or clone instructions.
 
 **Example (illustrative).** A reusable starter exposes the host's template action when enabled.
 
-**Limits.** Consult the actual target's supported configuration, version and authority. The example does not establish actual target behavior.
+**Limits.** Compare the actual repository settings, enabled features and published destinations. Do not assume that a similarly named fork, owner profile or template has the same support policy. The illustrative example is not an executed result.
 
 **Result to check.** Inspect the repository's actual template status and documented adoption route.
 
