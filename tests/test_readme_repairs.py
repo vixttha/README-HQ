@@ -42,6 +42,38 @@ def repository(files):
 
 
 class ReaderTests(unittest.TestCase):
+    def test_reader_and_agent_journeys_keep_outcomes_separate(self):
+        from check_readme_hq import main
+
+        home = ("# Demo\n\nA small tool that prints a readiness message.\n\n"
+                "[Agent instructions](AGENTS.md#verify)\n\n## Quickstart\n\n"
+                "[Start guide](guide.md#start)\n\n```sh\npython run.py\n```\n")
+        for broken in (False, True):
+            guide = "# Start\n\n[Details](missing.md)\n" if broken else "# Start\n\nExpect ready.\n"
+            files = {"README.md": home, "guide.md": guide, "run.py": "print('ready')\n",
+                     "AGENTS.md": "# Verify\n\nRead run.py and run python run.py.\n"}
+            with self.subTest(broken=broken), repository(files) as tree:
+                errors, gaps, route = [], [], {}
+                target_readme(tree, ".", errors, gaps, "application", route=route)
+                self.assertEqual(route["result"], "failed" if broken else "passed")
+                self.assertEqual(route["guide_commits"][0]["commit"], tree.commit)
+                self.assertIn(b"run.py", tree.read("AGENTS.md"))
+                agent_errors, agent_gaps = [], []
+                check_document(tree, "AGENTS.md", agent_errors, agent_gaps)
+                self.assertFalse(agent_errors)
+                receipt, spec = tree.root / "receipt.json", tree.root / "smoke.json"
+                spec.write_text(json.dumps({"commit": tree.commit, "argv": [sys.executable, "run.py"],
+                                            "expected": {"exit": 0, "contains": "ready"}}), encoding="utf-8")
+                args = ["check", "--repo", str(tree.root), "--smoke", str(spec), "--require-smoke",
+                        "--receipt", str(receipt)]
+                with (patch.object(sys, "argv", args), contextlib.redirect_stdout(StringIO()),
+                      contextlib.redirect_stderr(StringIO())):
+                    self.assertEqual(main(), 1 if broken else 0)
+                data = json.loads(receipt.read_bytes())
+                self.assertEqual(data["commit"], tree.commit)
+                self.assertEqual(data["cases"]["first_action"]["result"], "passed")
+                self.assertEqual(data["cases"]["first_action_route"]["result"], route["result"])
+
     def test_construct_and_improve_readme_from_target_evidence(self):
         from check_readme_hq import main
 

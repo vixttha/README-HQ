@@ -203,6 +203,21 @@ The example creates a disposable repository and pins its exact commit. It runs `
 
 To adapt a spec, set its `commit` to the full SHA selected by `--ref`. Pass it with `--repo`, `--smoke`, and `--receipt`. A local spec uses an `argv` array and `expected.exit` plus an output marker or file outcome. Arguments and expected files use the selected subproject in a temporary shallow checkout. An HTTPS spec uses `url` and `expected.http_status`. Only add `--allow-network` for a URL you intend to probe. The example leaves its URL probe unchecked. Add `--require-smoke` when the audit must prove a passing first action. A skipped, gated, or unresolved required check produces an incomplete receipt and exits 2. A failed expectation exits 1 and lists structured mismatch codes in the receipt. Command stdout and stderr stay out of receipts by default. For a private failure receipt, `--include-smoke-output` retains the first 512 bytes of each stream with a truncation flag. This opt-in copies raw output without secret detection. Keep those receipts out of public artifacts.
 
+## Verify reader and agent journeys
+
+Treat discovery, execution and handoff as distinct outcomes. A successful mechanical check does not establish editorial quality or an independent usability witness.
+
+| Journey | Expected outcome | Evidence |
+| --- | --- | --- |
+| Reader discovery | From the actual homepage, find the guide or action appropriate to the task. | Pinned README, route, supporting links and navigation receipt. |
+| Reader execution | Perform the advertised action at the selected revision and recognize the expected result. | Required smoke receipt for the matching command, or explicit observed evidence for a UI/reference task. |
+| Agent handoff | Starting with the repository and selected ref, locate applicable instructions, source entry, verification method and remaining gaps. | Record the actual instruction path, target SHA, action, results and missing context. |
+| Claim and media review | Distinguish actual capabilities, screenshots, compatibility and limits. | Source/test evidence and rendering review; mark untested environments explicitly. |
+
+Use the existing reader and first-action checks rather than combining their results into a single claim of success. Exit 1 means reported failure; exit 2 means required coverage incomplete. Exit 0 is not a guarantee that unchecked external links, unsupported formats, visual presentation or factual claims were verified. A passing smoke outcome cannot cancel a broken navigation route; a successful unrelated action is not evidence of the advertised task. Agent instructions must be found and read at the target revision, including applicable nested instructions. A link to an agent file is discovery, not proof of understanding or a fresh-agent handoff.
+
+For a self-use review, compare the original and candidate homepage at their exact revisions. Record the actual route to the guide, first action and evidence for each; use the target's own permitted commands and do not modify other projects. The deterministic regression exercises separate human discovery, actual command execution and static agent-instruction discovery in a disposable repository. It is not an independent human or agent trial.
+
 ## Choose an authorized validation environment
 
 Standard hosted workflow jobs are public-only. Use GitHub's trusted hosting repository metadata: visibility must be public and the private flag must be an actual Boolean false. Missing, conflicting, private or internal metadata does not authorize standard hosted execution. For a fork pull request, the hosting/base repository controls runner policy, not a fork's claimed visibility; separately record the PR head and tested merge checkout. Read-only permissions and ordinary pull-request events do not authorize access to private material.
