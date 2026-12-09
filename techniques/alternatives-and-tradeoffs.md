@@ -23,9 +23,13 @@
 
 **Reader task.** Purpose and audience.
 
+**Problem.** A reader may choose an unsuitable tool when the README only describes its own strengths and does not expose the relevant decision boundary.
+
 **Practice.** Explain when a related tool or approach fits a reader better.
 
 **Example (illustrative).** Use this tool for small local edits. Choose the batch API when thousands of files share one operation.
+
+**Limits.** Compare options for the same actual task and environment; distinguish demonstrated tradeoffs from opinion. Do not invent competitor limitations or claim superiority without comparable evidence.
 
 **Result to check.** The stated tradeoff gives readers a reason to choose each option.
 

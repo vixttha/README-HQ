@@ -23,9 +23,13 @@
 
 **Reader task.** Handoff and maintenance.
 
+**Problem.** Researchers may cite an ambiguous project name or moving URL instead of the artifact and version they used.
+
 **Practice.** Point researchers to the maintained citation metadata where appropriate.
 
 **Example (illustrative).** Link CITATION.cff and identify which citation to use for a particular release.
+
+**Limits.** Distinguish software, data, model and paper citations where their identities differ. Cite the maintained metadata for the actual release; do not invent DOI or author information.
 
 **Result to check.** A reader can cite the matching release with the maintained authorship and identifier.
 

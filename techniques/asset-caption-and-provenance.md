@@ -23,9 +23,13 @@
 
 **Reader task.** Demos and visuals.
 
+**Problem.** An unlabeled visual can be mistaken for a different revision, source, or actual product result.
+
 **Practice.** Name what a visual shows and identify its source or build where relevant.
 
 **Example (illustrative).** Caption a map with the dataset version, creator or provider, and reuse license.
+
+**Limits.** A caption is not a license or proof of execution. Identify the asset's actual origin and terms; distinguish mockups, generated previews, and captured results.
 
 **Result to check.** A reader can follow the credit to the source and understand what the image shows.
 

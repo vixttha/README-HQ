@@ -23,9 +23,13 @@
 
 **Reader task.** Purpose and audience.
 
+**Problem.** A long inventory makes it difficult for a new reader to distinguish the main available capabilities from supporting details.
+
 **Practice.** Show the few important things readers can do today.
 
 **Example (illustrative).** Import CSV, validate its columns, and export rejected rows with reasons.
+
+**Limits.** Keep the list tied to shipped behavior at the stated revision. Separate planned work, optional features, and capabilities that require additional services.
 
 **Result to check.** Each listed capability has a maintained example or documented entry point.
 

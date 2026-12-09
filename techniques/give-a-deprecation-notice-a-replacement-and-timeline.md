@@ -23,9 +23,13 @@
 
 **Reader task.** Handoff and maintenance.
 
+**Problem.** Users may continue relying on an interface scheduled for removal when they cannot identify the replacement or timing.
+
 **Practice.** Name the affected interface, link the replacement or migration route, and distinguish the deprecation date from any planned retirement date. Link the authoritative policy when it governs multiple interfaces.
 
 **Example (illustrative).** Name the deprecation date, supported replacement, and migration guide.
+
+**Limits.** Separate announced dates from actual removal and distinguish supported migration from a proposed alternative. Do not invent a replacement or deadline.
 
 **Result to check.** A reader can tell when to move and which supported path to take.
 

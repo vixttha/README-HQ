@@ -23,6 +23,8 @@
 
 **Reader task.** Handoff and maintenance.
 
+**Problem.** Identical version numbers can refer to different products or documentation releases, causing readers to select the wrong artifact.
+
 **Practice.** Label independent version lines in the same header. Link each to its own authoritative record or release history rather than calling every version a product release.
 
 **Example.** README HQ explicitly labels product v0.0.7, homepage revision v0.0.7.1 and historical documentation archive v0.0.6.

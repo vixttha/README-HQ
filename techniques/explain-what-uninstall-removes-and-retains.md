@@ -24,9 +24,13 @@
 
 **Reader task.** Quickstart and adoption.
 
+**Problem.** Readers may lose retained data or mistakenly assume uninstall removes every trace.
+
 **Practice.** State which commands or files uninstall removes and what happens to data, configuration, caches, or installed components. Point to the data-preservation path when it matters. Docker Desktop distinguishes uninstall effects from backup and restore.
 
 **Example (illustrative).** List removed binaries separately from retained user settings and link the backup procedure.
+
+**Limits.** Identify the actual uninstaller and platform; distinguish software removal, settings, caches, and user data. Do not promise secure erasure or automatic rollback.
 
 **Result to check.** A test uninstall leaves or removes each listed item as documented.
 

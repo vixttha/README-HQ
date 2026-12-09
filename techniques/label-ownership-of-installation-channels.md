@@ -24,9 +24,13 @@
 
 **Reader task.** Quickstart and adoption.
 
+**Problem.** A reader may report a packaging problem to the wrong maintainer when distribution ownership is unclear.
+
 **Practice.** Identify who maintains and supports each package or installer so readers know where to report installation problems. GitHub CLI links community-supported routes separately.
 
 **Example (illustrative).** Label project-built binaries and community packages with the maintainer and support route.
+
+**Limits.** Verify who maintains each channel and its support route. Do not imply endorsement, security review, or identical release timing.
 
 **Result to check.** Each install link identifies who publishes and supports that distribution.
 

@@ -23,9 +23,13 @@
 
 **Reader task.** Handoff and maintenance.
 
+**Problem.** Duplicated interface facts can drift away from the definitions that actually control the project.
+
 **Practice.** Generate sections such as configuration inputs or outputs from their authoritative definitions. Bound generation with file markers so authored explanations stay editable. terraform-docs documents an injected section between comments.
 
 **Example (illustrative).** Generate the options table from the CLI help and show the command that updates the section.
+
+**Limits.** Use a maintained authoritative source and review generated output. Do not regenerate manually maintained sections or include private configuration in public documentation.
 
 **Result to check.** Changing the source updates the generated section and the freshness check detects drift.
 

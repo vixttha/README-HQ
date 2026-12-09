@@ -23,9 +23,13 @@
 
 **Reader task.** Handoff and maintenance.
 
+**Problem.** A proposal can be mistaken for an accepted decision when the decision channel is unclear.
+
 **Practice.** Link a project’s governance and identify who makes major decisions. Give proposals a route when that route differs from submitting a patch. Kubernetes’s steering README describes its decision-making scope and links its charter.
 
 **Example (illustrative).** Point design proposals to the discussion area and identify where decisions are recorded.
+
+**Limits.** Link current governance and distinguish discussion, approval, and implementation. A discussion link does not grant decision-making authority.
 
 **Result to check.** A reader can find where to start a proposal and where to find its decision.
 

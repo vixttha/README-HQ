@@ -24,9 +24,13 @@
 
 **Reader task.** Quickstart and adoption.
 
+**Problem.** A first API request can accidentally create real records, send messages or incur costs.
+
 **Practice.** Name the sandbox or mock used by the example and state what effects it simulates. Label the difference from live operation so readers know where the example can be run.
 
 **Example (illustrative).** Run the request against a service-provided sandbox using its test account and endpoint.
+
+**Limits.** Identify the actual sandbox endpoint, synthetic credentials and simulated effects. Do not imply that a sandbox reproduces every production behavior.
 
 **Result to check.** The example produces the documented result without touching production data.
 

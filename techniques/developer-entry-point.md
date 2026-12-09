@@ -24,9 +24,13 @@
 
 **Reader task.** Handoff and maintenance.
 
+**Problem.** A consumer quickstart often omits the repository setup and checks necessary to change the source.
+
 **Practice.** Link the source layout, setup, and shortest routine development check.
 
 **Example (illustrative).** Link Build locally to the developer setup guide, then show how to run one relevant test.
+
+**Limits.** Separate contributor prerequisites from end-user requirements. Link the maintained source and checks for the intended branch; do not imply write authorization from a setup guide.
 
 **Result to check.** A maintainer starting in a clean checkout can reach the first development check.
 

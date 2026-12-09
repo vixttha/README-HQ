@@ -23,9 +23,13 @@
 
 **Reader task.** Purpose and audience.
 
+**Problem.** A repository checkout and the product distributed from it can have different components, names or terms, confusing adoption and licensing.
+
 **Practice.** Explain what readers are browsing, which product or distribution it produces, and where each set of terms applies. VS Code does this for Code - OSS and Microsoft’s Visual Studio Code distribution.
 
 **Example (illustrative).** This repository builds the open-source editor. The company-branded installer is distributed separately with its own terms.
+
+**Limits.** Identify the precise distribution and applicable terms without extending rights to unrelated files. A source listing does not prove that a release exists or is installable.
 
 **Result to check.** A reader can correctly identify which download and license apply.
 

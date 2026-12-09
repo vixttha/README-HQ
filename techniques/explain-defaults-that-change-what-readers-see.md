@@ -23,9 +23,13 @@
 
 **Reader task.** First result and recovery.
 
+**Problem.** Readers may conclude an item does not exist when a default filter hides it.
+
 **Practice.** Name the input the tool omits or transforms by default, what a reader may miss, and how to change the behavior. ripgrep puts its default exclusions near its opening description.
 
 **Example (illustrative).** The default list shows only active projects. Select All to include archived entries.
+
+**Limits.** Describe the actual version's default and override, including any limits on visibility. Avoid suggesting that an override grants permission to restricted data.
 
 **Result to check.** A fixture with both statuses displays the documented counts under both filters.
 

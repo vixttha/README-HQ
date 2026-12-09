@@ -23,9 +23,13 @@
 
 **Reader task.** Handoff and maintenance.
 
+**Problem.** Readers may submit changes to a mirror or cite a revision that does not identify the authoritative source.
+
 **Practice.** Name the canonical repository and explain which revision identifiers to cite from a mirror. SQLite’s GitHub README points to Fossil and tells readers where to find the official check-in name.
 
 **Example (illustrative).** State that the primary repository owns issues and show how to translate a mirror revision for citations.
+
+**Limits.** Distinguish synchronization direction, authoritative revisions and contribution routes. Do not assume mirror freshness or identical histories.
 
 **Result to check.** A reader starting from the mirror can find the canonical source revision.
 

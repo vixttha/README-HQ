@@ -23,6 +23,8 @@
 
 **Reader task.** Demos and visuals.
 
+**Problem.** Readers can misinterpret component dependencies or execution order when those relationships are only described in scattered prose.
+
 **Practice.** Use a small labeled flow whose arrows have a stated meaning. Put the same essential relationship in prose so the diagram is not the sole source of instructions. Prefer a functional diagram over invented branding.
 
 **Example.** Code Stack connects a pinned repository to its analysis stage and three output artifacts; the adjacent sentence describes the same flow.

@@ -24,9 +24,13 @@
 
 **Reader task.** Quickstart and adoption.
 
+**Problem.** A checkout may appear complete while required runtime assets are absent.
+
 **Practice.** State which graphics, sound, models, or other runtime assets the checkout needs. Link their maintained source and say which installation routes fetch them automatically.
 
 **Example (illustrative).** List the separately downloaded dataset filename, matching version, and expected destination.
+
+**Limits.** Identify exact asset versions, authorized acquisition routes, and applicable rights. Do not redistribute restricted assets or promise every optional asset is required.
 
 **Result to check.** A clean checkout succeeds once the documented external files are staged in place.
 
