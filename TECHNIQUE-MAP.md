@@ -1,6 +1,6 @@
 # README technique map
 
-This map groups individual techniques by the job they do for a reader or maintainer. Each linked technique has a learning record. The v0.1.0 candidate links all 162 technique records; source leads and illustrative examples are not execution evidence.
+This map groups individual techniques by the job they do for a reader or maintainer. Each linked technique has a learning record. This map links the catalog's technique records; source leads and illustrative examples are not execution evidence.
 
 A technique belongs wherever its behavior helps. This map gives each one a primary home for browsing. The searchable catalog can list a single record under more than one task.
 
@@ -221,3 +221,10 @@ Search titles and aliases before adding an entry. Reuse the existing record ID w
 - [State supported release lifetimes](techniques/state-supported-release-lifetimes.md) — Show which release series receive fixes and when support ends.
 - [Pin a container image and platform](techniques/pin-container-image-and-platform.md) — Identify the immutable image digest and platform used by an example.
 - [Declare the public interface boundary](techniques/declare-public-interface-boundary.md) — Identify which APIs carry compatibility commitments and which are internal.
+
+## Portfolio intelligence and independent workspace documentation
+
+- [Document an independent branch workspace directory](techniques/document-independent-branch-workspace-directory.md) — bnai: A repository has durable branch-local development tools or knowledge workspaces.
+- [Label cached data freshness](techniques/label-cached-data-freshness.md) — offline: A dashboard or query tool can return cached data without contacting its source.
+- [Disclose inventory coverage and unknowns](techniques/disclose-inventory-coverage-and-unknowns.md) — sync: An inventory or search result depends on credentials, query scope or partial retrieval.
+- [Explain identity across renames and transfers](techniques/explain-identity-across-renames-and-transfers.md) — continuity: A tool persists records whose source repository name or location can change.

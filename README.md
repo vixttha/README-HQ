@@ -4,7 +4,7 @@ A field guide to reusable README techniques. Find a technique for a reader task,
 
 ## Version and scope
 
-**Development candidate:** [v0.1.0](versions/v0.1.0.json) — 162 techniques, 15 combinations, 14 presets. [Version history](versions/README.md). This catalog is independently versioned from README HQ. Its knowledge records and search tools require no README HQ installation, AI provider, or other companion product.
+**Development candidate:** [v0.1.1](versions/v0.1.1.json) — 166 techniques, 72 combinations, 19 presets. [Version history](versions/README.md). This catalog is independently versioned from README HQ. Its knowledge records and search tools require no README HQ installation, AI provider, or other companion product.
 
 Use the [project examples](examples/README.md) to see how to select and adapt practices. The examples are source inspections, not claims of execution in those other projects.
 
@@ -24,6 +24,18 @@ python tools/catalog.py resolve preset-cli-toolkit --json
 
 Selection is deterministic and tag-based, not an AI inference. Resolve expands the selected record in order, retaining the first occurrence of each technique. Active selections cannot depend on retired records, and presets cannot reference other presets.
 
+## Portfolio intelligence design family
+
+The [v0.1.1 expansion](versions/v0.1.1.json) preserves 50 four-technique combinations, five larger combinations and the [107-technique portfolio preset](presets/preset-portfolio-intelligence.md). Each larger combination links its ten source combinations and contains their ordered unique technique IDs. They are ordinary combination records; no new schema or runtime is needed. Other presets address offline dashboards, private state, synchronization and lifecycle intelligence.
+
+```sh
+python tools/catalog.py search --tag mega-combination --kind combination
+python tools/catalog.py recommend portfolio --json
+python tools/catalog.py resolve preset-portfolio-intelligence --json
+```
+
+The design is reusable guidance, not evidence that a specific project's product capabilities work.
+
 ## Find and learn a technique
 
 1. Start with a reader task or use-case phrase. Use the [JSON index](catalog/index.json), [task pages](catalog/README.md), or offline search below. The JSON index lists titles, IDs, aliases, tags, use cases, evidence status, and paths relative to this branch’s root.
@@ -32,7 +44,7 @@ Selection is deterministic and tag-based, not an AI inference. Resolve expands t
 
 ## Browse or search
 
-- [Explore the full technique map](TECHNIQUE-MAP.md) for all 162 individual practices.
+- [Explore the full technique map](TECHNIQUE-MAP.md) for individual practices.
 - [Browse by reader task](catalog/README.md) to see techniques, ordered combinations and presets. The JSON index distinguishes their `kind` values.
 - [Find a title, alias, ID, or tag](catalog/search.md) using your browser’s Find command. Large lists show page links. [Retired records](catalog/retired.md) have their own finder.
 - Search a checkout with Python 3.12 or newer. Add `--json` for structured output.

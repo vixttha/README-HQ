@@ -216,6 +216,39 @@ class CatalogTests(unittest.TestCase):
         self.assertFalse((self.root / ".git").exists())
         self.assertFalse((self.root / "distribution").exists())
 
+    def test_portfolio_design_family(self):
+        source = SCRIPT.parent.parent
+        manifest_path = source / "versions" / "v0.1.1.json"
+        if not manifest_path.is_file():
+            self.skipTest("portfolio design family not present")
+        manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+        for name in ("techniques", "combinations", "presets", "versions"):
+            shutil.copytree(source / name, self.root / name)
+        self.invoke("build")
+        self.invoke("check")
+        records = json.loads((self.root / "catalog/index.json").read_text(encoding="utf-8"))["records"]
+        by_id = {r["id"]: r for r in records}
+        design = manifest["source_design"]
+        small = design["small_combinations"]
+        self.assertEqual(len(small), 50)
+        self.assertEqual(len({frozenset(r["steps"]) for r in small}), 50)
+        placements = [step for row in small for step in row["steps"]]
+        self.assertEqual(len(placements), 200)
+        self.assertEqual(len(set(placements)), 107)
+        for row in small:
+            self.assertEqual(by_id[row["id"]]["steps"], row["steps"])
+            self.assertEqual(len(row["steps"]), 4)
+        for mega in design["mega_combinations"]:
+            expected = list(dict.fromkeys(s for c in mega["components"] for s in by_id[c]["steps"]))
+            self.assertEqual(by_id[mega["id"]]["steps"], expected)
+            self.assertEqual(len(expected), mega["distinct_techniques"])
+        master = json.loads(self.invoke("resolve", design["master_preset"], "--json").stdout)
+        self.assertEqual([r["id"] for r in master["techniques"]], list(dict.fromkeys(placements)))
+        self.assertEqual(len(master["techniques"]), 107)
+        for key, kind in (("new_technique_ids", "technique"), ("new_combination_ids", "combination"),
+                          ("new_preset_ids", "preset")):
+            self.assertTrue(all(by_id[i]["kind"] == kind for i in manifest[key]))
+
 
 if __name__ == "__main__":
     unittest.main()
