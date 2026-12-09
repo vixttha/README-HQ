@@ -10,7 +10,7 @@ Turn a repository into a navigable, evidence-linked project guide. README HQ hel
 
 [Version record](VERSION.json) · [Official releases](https://github.com/vixttha/README-HQ/releases) · [Current source checks](https://github.com/vixttha/README-HQ/actions/workflows/readme-hq.yml)
 
-**Historical archive baseline:** [README HQ v0.0.6](versions/v0.0.6/README.md). The v0.0.7.x development series is separate from the archive and official package publication.
+**Current version** · [README HQ v0.0.6](versions/v0.0.6/README.md) (historical documentation archive only). The current development revision is v0.0.7.2; archive version and official package publication are independent.
 
 **Source baseline:** [v0.0.7 integrated commit](https://github.com/vixttha/README-HQ/tree/87f61d20778dd6acd7e5d3b135225d25872f8441) passed production qualification. The v0.0.7.2 consolidation changes source-facing product identity and discovery, not the distribution bytes, package version or terms. Check the official releases page for actual availability; a source commit or successful build alone does not establish publication.
 
