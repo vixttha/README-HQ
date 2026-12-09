@@ -60,6 +60,13 @@
       "repository": "vixttha/README-HQ",
       "commit": "792c4647fe7746206acf68627e82adaff1af7013",
       "path": "README.md"
+    },
+    {
+      "relation": "context",
+      "claim": "Native larger combination and preset intake implemented with pinned member digests and ordered active IDs; independent handoff remains open.",
+      "repository": "vixttha/README-HQ",
+      "commit": "471938794058f70e931227cfb8acae3ac673327a",
+      "path": "learning/intake.py"
     }
   ]
 }

@@ -33,6 +33,13 @@
       "repository": "vixttha/README-HQ",
       "commit": "85d74d0a66ee4a64c688c2cf58503350db6ef8cd",
       "path": "ideas/INDEX.md"
+    },
+    {
+      "relation": "context",
+      "claim": "Independent Provenistem .32 installation retained; 13 ideas and 12 features preserved.",
+      "repository": "vixttha/README-HQ",
+      "commit": "471938794058f70e931227cfb8acae3ac673327a",
+      "path": "VERSION.json"
     }
   ]
 }

@@ -42,6 +42,13 @@
       "repository": "vixttha/README-HQ",
       "commit": "1f2bd364b698f9f144500a6be3dc937714105e41",
       "path": "tests/test_readme_repairs.py"
+    },
+    {
+      "relation": "context",
+      "claim": "Responsive media and accessible-name checks passed; fresh visual witness not asserted.",
+      "repository": "vixttha/README-HQ",
+      "commit": "471938794058f70e931227cfb8acae3ac673327a",
+      "path": "tests/test_readme_repairs.py"
     }
   ]
 }

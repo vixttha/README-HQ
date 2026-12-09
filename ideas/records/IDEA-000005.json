@@ -43,6 +43,13 @@
       "repository": "vixttha/README-HQ",
       "commit": "1f2bd364b698f9f144500a6be3dc937714105e41",
       "path": "docs/consolidation/PUBLICATION.md"
+    },
+    {
+      "relation": "context",
+      "claim": "Existing PolyForm scope and portable fixtures passed on qualified .9; public release and readback remain open.",
+      "repository": "vixttha/README-HQ",
+      "commit": "471938794058f70e931227cfb8acae3ac673327a",
+      "path": "docs/consolidation/README.md"
     }
   ]
 }

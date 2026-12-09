@@ -43,6 +43,13 @@
       "repository": "vixttha/README-HQ",
       "commit": "ecee54aacb293d89a549a78aeac4c8af0053683e",
       "path": "README.md"
+    },
+    {
+      "relation": "context",
+      "claim": "Old self-use and integrated .9 homepage source comparison: current guide, pinned example, expected outcomes, agent route and recovery instructions; fresh independent usability witness remains open.",
+      "repository": "vixttha/README-HQ",
+      "commit": "471938794058f70e931227cfb8acae3ac673327a",
+      "path": "README.md"
     }
   ]
 }

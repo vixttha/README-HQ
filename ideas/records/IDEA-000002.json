@@ -50,6 +50,13 @@
       "repository": "vixttha/README-HQ",
       "commit": "1f2bd364b698f9f144500a6be3dc937714105e41",
       "path": "README-GUIDE.md"
+    },
+    {
+      "relation": "context",
+      "claim": "Compared historical BART CLI, AlderVale game and current toolkit guides; distinct project shapes supported. Disposable construction/adoption fixtures passed; no fresh external adoption trial.",
+      "repository": "vixttha/README-HQ",
+      "commit": "471938794058f70e931227cfb8acae3ac673327a",
+      "path": "README-GUIDE.md"
     }
   ]
 }
