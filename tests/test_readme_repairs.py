@@ -42,6 +42,39 @@ def repository(files):
 
 
 class ReaderTests(unittest.TestCase):
+    def test_archive_continuity_rejects_rehashed_history(self):
+        from check_archive import verify, verify_continuity
+
+        frozen = {"README.md": b"# First\n", "CHANGELOG.md": b"# Changes\n"}
+        first = {"version": "v0.0.1", "status": "accepted", "target_commit": "a" * 40,
+                 "files": {name: sha256(body).hexdigest() for name, body in frozen.items()}}
+        files = {"versions/index.json": json.dumps({"schema_version": 1, "records": [first]}),
+                 **{"versions/v0.0.1/" + name: body for name, body in frozen.items()}}
+        with repository(files) as tree:
+            old = tree.commit
+            index = tree.root / "versions/index.json"
+            def commit_records(records):
+                index.write_text(json.dumps({"schema_version": 1, "records": records}), encoding="utf-8")
+                tree.git("add", "versions")
+                tree.git("-c", "user.name=Fixture", "-c", "user.email=test@example.invalid",
+                         "commit", "-qm", "Archive update")
+                return GitTree(tree.root)
+            published = {**first, "status": "published", "publication_commit": "b" * 40}
+            self.assertEqual(verify_continuity(commit_records([published]), old), (1, 2))
+            second = {**first, "version": "v0.0.2"}
+            folder = tree.root / "versions/v0.0.2"
+            folder.mkdir()
+            for name, body in frozen.items():
+                (folder / name).write_bytes(body)
+            self.assertEqual(verify_continuity(commit_records([published, second]), old), (2, 4))
+            changed = b"# Rewritten first\n"
+            (tree.root / "versions/v0.0.1/README.md").write_bytes(changed)
+            rehashed = {**published, "files": {**published["files"], "README.md": sha256(changed).hexdigest()}}
+            candidate = commit_records([rehashed, second])
+            self.assertEqual(verify(candidate), (2, 4))
+            with self.assertRaisesRegex(ValueError, "prior archive record changed"):
+                verify_continuity(candidate, old)
+
     def test_reader_and_agent_journeys_keep_outcomes_separate(self):
         from check_readme_hq import main
 

@@ -6,13 +6,13 @@ Turn a repository into a navigable, evidence-linked project guide. README HQ hel
 
 **[Start authoring](README-GUIDE.md)** · [Try the example](#quickstart) · [Adopt README HQ](#install-and-upgrade) · [For agents](#for-coding-agents) · [Verification](#verification-and-evidence) · [BNAI Branch Tools](#bnai-branch-tools)
 
-**Development revision:** v0.0.7.6 · **Intended standalone package:** v0.0.7 · **Reader:** Git + Python 3.11 or newer (CI uses 3.12).
+**Development revision:** v0.0.7.7 · **Intended standalone package:** v0.0.7 · **Reader:** Git + Python 3.11 or newer (CI uses 3.12).
 
 [Version record](VERSION.json) · [Official releases](https://github.com/vixttha/README-HQ/releases) · [Current source checks](https://github.com/vixttha/README-HQ/actions/workflows/readme-hq.yml)
 
-**Current version** · [README HQ v0.0.6](versions/v0.0.6/README.md) (historical documentation archive only). The current development revision is v0.0.7.6; archive version and official package publication are independent.
+**Current version** · [README HQ v0.0.6](versions/v0.0.6/README.md) (historical documentation archive only). The current development revision is v0.0.7.7; archive version and official package publication are independent.
 
-**Source baseline:** [v0.0.7 integrated commit](https://github.com/vixttha/README-HQ/tree/87f61d20778dd6acd7e5d3b135225d25872f8441) passed production qualification. The v0.0.7.6 development revision adds source-facing reader and agent verification guidance on the qualified v0.0.7.5 baseline; it does not change the distribution bytes, package version or terms. Check the official releases page for actual availability; a source commit or successful build alone does not establish publication.
+**Source baseline:** [v0.0.7 integrated commit](https://github.com/vixttha/README-HQ/tree/87f61d20778dd6acd7e5d3b135225d25872f8441) passed production qualification. The v0.0.7.7 development revision adds source-facing archive continuity and history comparison on the v0.0.7.6 development baseline; it does not change the distribution bytes, package version or terms. Check the official releases page for actual availability; a source commit or successful build alone does not establish publication.
 
 ## Choose your starting point
 
@@ -201,6 +201,8 @@ python -m unittest discover -s tests -p 'test_readme*.py' -v
 Use the [reader and agent journey review](README-GUIDE.md#verify-reader-and-agent-journeys) to distinguish discovery, execution and handoff. Inspect the receipt, not just a green result. Unchecked observations are not passing checks and are not necessarily broken links. [Source checker](tools/check_readme_hq.py) · [Consolidation evidence](docs/consolidation/README.md)
 
 ## Version history and documentation design
+
+For adopter-owned documentation, use the [archive continuity workflow](README-GUIDE.md#preserve-documentation-history-and-continuity) to verify accepted records against a prior reviewed commit. Historical source archives remain separate.
 
 | Line | Where to look |
 | --- | --- |

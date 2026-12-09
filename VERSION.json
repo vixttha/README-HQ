@@ -6,7 +6,7 @@
   "release_status": "VERIFY_OFFICIAL_PUBLICATION_EXTERNALLY",
   "production_branch": "main",
   "production_sha": "31387b2f2d94b8eee121ed7366459d2494e40499",
-  "release_candidate_branch": "development/v0.0.7.6",
+  "release_candidate_branch": "development/v0.0.7.7",
   "source_full_candidate": "99301fbb685c8a933f9b52b7c28c6bb40d26c587",
   "prior_checkpoints": {
     "range": "v0.0.6.1–v0.0.6.140",
@@ -45,7 +45,7 @@
     "combination": "combinations/readme-hq-unified-master.md",
     "selected_techniques": 57
   },
-  "development_revision": "v0.0.7.6",
+  "development_revision": "v0.0.7.7",
   "product_identity": {
     "scope": "Branch-native README authoring, knowledge selection and application, reader/agent verification, and documentation history.",
     "responsibilities": [
@@ -128,5 +128,15 @@
       "FEAT-000011"
     ],
     "limits": "Deterministic fixture, not independent fresh-agent or visual usability witness."
+  },
+  "history_revision": {
+    "baseline": "200fea26abe4081a1ac33cf9ff1838f25795f5aa",
+    "guide": "README-GUIDE.md#preserve-documentation-history-and-continuity",
+    "scope": "Read-only exact prior archive continuity comparison",
+    "features": [
+      "FEAT-000001",
+      "FEAT-000002"
+    ],
+    "limits": "Does not authenticate owner authority or publication; package integration pending."
   }
 }

@@ -262,6 +262,20 @@ A required smoke result must match a rendered Quickstart action in the pinned RE
 
 HTTP smoke receipts include a digest of the validated specification and an origin and digest for each recorded URL. Paths, query strings, fragments, and content markers stay in the spec.
 
+## Preserve documentation history and continuity
+
+Keep a working draft, accepted archive, and published homepage distinct. The documentation version belongs to the adopter, not the README HQ package revision. Preserve the exact accepted README, changelog, assets and target commit in the adopter-owned index. A newer version must not rewrite prior accepted material. An accepted record may gain its actual publication commit when published, without changing its previously accepted content or target identity.
+
+Use the existing [archive format](distribution/templates/README.md#verify-frozen-archives). From the source toolkit, compare the committed archive against the full previously reviewed archive commit:
+
+```sh
+python tools/check_archive.py --repo TARGET_DOCS_ROOT --ref CANDIDATE_SHA --previous PRIOR_ACCEPTED_SHA
+```
+
+Replace the placeholders with the authorized documentation repository and exact commits. The prior commit must be an ancestor of the candidate. This read-only check validates both indexes and frozen bytes, then detects removed records, changed accepted metadata, and changed Git objects including rehashed replacements. Adding new versions and recording a previously accepted version's publication are supported. It cannot authenticate actual owner acceptance, target facts or remote publication; inspect those independently. Without the prior pin it verifies only the selected archive's inventory and bytes. The existing approved standalone package verifier has not yet gained this comparison mode.
+
+For a continuation handoff, retain the latest accepted archive commit, selected product revision, current working draft, outstanding evidence and publication status in existing project records. A new agent reads those records rather than reconstructing history from a moving branch or starting over.
+
 ## Inspect the publication gate
 
 ```bash
